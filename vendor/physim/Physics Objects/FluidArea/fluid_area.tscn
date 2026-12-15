@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://fm2ldtpbavic"]
+
+[ext_resource type="Script" uid="uid://wg2j3lyokafp" path="res://Physics Objects/FluidArea/fluid_area.gd" id="1_8suw0"]
+
+[node name="Fluid Area" type="Area3D" unique_id=1848962369]
+script = ExtResource("1_8suw0")

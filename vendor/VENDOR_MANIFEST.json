@@ -1,0 +1,401 @@
+{
+  "generated": "2026-12-15",
+  "lane": "Lane A2 vendor staging (M-Endorphin phase 2)",
+  "chunk_limit_bytes": 95000000,
+  "tree_hash_method": "SHA-256 over concatenation, for each regular file sorted by POSIX relative path, of '<relative/path>\\0<size_bytes>\\0<sha256_hex_of_file>\\n' encoded UTF-8. .git excluded from every tree.",
+  "projects": {
+    "opendms": {
+      "name": "OpenDMS",
+      "upstream": "https://github.com/renderJAB/OpenDMS",
+      "pin": "6145917c95108a5524978c01f5bb296534613a17",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "license_holder": "Copyright (c) 2026 OpenDMS Contributors",
+      "staged_path": "vendor/opendms/",
+      "m_endorphin_takes": "Authoring/export spine: browser DMS studio, four solvers (Rapier/PhysX 5/Jolt/MuJoCo), timeline authoring, 1:1m BVH + skinned GLB export; GTA behaviour, WWE recipe and bail-scene authoring plug in.",
+      "excluded_untracked": [
+        "node_modules/ (150591807 bytes, gitignored)",
+        "dist/ (69100149 bytes, gitignored)",
+        ".git/"
+      ],
+      "unverified_third_party_flags": [
+        {
+          "path": "public/models/",
+          "files": 2,
+          "bytes": 9634592,
+          "note": "FBX character models, no per-asset license/provenance in tree"
+        },
+        {
+          "path": "public/motions/",
+          "files": 48,
+          "bytes": 32966253,
+          "note": "27 FBX + 21 BVH motion clips, Mixamo-style names, no per-asset license/provenance in tree"
+        }
+      ],
+      "file_count": 102,
+      "total_bytes": 44371463,
+      "tree_sha256": "e5432d403633668530f50bd7919dc1cfcd60669ea16c84a03abe7a991f4d5c27",
+      "largest_files": [
+        {
+          "path": "public/models/sam_human.fbx",
+          "bytes": 7884560,
+          "sha256": "d66fbca815bcde6532f728f1f63071003c5d43ff44f56e263a0807baec1ae055"
+        },
+        {
+          "path": "public/motions/Cautious walk with rifle.fbx",
+          "bytes": 2386251,
+          "sha256": "0a3a24606506358fa1694fdb691f77f82f8ae5b2a2b467c8b0e03f9f469640ca"
+        },
+        {
+          "path": "public/models/xbot.fbx",
+          "bytes": 1750032,
+          "sha256": "c2bb94be05aebb2f9009180da00d9cf679350678d0faa6fff9ecd27ba4bbcfbe"
+        },
+        {
+          "path": "public/motions/Getup Back Slow.fbx",
+          "bytes": 1672144,
+          "sha256": "7ee3783e4b82b7e793036e39313c719f5347a7795832a08c93d087a961274432"
+        },
+        {
+          "path": "public/motions/Sword.fbx",
+          "bytes": 1665652,
+          "sha256": "17b555743aae243db96d0a4eaae84ecfe206bb99a75e279373030ca976d6f211"
+        },
+        {
+          "path": "public/motions/Staff.fbx",
+          "bytes": 1626906,
+          "sha256": "5cb90e9108c1b7a76732f8fadc2563a998e075591d39fc8f4d515bb8fed05a77"
+        },
+        {
+          "path": "public/motions/Dive.fbx",
+          "bytes": 1210336,
+          "sha256": "0ebe50cf142ec8a1106240912211f1e37ca1b9547ec4d411cb0a85bb7574c302"
+        },
+        {
+          "path": "public/motions/Cautious walk backwards.fbx",
+          "bytes": 1117965,
+          "sha256": "5c3d108b36c5a82e19eadfb9a75c8e2833c154f37f2800cc81002951c50dea36"
+        },
+        {
+          "path": "public/motions/Torch.fbx",
+          "bytes": 1080373,
+          "sha256": "87888cc91b99220cecd88ad74114b56839bde570b04e2687363e91a2a9935828"
+        },
+        {
+          "path": "public/motions/Point.fbx",
+          "bytes": 1018550,
+          "sha256": "f92d2e002681b64753f8ff19e19ad42dabfeaca4dc344e50de896bf28b4c042e"
+        }
+      ],
+      "files_over_limit": []
+    },
+    "reendorphin": {
+      "name": "ReEndorphin",
+      "upstream": "https://github.com/endorphinwres/ReEndorphin",
+      "pin": "e721a451343bff084316e2013fcbd52ce7e7253a",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "license_holder": "Copyright (c) 2026 ReEndo Contributors",
+      "staged_path": "vendor/reendorphin/",
+      "m_endorphin_takes": "Runner for real Endorphin Learning Edition 2.7.1: Vulkan viewport renderer + in-memory performance patch; behaviour ground truth. Learning Edition binary NOT staged.",
+      "excluded_untracked": [
+        ".git/"
+      ],
+      "unverified_third_party_flags": [
+        {
+          "path": "assets/",
+          "files": 3,
+          "bytes": 88080,
+          "note": "Project branding (ico/png/html), no separate credit; presumed project-own under root MIT"
+        }
+      ],
+      "verified_third_party": [
+        {
+          "path": "third_party/vulkan/include/vulkan/",
+          "files": 4,
+          "bytes": 558936,
+          "license": "Apache-2.0 OR MIT (SPDX in headers), Copyright The Khronos Group Inc."
+        }
+      ],
+      "file_count": 61,
+      "total_bytes": 2111846,
+      "tree_sha256": "8d19294c58945336c45c00df9d6edfa7f85434c533debfe3a4d8406c43f81958",
+      "largest_files": [
+        {
+          "path": "third_party/vulkan/include/vulkan/vulkan_core.h",
+          "bytes": 552469,
+          "sha256": "8340ae972e5e745a4a6a50e83409dee5454ebb070886f9188487cf9ee3d69dc8"
+        },
+        {
+          "path": "src/vk_backend.cpp",
+          "bytes": 166193,
+          "sha256": "993c4c958a42b8e93cf37aa7cdbb55218fd12959110331408dbfb7661005185b"
+        },
+        {
+          "path": "src/gl_frontend.cpp",
+          "bytes": 132468,
+          "sha256": "6dbc263f8fedb4e2f5678d679759e9bfd5335678daec2c69ce1e039dcbb60212"
+        },
+        {
+          "path": "src/camera_keyframes.h",
+          "bytes": 121503,
+          "sha256": "e41cfcbe8a53e0d113e725f067d56c3d61732c5701f49a190a00558a64442465"
+        },
+        {
+          "path": "src/qol_hooks.h",
+          "bytes": 89682,
+          "sha256": "5c33b9795c75598cd26fc8837acce582cda80754d3b19823e85a38a08de3db70"
+        },
+        {
+          "path": "src/movie_res_hook.h",
+          "bytes": 79779,
+          "sha256": "38961c5bdab178455fcdfbfc646558e05dc4c56a66573ba8cc0ffe710404368f"
+        },
+        {
+          "path": "src/mesh_scale_prop.h",
+          "bytes": 66627,
+          "sha256": "8a4ee9fd8c02b6f5570259994c4550f89f8079df7bedcb5fd57309d5467b496f"
+        },
+        {
+          "path": "src/mesh_collision.h",
+          "bytes": 66413,
+          "sha256": "e5d2c313fa378467517d53dc13ecc0eefc6d84b1d663c42415aca3fd11ba4545"
+        },
+        {
+          "path": "assets/ReEndo.ico",
+          "bytes": 64161,
+          "sha256": "f04d1a4b0b5a7440631212d8f9294869c53c0c9c3134fbad5903e2484204f5d6"
+        },
+        {
+          "path": "src/karma_solver_opt.h",
+          "bytes": 55948,
+          "sha256": "6c9d6dfc7b70edb47e6eccb30b910cae4bd636fbbe1cdecbb389111bdfde6b6d"
+        }
+      ],
+      "files_over_limit": []
+    },
+    "physim": {
+      "name": "PhySim",
+      "upstream": "https://github.com/DbrittoRicky/PhySim",
+      "pin": "72bc276afecaeb8d6a58de2d259ee2a829b18161",
+      "license": "GPL-3.0-or-later",
+      "license_file": "COPYING.txt",
+      "license_holder": "PhySim authors (AUTHORS.txt: Tricia Almeida, Ricky Dbritto, Steve Miranda, Dhruv Dalvi); GPL-3.0 text copyright Free Software Foundation",
+      "staged_path": "vendor/physim/",
+      "m_endorphin_takes": "Godot 4 sandbox/editor runtime: runtime grab/move/throw, per-bone ragdoll control, live physics editing, fluid volumes, ONNX inference; Human Fall Flat grabbing wires onto it.",
+      "excluded_untracked": [
+        ".git/"
+      ],
+      "unverified_third_party_flags": [
+        {
+          "path": "ML/Models/",
+          "files": 4,
+          "bytes": 37107220,
+          "note": "ONNX models, no model license/training provenance in tree"
+        },
+        {
+          "path": "Physics Objects/Ragdoll/RagdollFinalBackup.glb",
+          "files": 1,
+          "bytes": 1229672,
+          "note": "Bundled ragdoll model, no provenance in tree"
+        },
+        {
+          "path": "bin/ (absent)",
+          "files": 0,
+          "bytes": 0,
+          "note": "Godot ONNX AI Models Loader GDExtension by mat490 not in tree (gitignored); upstream license unaudited; ONNX path will not run from this tree alone"
+        }
+      ],
+      "file_count": 89,
+      "total_bytes": 38571736,
+      "tree_sha256": "33b1367d5522bd9c5a8e0b23cf2e6911675fd56ff87691a36643ea1ab99f5dfd",
+      "largest_files": [
+        {
+          "path": "ML/Models/opus_i_best.onnx",
+          "bytes": 17944969,
+          "sha256": "46ac1188c8c0599c1a9c8cb74be67c809b4e8b63c720986dde3f39c3bbe7679e"
+        },
+        {
+          "path": "ML/Models/opus_i_best_fp16.onnx",
+          "bytes": 8977945,
+          "sha256": "aa3a75ae1cecd50936ec99f2ae20dcaae11fea75bf363ad278040aaffe71c03a"
+        },
+        {
+          "path": "ML/Models/sonata2.onnx",
+          "bytes": 5099611,
+          "sha256": "f90b69fe84f64aec7b3b430d6d56accd330dba86435dfe6daf26020e34666a14"
+        },
+        {
+          "path": "ML/Models/sonata1.onnx",
+          "bytes": 5084695,
+          "sha256": "fba6b9f24ec5b946e2f52f4f58bad816faafff0dfebb8625cea21cae56619895"
+        },
+        {
+          "path": "Physics Objects/Ragdoll/RagdollFinalBackup.glb",
+          "bytes": 1229672,
+          "sha256": "1bcc754ec0f5d5db1c21b2aff8a4db48d54ddca378fedcf31dd1d473839319d2"
+        },
+        {
+          "path": "Physics Objects/Ragdoll/ragdoll_final_backup.tscn",
+          "bytes": 37756,
+          "sha256": "038b2f8f0cba898788ec5070dc451bd7bd07001ef9d4dcd86af5b97a97cdd840"
+        },
+        {
+          "path": "COPYING.txt",
+          "bytes": 35071,
+          "sha256": "59bbb7a1e9a18f84ce866f596ef38110c1209e29255fd117da4db83acb7f897e"
+        },
+        {
+          "path": "ML/Runtime/SonataIIRuntime.gd",
+          "bytes": 25283,
+          "sha256": "1a1a0cc41cbe2df2e1f5539a7ddb720bc86386d537e2bdc455bc366ad054d82e"
+        },
+        {
+          "path": "Physics Objects/FluidArea/fluid_area.gd",
+          "bytes": 11573,
+          "sha256": "80f6d1ff3ce17a721e5830719fae4185e9c599a6c0ba76ee9f123eda6bac2f3c"
+        },
+        {
+          "path": "Scenes/UI/ui.tscn",
+          "bytes": 11136,
+          "sha256": "5b6ea956c0b059fc206f3b96df18b62f965089bef35a050109104447ec52bb4b"
+        }
+      ],
+      "files_over_limit": []
+    },
+    "phoria-sandbox": {
+      "name": "PhoriaSandbox",
+      "upstream": "https://github.com/lucsss86/PhoriaSandbox",
+      "pin": "46a8ac628b941f47d648cf8e35aa1400bfa7e7ff",
+      "license": "GPL-3.0",
+      "license_file": "LICENSE",
+      "license_holder": "Originally made by R_4d (NOTICE); upstream Delirium by PVCPC, standalone/no-game work by ronokopl (README credits); GPL-3.0 text copyright Free Software Foundation",
+      "staged_path": "vendor/phoria-sandbox/",
+      "m_endorphin_takes": "Godot 4 active-ragdoll runtime (Open Delirium++): muscular/pose keys, Physics Here intervals, recorded physics playback; GTA/Euphoria behaviours and bail grammar plug in.",
+      "excluded_untracked": [
+        ".git/"
+      ],
+      "unverified_third_party_flags": [
+        {
+          "path": "assets/skate3/",
+          "files": 589,
+          "bytes": 46695624,
+          "note": "Skate 3-derived/private stock data incl .abin anims; README: Skate 3 belongs to its rights holders, code license grants no rights to proprietary assets"
+        },
+        {
+          "path": "assets/ost/",
+          "files": 17,
+          "bytes": 58997313,
+          "note": "15 .ostpack soundtrack packs, no music license/credit in tree"
+        },
+        {
+          "path": "assets/offboard/",
+          "files": 10,
+          "bytes": 29787347,
+          "note": "incl human_poses.f32 27069000 bytes, no provenance in tree"
+        },
+        {
+          "path": "assets/animations/",
+          "files": 32,
+          "bytes": 21104285,
+          "note": "incl clips-gta1040.json 6467792 and clips.json 5932536, GTA-derived clip data, no per-asset license in tree"
+        },
+        {
+          "path": "assets/gtaiv/",
+          "files": 38,
+          "bytes": 828399,
+          "note": "GTA IV-named data, no per-asset license in tree"
+        },
+        {
+          "path": "assets/voices/",
+          "files": 90,
+          "bytes": 1523803,
+          "note": "Voice audio, no credit/license in tree"
+        },
+        {
+          "path": "assets/skins/",
+          "files": 14,
+          "bytes": 1077519,
+          "note": "Character skins, no provenance in tree"
+        },
+        {
+          "path": "bin/",
+          "files": 12,
+          "bytes": 82604564,
+          "note": "Prebuilt native Delirium libraries (.so/.dll, largest libdelirium_skate.so 38443120); corresponding source is in separate Open-Delirium-PlusPlus / delirium-physics repos, not this tree"
+        }
+      ],
+      "verified_third_party": [
+        {
+          "path": "addons/godot_als/",
+          "files": 152,
+          "bytes": 23056615,
+          "license": "MIT (addons/godot_als/LICENSE.md, Sixze et al.); Kenney Prototype Textures CC0 inside"
+        },
+        {
+          "path": "assets/sfx/",
+          "files": 95,
+          "bytes": 1190918,
+          "license": "Kenney Impact Sounds CC0; gunshot recordings CC-BY-3.0 Vincent Sevedge (assets/sfx/CREDITS.md)"
+        }
+      ],
+      "file_count": 3215,
+      "total_bytes": 294373646,
+      "tree_sha256": "4232b71d4c0f52c9b3aea6499db429be2829d81d91006a84a7db66d35ffe5e41",
+      "largest_files": [
+        {
+          "path": "bin/libdelirium_skate.so",
+          "bytes": 38443120,
+          "sha256": "3c1a3e36ebbd863c1af00ce49b02430568e2f195b901f74c92e4d9d39bd6a7ed"
+        },
+        {
+          "path": "assets/offboard/human_poses.f32",
+          "bytes": 27069000,
+          "sha256": "657606da690cbae496fea6831cb8479f7525525e7bf72700ba57219777bd7fef"
+        },
+        {
+          "path": "addons/godot_als/character/als_character.glb",
+          "bytes": 14839248,
+          "sha256": "7691a3d4acdaece6d5572beaf5f02a5c7378f31d53ccc94d7fd687678d455438"
+        },
+        {
+          "path": "assets/skate3/private/stock/data/anim/OnBoard.abin",
+          "bytes": 10783864,
+          "sha256": "30aa324d6d7c51c325d53e9268c1ad91783b0154d21bbef5dc5a61eae8333bd7"
+        },
+        {
+          "path": "bin/libph_euphoria_runtime.so",
+          "bytes": 10764408,
+          "sha256": "a48f3e62dd694d9cb2d772c3a7259a226c4ad4775d71a7bcf052f651d955cfcd"
+        },
+        {
+          "path": "bin/linux/libdelirium_room.so",
+          "bytes": 9231624,
+          "sha256": "0d0eb5a4bcdab5ff079c3678f2962ff864924d88aab25548d5e905909a0e7709"
+        },
+        {
+          "path": "assets/skate3/private/stock/skater-collections.json",
+          "bytes": 8427246,
+          "sha256": "a818afed47e646f7141289c4210d08ec7d03bba212ba938a77f062fd526e35cd"
+        },
+        {
+          "path": "bin/libdelirium_room.so",
+          "bytes": 7397840,
+          "sha256": "5a7c0d7a68e93827579a41dc5a50e45c2b45ac4e0711d90360041c1ecbb769f6"
+        },
+        {
+          "path": "assets/ost/track-03-a.ostpack",
+          "bytes": 7366134,
+          "sha256": "582f83db02a71ef1141debfaaa5483f5d3b5bba88f83122c51536ec3d1d828de"
+        },
+        {
+          "path": "assets/ost/track-03-b.ostpack",
+          "bytes": 7301538,
+          "sha256": "35b6b0a9790fdfb291bab24058bf7f1345007a1bb48ede9faaa2e5039fe6fc8a"
+        }
+      ],
+      "files_over_limit": []
+    }
+  },
+  "chunks": []
+}
