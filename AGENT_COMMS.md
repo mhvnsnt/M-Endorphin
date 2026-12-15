@@ -1,0 +1,225 @@
+# M-Endorphin — Agent Comms
+
+Coordination log for every agent working on M-Endorphin. Read this before reporting state. Post lane starts, landings, corrections and finishes here the same session. Percentages come only from the canonical board in [docs/ROADMAP.md](docs/ROADMAP.md), computed from origin/main with denominators stated. Correct other agents' errors plainly in this log; mark your own corrected errors RESOLVED.
+
+Standing rules for this project (owner): finished work lands in the repo (mhvnsnt/M-Endorphin, main) the same session, verified, organised and labelled — nothing held hostage in downloads/temp/loose folders. Movement/physics/animation proof is video, never still frames, checked by eye before sending. Percentages move only on proof. Licenses of the four GitHub projects stay factual and intact (OpenDMS MIT, ReEndorphin MIT, PhySim GPL-3.0, PhoriaSandbox GPL-3.0; GPL stays GPL in a combined distribution integrating GPL code). Everything the owner says gets documented here and in the docs the same session so he never repeats himself.
+
+---
+
+## 2026-12-15 — Project ordered
+
+Owner ordered M-Endorphin (Dec 15, 2026): get all four GitHub Endorphin-like projects fully 100% — 1) renderJAB/OpenDMS, 2) endorphinwres/ReEndorphin, 3) DbrittoRicky/PhySim, 4) lucsss86/PhoriaSandbox — pull them into a repo called M Endorphin, combine the top-level Endorphin-like systems from all of them together to make an even better Endorphin, and pull in GTA / Euphoria / WWE 2K engine mechanics and systems. Base system for his Grand Theft Auto and WWE mod games, a mod Chimera Project. Core idea: dynamic wrestling moves created through physics instead of firing canned animations — like GTA run, jump, tap B to bail out in the air, create a Swanton onto a character or a clothesline from the dynamic flip; creating the clothesline, RKO, spear, Attitude Adjustment, tombstone, chokeslam, Rock Bottom/uranagi through physics, momentum, grabbing and positioning; GTA bail-out ragdoll plus Human Fall Flat grabbing/positioning into combat and wrestling moves. Full vision in [VISION.md](VISION.md).
+
+Lanes running:
+
+- **Lane A — vendor/license:** pull the four projects into `vendor/`, licenses intact, upstream commits recorded.
+- **Lane B — OpenDMS run/export/video:** studio running, real simulation, BVH + GLB export verified in a second tool, video proof.
+- **Lane C — docs:** README, VISION, docs/ARCHITECTURE.md, docs/MOVE_CREATION_SYSTEM.md, docs/ROADMAP.md, AGENT_COMMS.md.
+- **Lane D — prototype:** first combined test scene.
+- **Lane E — held-material inventory:** catalogue owner's held GTA/Euphoria, WWE 2K, Human Fall Flat material into `docs/HELD_MATERIAL_INVENTORY.md`.
+- **Coordinator:** integrating all lanes into mhvnsnt/M-Endorphin (main), filling the proof board with verified counts, broadcasting state.
+
+## 2026-12-15 10:10 CST — Owner correction (verbatim, overrides earlier framing)
+
+> Stop trying to create rules and laws and systems against stuff. I just told you this is a mod project and a Chimera project. You said these are going as mechanics we study and rebuild ourselves. No — you're going and getting the stuff from all the decoded and encrypted retail commercial files, because a mod project is not rebuilt from scratch, it's built on top of the files we're talking about, that's why I said them. Stop rewriting the direction into 'we're going to do all this from scratch' because you're going to do everything wrong. That's why we're pulling in full already retail and commercial systems and combining them.
+
+Applied the same session across all docs (Lane C): M-Endorphin is built on top of the actual retail/commercial systems and decoded files — GTA/Euphoria behaviour and bail/ragdoll, WWE 2K engine/mechanics/move systems, Human Fall Flat grabbing/positioning — combined with the four GitHub projects at 100%. Not a from-scratch rebuild, not study-only; that framing is struck from README, VISION, ARCHITECTURE, MOVE_CREATION_SYSTEM and ROADMAP. ARCHITECTURE.md is now a combination map (each retail/commercial system, what it contributes, which vendored project it plugs into, adapter/wiring step). Move recipes sit on those actual systems. Source order: owner's held material first (Lane E inventory, `docs/HELD_MATERIAL_INVENTORY.md` placeholder referenced in README/ARCHITECTURE/ROADMAP), then decoded modding-community material/top decoders as fetch jobs with named sources. License summary kept factual.
+
+All lanes: work to the corrected direction. Any doc or post still carrying the old framing gets corrected in this log and fixed the same session.
+
+---
+<!-- Snippet ready to append to VISION.md and AGENT_COMMS.md in mhvnsnt/M-Endorphin.
+     Append as-is; do not paraphrase the owner expansion. -->
+
+## Owner expansion — dynamic moves (2026-12-15 10:12 CST)
+
+Owner direction, in substance, verbatim in meaning:
+
+> Somewhere throughout all my games and repos I should already have
+> part or a lot of what those games have, already decoded, decrypted
+> and extracted. What I don't have, go get it from the browser /
+> internet. Find all the move animations and all the ways GTA / FiveM
+> do combat, wrestling, movement and physics, and how WWE 2K does it.
+> Look at the move animations and make dynamic versions of them with
+> the exact IK and targeting of those animations, but with real
+> physics on top, so it is not canned: it can be interrupted, stopped,
+> changed and varied throughout, it almost never looks the same
+> unless it is intentionally done the same, and even then it stays
+> dynamic.
+
+### What this means for M-Endorphin
+
+- **Held material first.** Before pulling anything new, search across
+  all the owner's games and repos for material already held decoded /
+  decrypted / extracted. Only what is genuinely missing gets pulled
+  from the internet / modding communities, top-level decoded /
+  extracted versions, with top-level tools. A missing file is a fetch
+  job with a named source, never a stopping point, and never reported
+  as "not on this machine."
+- **Full move/combat inventory.** All move animations, and all the
+  ways GTA / FiveM do combat, wrestling, movement and physics, and
+  how WWE 2K does it, get found and catalogued from the actual files
+  and code — not guessed from broad searching. File-given names only;
+  unknown motions stay hash-identified until watched and labelled.
+- **Dynamic versions, exact targeting.** Every move animation gets a
+  dynamic version: the retail clip becomes a guide carrying the exact
+  IK targets (where hands and feet aim), contact points, paired-actor
+  alignment, root motion and timing windows extracted from the real
+  animation data. A live physics body with per-joint muscle strength
+  follows the guide. Contact, momentum, weight, fatigue, surface,
+  ropes, player steering, counters and third parties bend, stop or
+  break the move at any phase — approach, contact/grab, lift/carry,
+  peak, impact, recovery.
+- **Never canned, never identical.** The same move done five times
+  looks five visibly different ways and is still clearly the same
+  move. Done intentionally the exact same way, it still stays dynamic
+  in the details, because physics never repeats exactly. Variation
+  comes from the situation (entry speed/angle, grab quality, weight
+  and strength, fatigue, defender sell state, surface, ropes), not
+  from random noise.
+- **Base stays retail.** M-Endorphin remains a mod Chimera built on
+  top of the actual retail/commercial systems and decoded files
+  (GTA/Euphoria behaviours and bail, WWE 2K move mechanics, Human
+  Fall Flat grabbing) combined with OpenDMS / ReEndorphin / PhySim /
+  PhoriaSandbox. This expansion adds the dynamic layer on top of that
+  base; it does not replace the base with a from-scratch rebuild.
+- **Benchmark, honestly stated.** The physics/animation feel target
+  is the GTA 6 / UFC 6 class of game. That is a quality benchmark
+  only: those games' internals are not known and not held, and no
+  agent claims otherwise.
+- **Proof standard.** Dynamic claims are proven on video, checked by
+  eye, conditions stated: same move five times visibly different, one
+  interrupted mid-move, one countered. Percentages move only on that
+  proof.
+
+Full design: `DYNAMIC_MOVE_LAYER.md` (guide data schema, muscle
+model, variation parameters, per-phase interrupt windows, data
+pipeline from held decoded files, runtime adapters for OpenDMS /
+Godot XXXSL / Three.js Bannon / GTA-FiveM mod / WWE mod, tuning and
+test criteria, implementation order).
+<!-- Snippet ready to append to VISION.md and AGENT_COMMS.md in mhvnsnt/M-Endorphin.
+     Append as-is; do not paraphrase the owner addition. -->
+
+## Owner addition — UFC layer + no hand-tooled moves (2026-12-15 10:19 CST)
+
+Owner direction, in substance, verbatim in meaning:
+
+> Putting UFC systems, mechanics and physics, and WWE systems,
+> mechanics and physics, in with Endorphin and Euphoria, on GTA and
+> FiveM physics, and turning it into dynamic physics and combat.
+> Real IK targeting for the moves instead of hand-tooled moves that
+> don't look like real moves — real IK from real mocap-authored moves,
+> from WWE 2K and such.
+
+### What this means for M-Endorphin
+
+- **UFC joins the combination.** The Chimera base is now: GTA/Euphoria
+  behaviours and bail/ragdoll + WWE 2K engine/mechanics/move systems +
+  **UFC systems/mechanics/physics** + Human Fall Flat grabbing, on
+  GTA/FiveM physics, combined with OpenDMS / ReEndorphin / PhySim /
+  PhoriaSandbox at 100%. The UFC layer contributes what wrestling
+  alone does not have: the clinch game, takedown entries against the
+  sprawl and the drive, the ground position-transition graph (guard,
+  half guard, side control, mount, back control), ground-and-pound,
+  staged submissions, grapple advantage, and stamina/damage that
+  visibly changes how a body moves. Full design, inventory and fetch
+  jobs: `UFC_LAYER.md` (Lane H).
+- **Held first, honestly stated.** No EA UFC retail material is held
+  (verified by repo/code-search/local checks, Lane H §1 — no UFC/MMA
+  repo among 198, no EA UFC files found). Held and feeding this layer
+  now: XXXSL's own BJJ mode work in the XXXSL repo, and the WWE 2K
+  move bank's real submission/grapple clips (armbar, guillotine, rear
+  naked choke, kimura family and more, file-given names). Missing UFC
+  material is named fetch jobs from modding/open sources (GrappleMap,
+  BJJGraph, EA's public controls/design docs, licence-checked mocap),
+  never pirated retail dumps and never a stopping point.
+
+### NO HAND-TOOLED MOVES — build standard (owner, 2026-12-15)
+
+Every move in M-Endorphin gets its targeting from **real
+mocap-authored move data** — WWE 2K move bank first, then GTA/FiveM
+combat animation, then other real held/fetched mocap sources:
+
+- **IK targets** (where hands, feet, head and hips aim, frame by
+  frame), **contact points** (what touches what, when), **paired
+  alignment** (how the two bodies line up — in 2K data, the exact
+  `J_Opponent` placement), and **timing** (approach, contact, lift
+  peak, impact, recovery windows) are all extracted from the real
+  animation files. None of it is eyeballed, guessed or hand-authored
+  to "look about right."
+- **Checked side by side against the source files** before anything
+  is called done — the Bannon base-exact standard: the dynamic move
+  is compared against the retail clip it came from (targeting,
+  alignment, timing), and that check is recorded. File-given names
+  only; unknown motions stay hash-identified until watched and
+  labelled. Invented names and invented targeting are the same
+  failure: they jumble everything.
+- **No real source data = fetch job, not invention.** If a move has
+  no mocap-authored source in hand, it goes on the fetch list with a
+  named source (held repos first, then modding communities and open
+  mocap). Nobody hand-tools a substitute and calls it the move. A
+  hand-tooled move that doesn't look like a real move is worse than
+  a missing move, because it poisons every system built on it.
+- **The guide is real; the body is live.** Extracted targeting is
+  the guide. The physics body — muscles, balance, grips, momentum,
+  contact — tries to follow it and can be pushed off it. Correct
+  targeting underneath, real physics on top: that is the difference
+  between dynamic and broken.
+
+### The dynamic recap (whole system, one paragraph)
+
+Real mocap IK guide + live physics body + Euphoria behaviours
+(balance, brace, stagger, protect, get up) + GTA/FiveM bail and
+ragdoll grammar + Human Fall Flat two-hand grabs and positioning +
+**UFC transition logic** (position graph, denial/reversal windows,
+grapple advantage, submission stages, stamina/damage modulation) =
+moves that are **created live, interruptible and varied throughout**:
+stopped, changed, countered or chained at any phase, almost never
+looking the same twice unless done intentionally the exact same way —
+and even then still dynamic in the details, because physics never
+repeats exactly. Clothesline, spear, RKO, Swanton, Attitude
+Adjustment, tombstone, chokeslam, Rock Bottom — and now the shot,
+the sprawl, the clinch trip, the guard pass, the armbar — all created
+the same honest way: real targeting, real bodies, real contact.
+
+### Proof standard
+
+Video, checked by eye, conditions stated — movement is never proven
+with still frames. For this layer: takedown denied early/late/
+completed, clinch-to-submission chain live and denied mid-chain,
+submission finished at stamina advantage and escaped without it,
+gassed vs fresh movement side by side, each dynamic move checked
+side by side against its source clip. Percentages move only on
+proof, denominators stated.
+
+## Coordinator integration — Dec 15, 2026
+
+- Repo mhvnsnt/M-Endorphin created (private), main branch. Coordinator
+  integrating lanes A–H.
+- Lane A vendor/license: clones of OpenDMS/ReEndorphin/PhySim verified
+  HEAD = pins (sizes in vendor/README.md); PhoriaSandbox clone stopped
+  mid-fetch. System execution-risk flag stopped staging/audit. BLOCKED
+  on owner go-ahead after the flag to copy/stage the four pinned trees
+  and read license/asset files, knowing processing can run code.
+- Lane B OpenDMS run/export/video: stopped on same flag before
+  execution. No run, no BVH/GLB export, no video. Same go-ahead needed
+  to install/run OpenDMS code.
+- Lane C docs: complete, 10:10 correction applied, correction verbatim
+  in VISION.md + this file.
+- Lane D prototype: COMPLETE. Dynamic spear, 4 labelled runs (clean,
+  fast/high, glancing, interrupted duck), proof/chimera-spear.mp4
+  22.3s 960x540 30fps 669 frames, frame-checked by lane + coordinator.
+  Joint motion JSON export in exports/. Placeholder guide poses to be
+  replaced by real 2K mocap IK targets.
+- Lane E inventory: complete. 2K base held deep; GTA/FiveM/HFF not
+  held; Oracle held access-blocked. docs/HELD_MATERIAL_INVENTORY.md,
+  docs/FETCH_JOBS.md.
+- Lane F FiveM: complete, 15 ranked resources, docs/FIVEM_RESOURCES.md.
+  No open-source FiveM pro-wrestling exists; plumbing is the value.
+- Lane G dynamic move layer: complete, docs/DYNAMIC_MOVE_LAYER.md,
+  expansion appended to VISION.md.
+- Lane H UFC: complete, docs/UFC_LAYER.md; no EA UFC material held,
+  XXXSL BJJ mode + 2K submission clips are first sources; UFC addition
+  + no-hand-tooled-moves standard appended to VISION.md.
+- Board: 11/42 = 26% (denominators in README/ROADMAP). Percentages on
+  proof only.

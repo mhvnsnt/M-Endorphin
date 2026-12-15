@@ -1,0 +1,19 @@
+{
+  "name": "m-endorphin-chimera-prototype",
+  "version": "0.1.0",
+  "description": "M-Endorphin Chimera prototype 01: dynamic spear created through active-ragdoll physics (combination testbed slice).",
+  "scripts": {
+    "dev": "node tools/serve.mjs",
+    "capture": "node tools/capture.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "playwright-core": "1.57.0"
+  },
+  "type": "module"
+}
