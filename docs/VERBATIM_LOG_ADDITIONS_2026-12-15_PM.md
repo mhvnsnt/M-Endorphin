@@ -10,3 +10,7 @@
 - 14:47 owner visual correction: playable went 3D to 2D, why does it keep changing how it looks; flat side-view is a regression, playable proof must be 3D.
 Full phase-2 verbatim in docs/phase2/arena/VERBATIM_LOG.md + lane VERBATIM_LOG_ADDITION.md files.
 - 14:50 owner standing rule: no shortcut regressions; speed never justifies downgrading look/systems/correctness.
+- 16:43 owner: "Yes, go ahead anyway: run the playable3d broadcast-camera pass on the flagged M-Endorphin files and land it on main"
+- 16:45 owner: playable3d demo video "media not found" twice (file corrupt, moov missing; replaced ffprobe-verified).
+- 16:45 owner verdict rewatching phase-1 spear: still reads more shoulder block than spear; proof must show Spear 4 wrap clearly, arms fork forward/wrap during entry not back/down.
+- 16:49 owner correction: Spear 4 source animation is correct, but the models (receiver and deliverer) don't look like that animation. When we say an animation is happening, the models must actually be doing that animation, both of them. Not canned-identical: dynamic physics varies/unpredictable, but move starts looking like that animation and carries its IK identity, or it is not that move. SOURCE ANIMATION LAW.

@@ -389,9 +389,22 @@ function updateGuide(dt){if(!guideMove)return;const gm=guideMove;gm.t+=dt;
  const fr=guideFrame(gm.g,gm.t),u=clamp(gm.t/gm.dur,0,1);
  const atkT=placeGuide(fr.a,gm.origin,gm.angle),defT=placeGuide(fr.d,gm.origin,gm.angle);
  let sa,sd;
- if(gm.kind==='spear4'){sa=gm.t<.15?.62:gm.t<.7?.34:.52;sd=gm.t<.15?.5:gm.t<.9?.16:.3}
- else{sa=gm.t<.4?.55:.4;sd=.78}
+ /* BASE-EXACT guide tracking (owner Dec 15 16:49 CST): when an
+    animation is happening, BOTH models must actually perform it,
+    deliverer and receiver, recognizably frame by frame. Motors stay
+    strong through the move; physics variation rides on top via
+    contact, it does not replace the animation with loose ragdoll. */
+ if(gm.kind==='spear4'){sa=gm.t<.15?.88:gm.t<.7?.78:.84;
+   sd=gm.t<.15?.85:gm.t<.9?.68:.78}
+ else{sa=gm.t<.4?.8:.72;sd=.9}
  gm.atk.body.targets=atkT;gm.def.body.targets=defT;
+ {let ea=0,ed=0;for(const j of JOINTS){
+   ea+=len(sub(gm.atk.body.p[j],atkT[j]));ed+=len(sub(gm.def.body.p[j],defT[j]))}
+  gm.errA=ea/JOINTS.length;gm.errD=ed/JOINTS.length;
+  gm.errMaxA=Math.max(gm.errMaxA||0,gm.errA);
+  gm.errMaxD=Math.max(gm.errMaxD||0,gm.errD);
+  window.__lastGuide={kind:gm.kind,errA:gm.errA,errD:gm.errD,
+   errMaxA:gm.errMaxA,errMaxD:gm.errMaxD}}
  for(const j of JOINTS){gm.atk.body.motorK[j]=sa;gm.def.body.motorK[j]=sd}
  gm.atk.stiff=sa;gm.def.stiff=sd;
  gm.atk.root=[gm.atk.body.p.pelvis[0],gm.atk.body.p.pelvis[2]];
@@ -494,8 +507,8 @@ renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.
 const scene=new THREE.Scene();
 scene.background=new THREE.Color(0x070a16);
 scene.fog=new THREE.Fog(0x070a16,18,42);
-const camera=new THREE.PerspectiveCamera(42,16/9,.1,100);
-camera.position.set(0,4.4,10.4);
+const camera=new THREE.PerspectiveCamera(40,16/9,.1,100);
+camera.position.set(.9,3.1,6.4);
 function resize(){const w=innerWidth,h=innerHeight;
  renderer.setSize(w,h,false);renderer.setPixelRatio(CAPTURE?.62:Math.min(devicePixelRatio||1,2)); /* capture renders at .62 scale, HUD stays full-res */
  camera.aspect=w/h;camera.updateProjectionMatrix()}
@@ -532,7 +545,7 @@ for(let i=0;i<3;i++){const tier=new THREE.Mesh(
  const g=new THREE.BufferGeometry();
  g.setAttribute('position',new THREE.BufferAttribute(pos,3));
  g.setAttribute('color',new THREE.BufferAttribute(col,3));
- scene.add(new THREE.Points(g,new THREE.PointsMaterial({size:.17,vertexColors:true})))}
+ scene.add(new THREE.Points(g,new THREE.PointsMaterial({size:.13,vertexColors:true,transparent:true,opacity:.75})))}
 /* ---- ring: platform, apron skirt, mat, posts, turnbuckles, ropes ---- */
 const R=3.55; /* rope square half-size; sim clamps bodies to +-3.55 */
 const skirtTex=canvasTex(1024,128,(x,w,h)=>{x.fillStyle='#101736';x.fillRect(0,0,w,h);
@@ -551,7 +564,7 @@ const matTex=canvasTex(1024,1024,(x,w,h)=>{x.fillStyle='#39415f';x.fillRect(0,0,
  x.strokeStyle='rgba(255,209,102,.85)';x.lineWidth=10;
  x.beginPath();x.arc(w/2,h/2,300,0,7);x.stroke();
  x.font='900 92px system-ui';x.textAlign='center';x.fillStyle='rgba(238,241,248,.9)';
- x.fillText('M-ENDOPHIN',w/2,h/2+8);
+ x.fillText('M-ENDORPHIN',w/2,h/2+8);
  x.font='800 40px system-ui';x.fillStyle='rgba(255,209,102,.9)';
  x.fillText('ACTIVE RAGDOLL WRESTLING',w/2,h/2+66)});
 const matMesh=new THREE.Mesh(new THREE.BoxGeometry(7.5,.09,7.5),
@@ -594,7 +607,7 @@ function nameSprite(f){const tex=canvasTex(384,96,(x,w,h)=>{
   x.font='900 40px system-ui';x.textAlign='center';
   x.fillStyle=f.isAI?'#7fd0ff':'#ffb066';x.fillText(f.name,w/2,58)});
  const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:tex,depthTest:false,transparent:true}));
- sp.scale.set(1.35,.34,1);sp.renderOrder=5;return sp}
+ sp.scale.set(1.02,.26,1);sp.renderOrder=5;return sp}
 function buildBody(f){const g=new THREE.Group();
  const mats={skin:mat(new THREE.Color(f.skin),.5),
    trunks:mat(new THREE.Color(f.trunks),.38),
@@ -685,21 +698,66 @@ function syncBody(f,parts){const p=f.body.p,fw=f.fwd();
  const st=clamp(f.stiff,0,1);
  parts.stiffBar.scale.set(Math.max(st,.001),1,1);
  parts.stiffBar.material.color.set(st>.7?0x37e08b:st>.4?0xffd166:0xff5d5d)}
-/* broadcast camera: follows the action, slight angle for depth */
-const camPos=new THREE.Vector3(0,4.4,10.4),camTgt=new THREE.Vector3(0,.95,0);
+/* arena backdrop: LED screen + boards + truss towers + light cones,
+   replacing the bare dark/starfield read behind the ring */
+const screenTex=canvasTex(1536,512,(x,w,h)=>{
+ const gr=x.createLinearGradient(0,0,0,h);
+ gr.addColorStop(0,'#1b2a63');gr.addColorStop(.55,'#101736');gr.addColorStop(1,'#070a16');
+ x.fillStyle=gr;x.fillRect(0,0,w,h);
+ x.strokeStyle='rgba(255,209,102,.9)';x.lineWidth=10;x.strokeRect(14,14,w-28,h-28);
+ x.textAlign='center';x.font='950 150px system-ui';x.fillStyle='#eef1f8';
+ x.fillText('M-ENDORPHIN',w/2,225);
+ x.font='900 64px system-ui';x.fillStyle='#ffd166';
+ x.fillText('ACTIVE RAGDOLL WRESTLING',w/2,330);
+ x.font='800 44px system-ui';x.fillStyle='#9fd8ff';
+ x.fillText('DYNAMIC MOVES · REAL PHYSICS · NO CANNED SELLS',w/2,420)});
+const screen=new THREE.Mesh(new THREE.PlaneGeometry(17,5.7),
+ new THREE.MeshBasicMaterial({map:screenTex}));
+screen.position.set(0,5.4,-13.5);scene.add(screen);
+const boardTex=canvasTex(1024,96,(x,w,h)=>{x.fillStyle='#0d1430';x.fillRect(0,0,w,h);
+ x.font='900 54px system-ui';x.textAlign='center';x.fillStyle='#ffd166';
+ x.fillText('M-ENDORPHIN  ·  SPEAR  ·  REVERSAL  ·  SWANTON  ·',w/2,64)});
+boardTex.wrapS=THREE.RepeatWrapping;boardTex.repeat.x=2;
+for(const[bx,bz,ry]of[[0,-9.6,0],[-9.6,0,Math.PI/2],[9.6,0,-Math.PI/2]]){
+ const board=new THREE.Mesh(new THREE.PlaneGeometry(16,.68),
+  new THREE.MeshBasicMaterial({map:boardTex,side:THREE.DoubleSide}));
+ board.position.set(bx,.32,bz);board.rotation.y=ry;scene.add(board)}
+for(const tx of[-7.6,7.6]){ /* truss towers with light heads + cones */
+ const tower=new THREE.Mesh(new THREE.BoxGeometry(.42,8.4,.42),mat(0x39415f,.5,.7));
+ tower.position.set(tx,3.2,-7.8);scene.add(tower);
+ for(let i=0;i<4;i++){const head=new THREE.Mesh(new THREE.BoxGeometry(.34,.24,.24),
+   new THREE.MeshBasicMaterial({color:i%2?0x9fd8ff:0xfff2d8}));
+  head.position.set(tx+(i-1.5)*.42,7.55,-7.55);scene.add(head)}
+ const cone=new THREE.Mesh(new THREE.ConeGeometry(2.6,9.5,24,1,true),
+  new THREE.MeshBasicMaterial({color:tx<0?0xffb066:0x7fd0ff,transparent:true,
+   opacity:.055,side:THREE.DoubleSide,depthWrite:false}));
+ cone.position.set(tx*.45,3.6,-3.4);cone.rotation.z=tx<0?-.5:.5;cone.rotation.x=.35;
+ scene.add(cone)}
+/* broadcast camera: CLOSE dynamic framing (owner pass Dec 15 16:43 CST).
+   Bodies large in frame; distance from wrestler spread so both stay
+   readable, extra push-in on contact/moves. No wide tiny-body shot. */
+const camPos=new THREE.Vector3(.9,3.1,6.4),camTgt=new THREE.Vector3(0,.95,0);
+let camZoom=1;
 function render(){
  if(!bodies||bodies.P!==P){ /* rebuild on reset (new Fighter objects) */
   if(bodies){scene.remove(bodies.partsP.name.parent);scene.remove(bodies.partsC.name.parent)}
   bodies={P,partsP:buildBody(P),C,partsC:buildBody(C)}}
- const mx=clamp((P.root[0]+C.root[0])/2,-1.6,1.6),
-       mz=clamp((P.root[1]+C.root[1])/2,-1.2,1.2),
+ const mx=clamp((P.root[0]+C.root[0])/2,-2.2,2.2),
+       mz=clamp((P.root[1]+C.root[1])/2,-1.8,1.8),
        spread=clamp(P.dist(),0,7);
- _a.set(mx*.82,3.15+spread*.13,7.7+spread*.55+mz*.35);
- camPos.lerp(_a,.055);
+ /* contact/moves push in; grapple/guide/dive/down read close */
+ const hot=guideMove||['strike','grappleAtk','grappleDef','clothes',
+   'spearRun','dive','climb','down','ko','getup'].includes(P.state)||
+   ['strike','grappleAtk','grappleDef','clothes','spearRun','dive',
+   'climb','down','ko','getup'].includes(C.state);
+ camZoom=lerp(camZoom,hot?.8:1,.045);
+ const dist=clamp(4.55+spread*.82,4.7,8.4)*camZoom;
+ _a.set(mx*.92+dist*.16,1.55+dist*.30,dist+mz*.42);
+ camPos.lerp(_a,.075);
  camera.position.copy(camPos);
- if(shake>0)camera.position.x+=(rnd()-.5)*shake*.22,
-   camera.position.y+=(rnd()-.5)*shake*.16;
- camTgt.lerp(_b.set(mx*.9,.92,mz*.55),.08);
+ if(shake>0)camera.position.x+=(rnd()-.5)*shake*.18,
+   camera.position.y+=(rnd()-.5)*shake*.13;
+ camTgt.lerp(_b.set(mx*.95,.98,mz*.6),.11);
  camera.lookAt(camTgt);
  syncBody(P,bodies.partsP);syncBody(C,bodies.partsC);
  renderer.render(scene,camera)}
@@ -714,5 +772,6 @@ if(!CAPTURE)requestAnimationFrame(frame);else render();
 window.__step=(n,doRender=true)=>{for(let i=0;i<n;i++){step(1/60);step(1/60)}if(doRender)render()};
 window.__state=()=>({t:simT,demoT,player:{hp:P.hp,state:P.state,root:P.root,pelvisY:P.body.p.pelvis[1]},
  cpu:{hp:C.hp,state:C.state,root:C.root,pelvisY:C.body.p.pelvis[1]},
- guide:guideMove?guideMove.kind:null,winner:winner?winner.name:null});
+ guide:guideMove?guideMove.kind:null,lastGuide:window.__lastGuide||null,
+ winner:winner?winner.name:null});
 </script></body></html>

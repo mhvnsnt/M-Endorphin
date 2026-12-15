@@ -61,3 +61,14 @@ clotheslines, and attempts reversals.
 - Spear and the 938 reversal are guide-driven (real extracted motion);
   other moves are pose targets + physics outcomes, as in the 2D build.
 - One ring, one opponent, no entrances/weapons/pin-count yet.
+
+## Broadcast-camera pass (Dec 15, 2026)
+Closer dynamic camera: distance from wrestler spread, push-in on
+contact/moves, bodies large in frame, both readable. Arena backdrop:
+LED screen/boards, truss towers, light cones. Guide tracking
+tightened base-exact so both models perform the guide animation
+(Spear 4 wrap eye-checked at entry; mean joint error ~6-9 cm in
+proof/capture-log.json). Proof video ffprobe-verified h264/faststart
+(previous file was corrupt, moov missing, replaced).
+Skinned models: held FBX are unverified-license, no loader/bone-map
+yet — named next step, mannequins stay rather than regress.
