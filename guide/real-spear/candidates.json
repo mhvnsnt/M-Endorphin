@@ -1,0 +1,1093 @@
+[
+ {
+  "motion_id": 54,
+  "file_given_names": [
+   "Basement Dropkick vs Apron",
+   "Running Forearm vs Apron",
+   "Spear vs Apron"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_00028_00154.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "verified",
+  "cam_record_indices": [
+   2509,
+   2683,
+   10656
+  ],
+  "clips": [
+   {
+    "clip_id": "0xFB73BBFF458A7607",
+    "file": "bakedfile01/Animation/Acts/Basic/MotionArea_00028_00154.clips",
+    "index": 459,
+    "frames": 169,
+    "fps": 60,
+    "tracks": 73,
+    "length": 16024
+   },
+   {
+    "clip_id": "0xFB73BAFF458A7454",
+    "file": "bakedfile01/Animation/Acts/Basic/MotionArea_00028_00154.clips",
+    "index": 461,
+    "frames": 117,
+    "fps": 60,
+    "tracks": 26,
+    "length": 7696
+   },
+   {
+    "clip_id": "0xFB73BDFF458A796D",
+    "file": "bakedfile01/Animation/Acts/Basic/MotionArea_00028_00154.clips",
+    "index": 463,
+    "frames": 241,
+    "fps": 60,
+    "tracks": 26,
+    "length": 14832
+   },
+   {
+    "clip_id": "0xFB73B9FF458A72A1",
+    "file": "bakedfile01/Animation/Acts/Basic/MotionArea_00028_00154.clips",
+    "index": 472,
+    "frames": 138,
+    "fps": 60,
+    "tracks": 64,
+    "length": 12976
+   },
+   {
+    "clip_id": "0xFB7035FF45875C7E",
+    "file": "bakedfile01/Animation/Acts/Basic/MotionArea_00028_00154.clips",
+    "index": 473,
+    "frames": 311,
+    "fps": 60,
+    "tracks": 73,
+    "length": 30048
+   }
+  ]
+ },
+ {
+  "motion_id": 938,
+  "file_given_names": [
+   "Reversal - Running Spear to Opp on Apron",
+   "Spear opp on Apron",
+   "TBD"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_00760_00975.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "verified",
+  "cam_record_indices": [
+   100,
+   473,
+   5806,
+   12096,
+   13349
+  ],
+  "clips": [
+   {
+    "clip_id": "0xAF8E2DE55AF6F84E",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_00760_00975.clips",
+    "index": 19,
+    "frames": 266,
+    "fps": 60,
+    "tracks": 73,
+    "length": 17344
+   },
+   {
+    "clip_id": "0x4F392CDEDBD486EF",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_00760_00975.clips",
+    "index": 34,
+    "frames": 259,
+    "fps": 60,
+    "tracks": 73,
+    "length": 18440
+   },
+   {
+    "clip_id": "0xAF7623E55AE2556F",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_00760_00975.clips",
+    "index": 38,
+    "frames": 265,
+    "fps": 60,
+    "tracks": 26,
+    "length": 16912
+   },
+   {
+    "clip_id": "0xAF7622E55AE253BC",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_00760_00975.clips",
+    "index": 59,
+    "frames": 259,
+    "fps": 60,
+    "tracks": 73,
+    "length": 23336
+   },
+   {
+    "clip_id": "0xAF8E2EE55AF6FA01",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_00760_00975.clips",
+    "index": 79,
+    "frames": 91,
+    "fps": 60,
+    "tracks": 26,
+    "length": 6496
+   },
+   {
+    "clip_id": "0x940DA7B320C4CDEE",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_00760_00975.clips",
+    "index": 91,
+    "frames": 265,
+    "fps": 60,
+    "tracks": 3,
+    "length": 456
+   },
+   {
+    "clip_id": "0xAF8E32E55AF700CD",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_00760_00975.clips",
+    "index": 93,
+    "frames": 116,
+    "fps": 60,
+    "tracks": 26,
+    "length": 5240
+   },
+   {
+    "clip_id": "0x4F2141DEDBC018BD",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_00760_00975.clips",
+    "index": 97,
+    "frames": 266,
+    "fps": 60,
+    "tracks": 73,
+    "length": 25448
+   },
+   {
+    "clip_id": "0x4F2140DEDBC0170A",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_00760_00975.clips",
+    "index": 98,
+    "frames": 75,
+    "fps": 60,
+    "tracks": 26,
+    "length": 6024
+   },
+   {
+    "clip_id": "0x4F213CDEDBC0103E",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_00760_00975.clips",
+    "index": 100,
+    "frames": 116,
+    "fps": 60,
+    "tracks": 26,
+    "length": 9032
+   },
+   {
+    "clip_id": "0x4F392BDEDBD4853C",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_00760_00975.clips",
+    "index": 101,
+    "frames": 265,
+    "fps": 60,
+    "tracks": 26,
+    "length": 16384
+   }
+  ]
+ },
+ {
+  "motion_id": 1284,
+  "file_given_names": [
+   "Spear vs Double Stacked Opp in Corner",
+   "TBD"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_01000_01300.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "verified",
+  "cam_record_indices": [
+   1624,
+   3253,
+   5887,
+   11115,
+   13889
+  ],
+  "clips": [
+   {
+    "clip_id": "0xA455B045A28E535D",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_01000_01300.clips",
+    "index": 21,
+    "frames": 103,
+    "fps": 60,
+    "tracks": 26,
+    "length": 6976
+   },
+   {
+    "clip_id": "0xA43A3845A276BFBD",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_01000_01300.clips",
+    "index": 23,
+    "frames": 64,
+    "fps": 60,
+    "tracks": 73,
+    "length": 8832
+   },
+   {
+    "clip_id": "0x048B9C4C2195F07E",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_01000_01300.clips",
+    "index": 32,
+    "frames": 103,
+    "fps": 60,
+    "tracks": 26,
+    "length": 6784
+   },
+   {
+    "clip_id": "0xBB329855160F6C4F",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_01000_01300.clips",
+    "index": 63,
+    "frames": 103,
+    "fps": 60,
+    "tracks": 26,
+    "length": 6456
+   },
+   {
+    "clip_id": "0xA455A245A28E3B93",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_01000_01300.clips",
+    "index": 80,
+    "frames": 198,
+    "fps": 60,
+    "tracks": 73,
+    "length": 17016
+   },
+   {
+    "clip_id": "0xA455A145A28E39E0",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_01000_01300.clips",
+    "index": 82,
+    "frames": 286,
+    "fps": 60,
+    "tracks": 73,
+    "length": 21144
+   },
+   {
+    "clip_id": "0x048B964C2195E64C",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_01000_01300.clips",
+    "index": 84,
+    "frames": 198,
+    "fps": 60,
+    "tracks": 73,
+    "length": 16432
+   },
+   {
+    "clip_id": "0x048B974C2195E7FF",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_01000_01300.clips",
+    "index": 86,
+    "frames": 286,
+    "fps": 60,
+    "tracks": 73,
+    "length": 24304
+   },
+   {
+    "clip_id": "0xBB329E55160F7681",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_01000_01300.clips",
+    "index": 89,
+    "frames": 198,
+    "fps": 60,
+    "tracks": 73,
+    "length": 18360
+   },
+   {
+    "clip_id": "0xBB329D55160F74CE",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_01000_01300.clips",
+    "index": 92,
+    "frames": 286,
+    "fps": 60,
+    "tracks": 73,
+    "length": 21616
+   },
+   {
+    "clip_id": "0xA455AF45A28E51AA",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_01000_01300.clips",
+    "index": 100,
+    "frames": 206,
+    "fps": 60,
+    "tracks": 26,
+    "length": 12152
+   },
+   {
+    "clip_id": "0x048B9D4C2195F231",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_01000_01300.clips",
+    "index": 102,
+    "frames": 206,
+    "fps": 60,
+    "tracks": 26,
+    "length": 11112
+   },
+   {
+    "clip_id": "0xBB329755160F6A9C",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_01000_01300.clips",
+    "index": 104,
+    "frames": 206,
+    "fps": 60,
+    "tracks": 26,
+    "length": 10360
+   }
+  ]
+ },
+ {
+  "motion_id": 13010,
+  "file_given_names": [
+   "Running Springboard Spear",
+   "Springboard Spear"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_13000_13100.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "file-known",
+  "cam_record_indices": [
+   2488,
+   7354
+  ],
+  "clips": []
+ },
+ {
+  "motion_id": 15665,
+  "file_given_names": [
+   "Spear vs Table in Corner",
+   "TBD"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_15590_15800.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "file-known",
+  "cam_record_indices": [
+   3714,
+   9492
+  ],
+  "clips": []
+ },
+ {
+  "motion_id": 33901,
+  "file_given_names": [
+   "Spear 5",
+   "TBD"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "file-known",
+  "cam_record_indices": [
+   1745,
+   3650,
+   8829,
+   10853,
+   12671,
+   13818
+  ],
+  "clips": []
+ },
+ {
+  "motion_id": 33916,
+  "file_given_names": [
+   "Spear 2",
+   "TBD"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "file-known",
+  "cam_record_indices": [
+   2789,
+   4543,
+   6781,
+   8993,
+   11418,
+   12883,
+   14230,
+   14359
+  ],
+  "clips": []
+ },
+ {
+  "motion_id": 33927,
+  "file_given_names": [
+   "Spear 7",
+   "TBD"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "file-known",
+  "cam_record_indices": [
+   264,
+   8971,
+   10154,
+   11130
+  ],
+  "clips": []
+ },
+ {
+  "motion_id": 33943,
+  "file_given_names": [
+   "Spear 13",
+   "TBD"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "file-known",
+  "cam_record_indices": [
+   3405,
+   4631,
+   7563,
+   12316,
+   13660
+  ],
+  "clips": []
+ },
+ {
+  "motion_id": 33947,
+  "file_given_names": [
+   "Spear 15",
+   "TBD"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "file-known",
+  "cam_record_indices": [
+   4118,
+   7355,
+   9453,
+   12954
+  ],
+  "clips": []
+ },
+ {
+  "motion_id": 33965,
+  "file_given_names": [
+   "Spear",
+   "Spear 17"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "file-known",
+  "cam_record_indices": [
+   7634,
+   13885
+  ],
+  "clips": []
+ },
+ {
+  "motion_id": 34136,
+  "file_given_names": [
+   "Clothesline & Spear"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_34100_34400.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "file-known",
+  "cam_record_indices": [
+   13877
+  ],
+  "clips": []
+ },
+ {
+  "motion_id": 40003,
+  "file_given_names": [
+   "Knee Spear"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_40000_40124.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "file-known",
+  "cam_record_indices": [
+   10757,
+   12521
+  ],
+  "clips": []
+ },
+ {
+  "motion_id": 40304,
+  "file_given_names": [
+   "Dual Spears",
+   "Dual Spears - reversal"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_40300_40500.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "file-known",
+  "cam_record_indices": [
+   3743,
+   5530
+  ],
+  "clips": []
+ },
+ {
+  "motion_id": 40305,
+  "file_given_names": [
+   "Dual Spears (female)",
+   "Dual Spears (female) - reversal"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_40300_40500.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "file-known",
+  "cam_record_indices": [
+   1164,
+   14545
+  ],
+  "clips": []
+ },
+ {
+  "motion_id": 42056,
+  "file_given_names": [
+   "Spear 3",
+   "TBD"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_42000_42100.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "file-known",
+  "cam_record_indices": [
+   652,
+   6505
+  ],
+  "clips": []
+ },
+ {
+  "motion_id": 42090,
+  "file_given_names": [
+   "Spear 16"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_42000_42100.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "file-known",
+  "cam_record_indices": [
+   6061
+  ],
+  "clips": []
+ },
+ {
+  "motion_id": 42249,
+  "file_given_names": [
+   "Corner Trapped Spear",
+   "TBD"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_42200_42250.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "file-known",
+  "cam_record_indices": [
+   3499,
+   4743,
+   5092
+  ],
+  "clips": []
+ },
+ {
+  "motion_id": 42255,
+  "file_given_names": [
+   "Spear 14",
+   "TBD"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_42250_42300.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "file-known",
+  "cam_record_indices": [
+   439,
+   6931,
+   8729
+  ],
+  "clips": []
+ },
+ {
+  "motion_id": 42552,
+  "file_given_names": [
+   "Spear 11",
+   "TBD"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_42550_42850.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "verified",
+  "cam_record_indices": [
+   2427,
+   5729
+  ],
+  "clips": [
+   {
+    "clip_id": "0x6C5DB425E1B121D4",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_42550_42850.clips",
+    "index": 314,
+    "frames": 273,
+    "fps": 60,
+    "tracks": 73,
+    "length": 28088
+   },
+   {
+    "clip_id": "0x6C613A25E1B43B5D",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_42550_42850.clips",
+    "index": 316,
+    "frames": 239,
+    "fps": 60,
+    "tracks": 73,
+    "length": 24664
+   },
+   {
+    "clip_id": "0x7715F2401EABBA9E",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_42550_42850.clips",
+    "index": 318,
+    "frames": 239,
+    "fps": 60,
+    "tracks": 73,
+    "length": 20640
+   },
+   {
+    "clip_id": "0x6C792425E1C8A7DC",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_42550_42850.clips",
+    "index": 402,
+    "frames": 166,
+    "fps": 60,
+    "tracks": 26,
+    "length": 10992
+   },
+   {
+    "clip_id": "0x76FDE8401E9717BF",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_42550_42850.clips",
+    "index": 403,
+    "frames": 166,
+    "fps": 60,
+    "tracks": 26,
+    "length": 9656
+   }
+  ]
+ },
+ {
+  "motion_id": 42578,
+  "file_given_names": [
+   "Spear 6",
+   "TBD"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_42550_42850.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "verified",
+  "cam_record_indices": [
+   104,
+   8737
+  ],
+  "clips": [
+   {
+    "clip_id": "0xB6C5E29CF9444984",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_42550_42850.clips",
+    "index": 342,
+    "frames": 202,
+    "fps": 60,
+    "tracks": 73,
+    "length": 19872
+   },
+   {
+    "clip_id": "0xB6C9689CF947630D",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_42550_42850.clips",
+    "index": 344,
+    "frames": 266,
+    "fps": 60,
+    "tracks": 73,
+    "length": 24184
+   },
+   {
+    "clip_id": "0x6B0DA0B4C0CDF84E",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_42550_42850.clips",
+    "index": 347,
+    "frames": 266,
+    "fps": 60,
+    "tracks": 73,
+    "length": 13688
+   }
+  ]
+ },
+ {
+  "motion_id": 42591,
+  "file_given_names": [
+   "Spear 8",
+   "TBD"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_42550_42850.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "verified",
+  "cam_record_indices": [
+   2727,
+   13371
+  ],
+  "clips": [
+   {
+    "clip_id": "0x64856C1D96F59F91",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_42550_42850.clips",
+    "index": 13,
+    "frames": 184,
+    "fps": 60,
+    "tracks": 73,
+    "length": 18120
+   },
+   {
+    "clip_id": "0x6481E61D96F28608",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_42550_42850.clips",
+    "index": 216,
+    "frames": 169,
+    "fps": 60,
+    "tracks": 73,
+    "length": 17720
+   },
+   {
+    "clip_id": "0x1945DE2689D142CB",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_42550_42850.clips",
+    "index": 308,
+    "frames": 169,
+    "fps": 60,
+    "tracks": 73,
+    "length": 13840
+   }
+  ]
+ },
+ {
+  "motion_id": 42596,
+  "file_given_names": [
+   "Spear 4",
+   "TBD"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_42550_42850.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "verified",
+  "cam_record_indices": [
+   5913,
+   12564
+  ],
+  "clips": [
+   {
+    "clip_id": "0x9132AC4C822508C4",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_42550_42850.clips",
+    "index": 18,
+    "frames": 201,
+    "fps": 60,
+    "tracks": 73,
+    "length": 19912
+   },
+   {
+    "clip_id": "0x9136324C8228224D",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_42550_42850.clips",
+    "index": 65,
+    "frames": 154,
+    "fps": 60,
+    "tracks": 73,
+    "length": 16544
+   },
+   {
+    "clip_id": "0x457A6A6449AEB78E",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_42550_42850.clips",
+    "index": 99,
+    "frames": 154,
+    "fps": 60,
+    "tracks": 73,
+    "length": 16336
+   }
+  ]
+ },
+ {
+  "motion_id": 42635,
+  "file_given_names": [
+   "Spear 18"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_42550_42850.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "verified",
+  "cam_record_indices": [
+   14821
+  ],
+  "clips": [
+   {
+    "clip_id": "0x6CE4C72F100969A2",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_42550_42850.clips",
+    "index": 30,
+    "frames": 289,
+    "fps": 60,
+    "tracks": 73,
+    "length": 32080
+   },
+   {
+    "clip_id": "0x6CE84D2F100C832B",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_42550_42850.clips",
+    "index": 73,
+    "frames": 331,
+    "fps": 60,
+    "tracks": 73,
+    "length": 33168
+   },
+   {
+    "clip_id": "0x0CE1D528912D1BE8",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_42550_42850.clips",
+    "index": 107,
+    "frames": 331,
+    "fps": 60,
+    "tracks": 73,
+    "length": 29240
+   },
+   {
+    "clip_id": "0x6CFFD72F10204C8A",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_42550_42850.clips",
+    "index": 169,
+    "frames": 96,
+    "fps": 60,
+    "tracks": 73,
+    "length": 12240
+   },
+   {
+    "clip_id": "0x0CC9CB2891187909",
+    "file": "bakedfile03/Animation/Acts/Basic/MotionArea_42550_42850.clips",
+    "index": 171,
+    "frames": 96,
+    "fps": 60,
+    "tracks": 73,
+    "length": 11528
+   }
+  ]
+ },
+ {
+  "motion_id": 42850,
+  "file_given_names": [
+   "Spear/Belly to Belly Combo",
+   "TBD"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_42850_42900.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "file-known",
+  "cam_record_indices": [
+   4164,
+   4197
+  ],
+  "clips": []
+ },
+ {
+  "motion_id": 42879,
+  "file_given_names": [
+   "Clothesline / Spear Combo - reversal",
+   "Clothesline/Spear Combo"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_42850_42900.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "file-known",
+  "cam_record_indices": [
+   3084,
+   11841
+  ],
+  "clips": []
+ },
+ {
+  "motion_id": 42888,
+  "file_given_names": [
+   "Reversal - Superman Punch / Spear Combo",
+   "SYNC - Superman Punch / Spear Combo",
+   "Superman Punch / Spear Combo"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_42850_42900.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "file-known",
+  "cam_record_indices": [
+   4766,
+   8292,
+   12457
+  ],
+  "clips": []
+ },
+ {
+  "motion_id": 45247,
+  "file_given_names": [
+   "Middle Rope Spear 1",
+   "TBD"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_45230_45250.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "file-known",
+  "cam_record_indices": [
+   6605,
+   10936,
+   11037
+  ],
+  "clips": []
+ },
+ {
+  "motion_id": 45725,
+  "file_given_names": [
+   "Corner Springboard Spear 1",
+   "Corner Springboard Spear 2"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_45700_45800.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "file-known",
+  "cam_record_indices": [
+   169,
+   8441
+  ],
+  "clips": []
+ },
+ {
+  "motion_id": 45801,
+  "file_given_names": [
+   "Slingshot Spear",
+   "TBD"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_45800_45900.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "file-known",
+  "cam_record_indices": [
+   5428,
+   13952
+  ],
+  "clips": []
+ },
+ {
+  "motion_id": 45835,
+  "file_given_names": [
+   "Slingshot Spear"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_45800_45900.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "file-known",
+  "cam_record_indices": [
+   175
+  ],
+  "clips": []
+ },
+ {
+  "motion_id": 45903,
+  "file_given_names": [
+   "Middle Rope Spear 2",
+   "TBD"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_45900_45950.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "file-known",
+  "cam_record_indices": [
+   75,
+   796,
+   2991
+  ],
+  "clips": []
+ },
+ {
+  "motion_id": 56904,
+  "file_given_names": [
+   "Suicide Spear",
+   "TBD"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_56900_57000.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "file-known",
+  "cam_record_indices": [
+   2260,
+   10334
+  ],
+  "clips": []
+ },
+ {
+  "motion_id": 60154,
+  "file_given_names": [
+   "Spear 12",
+   "TBD"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_60150_60170.clips",
+  "caks": [
+   "bakedfile01"
+  ],
+  "linkage_status": "file-known",
+  "cam_record_indices": [
+   2631,
+   5241,
+   9975
+  ],
+  "clips": []
+ },
+ {
+  "motion_id": 60305,
+  "file_given_names": [
+   "Spear 10"
+  ],
+  "clip_file": "Animation/Acts/Basic/MotionArea_60300_60350.clips",
+  "caks": [
+   "bakedfile01",
+   "bakedfile03"
+  ],
+  "linkage_status": "file-known",
+  "cam_record_indices": [
+   7839
+  ],
+  "clips": []
+ }
+]

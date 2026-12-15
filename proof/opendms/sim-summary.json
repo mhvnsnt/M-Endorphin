@@ -1,0 +1,458 @@
+{
+ "frames": 240,
+ "fps": 60,
+ "bodiesActor1": [
+  "Pelvis",
+  "LowerSpine",
+  "UpperSpine",
+  "Neck",
+  "Head",
+  "LeftShoulder",
+  "LeftUpperArm",
+  "LeftForearm",
+  "LeftHand",
+  "RightShoulder",
+  "RightUpperArm",
+  "RightForearm",
+  "RightHand",
+  "LeftThigh",
+  "LeftCalf",
+  "LeftFoot",
+  "RightThigh",
+  "RightCalf",
+  "RightFoot"
+ ],
+ "bodiesActor2": [
+  "Pelvis",
+  "LowerSpine",
+  "UpperSpine",
+  "Neck",
+  "Head",
+  "LeftShoulder",
+  "LeftUpperArm",
+  "LeftForearm",
+  "LeftHand",
+  "RightShoulder",
+  "RightUpperArm",
+  "RightForearm",
+  "RightHand",
+  "LeftThigh",
+  "LeftCalf",
+  "LeftFoot",
+  "RightThigh",
+  "RightCalf",
+  "RightFoot"
+ ],
+ "minPelvisDist": 0.218,
+ "minPelvisFrame": 120,
+ "enemyHandToHeroPelvisMin": {
+  "LeftHand": 0.239,
+  "RightHand": 0.328
+ },
+ "layerTriggersLastFrame": {
+  "layer_1797359240452_255": 91,
+  "layer_1797359240452_768": 87
+ },
+ "traj": [
+  {
+   "f": 0,
+   "heroPelvis": [
+    0,
+    0.95,
+    1.5
+   ],
+   "enemyPelvis": [
+    0,
+    0.95,
+    -1.5
+   ],
+   "heroHeadY": 1.61,
+   "enemyHeadY": 1.61,
+   "pelvisDist": 3
+  },
+  {
+   "f": 10,
+   "heroPelvis": [
+    0,
+    0.94,
+    1.51
+   ],
+   "enemyPelvis": [
+    0,
+    0.94,
+    -1.51
+   ],
+   "heroHeadY": 1.6,
+   "enemyHeadY": 1.6,
+   "pelvisDist": 3.03
+  },
+  {
+   "f": 20,
+   "heroPelvis": [
+    0,
+    0.93,
+    1.53
+   ],
+   "enemyPelvis": [
+    0,
+    0.93,
+    -1.53
+   ],
+   "heroHeadY": 1.59,
+   "enemyHeadY": 1.59,
+   "pelvisDist": 3.05
+  },
+  {
+   "f": 30,
+   "heroPelvis": [
+    0,
+    0.93,
+    1.54
+   ],
+   "enemyPelvis": [
+    0,
+    0.93,
+    -1.54
+   ],
+   "heroHeadY": 1.59,
+   "enemyHeadY": 1.58,
+   "pelvisDist": 3.08
+  },
+  {
+   "f": 40,
+   "heroPelvis": [
+    0,
+    0.93,
+    1.56
+   ],
+   "enemyPelvis": [
+    0,
+    0.93,
+    -1.54
+   ],
+   "heroHeadY": 1.59,
+   "enemyHeadY": 1.57,
+   "pelvisDist": 3.1
+  },
+  {
+   "f": 50,
+   "heroPelvis": [
+    0,
+    0.93,
+    1.59
+   ],
+   "enemyPelvis": [
+    0,
+    1.07,
+    -1.14
+   ],
+   "heroHeadY": 1.59,
+   "enemyHeadY": 1.7,
+   "pelvisDist": 2.74
+  },
+  {
+   "f": 60,
+   "heroPelvis": [
+    0,
+    0.92,
+    1.64
+   ],
+   "enemyPelvis": [
+    0,
+    1.26,
+    -0.38
+   ],
+   "heroHeadY": 1.58,
+   "enemyHeadY": 1.43,
+   "pelvisDist": 2.05
+  },
+  {
+   "f": 70,
+   "heroPelvis": [
+    0,
+    0.91,
+    1.72
+   ],
+   "enemyPelvis": [
+    0,
+    1.19,
+    0.42
+   ],
+   "heroHeadY": 1.53,
+   "enemyHeadY": 0.94,
+   "pelvisDist": 1.33
+  },
+  {
+   "f": 80,
+   "heroPelvis": [
+    -0.01,
+    0.85,
+    1.91
+   ],
+   "enemyPelvis": [
+    0,
+    0.9,
+    1.25
+   ],
+   "heroHeadY": 1.44,
+   "enemyHeadY": 0.44,
+   "pelvisDist": 0.67
+  },
+  {
+   "f": 90,
+   "heroPelvis": [
+    0,
+    0.54,
+    2.36
+   ],
+   "enemyPelvis": [
+    -0.03,
+    0.82,
+    1.63
+   ],
+   "heroHeadY": 1.03,
+   "enemyHeadY": 0.31,
+   "pelvisDist": 0.79
+  },
+  {
+   "f": 100,
+   "heroPelvis": [
+    0.01,
+    0.11,
+    2.71
+   ],
+   "enemyPelvis": [
+    -0.07,
+    0.62,
+    2.17
+   ],
+   "heroHeadY": 0.08,
+   "enemyHeadY": 0.11,
+   "pelvisDist": 0.74
+  },
+  {
+   "f": 110,
+   "heroPelvis": [
+    0.02,
+    0.11,
+    2.73
+   ],
+   "enemyPelvis": [
+    -0.11,
+    0.28,
+    2.61
+   ],
+   "heroHeadY": 0.11,
+   "enemyHeadY": 0.24,
+   "pelvisDist": 0.24
+  },
+  {
+   "f": 120,
+   "heroPelvis": [
+    -0.03,
+    0.11,
+    2.75
+   ],
+   "enemyPelvis": [
+    -0.14,
+    0.27,
+    2.65
+   ],
+   "heroHeadY": 0.11,
+   "enemyHeadY": 0.44,
+   "pelvisDist": 0.22
+  },
+  {
+   "f": 130,
+   "heroPelvis": [
+    -0.02,
+    0.11,
+    2.74
+   ],
+   "enemyPelvis": [
+    -0.07,
+    0.29,
+    2.63
+   ],
+   "heroHeadY": 0.11,
+   "enemyHeadY": 0.31,
+   "pelvisDist": 0.22
+  },
+  {
+   "f": 140,
+   "heroPelvis": [
+    -0.03,
+    0.11,
+    2.74
+   ],
+   "enemyPelvis": [
+    -0.13,
+    0.28,
+    2.63
+   ],
+   "heroHeadY": 0.11,
+   "enemyHeadY": 0.13,
+   "pelvisDist": 0.22
+  },
+  {
+   "f": 150,
+   "heroPelvis": [
+    -0.03,
+    0.11,
+    2.74
+   ],
+   "enemyPelvis": [
+    -0.19,
+    0.25,
+    2.66
+   ],
+   "heroHeadY": 0.11,
+   "enemyHeadY": 0.17,
+   "pelvisDist": 0.22
+  },
+  {
+   "f": 160,
+   "heroPelvis": [
+    -0.04,
+    0.11,
+    2.74
+   ],
+   "enemyPelvis": [
+    -0.22,
+    0.24,
+    2.67
+   ],
+   "heroHeadY": 0.11,
+   "enemyHeadY": 0.19,
+   "pelvisDist": 0.24
+  },
+  {
+   "f": 170,
+   "heroPelvis": [
+    -0.03,
+    0.11,
+    2.74
+   ],
+   "enemyPelvis": [
+    -0.25,
+    0.22,
+    2.68
+   ],
+   "heroHeadY": 0.11,
+   "enemyHeadY": 0.11,
+   "pelvisDist": 0.25
+  },
+  {
+   "f": 180,
+   "heroPelvis": [
+    -0.03,
+    0.11,
+    2.74
+   ],
+   "enemyPelvis": [
+    -0.25,
+    0.22,
+    2.68
+   ],
+   "heroHeadY": 0.11,
+   "enemyHeadY": 0.11,
+   "pelvisDist": 0.25
+  },
+  {
+   "f": 190,
+   "heroPelvis": [
+    -0.03,
+    0.11,
+    2.74
+   ],
+   "enemyPelvis": [
+    -0.25,
+    0.22,
+    2.68
+   ],
+   "heroHeadY": 0.11,
+   "enemyHeadY": 0.11,
+   "pelvisDist": 0.25
+  },
+  {
+   "f": 200,
+   "heroPelvis": [
+    -0.03,
+    0.11,
+    2.74
+   ],
+   "enemyPelvis": [
+    -0.25,
+    0.22,
+    2.68
+   ],
+   "heroHeadY": 0.11,
+   "enemyHeadY": 0.11,
+   "pelvisDist": 0.25
+  },
+  {
+   "f": 210,
+   "heroPelvis": [
+    -0.03,
+    0.11,
+    2.74
+   ],
+   "enemyPelvis": [
+    -0.25,
+    0.22,
+    2.68
+   ],
+   "heroHeadY": 0.11,
+   "enemyHeadY": 0.11,
+   "pelvisDist": 0.25
+  },
+  {
+   "f": 220,
+   "heroPelvis": [
+    -0.03,
+    0.11,
+    2.74
+   ],
+   "enemyPelvis": [
+    -0.25,
+    0.22,
+    2.68
+   ],
+   "heroHeadY": 0.11,
+   "enemyHeadY": 0.11,
+   "pelvisDist": 0.25
+  },
+  {
+   "f": 230,
+   "heroPelvis": [
+    -0.03,
+    0.11,
+    2.74
+   ],
+   "enemyPelvis": [
+    -0.25,
+    0.22,
+    2.68
+   ],
+   "heroHeadY": 0.11,
+   "enemyHeadY": 0.11,
+   "pelvisDist": 0.25
+  },
+  {
+   "f": 239,
+   "heroPelvis": [
+    -0.03,
+    0.11,
+    2.74
+   ],
+   "enemyPelvis": [
+    -0.25,
+    0.22,
+    2.68
+   ],
+   "heroHeadY": 0.11,
+   "enemyHeadY": 0.11,
+   "pelvisDist": 0.25
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "rapier": {
+  "ok": true,
+  "note": "default backend; headline/guide/preset bakes above ran on it"
+ },
+ "mujoco": {
+  "ok": true,
+  "mjcfBytes": 14447,
+  "note": "init+1 step headless; character/timeline bake on MuJoCo not run"
+ },
+ "jolt": {
+  "ok": true,
+  "note": "init+1 step headless; character/timeline bake on Jolt not run"
+ },
+ "physx": {
+  "ok": false,
+  "error": "Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'env' imported from /home/hatch/workspace/opendms/node_modules/physx-js-webidl/physx-js-webidl.wasm"
+ }
+}

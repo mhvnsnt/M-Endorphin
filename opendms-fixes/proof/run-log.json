@@ -1,0 +1,611 @@
+{
+ "steps": [
+  "serving dist at http://127.0.0.1:41525/",
+  "app ready, totalFrames/fps=240/60",
+  "clicked #btn-open-flow-graph",
+  "clicked #btn-stunt-tackle (Tackle and wrap takedown between Hero and Enemy)",
+  "preset layers: [{\"actor\":\"actor-1\",\"behavior\":\"ragdoll\",\"start\":180,\"end\":240,\"grab\":\"none\",\"trigger\":\"frame\",\"threshold\":35},{\"actor\":\"actor-1\",\"behavior\":\"catchFall\",\"start\":120,\"end\":200,\"grab\":\"none\",\"trigger\":\"frame\",\"threshold\":35},{\"actor\":\"actor-1\",\"behavior\":\"idleStance\",\"start\":0,\"end\":140,\"grab\":\"none\",\"trigger\":\"frame\",\"threshold\":35},{\"actor\":\"actor-1\",\"behavior\":\"catchFall\",\"start\":75,\"end\":240,\"grab\":\"none\",\"trigger\":\"loss_of_balance\",\"threshold\":35},{\"actor\":\"actor-1\",\"behavior\":\"hitReaction\",\"start\":43,\"end\":130,\"grab\":\"none\",\"trigger\":\"impact\",\"threshold\":30},{\"actor\":\"actor-2\",\"behavior\":\"tackle\",\"start\":35,\"end\":155,\"grab\":\"actor-1\",\"trigger\":\"frame\",\"threshold\":35},{\"actor\":\"actor-2\",\"behavior\":\"idleStance\",\"start\":0,\"end\":35,\"grab\":\"none\",\"trigger\":\"frame\",\"threshold\":35},{\"actor\":\"actor-1\",\"behavior\":\"idleStance\",\"start\":0,\"end\":45,\"grab\":\"none\",\"trigger\":\"frame\",\"threshold\":35}]",
+  "tackle layer as shipped (patched, no UI edit): {\"triggerType\":\"frame\",\"startFrame\":35,\"endFrame\":155,\"grabTarget\":\"actor-1\"}",
+  "overlay minimize btn-min-tooltip via DOM click handler: true",
+  "overlay minimize btn-hud-bone-min via DOM click handler: true",
+  "viewport box {\"x\":295,\"y\":40,\"width\":660,\"height\":455}",
+  "closed inspector panel",
+  "camera orbited (mouse drag 115px + wheel dolly-out), staged screenshot saved",
+  "play button text: ▶ Simulate & Play",
+  "clicked #btn-play (Simulate & Play), baking...",
+  "baked 40.4s wall (SwiftShader), cache frames=240",
+  "sim summary: {\"minPelvisDist\":0.218,\"at\":120,\"hands\":{\"LeftHand\":0.239,\"RightHand\":0.328}}",
+  "exported bvh/actor-1 -> exports/opendms-tackle-hero_actor1_60fps.bvh (suggested: opendms_hero_actor1_motion_60fps.bvh)",
+  "exported bvh/actor-2 -> exports/opendms-tackle-enemy_actor2_60fps.bvh (suggested: opendms_enemy_actor2_motion_60fps.bvh)",
+  "exported glb-scene/all -> exports/opendms-tackle-scene_60fps.glb (suggested: opendms_scene_simulation_60fps.glb)",
+  "exported glb-armature/actor-1 -> exports/opendms-tackle-hero_armature_60fps.glb (suggested: opendms_hero_actor1_rigged_armature_60fps.glb)",
+  "captured 15/60 video frames",
+  "captured 30/60 video frames",
+  "captured 45/60 video frames",
+  "captured 60/60 video frames",
+  "captured 60 frames at clip 620x454, seekErrors=0 (expect 0 after seek patch; phase2 was 60/60)",
+  "encoded proof/opendms-tackle.mp4",
+  "contact sheet saved"
+ ],
+ "errors": [
+  "p.computeLineDistances is not a function"
+ ],
+ "layersAfterPreset": [
+  {
+   "actor": "actor-1",
+   "behavior": "ragdoll",
+   "start": 180,
+   "end": 240,
+   "grab": "none",
+   "trigger": "frame",
+   "threshold": 35
+  },
+  {
+   "actor": "actor-1",
+   "behavior": "catchFall",
+   "start": 120,
+   "end": 200,
+   "grab": "none",
+   "trigger": "frame",
+   "threshold": 35
+  },
+  {
+   "actor": "actor-1",
+   "behavior": "idleStance",
+   "start": 0,
+   "end": 140,
+   "grab": "none",
+   "trigger": "frame",
+   "threshold": 35
+  },
+  {
+   "actor": "actor-1",
+   "behavior": "catchFall",
+   "start": 75,
+   "end": 240,
+   "grab": "none",
+   "trigger": "loss_of_balance",
+   "threshold": 35
+  },
+  {
+   "actor": "actor-1",
+   "behavior": "hitReaction",
+   "start": 43,
+   "end": 130,
+   "grab": "none",
+   "trigger": "impact",
+   "threshold": 30
+  },
+  {
+   "actor": "actor-2",
+   "behavior": "tackle",
+   "start": 35,
+   "end": 155,
+   "grab": "actor-1",
+   "trigger": "frame",
+   "threshold": 35
+  },
+  {
+   "actor": "actor-2",
+   "behavior": "idleStance",
+   "start": 0,
+   "end": 35,
+   "grab": "none",
+   "trigger": "frame",
+   "threshold": 35
+  },
+  {
+   "actor": "actor-1",
+   "behavior": "idleStance",
+   "start": 0,
+   "end": 45,
+   "grab": "none",
+   "trigger": "frame",
+   "threshold": 35
+  }
+ ],
+ "tackleTriggerAsShipped": {
+  "triggerType": "frame",
+  "startFrame": 35,
+  "endFrame": 155,
+  "grabTarget": "actor-1"
+ },
+ "viewportBox": {
+  "x": 295,
+  "y": 40,
+  "width": 660,
+  "height": 455
+ },
+ "bakeSeconds": 40.4,
+ "sim": {
+  "frames": 240,
+  "fps": 60,
+  "bodiesActor1": [
+   "Pelvis",
+   "LowerSpine",
+   "UpperSpine",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftUpperArm",
+   "LeftForearm",
+   "LeftHand",
+   "RightShoulder",
+   "RightUpperArm",
+   "RightForearm",
+   "RightHand",
+   "LeftThigh",
+   "LeftCalf",
+   "LeftFoot",
+   "RightThigh",
+   "RightCalf",
+   "RightFoot"
+  ],
+  "bodiesActor2": [
+   "Pelvis",
+   "LowerSpine",
+   "UpperSpine",
+   "Neck",
+   "Head",
+   "LeftShoulder",
+   "LeftUpperArm",
+   "LeftForearm",
+   "LeftHand",
+   "RightShoulder",
+   "RightUpperArm",
+   "RightForearm",
+   "RightHand",
+   "LeftThigh",
+   "LeftCalf",
+   "LeftFoot",
+   "RightThigh",
+   "RightCalf",
+   "RightFoot"
+  ],
+  "minPelvisDist": 0.218,
+  "minPelvisFrame": 120,
+  "enemyHandToHeroPelvisMin": {
+   "LeftHand": 0.239,
+   "RightHand": 0.328
+  },
+  "layerTriggersLastFrame": {
+   "layer_1797362599825_195": 91,
+   "layer_1797362599825_943": 87
+  },
+  "traj": [
+   {
+    "f": 0,
+    "heroPelvis": [
+     0,
+     0.95,
+     1.5
+    ],
+    "enemyPelvis": [
+     0,
+     0.95,
+     -1.5
+    ],
+    "heroHeadY": 1.61,
+    "enemyHeadY": 1.61,
+    "pelvisDist": 3
+   },
+   {
+    "f": 10,
+    "heroPelvis": [
+     0,
+     0.94,
+     1.51
+    ],
+    "enemyPelvis": [
+     0,
+     0.94,
+     -1.51
+    ],
+    "heroHeadY": 1.6,
+    "enemyHeadY": 1.6,
+    "pelvisDist": 3.03
+   },
+   {
+    "f": 20,
+    "heroPelvis": [
+     0,
+     0.93,
+     1.53
+    ],
+    "enemyPelvis": [
+     0,
+     0.93,
+     -1.53
+    ],
+    "heroHeadY": 1.59,
+    "enemyHeadY": 1.59,
+    "pelvisDist": 3.05
+   },
+   {
+    "f": 30,
+    "heroPelvis": [
+     0,
+     0.93,
+     1.54
+    ],
+    "enemyPelvis": [
+     0,
+     0.93,
+     -1.54
+    ],
+    "heroHeadY": 1.59,
+    "enemyHeadY": 1.58,
+    "pelvisDist": 3.08
+   },
+   {
+    "f": 40,
+    "heroPelvis": [
+     0,
+     0.93,
+     1.56
+    ],
+    "enemyPelvis": [
+     0,
+     0.93,
+     -1.54
+    ],
+    "heroHeadY": 1.59,
+    "enemyHeadY": 1.57,
+    "pelvisDist": 3.1
+   },
+   {
+    "f": 50,
+    "heroPelvis": [
+     0,
+     0.93,
+     1.59
+    ],
+    "enemyPelvis": [
+     0,
+     1.07,
+     -1.14
+    ],
+    "heroHeadY": 1.59,
+    "enemyHeadY": 1.7,
+    "pelvisDist": 2.74
+   },
+   {
+    "f": 60,
+    "heroPelvis": [
+     0,
+     0.92,
+     1.64
+    ],
+    "enemyPelvis": [
+     0,
+     1.26,
+     -0.38
+    ],
+    "heroHeadY": 1.58,
+    "enemyHeadY": 1.43,
+    "pelvisDist": 2.05
+   },
+   {
+    "f": 70,
+    "heroPelvis": [
+     0,
+     0.91,
+     1.72
+    ],
+    "enemyPelvis": [
+     0,
+     1.19,
+     0.42
+    ],
+    "heroHeadY": 1.53,
+    "enemyHeadY": 0.94,
+    "pelvisDist": 1.33
+   },
+   {
+    "f": 80,
+    "heroPelvis": [
+     -0.01,
+     0.85,
+     1.91
+    ],
+    "enemyPelvis": [
+     0,
+     0.9,
+     1.25
+    ],
+    "heroHeadY": 1.44,
+    "enemyHeadY": 0.44,
+    "pelvisDist": 0.67
+   },
+   {
+    "f": 90,
+    "heroPelvis": [
+     0,
+     0.54,
+     2.36
+    ],
+    "enemyPelvis": [
+     -0.03,
+     0.82,
+     1.63
+    ],
+    "heroHeadY": 1.03,
+    "enemyHeadY": 0.31,
+    "pelvisDist": 0.79
+   },
+   {
+    "f": 100,
+    "heroPelvis": [
+     0.01,
+     0.11,
+     2.71
+    ],
+    "enemyPelvis": [
+     -0.07,
+     0.62,
+     2.17
+    ],
+    "heroHeadY": 0.08,
+    "enemyHeadY": 0.11,
+    "pelvisDist": 0.74
+   },
+   {
+    "f": 110,
+    "heroPelvis": [
+     0.02,
+     0.11,
+     2.73
+    ],
+    "enemyPelvis": [
+     -0.11,
+     0.28,
+     2.61
+    ],
+    "heroHeadY": 0.11,
+    "enemyHeadY": 0.24,
+    "pelvisDist": 0.24
+   },
+   {
+    "f": 120,
+    "heroPelvis": [
+     -0.03,
+     0.11,
+     2.75
+    ],
+    "enemyPelvis": [
+     -0.14,
+     0.27,
+     2.65
+    ],
+    "heroHeadY": 0.11,
+    "enemyHeadY": 0.44,
+    "pelvisDist": 0.22
+   },
+   {
+    "f": 130,
+    "heroPelvis": [
+     -0.02,
+     0.11,
+     2.74
+    ],
+    "enemyPelvis": [
+     -0.07,
+     0.29,
+     2.63
+    ],
+    "heroHeadY": 0.11,
+    "enemyHeadY": 0.31,
+    "pelvisDist": 0.22
+   },
+   {
+    "f": 140,
+    "heroPelvis": [
+     -0.03,
+     0.11,
+     2.74
+    ],
+    "enemyPelvis": [
+     -0.13,
+     0.28,
+     2.63
+    ],
+    "heroHeadY": 0.11,
+    "enemyHeadY": 0.13,
+    "pelvisDist": 0.22
+   },
+   {
+    "f": 150,
+    "heroPelvis": [
+     -0.03,
+     0.11,
+     2.74
+    ],
+    "enemyPelvis": [
+     -0.19,
+     0.25,
+     2.66
+    ],
+    "heroHeadY": 0.11,
+    "enemyHeadY": 0.17,
+    "pelvisDist": 0.22
+   },
+   {
+    "f": 160,
+    "heroPelvis": [
+     -0.04,
+     0.11,
+     2.74
+    ],
+    "enemyPelvis": [
+     -0.22,
+     0.24,
+     2.67
+    ],
+    "heroHeadY": 0.11,
+    "enemyHeadY": 0.19,
+    "pelvisDist": 0.24
+   },
+   {
+    "f": 170,
+    "heroPelvis": [
+     -0.03,
+     0.11,
+     2.74
+    ],
+    "enemyPelvis": [
+     -0.25,
+     0.22,
+     2.68
+    ],
+    "heroHeadY": 0.11,
+    "enemyHeadY": 0.11,
+    "pelvisDist": 0.25
+   },
+   {
+    "f": 180,
+    "heroPelvis": [
+     -0.03,
+     0.11,
+     2.74
+    ],
+    "enemyPelvis": [
+     -0.25,
+     0.22,
+     2.68
+    ],
+    "heroHeadY": 0.11,
+    "enemyHeadY": 0.11,
+    "pelvisDist": 0.25
+   },
+   {
+    "f": 190,
+    "heroPelvis": [
+     -0.03,
+     0.11,
+     2.74
+    ],
+    "enemyPelvis": [
+     -0.25,
+     0.22,
+     2.68
+    ],
+    "heroHeadY": 0.11,
+    "enemyHeadY": 0.11,
+    "pelvisDist": 0.25
+   },
+   {
+    "f": 200,
+    "heroPelvis": [
+     -0.03,
+     0.11,
+     2.74
+    ],
+    "enemyPelvis": [
+     -0.25,
+     0.22,
+     2.68
+    ],
+    "heroHeadY": 0.11,
+    "enemyHeadY": 0.11,
+    "pelvisDist": 0.25
+   },
+   {
+    "f": 210,
+    "heroPelvis": [
+     -0.03,
+     0.11,
+     2.74
+    ],
+    "enemyPelvis": [
+     -0.25,
+     0.22,
+     2.68
+    ],
+    "heroHeadY": 0.11,
+    "enemyHeadY": 0.11,
+    "pelvisDist": 0.25
+   },
+   {
+    "f": 220,
+    "heroPelvis": [
+     -0.03,
+     0.11,
+     2.74
+    ],
+    "enemyPelvis": [
+     -0.25,
+     0.22,
+     2.68
+    ],
+    "heroHeadY": 0.11,
+    "enemyHeadY": 0.11,
+    "pelvisDist": 0.25
+   },
+   {
+    "f": 230,
+    "heroPelvis": [
+     -0.03,
+     0.11,
+     2.74
+    ],
+    "enemyPelvis": [
+     -0.25,
+     0.22,
+     2.68
+    ],
+    "heroHeadY": 0.11,
+    "enemyHeadY": 0.11,
+    "pelvisDist": 0.25
+   },
+   {
+    "f": 239,
+    "heroPelvis": [
+     -0.03,
+     0.11,
+     2.74
+    ],
+    "enemyPelvis": [
+     -0.25,
+     0.22,
+     2.68
+    ],
+    "heroHeadY": 0.11,
+    "enemyHeadY": 0.11,
+    "pelvisDist": 0.25
+   }
+  ]
+ },
+ "exports": [
+  "/home/hatch/workspace/m-endorphin-phase3/opendms-fixes/exports/opendms-tackle-hero_actor1_60fps.bvh",
+  "/home/hatch/workspace/m-endorphin-phase3/opendms-fixes/exports/opendms-tackle-enemy_actor2_60fps.bvh",
+  "/home/hatch/workspace/m-endorphin-phase3/opendms-fixes/exports/opendms-tackle-scene_60fps.glb",
+  "/home/hatch/workspace/m-endorphin-phase3/opendms-fixes/exports/opendms-tackle-hero_armature_60fps.glb"
+ ],
+ "videoClip": {
+  "x": -175,
+  "y": 40,
+  "width": 620,
+  "height": 454
+ },
+ "videoFrames": 60,
+ "ffprobe": {
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+   {
+    "width": 444,
+    "height": 454,
+    "r_frame_rate": "15/1",
+    "duration": "4.000000",
+    "nb_frames": "60",
+    "side_data_list": [
+     {}
+    ]
+   }
+  ],
+  "format": {
+   "duration": "4.000000",
+   "size": "136619"
+  }
+ }
+}

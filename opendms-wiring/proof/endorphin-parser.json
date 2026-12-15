@@ -1,0 +1,119 @@
+{
+ "note": "SYNTHETIC samples built to parser schema; no real Endorphin file in staged material",
+ "ensDecompressedMatches": true,
+ "ens": {
+  "behaviors": [
+   {
+    "name": "Tackle",
+    "behavior": "tackle",
+    "startFrame": 30,
+    "endFrame": 150,
+    "intensity": 1.1
+   },
+   {
+    "name": "Catch Fall",
+    "behavior": "catchFall",
+    "startFrame": 60,
+    "endFrame": 180,
+    "intensity": 0.9
+   }
+  ],
+  "forces": [
+   {
+    "targetBody": "UpperSpine",
+    "startFrame": 36,
+    "endFrame": 45,
+    "magnitude": 65
+   }
+  ],
+  "constraints": [
+   {
+    "targetBody": "LeftHand",
+    "startFrame": 42,
+    "endFrame": 120,
+    "constraintType": "HOLD_PROXIMITY"
+   }
+  ]
+ },
+ "nmc": {
+  "characterName": "SyntheticSample",
+  "buildVersion": "2.7.1",
+  "metaBodies": [
+   {
+    "name": "Pelvis",
+    "collisions": [
+     {
+      "name": "PelvisCol",
+      "material": "Flesh",
+      "type": "Capsule",
+      "param0": 0.11999999731779099,
+      "param1": 0.10000000149011612
+     }
+    ]
+   }
+  ],
+  "skeletalJoints": [
+   {
+    "name": "Pelvis_to_LowerSpine",
+    "metaBody": "LowerSpine",
+    "softLimits": {
+     "twistSize": 0.5,
+     "swing1Size": 0.6000000238418579,
+     "swing2Size": 0.4000000059604645,
+     "twistStiffness": 300,
+     "swingStiffness": 280,
+     "twistDamping": 35,
+     "swingDamping": 30
+    },
+    "hardLimits": {
+     "twistSize": 0.699999988079071,
+     "swing1Size": 0.800000011920929,
+     "swing2Size": 0.6000000238418579
+    }
+   }
+  ]
+ },
+ "nme": {
+  "timeStepSize": 0.008333333,
+  "gravity": {
+   "x": 0,
+   "y": -9.8100004196167,
+   "z": 0
+  }
+ },
+ "nma": {
+  "localRotations": {
+   "Pelvis": [
+    0.10000000149011612,
+    0.20000000298023224,
+    -0.05000000074505806
+   ],
+   "LeftUpperArm": [
+    0.3,
+    0,
+    -1.1
+   ]
+  }
+ },
+ "hexToFloat1": 1,
+ "ensAsLayers": [
+  {
+   "type": "BEHAVIOR",
+   "behavior": "tackle",
+   "actorId": "actor-2",
+   "startFrame": 30,
+   "endFrame": 150,
+   "intensity": 1.1,
+   "name": "ENS: Tackle"
+  },
+  {
+   "type": "BEHAVIOR",
+   "behavior": "catchFall",
+   "actorId": "actor-2",
+   "startFrame": 60,
+   "endFrame": 180,
+   "intensity": 0.9,
+   "name": "ENS: Catch Fall"
+  }
+ ]
+}

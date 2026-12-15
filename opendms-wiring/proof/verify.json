@@ -1,0 +1,172 @@
+[
+ {
+  "file": "guide938-attacker_30fps.bvh",
+  "bytes": 64937,
+  "joints": 19,
+  "frames": 130,
+  "frame_time": 0.033333,
+  "channels": 60,
+  "all_finite": true,
+  "root_start": [
+   0.0,
+   0.858,
+   0.0
+  ],
+  "root_end": [
+   -0.195,
+   0.984,
+   0.169
+  ],
+  "channels_moving": 36
+ },
+ {
+  "file": "guide938-defender_30fps.bvh",
+  "bytes": 64646,
+  "joints": 19,
+  "frames": 130,
+  "frame_time": 0.033333,
+  "channels": 60,
+  "all_finite": true,
+  "root_start": [
+   -0.202,
+   1.025,
+   3.006
+  ],
+  "root_end": [
+   -0.202,
+   1.025,
+   3.006
+  ],
+  "channels_moving": 36
+ },
+ {
+  "file": "prototype-spear-run1-attacker_30fps.bvh",
+  "bytes": 59714,
+  "joints": 19,
+  "frames": 123,
+  "frame_time": 0.033333,
+  "channels": 60,
+  "all_finite": true,
+  "root_start": [
+   -0.0,
+   0.997,
+   -5.475
+  ],
+  "root_end": [
+   -0.0,
+   0.324,
+   1.253
+  ],
+  "channels_moving": 36
+ },
+ {
+  "file": "prototype-spear-run1-defender_30fps.bvh",
+  "bytes": 61112,
+  "joints": 19,
+  "frames": 123,
+  "frame_time": 0.033333,
+  "channels": 60,
+  "all_finite": true,
+  "root_start": [
+   0.0,
+   0.888,
+   0.005
+  ],
+  "root_end": [
+   0.763,
+   0.16,
+   2.001
+  ],
+  "channels_moving": 37
+ },
+ {
+  "file": "wired-spear-attacker_actor2_60fps.bvh",
+  "bytes": 114767,
+  "joints": 19,
+  "frames": 240,
+  "frame_time": 0.016667,
+  "channels": 60,
+  "all_finite": true,
+  "root_start": [
+   -0.0,
+   0.997,
+   -2.725
+  ],
+  "root_end": [
+   -0.689,
+   0.112,
+   3.45
+  ],
+  "channels_moving": 50
+ },
+ {
+  "file": "wired-spear-attacker_armature_60fps.glb",
+  "bytes": 133544,
+  "magic_ok": true,
+  "version": 2,
+  "length_matches": true,
+  "nodes": 21,
+  "meshes": 1,
+  "skins": [
+   19
+  ],
+  "animations": [
+   {
+    "name": "OpenDMS_Armature_Motion",
+    "channels": 20
+   }
+  ]
+ },
+ {
+  "file": "wired-spear-defender_actor1_60fps.bvh",
+  "bytes": 114319,
+  "joints": 19,
+  "frames": 240,
+  "frame_time": 0.016667,
+  "channels": 60,
+  "all_finite": true,
+  "root_start": [
+   0.0,
+   0.888,
+   2.755
+  ],
+  "root_end": [
+   0.448,
+   0.107,
+   3.041
+  ],
+  "channels_moving": 52
+ },
+ {
+  "file": "wired-spear-scene_60fps.glb",
+  "bytes": 2097348,
+  "magic_ok": true,
+  "version": 2,
+  "length_matches": true,
+  "nodes": 162,
+  "meshes": 110,
+  "skins": [],
+  "animations": [
+   {
+    "name": "OpenDMS_Simulation",
+    "channels": 76
+   }
+  ]
+ },
+ {
+  "file": "wired-spear-scene_exportGLTF.glb",
+  "bytes": 442292,
+  "magic_ok": true,
+  "version": 2,
+  "length_matches": true,
+  "nodes": 40,
+  "meshes": 38,
+  "skins": [],
+  "animations": [
+   {
+    "name": "OpenDMS_Animation",
+    "channels": 76
+   }
+  ]
+ }
+]

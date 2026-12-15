@@ -57,7 +57,7 @@ Rules that keep this layout honest:
 
 ## Current board (honest, proof-based)
 
-Phase 1 landed Dec 15, 2026: repo, design docs, held-material inventory, FiveM/UFC/dynamic-layer docs, and first dynamic spear prototype with variation+interruption video. Vendor staging + OpenDMS run/export are stopped on an execution-risk flag pending owner go-ahead after the flag. Percentages move only on proof — a number goes up when there is a verified file, a passing run, or a video, never because work was started or planned.
+Phases 1-3 landed Dec 15, 2026. Playable match: open `playable/index.html` (WASD move, Shift run, Space jump, J strike, K grapple, L spear, I clothesline, O dive, R reversal, B bail, T reset; `?demo=1` scripted match). Spear = real guide "Spear 4" motion 42596; motion 938 = opponent REVERSAL branch of "Spear opp on Apron" (owner-identified), never the spear. Vendor 4/4 + ToriLLE GPL in `vendor/` (see vendor/LICENSE_AUDIT.md). Board 23/42 = 55% landed: vendor pulled 4/4, running 3/4, video-proven 3/4, docs 5/5, inventory 1/1, retail wired 0/4, exports 2/2, core 4/6, moves 1/8, adapters 0/4. Endorphin Wrestling benchmark last honest 6/35 vs floor 28/35, rescore owed. Percentages move only on proof.
 
 Board filled by coordinator Dec 15, 2026 from verified lane results. Vendor staging and OpenDMS run stopped on a system execution-risk flag; owner go-ahead after the flag is the next action (see AGENT_COMMS.md).
 

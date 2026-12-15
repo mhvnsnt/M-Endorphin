@@ -1,0 +1,11 @@
+{
+ "bvhDefender": 114319,
+ "bvhAttacker": 114767,
+ "armatureBytes": 133544,
+ "sceneGlbBytes": 2097348,
+ "gltfBytes": 442292,
+ "resample60to30": {
+  "from": 240,
+  "to": 121
+ }
+}

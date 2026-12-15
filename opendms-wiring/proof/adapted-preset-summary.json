@@ -1,0 +1,529 @@
+{
+ "adapted": "approach layers inserted; tackle proximity trigger restored (reachable via approach)",
+ "layers": [
+  {
+   "type": "ANIMATION",
+   "actorId": "actor-2",
+   "clipId": "proto-spear-attacker-approach",
+   "loop": false,
+   "name": "OUR approach (inserted)",
+   "startFrame": 0,
+   "endFrame": 75,
+   "blendIn": 0,
+   "blendOut": 6
+  },
+  {
+   "type": "ANIMATION",
+   "actorId": "actor-1",
+   "clipId": "proto-spear-defender-approach",
+   "loop": false,
+   "name": "Defender guide pose (inserted)",
+   "startFrame": 0,
+   "endFrame": 75,
+   "blendIn": 0,
+   "blendOut": 6
+  },
+  {
+   "actorId": "actor-2",
+   "name": "Tackle & Wrap Takedown [adapted: proximity, fired by our approach]",
+   "type": "BEHAVIOR",
+   "behavior": "tackle",
+   "startFrame": 0,
+   "endFrame": 155,
+   "blendIn": 10,
+   "blendOut": 20,
+   "intensity": 1.1,
+   "speed": 1.1,
+   "color": "#dc2626",
+   "triggerType": "proximity",
+   "triggerTarget": "actor-1",
+   "grabTarget": "actor-1",
+   "grabBodyPart": "Pelvis",
+   "grabBreakForce": 520,
+   "triggerThreshold": 1.25,
+   "durationFrames": 120
+  },
+  {
+   "actorId": "actor-1",
+   "name": "Dynamic Hit Reaction (Chest)",
+   "type": "BEHAVIOR",
+   "behavior": "hitReaction",
+   "startFrame": 43,
+   "endFrame": 130,
+   "blendIn": 8,
+   "blendOut": 15,
+   "intensity": 1.1,
+   "color": "#f97316",
+   "triggerType": "impact",
+   "triggerThreshold": 30
+  },
+  {
+   "actorId": "actor-1",
+   "name": "Catch Fall Impact Reflex",
+   "type": "BEHAVIOR",
+   "behavior": "catchFall",
+   "startFrame": 75,
+   "endFrame": 240,
+   "blendIn": 12,
+   "blendOut": 20,
+   "intensity": 1,
+   "color": "#059669",
+   "triggerType": "loss_of_balance",
+   "triggerThreshold": 35
+  },
+  {
+   "actorId": "actor-1",
+   "name": "Catch Fall Reflex",
+   "type": "BEHAVIOR",
+   "behavior": "catchFall",
+   "startFrame": 120,
+   "endFrame": 200,
+   "blendIn": 15,
+   "blendOut": 15,
+   "intensity": 1,
+   "color": "#059669"
+  },
+  {
+   "actorId": "actor-1",
+   "name": "Ragdoll Ground Rest",
+   "type": "BEHAVIOR",
+   "behavior": "ragdoll",
+   "startFrame": 180,
+   "endFrame": 240,
+   "blendIn": 15,
+   "blendOut": 0,
+   "intensity": 1,
+   "color": "#7c3aed"
+  }
+ ],
+ "summary": {
+  "frames": 240,
+  "fps": 60,
+  "bakeMs": 4125,
+  "minPelvisDist": 0.78,
+  "minPelvisFrame": 75,
+  "attackerHandToDefenderPelvisMin": {
+   "LeftHand": 0.693,
+   "RightHand": 1.022
+  },
+  "triggers": [
+   {
+    "name": "Tackle & Wrap Takedown [adapted: proximity, fired by our approach]",
+    "behavior": "tackle",
+    "actorId": "actor-2",
+    "triggerType": "proximity",
+    "triggeredAtFrame": 69
+   },
+   {
+    "name": "Dynamic Hit Reaction (Chest)",
+    "behavior": "hitReaction",
+    "actorId": "actor-1",
+    "triggerType": "impact",
+    "triggeredAtFrame": 78
+   },
+   {
+    "name": "Catch Fall Impact Reflex",
+    "behavior": "catchFall",
+    "actorId": "actor-1",
+    "triggerType": "loss_of_balance",
+    "triggeredAtFrame": 78
+   }
+  ],
+  "traj": [
+   {
+    "f": 0,
+    "defenderPelvis": [
+     0,
+     0.89,
+     2.75
+    ],
+    "attackerPelvis": [
+     0,
+     1,
+     -2.73
+    ],
+    "pelvisDist": 5.48,
+    "defenderHeadY": 1.52,
+    "attackerHeadY": 1.63
+   },
+   {
+    "f": 10,
+    "defenderPelvis": [
+     0,
+     0.89,
+     2.75
+    ],
+    "attackerPelvis": [
+     0,
+     1.02,
+     -2.11
+    ],
+    "pelvisDist": 4.86,
+    "defenderHeadY": 1.52,
+    "attackerHeadY": 1.65
+   },
+   {
+    "f": 20,
+    "defenderPelvis": [
+     0,
+     0.89,
+     2.75
+    ],
+    "attackerPelvis": [
+     0,
+     1.01,
+     -1.49
+    ],
+    "pelvisDist": 4.24,
+    "defenderHeadY": 1.52,
+    "attackerHeadY": 1.64
+   },
+   {
+    "f": 30,
+    "defenderPelvis": [
+     0,
+     0.89,
+     2.75
+    ],
+    "attackerPelvis": [
+     0,
+     1.01,
+     -0.87
+    ],
+    "pelvisDist": 3.63,
+    "defenderHeadY": 1.52,
+    "attackerHeadY": 1.64
+   },
+   {
+    "f": 40,
+    "defenderPelvis": [
+     0,
+     0.89,
+     2.75
+    ],
+    "attackerPelvis": [
+     0,
+     1.02,
+     -0.26
+    ],
+    "pelvisDist": 3.01,
+    "defenderHeadY": 1.52,
+    "attackerHeadY": 1.65
+   },
+   {
+    "f": 50,
+    "defenderPelvis": [
+     0,
+     0.88,
+     2.75
+    ],
+    "attackerPelvis": [
+     0,
+     0.99,
+     0.36
+    ],
+    "pelvisDist": 2.4,
+    "defenderHeadY": 1.52,
+    "attackerHeadY": 1.62
+   },
+   {
+    "f": 60,
+    "defenderPelvis": [
+     0,
+     0.88,
+     2.75
+    ],
+    "attackerPelvis": [
+     0,
+     1.02,
+     0.98
+    ],
+    "pelvisDist": 1.78,
+    "defenderHeadY": 1.52,
+    "attackerHeadY": 1.65
+   },
+   {
+    "f": 70,
+    "defenderPelvis": [
+     0,
+     0.88,
+     2.75
+    ],
+    "attackerPelvis": [
+     0,
+     1.18,
+     1.7
+    ],
+    "pelvisDist": 1.09,
+    "defenderHeadY": 1.52,
+    "attackerHeadY": 1.77
+   },
+   {
+    "f": 80,
+    "defenderPelvis": [
+     0.07,
+     0.78,
+     3.13
+    ],
+    "attackerPelvis": [
+     -0.04,
+     1.59,
+     2.24
+    ],
+    "pelvisDist": 1.21,
+    "defenderHeadY": 0.19,
+    "attackerHeadY": 2.2
+   },
+   {
+    "f": 90,
+    "defenderPelvis": [
+     0.37,
+     0.13,
+     3.5
+    ],
+    "attackerPelvis": [
+     -0.21,
+     2.21,
+     2.35
+    ],
+    "pelvisDist": 2.45,
+    "defenderHeadY": 0.35,
+    "attackerHeadY": 2.25
+   },
+   {
+    "f": 100,
+    "defenderPelvis": [
+     0.54,
+     0.12,
+     3.81
+    ],
+    "attackerPelvis": [
+     -0.61,
+     2.45,
+     2.43
+    ],
+    "pelvisDist": 2.94,
+    "defenderHeadY": 0.11,
+    "attackerHeadY": 2
+   },
+   {
+    "f": 110,
+    "defenderPelvis": [
+     0.6,
+     0.11,
+     3.91
+    ],
+    "attackerPelvis": [
+     -0.89,
+     2.41,
+     2.5
+    ],
+    "pelvisDist": 3.08,
+    "defenderHeadY": 0.11,
+    "attackerHeadY": 1.83
+   },
+   {
+    "f": 120,
+    "defenderPelvis": [
+     0.6,
+     0.11,
+     3.91
+    ],
+    "attackerPelvis": [
+     -1.1,
+     2.05,
+     2.54
+    ],
+    "pelvisDist": 2.93,
+    "defenderHeadY": 0.11,
+    "attackerHeadY": 1.78
+   },
+   {
+    "f": 130,
+    "defenderPelvis": [
+     0.6,
+     0.11,
+     3.91
+    ],
+    "attackerPelvis": [
+     -1.3,
+     1.4,
+     2.65
+    ],
+    "pelvisDist": 2.63,
+    "defenderHeadY": 0.11,
+    "attackerHeadY": 1.7
+   },
+   {
+    "f": 140,
+    "defenderPelvis": [
+     0.6,
+     0.11,
+     3.91
+    ],
+    "attackerPelvis": [
+     -1.57,
+     0.74,
+     2.86
+    ],
+    "pelvisDist": 2.49,
+    "defenderHeadY": 0.11,
+    "attackerHeadY": 1.35
+   },
+   {
+    "f": 150,
+    "defenderPelvis": [
+     0.6,
+     0.11,
+     3.91
+    ],
+    "attackerPelvis": [
+     -1.9,
+     0.42,
+     3.1
+    ],
+    "pelvisDist": 2.65,
+    "defenderHeadY": 0.11,
+    "attackerHeadY": 0.92
+   },
+   {
+    "f": 160,
+    "defenderPelvis": [
+     0.6,
+     0.11,
+     3.91
+    ],
+    "attackerPelvis": [
+     -2.12,
+     0.19,
+     3.17
+    ],
+    "pelvisDist": 2.83,
+    "defenderHeadY": 0.11,
+    "attackerHeadY": 0.46
+   },
+   {
+    "f": 170,
+    "defenderPelvis": [
+     0.6,
+     0.11,
+     3.91
+    ],
+    "attackerPelvis": [
+     -2.28,
+     0.11,
+     3.16
+    ],
+    "pelvisDist": 2.98,
+    "defenderHeadY": 0.11,
+    "attackerHeadY": 0.12
+   },
+   {
+    "f": 180,
+    "defenderPelvis": [
+     0.6,
+     0.11,
+     3.91
+    ],
+    "attackerPelvis": [
+     -2.3,
+     0.11,
+     3.14
+    ],
+    "pelvisDist": 3.01,
+    "defenderHeadY": 0.11,
+    "attackerHeadY": 0.12
+   },
+   {
+    "f": 190,
+    "defenderPelvis": [
+     0.6,
+     0.11,
+     3.91
+    ],
+    "attackerPelvis": [
+     -2.3,
+     0.11,
+     3.14
+    ],
+    "pelvisDist": 3,
+    "defenderHeadY": 0.11,
+    "attackerHeadY": 0.11
+   },
+   {
+    "f": 200,
+    "defenderPelvis": [
+     0.61,
+     0.11,
+     3.91
+    ],
+    "attackerPelvis": [
+     -2.29,
+     0.11,
+     3.14
+    ],
+    "pelvisDist": 3,
+    "defenderHeadY": 0.11,
+    "attackerHeadY": 0.11
+   },
+   {
+    "f": 210,
+    "defenderPelvis": [
+     0.61,
+     0.11,
+     3.91
+    ],
+    "attackerPelvis": [
+     -2.29,
+     0.11,
+     3.14
+    ],
+    "pelvisDist": 3,
+    "defenderHeadY": 0.11,
+    "attackerHeadY": 0.11
+   },
+   {
+    "f": 220,
+    "defenderPelvis": [
+     0.61,
+     0.11,
+     3.91
+    ],
+    "attackerPelvis": [
+     -2.29,
+     0.11,
+     3.15
+    ],
+    "pelvisDist": 3,
+    "defenderHeadY": 0.11,
+    "attackerHeadY": 0.11
+   },
+   {
+    "f": 230,
+    "defenderPelvis": [
+     0.61,
+     0.11,
+     3.91
+    ],
+    "attackerPelvis": [
+     -2.29,
+     0.11,
+     3.15
+    ],
+    "pelvisDist": 3,
+    "defenderHeadY": 0.11,
+    "attackerHeadY": 0.11
+   }
+  ],
+  "endDefenderPelvis": [
+   0.61,
+   0.11,
+   3.91
+  ],
+  "endAttackerPelvis": [
+   -2.29,
+   0.11,
+   3.15
+  ]
+ }
+}

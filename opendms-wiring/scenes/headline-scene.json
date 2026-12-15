@@ -1,0 +1,194 @@
+{
+ "staging": {
+  "actor-1": {
+   "role": "defender",
+   "spawn": {
+    "x": 0,
+    "y": 0.95,
+    "z": 2.75
+   },
+   "facing": -1
+  },
+  "actor-2": {
+   "role": "attacker",
+   "spawn": {
+    "x": 0,
+    "y": 0.95,
+    "z": -2.75
+   },
+   "facing": 1
+  }
+ },
+ "layers": [
+  {
+   "type": "ANIMATION",
+   "actorId": "actor-2",
+   "clipId": "proto-spear-attacker-approach",
+   "loop": false,
+   "name": "OUR approach (guide joint targets)",
+   "startFrame": 0,
+   "endFrame": 75,
+   "blendIn": 0,
+   "blendOut": 6
+  },
+  {
+   "type": "ANIMATION",
+   "actorId": "actor-1",
+   "clipId": "proto-spear-defender-approach",
+   "loop": false,
+   "name": "Defender guide pose",
+   "startFrame": 0,
+   "endFrame": 75,
+   "blendIn": 0,
+   "blendOut": 6
+  },
+  {
+   "type": "BEHAVIOR",
+   "behavior": "tackle",
+   "actorId": "actor-2",
+   "name": "OpenDMS tackle (proximity, fired by our approach)",
+   "startFrame": 0,
+   "endFrame": 240,
+   "durationFrames": 120,
+   "triggerType": "proximity",
+   "triggerThreshold": 1.25,
+   "triggerTarget": "actor-1",
+   "targetActorId": "actor-1",
+   "targetBone": "UpperSpine",
+   "grabTarget": "actor-1",
+   "grabBodyPart": "Pelvis",
+   "grabBreakForce": 520,
+   "intensity": 1.1,
+   "muscleStrength": 0.55
+  },
+  {
+   "type": "BEHAVIOR",
+   "behavior": "reachHold",
+   "actorId": "actor-2",
+   "name": "Arm wrap reach (guide hand IK targets)",
+   "startFrame": 0,
+   "endFrame": 240,
+   "durationFrames": 110,
+   "triggerType": "proximity",
+   "triggerThreshold": 1.6,
+   "triggerTarget": "actor-1",
+   "targetActorId": "actor-1",
+   "targetBone": "Pelvis",
+   "intensity": 1
+  },
+  {
+   "type": "BEHAVIOR",
+   "behavior": "hitReaction",
+   "actorId": "actor-1",
+   "name": "Defender hit reaction (impact)",
+   "startFrame": 0,
+   "endFrame": 240,
+   "durationFrames": 120,
+   "triggerType": "impact",
+   "triggerThreshold": 30,
+   "intensity": 1,
+   "muscleStrength": 0.45
+  },
+  {
+   "type": "BEHAVIOR",
+   "behavior": "catchFall",
+   "actorId": "actor-1",
+   "name": "Defender catch fall (loss of balance)",
+   "startFrame": 0,
+   "endFrame": 240,
+   "durationFrames": 140,
+   "triggerType": "loss_of_balance",
+   "triggerThreshold": 35,
+   "intensity": 1,
+   "muscleStrength": 0.3
+  },
+  {
+   "type": "BEHAVIOR",
+   "behavior": "catchFall",
+   "actorId": "actor-2",
+   "name": "Attacker catch fall",
+   "startFrame": 0,
+   "endFrame": 240,
+   "durationFrames": 140,
+   "triggerType": "loss_of_balance",
+   "triggerThreshold": 35,
+   "intensity": 0.9
+  }
+ ],
+ "clipFrames": {
+  "attacker": 73,
+  "defender": 73
+ },
+ "guide": {
+  "move_id": "motion_938",
+  "file_given_name": "Spear opp on Apron",
+  "phases": [
+   {
+    "name": "approach",
+    "t0": 0,
+    "t1": 0.4167,
+    "basis": "measured: first frame attacker head/shoulder/chest within 0.45 m of defender pelvis/chest"
+   },
+   {
+    "name": "contact",
+    "t0": 0.4167,
+    "t1": 0.4667,
+    "basis": "measured: closest approach frame"
+   },
+   {
+    "name": "impact_sell",
+    "t0": 0.4667,
+    "t1": 1.0167,
+    "basis": "template window after measured contact"
+   },
+   {
+    "name": "recovery",
+    "t0": 1.0167,
+    "t1": 4.3167,
+    "basis": "source segment continues: attacker backpedals to start, defender recovers to standing (observed)"
+   }
+  ],
+  "contact": [
+   {
+    "id": "spear_shoulder_head_to_midsection",
+    "phase_on": "contact",
+    "phase_off": "impact_sell",
+    "a": {
+     "actor": "attacker",
+     "part": "head/shoulder/chest"
+    },
+    "b": {
+     "actor": "defender",
+     "part": "pelvis/chest"
+    },
+    "type": "push",
+    "breakable": true,
+    "measured_first_within_0.45m_frame": 25,
+    "measured_closest": {
+     "frame": 28,
+     "dist_m": 0.0527,
+     "pair": "head->chest"
+    }
+   }
+  ],
+  "strengthProfile": {
+   "basis": "template defaults for the physics drive, not source data",
+   "attacker": {
+    "approach": 1,
+    "contact": 0.55,
+    "impact_sell": 0.3,
+    "recovery": 0.45
+   },
+   "defender": {
+    "approach": 0.85,
+    "contact": 0.45,
+    "impact_sell": 0.3,
+    "recovery": 0.5
+   }
+  },
+  "ikHandTargetsAttacker": {
+   "hand_l": 130,
+   "hand_r": 130
+  }
+ }
+}

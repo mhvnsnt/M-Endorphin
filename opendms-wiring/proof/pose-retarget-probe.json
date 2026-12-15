@@ -1,0 +1,150 @@
+{
+ "poseProbe": {
+  "poses": 16,
+  "firstPose": {
+   "id": "t_pose",
+   "name": "T-Pose (Rest Reference)",
+   "category": "Reference",
+   "icon": "🧍",
+   "description": "Classic horizontal arms T-Pose calibration posture.",
+   "rootPos": [
+    0,
+    0.95,
+    0
+   ],
+   "localRotations": {}
+  },
+  "applyResult": true
+ },
+ "retargetProbe": {
+  "boneMapSample": [
+   [
+    "hips",
+    "Pelvis"
+   ],
+   [
+    "pelvis",
+    "Pelvis"
+   ],
+   [
+    "root",
+    "Pelvis"
+   ],
+   [
+    "hip",
+    "Pelvis"
+   ],
+   [
+    "chest",
+    "LowerSpine"
+   ]
+  ],
+  "resolveSample": {
+   "hips": "Pelvis",
+   "pelvis": "Pelvis",
+   "root": "Pelvis",
+   "hip": "Pelvis",
+   "chest": "LowerSpine",
+   "spine": "LowerSpine",
+   "spine0": "LowerSpine",
+   "lowerspine": "LowerSpine",
+   "chest2": "UpperSpine",
+   "spine1": "UpperSpine",
+   "spine2": "UpperSpine",
+   "upperchest": "UpperSpine",
+   "upperspine": "UpperSpine",
+   "neck": "Neck",
+   "neck1": "Neck",
+   "head": "Head",
+   "leftcollar": "LeftShoulder",
+   "leftclavicle": "LeftShoulder",
+   "lcollar": "LeftShoulder",
+   "leftshoulder": "LeftShoulder",
+   "leftarm": "LeftUpperArm",
+   "leftupperarm": "LeftUpperArm",
+   "luparm": "LeftUpperArm",
+   "leftelbow": "LeftForearm",
+   "leftforearm": "LeftForearm",
+   "leftlowerarm": "LeftForearm",
+   "llowarm": "LeftForearm",
+   "leftwrist": "LeftHand",
+   "lefthand": "LeftHand",
+   "lhand": "LeftHand",
+   "rightcollar": "RightShoulder",
+   "rightclavicle": "RightShoulder",
+   "rcollar": "RightShoulder",
+   "rightshoulder": "RightUpperArm",
+   "rightarm": "RightUpperArm",
+   "rightupperarm": "RightUpperArm",
+   "ruparm": "RightUpperArm",
+   "rightelbow": "RightForearm",
+   "rightforearm": "RightForearm",
+   "rightlowerarm": "RightForearm",
+   "rlowarm": "RightForearm",
+   "rightwrist": "RightHand",
+   "righthand": "RightHand",
+   "rhand": "RightHand",
+   "lefthip": "LeftThigh",
+   "leftupleg": "LeftThigh",
+   "leftthigh": "LeftThigh",
+   "leftupperleg": "LeftThigh",
+   "lthigh": "LeftThigh",
+   "leftknee": "LeftCalf",
+   "leftleg": "LeftCalf",
+   "leftlowerleg": "LeftCalf",
+   "leftshin": "LeftCalf",
+   "lcalf": "LeftCalf",
+   "leftankle": "LeftFoot",
+   "leftfoot": "LeftFoot",
+   "lfoot": "LeftFoot",
+   "lefttoebase": "LeftFoot",
+   "lefttoe": "LeftFoot",
+   "righthip": "RightThigh",
+   "rightupleg": "RightThigh",
+   "rightthigh": "RightThigh",
+   "rightupperleg": "RightThigh",
+   "rthigh": "RightThigh",
+   "rightknee": "RightCalf",
+   "rightleg": "RightCalf",
+   "rightlowerleg": "RightCalf",
+   "rightshin": "RightCalf",
+   "rcalf": "RightCalf",
+   "rightankle": "RightFoot",
+   "rightfoot": "RightFoot",
+   "rfoot": "RightFoot",
+   "righttoebase": "RightFoot",
+   "righttoe": "RightFoot",
+   "lshoulder": "LeftShoulder"
+  },
+  "mixamoNormalize": [
+   [
+    "mixamorig:LeftForeArm",
+    "leftforearm"
+   ],
+   [
+    "Hips",
+    "hips"
+   ],
+   [
+    "LeftArm",
+    "leftarm"
+   ]
+  ],
+  "mixamoResolve": [
+   [
+    "mixamorig:LeftForeArm",
+    {
+     "normName": "leftforearm",
+     "segmentName": "LeftForearm"
+    }
+   ],
+   [
+    "Hips",
+    {
+     "normName": "hips",
+     "segmentName": "Pelvis"
+    }
+   ]
+  ]
+ }
+}

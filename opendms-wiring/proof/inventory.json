@@ -1,0 +1,779 @@
+{
+ "source": "renderJAB/OpenDMS MIT pin 6145917c (phase-2 vendor stage) + lane B patches (tackle trigger, seek)",
+ "odRoot": "/home/hatch/workspace/m-endorphin-phase3/opendms-fixes/opendms",
+ "srcFiles": [
+  "src/core/character.js",
+  "src/core/characterJolt.js",
+  "src/core/characterMujoco.js",
+  "src/core/characterPhysx.js",
+  "src/core/dynamicBalance.js",
+  "src/core/mixamo.js",
+  "src/core/physics.js",
+  "src/core/physicsJolt.js",
+  "src/core/physicsMujoco.js",
+  "src/core/physicsPhysx.js",
+  "src/core/props.js",
+  "src/core/sensors.js",
+  "src/dms/aiStuntDirector.js",
+  "src/dms/behaviors.js",
+  "src/dms/euphoriaBrain.js",
+  "src/dms/history.js",
+  "src/dms/sequencer.js",
+  "src/dms/textToMotionClient.js",
+  "src/dms/timeline.js",
+  "src/export/exportBVH.js",
+  "src/export/exportGLB.js",
+  "src/export/exportGLTF.js",
+  "src/export/resampleFrames.js",
+  "src/main.js",
+  "src/parsers/animationRetargeter.js",
+  "src/parsers/endorphinParser.js",
+  "src/parsers/poseLibrary.js",
+  "src/parsers/videoToPhysics.js"
+ ],
+ "behaviors": {
+  "definitions": 51,
+  "keys": [
+   "fluid",
+   "pusher",
+   "twister",
+   "damping",
+   "stickiness",
+   "bodyStiffness",
+   "balanceWithProps",
+   "catchFall",
+   "fallbackTwistCatchFall",
+   "fallBackTwistCatch",
+   "fallbackTwistCoverFace",
+   "fallBackTwistCover",
+   "fallbackTwistPassive",
+   "fallBackPassive",
+   "headProtect",
+   "handsProtectGroin",
+   "bodyFoetal",
+   "tuckAndRoll",
+   "hitReaction",
+   "flail",
+   "idleStance",
+   "balance",
+   "stagger",
+   "jump",
+   "jumpDive",
+   "jumpAndDive",
+   "landCrouch",
+   "crouchPose",
+   "tackle",
+   "armsWindmill",
+   "armsCrossedChest",
+   "armsCrossed",
+   "armsRaisedHead",
+   "armsRaised",
+   "armsWideHead",
+   "armsWide",
+   "armsZombie",
+   "handsBehindBack",
+   "handsReachLookAt",
+   "reachHold",
+   "lookAt",
+   "hold",
+   "chestShove",
+   "legsKick",
+   "legsReach",
+   "legsStraighten",
+   "activeTwist",
+   "writhing",
+   "writheMidAir",
+   "pushUpRecovery",
+   "ragdoll"
+  ],
+  "categories": [
+   {
+    "id": "whole_body",
+    "label": "Whole Body Behaviours",
+    "items": 16
+   },
+   {
+    "id": "hand_and_arm",
+    "label": "Hand & Arm Behaviours",
+    "items": 13
+   },
+   {
+    "id": "leg_behaviours",
+    "label": "Leg & Torso Behaviours",
+    "items": 4
+   },
+   {
+    "id": "physical_effects",
+    "label": "Physical Effect Behaviours",
+    "items": 5
+   },
+   {
+    "id": "ground_states",
+    "label": "Ground & Ragdoll States",
+    "items": 4
+   }
+  ],
+  "categoryItems": 42,
+  "selectionSets": [
+   "all",
+   "upper",
+   "lower",
+   "arms",
+   "left_arm",
+   "right_arm",
+   "legs",
+   "head_neck"
+  ]
+ },
+ "presets": {
+  "tackle": {
+   "prompt": "tackle and wrap takedown between hero and opponent, run up",
+   "staging": "tackle-runup",
+   "spawnActor2": true,
+   "layers": [
+    {
+     "actorId": "actor-1",
+     "type": "BEHAVIOR",
+     "behavior": "idleStance",
+     "name": "Natural Stance Balance",
+     "startFrame": 0,
+     "endFrame": 45,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": null
+    },
+    {
+     "actorId": "actor-2",
+     "type": "BEHAVIOR",
+     "behavior": "idleStance",
+     "name": "Ready Stance Balance",
+     "startFrame": 0,
+     "endFrame": 35,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": null
+    },
+    {
+     "actorId": "actor-2",
+     "type": "BEHAVIOR",
+     "behavior": "tackle",
+     "name": "Tackle & Wrap Takedown",
+     "startFrame": 35,
+     "endFrame": 155,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": "actor-1"
+    },
+    {
+     "actorId": "actor-1",
+     "type": "BEHAVIOR",
+     "behavior": "hitReaction",
+     "name": "Dynamic Hit Reaction (Chest)",
+     "startFrame": 43,
+     "endFrame": 130,
+     "triggerType": "impact",
+     "triggerThreshold": 30,
+     "grabTarget": null
+    },
+    {
+     "actorId": "actor-1",
+     "type": "BEHAVIOR",
+     "behavior": "catchFall",
+     "name": "Catch Fall Impact Reflex",
+     "startFrame": 75,
+     "endFrame": 240,
+     "triggerType": "loss_of_balance",
+     "triggerThreshold": 35,
+     "grabTarget": null
+    },
+    {
+     "actorId": "actor-1",
+     "type": "BEHAVIOR",
+     "behavior": "idleStance",
+     "name": "Natural Standing Balance",
+     "startFrame": 0,
+     "endFrame": 140,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": null
+    },
+    {
+     "actorId": "actor-1",
+     "type": "BEHAVIOR",
+     "behavior": "catchFall",
+     "name": "Catch Fall Reflex",
+     "startFrame": 120,
+     "endFrame": 200,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": null
+    },
+    {
+     "actorId": "actor-1",
+     "type": "BEHAVIOR",
+     "behavior": "ragdoll",
+     "name": "Ragdoll Ground Rest",
+     "startFrame": 180,
+     "endFrame": 240,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": null
+    }
+   ]
+  },
+  "shove": {
+   "prompt": "shove opponent hard, face to face",
+   "staging": "face-to-face",
+   "spawnActor2": true,
+   "layers": [
+    {
+     "actorId": "actor-1",
+     "type": "BEHAVIOR",
+     "behavior": "idleStance",
+     "name": "Natural Stance Balance",
+     "startFrame": 0,
+     "endFrame": 55,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": null
+    },
+    {
+     "actorId": "actor-2",
+     "type": "BEHAVIOR",
+     "behavior": "idleStance",
+     "name": "Ready Stance Balance",
+     "startFrame": 0,
+     "endFrame": 30,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": null
+    },
+    {
+     "actorId": "actor-2",
+     "type": "BEHAVIOR",
+     "behavior": "chestShove",
+     "name": "Chest Shove & Push",
+     "startFrame": 25,
+     "endFrame": 105,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": null
+    },
+    {
+     "actorId": "actor-1",
+     "type": "PERTURBATION",
+     "behavior": null,
+     "name": "Force on UpperSpine",
+     "startFrame": 35,
+     "endFrame": 45,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": null
+    },
+    {
+     "actorId": "actor-1",
+     "type": "BEHAVIOR",
+     "behavior": "hitReaction",
+     "name": "Hit Reaction Recoil",
+     "startFrame": 37,
+     "endFrame": 115,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": null
+    },
+    {
+     "actorId": "actor-1",
+     "type": "BEHAVIOR",
+     "behavior": "stagger",
+     "name": "Stagger Recovery Steps",
+     "startFrame": 60,
+     "endFrame": 165,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": null
+    },
+    {
+     "actorId": "actor-1",
+     "type": "BEHAVIOR",
+     "behavior": "catchFall",
+     "name": "Catch Fall Ground Reach",
+     "startFrame": 115,
+     "endFrame": 240,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": null
+    },
+    {
+     "actorId": "actor-1",
+     "type": "BEHAVIOR",
+     "behavior": "idleStance",
+     "name": "Natural Standing Balance",
+     "startFrame": 0,
+     "endFrame": 140,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": null
+    },
+    {
+     "actorId": "actor-1",
+     "type": "BEHAVIOR",
+     "behavior": "catchFall",
+     "name": "Catch Fall Reflex",
+     "startFrame": 120,
+     "endFrame": 200,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": null
+    },
+    {
+     "actorId": "actor-1",
+     "type": "BEHAVIOR",
+     "behavior": "ragdoll",
+     "name": "Ragdoll Ground Rest",
+     "startFrame": 180,
+     "endFrame": 240,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": null
+    }
+   ]
+  },
+  "trip": {
+   "prompt": "trip opponent, face to face",
+   "staging": "face-to-face",
+   "spawnActor2": true,
+   "layers": [
+    {
+     "actorId": "actor-1",
+     "type": "ANIMATION",
+     "behavior": null,
+     "name": "Walk Gait",
+     "startFrame": 0,
+     "endFrame": 50,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": null
+    },
+    {
+     "actorId": "actor-1",
+     "type": "PERTURBATION",
+     "behavior": null,
+     "name": "Force on LeftCalf (Trip)",
+     "startFrame": 50,
+     "endFrame": 60,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": null
+    },
+    {
+     "actorId": "actor-1",
+     "type": "BEHAVIOR",
+     "behavior": "stagger",
+     "name": "Stagger Trip Strides",
+     "startFrame": 54,
+     "endFrame": 105,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": null
+    },
+    {
+     "actorId": "actor-1",
+     "type": "BEHAVIOR",
+     "behavior": "catchFall",
+     "name": "Catch Fall Protective Reflex",
+     "startFrame": 85,
+     "endFrame": 170,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": null
+    },
+    {
+     "actorId": "actor-1",
+     "type": "BEHAVIOR",
+     "behavior": "ragdoll",
+     "name": "Ground Rest / Agony",
+     "startFrame": 150,
+     "endFrame": 240,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": null
+    },
+    {
+     "actorId": "actor-1",
+     "type": "BEHAVIOR",
+     "behavior": "idleStance",
+     "name": "Natural Standing Balance",
+     "startFrame": 0,
+     "endFrame": 140,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": null
+    },
+    {
+     "actorId": "actor-1",
+     "type": "BEHAVIOR",
+     "behavior": "catchFall",
+     "name": "Catch Fall Reflex",
+     "startFrame": 120,
+     "endFrame": 200,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": null
+    },
+    {
+     "actorId": "actor-1",
+     "type": "BEHAVIOR",
+     "behavior": "ragdoll",
+     "name": "Ragdoll Ground Rest",
+     "startFrame": 180,
+     "endFrame": 240,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": null
+    }
+   ]
+  },
+  "balance": {
+   "prompt": "hero and opponent stand and balance",
+   "staging": null,
+   "spawnActor2": true,
+   "layers": [
+    {
+     "actorId": "actor-1",
+     "type": "BEHAVIOR",
+     "behavior": "idleStance",
+     "name": "Natural Standing Balance",
+     "startFrame": 0,
+     "endFrame": 240,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": null
+    },
+    {
+     "actorId": "actor-2",
+     "type": "BEHAVIOR",
+     "behavior": "idleStance",
+     "name": "Natural Standing Balance",
+     "startFrame": 0,
+     "endFrame": 240,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": null
+    },
+    {
+     "actorId": "actor-1",
+     "type": "BEHAVIOR",
+     "behavior": "idleStance",
+     "name": "Natural Standing Balance",
+     "startFrame": 0,
+     "endFrame": 140,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": null
+    },
+    {
+     "actorId": "actor-1",
+     "type": "BEHAVIOR",
+     "behavior": "catchFall",
+     "name": "Catch Fall Reflex",
+     "startFrame": 120,
+     "endFrame": 200,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": null
+    },
+    {
+     "actorId": "actor-1",
+     "type": "BEHAVIOR",
+     "behavior": "ragdoll",
+     "name": "Ragdoll Ground Rest",
+     "startFrame": 180,
+     "endFrame": 240,
+     "triggerType": "frame",
+     "triggerThreshold": null,
+     "grabTarget": null
+    }
+   ]
+  }
+ },
+ "poseLibrary": [
+  "t_pose",
+  "standing_relaxed",
+  "standing_side_on",
+  "standing_one_foot",
+  "standing_twist_right",
+  "crouching",
+  "crouch_right_hand",
+  "crouch_both_hands",
+  "rolling_tuck",
+  "sitting_ground_head_down",
+  "sitting_ground_arm_out",
+  "arms_raised",
+  "weapon_right_hand",
+  "weapon_both_hands",
+  "scuba_swim",
+  "catch_fall_reach"
+ ],
+ "mocapLibrary": [
+  {
+   "id": "fast_walk",
+   "name": "Fast Walk",
+   "category": "Locomotion",
+   "file": "/motions/Fast walk.bvh",
+   "icon": "🚶"
+  },
+  {
+   "id": "sneak_away",
+   "name": "Sneak Away",
+   "category": "Locomotion",
+   "file": "/motions/Sneak away.bvh",
+   "icon": "🕵️"
+  },
+  {
+   "id": "waiting",
+   "name": "Waiting / Idle Sway",
+   "category": "Locomotion",
+   "file": "/motions/Waiting.bvh",
+   "icon": "🧍"
+  },
+  {
+   "id": "zombie",
+   "name": "Zombie Gait",
+   "category": "Locomotion",
+   "file": "/motions/Zombie.bvh",
+   "icon": "🧟"
+  },
+  {
+   "id": "boxer_punching",
+   "name": "Boxer Punching Combos",
+   "category": "Combat & Stunts",
+   "file": "/motions/Boxer punching.bvh",
+   "icon": "🥊"
+  },
+  {
+   "id": "jump",
+   "name": "High Hurdle Jump",
+   "category": "Combat & Stunts",
+   "file": "/motions/Jump.bvh",
+   "icon": "🦘"
+  },
+  {
+   "id": "pushing",
+   "name": "Heavy Object Pushing",
+   "category": "Combat & Stunts",
+   "file": "/motions/Pushing.bvh",
+   "icon": "🚜"
+  },
+  {
+   "id": "on_knees",
+   "name": "Fall to Knees & Recover",
+   "category": "Combat & Stunts",
+   "file": "/motions/On knees.bvh",
+   "icon": "🧎"
+  },
+  {
+   "id": "sit_stand",
+   "name": "Sit Down & Stand Up",
+   "category": "Combat & Stunts",
+   "file": "/motions/Sit down stand up relaxed.bvh",
+   "icon": "🪑"
+  },
+  {
+   "id": "exercises",
+   "name": "Calisthenics & Squats",
+   "category": "Combat & Stunts",
+   "file": "/motions/Exercises.bvh",
+   "icon": "💪"
+  },
+  {
+   "id": "soccer_kick",
+   "name": "Soccer - Power Kick",
+   "category": "Sports",
+   "file": "/motions/Soccer - kicking.bvh",
+   "icon": "⚽"
+  },
+  {
+   "id": "soccer_penalty",
+   "name": "Soccer - Penalty Kick",
+   "category": "Sports",
+   "file": "/motions/Soccer - penalty kick.bvh",
+   "icon": "🎯"
+  },
+  {
+   "id": "soccer_header",
+   "name": "Soccer - Aerial Header",
+   "category": "Sports",
+   "file": "/motions/Soccer - headers.bvh",
+   "icon": "⚽"
+  },
+  {
+   "id": "soccer_passing",
+   "name": "Soccer - Ground Passing",
+   "category": "Sports",
+   "file": "/motions/Soccer - passing.bvh",
+   "icon": "👟"
+  },
+  {
+   "id": "soccer_control",
+   "name": "Soccer - Ball Juggling",
+   "category": "Sports",
+   "file": "/motions/Soccer - ball control.bvh",
+   "icon": "🤹"
+  },
+  {
+   "id": "soccer_chest",
+   "name": "Soccer - Chest Trap & Volley",
+   "category": "Sports",
+   "file": "/motions/Soccer - chest and kick01.bvh",
+   "icon": "⚽"
+  },
+  {
+   "id": "soccer_throwin",
+   "name": "Soccer - Touchline Throw-In",
+   "category": "Sports",
+   "file": "/motions/Soccer - thowins.bvh",
+   "icon": "👐"
+  },
+  {
+   "id": "soccer_gk",
+   "name": "Soccer - Goalkeeper Throw",
+   "category": "Sports",
+   "file": "/motions/Soccer - goalkeeper throws.bvh",
+   "icon": "🧤"
+  },
+  {
+   "id": "tennis_smash",
+   "name": "Tennis - Overhead Smash",
+   "category": "Sports",
+   "file": "/motions/Tennis - smash.bvh",
+   "icon": "🎾"
+  },
+  {
+   "id": "tennis_underarm",
+   "name": "Tennis - Underarm Stroke",
+   "category": "Sports",
+   "file": "/motions/Tennis - underarm hit.bvh",
+   "icon": "🏸"
+  }
+ ],
+ "boneMapEntries": 74,
+ "props": {
+  "materials": [
+   "Default",
+   "Ice",
+   "Rubber",
+   "Skin",
+   "Sponge",
+   "Steel",
+   "Tarmac",
+   "Velcro"
+  ],
+  "primitives": [
+   "box",
+   "sphere",
+   "cylinder",
+   "capsule",
+   "crate",
+   "step"
+  ],
+  "fluids": [
+   "thin",
+   "water",
+   "seawater",
+   "mud",
+   "quicksand",
+   "lava"
+  ]
+ },
+ "euphoriaProfiles": [
+  "stuntman",
+  "drunk",
+  "heavy",
+  "injured"
+ ],
+ "euphoriaStates": [
+  "STAND_BALANCE",
+  "BRACE_THREAT",
+  "STAGGER_RECOVER",
+  "CATCH_FALL",
+  "WRITHE_INJURY",
+  "GET_UP",
+  "SWIM_TREAD"
+ ],
+ "assets": {
+  "motions": 48,
+  "motionFiles": [
+   "Boxer punching.bvh",
+   "Cautious walk backwards.fbx",
+   "Cautious walk with rifle.fbx",
+   "Dive.fbx",
+   "Exercises.bvh",
+   "Fast walk.bvh",
+   "Getup Back Slow.fbx",
+   "Getup Front Fast.fbx",
+   "Getup Left Fast To Run.fbx",
+   "Jog.fbx",
+   "Jump Off Box.fbx",
+   "Jump With Roll.fbx",
+   "Jump With Stumble.fbx",
+   "Jump.bvh",
+   "Martial Idle To Side Kick.fbx",
+   "On knees.bvh",
+   "Point.fbx",
+   "Pushing.bvh",
+   "Run With Gun.fbx",
+   "Run to stop turn left.fbx",
+   "Run to stop turn right.fbx",
+   "Run to stop.fbx",
+   "Run.fbx",
+   "Sit down stand up relaxed.bvh",
+   "Sneak away.bvh",
+   "Soccer - ball control.bvh",
+   "Soccer - chest and kick01.bvh",
+   "Soccer - chest and kick02.bvh",
+   "Soccer - goalkeeper throws.bvh",
+   "Soccer - headers.bvh",
+   "Soccer - kicking.bvh",
+   "Soccer - passing.bvh",
+   "Soccer - penalty kick.bvh",
+   "Soccer - thowins.bvh",
+   "Staff.fbx",
+   "Stopped to jog forward.fbx",
+   "Sword.fbx",
+   "SwordSwipe.fbx",
+   "T-pose.fbx",
+   "Tennis - smash.bvh",
+   "Tennis - underarm hit.bvh",
+   "Torch.fbx",
+   "Tpose.fbx",
+   "Turn Backwards Right.fbx",
+   "Turn forwards Left.fbx",
+   "Waiting.bvh",
+   "Walk.fbx",
+   "Zombie.bvh"
+  ],
+  "models": [
+   "sam_human.fbx",
+   "xbot.fbx"
+  ]
+ },
+ "backends": [
+  "Rapier (core/physics.js + character.js)",
+  "PhysX (core/physicsPhysx.js + characterPhysx.js)",
+  "Jolt (core/physicsJolt.js + characterJolt.js)",
+  "MuJoCo (core/physicsMujoco.js + characterMujoco.js)"
+ ],
+ "exporters": [
+  "exportBVH.exportToBVH/keyframesToBVH",
+  "exportGLB.exportSceneToGLB/exportArmatureToGLB",
+  "exportGLTF.exportToGLTF",
+  "resampleFrames.resampleSimulationFrames"
+ ],
+ "parsers": [
+  "endorphinParser (.nmc/.ens/.nme/.nma + zlib/trailer decompress)",
+  "animationRetargeter (FBX/BVH/GLB clip -> 19-bone)",
+  "poseLibrary",
+  "videoToPhysics (GVHMR/FlowHMR sidecars)"
+ ],
+ "studio": "index.html (4066 lines) + src/main.js (11942 lines): timeline/flow-graph/inspector/export dialog; timeline.js TimelineEngine is the bake engine wired here headless"
+}

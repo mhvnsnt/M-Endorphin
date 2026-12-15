@@ -1,0 +1,48 @@
+{
+ "euphoriaBrain": {
+  "profiles": [
+   "stuntman",
+   "drunk",
+   "heavy",
+   "injured"
+  ],
+  "state": "STAND_BALANCE",
+  "methods": [
+   "requestManualGetUp",
+   "profile",
+   "setProfile",
+   "reset",
+   "registerExternalHit",
+   "_scanEnvironment",
+   "_senseImpacts",
+   "_transitionTo",
+   "step",
+   "_applyBiomechanicalGetUp",
+   "getHudState"
+  ]
+ },
+ "historyMethods": [
+  "init",
+  "captureState",
+  "pushState",
+  "undo",
+  "redo",
+  "restoreState",
+  "updateUI"
+ ],
+ "sequencerMethods": [
+  "recordCurrentFrame",
+  "applyCachedFrame",
+  "step",
+  "seek",
+  "exportSimulationJSON"
+ ],
+ "sensors": {
+  "tiltAngle": 89.90736128217692,
+  "note": "CharacterSensors live on every BiomechanicalCharacter; timeline triggers read them (impact/loss_of_balance)"
+ },
+ "dynamicBalance": {
+  "enabled": false,
+  "note": "DynamicBalanceController constructed per character; balance behaviour layers drive it"
+ }
+}

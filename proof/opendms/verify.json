@@ -1,0 +1,268 @@
+[
+ {
+  "file": "exports/opendms-tackle-hero_actor1_60fps.bvh",
+  "bytes": 113523,
+  "joints_incl_endsites": 24,
+  "joint_names": [
+   "Pelvis",
+   "LowerSpine",
+   "UpperSpine",
+   "Neck",
+   "Head",
+   "Head_EndSite",
+   "LeftShoulder",
+   "LeftUpperArm",
+   "LeftForearm",
+   "LeftHand",
+   "LeftHand_EndSite",
+   "RightShoulder",
+   "RightUpperArm",
+   "RightForearm",
+   "RightHand",
+   "RightHand_EndSite",
+   "LeftThigh",
+   "LeftCalf",
+   "LeftFoot",
+   "LeftFoot_EndSite",
+   "RightThigh",
+   "RightCalf",
+   "RightFoot",
+   "RightFoot_EndSite"
+  ],
+  "channel_groups": 19,
+  "total_channels": 60,
+  "frames": 240,
+  "frame_time_s": 0.016667,
+  "fps": 59.999,
+  "duration_s": 3.983,
+  "root_x_range": [
+   -0.038,
+   0.022
+  ],
+  "root_y_range": [
+   0.099,
+   0.949
+  ],
+  "root_z_range": [
+   1.501,
+   2.75
+  ],
+  "root_start": [
+   -0.0,
+   0.949,
+   1.501
+  ],
+  "root_end": [
+   -0.034,
+   0.107,
+   2.742
+  ],
+  "channels_moving_gt1": "46/60",
+  "all_finite": true
+ },
+ {
+  "file": "exports/opendms-tackle-enemy_actor2_60fps.bvh",
+  "bytes": 115482,
+  "joints_incl_endsites": 24,
+  "joint_names": [
+   "Pelvis",
+   "LowerSpine",
+   "UpperSpine",
+   "Neck",
+   "Head",
+   "Head_EndSite",
+   "LeftShoulder",
+   "LeftUpperArm",
+   "LeftForearm",
+   "LeftHand",
+   "LeftHand_EndSite",
+   "RightShoulder",
+   "RightUpperArm",
+   "RightForearm",
+   "RightHand",
+   "RightHand_EndSite",
+   "LeftThigh",
+   "LeftCalf",
+   "LeftFoot",
+   "LeftFoot_EndSite",
+   "RightThigh",
+   "RightCalf",
+   "RightFoot",
+   "RightFoot_EndSite"
+  ],
+  "channel_groups": 19,
+  "total_channels": 60,
+  "frames": 240,
+  "frame_time_s": 0.016667,
+  "fps": 59.999,
+  "duration_s": 3.983,
+  "root_x_range": [
+   -0.249,
+   0.004
+  ],
+  "root_y_range": [
+   0.223,
+   1.271
+  ],
+  "root_z_range": [
+   -1.552,
+   2.68
+  ],
+  "root_start": [
+   0.0,
+   0.949,
+   -1.5
+  ],
+  "root_end": [
+   -0.248,
+   0.223,
+   2.679
+  ],
+  "channels_moving_gt1": "47/60",
+  "all_finite": true
+ },
+ {
+  "file": "exports/opendms-tackle-scene_60fps.glb",
+  "bytes": 2097556,
+  "version": 2,
+  "chunks": [
+   {
+    "type": "JSON",
+    "bytes": 187080
+   },
+   {
+    "type": "BIN",
+    "bytes": 1910448
+   }
+  ],
+  "asset": {
+   "version": "2.0",
+   "generator": "THREE.GLTFExporter r170"
+  },
+  "scenes": 1,
+  "nodes": 162,
+  "node_names_sample": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "Pelvis",
+   null,
+   null,
+   null,
+   "LowerSpine",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "UpperSpine",
+   null,
+   null,
+   "Neck",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "Head",
+   null,
+   null,
+   "LeftShoulder",
+   null,
+   null,
+   null,
+   "LeftUpperArm",
+   null,
+   null,
+   null,
+   "LeftForearm",
+   null,
+   null,
+   "LeftHand",
+   null
+  ],
+  "meshes": 110,
+  "skins": [],
+  "accessors": 592,
+  "bufferViews": 592,
+  "animations": [
+   {
+    "name": "OpenDMS_Simulation",
+    "channels": 76,
+    "samplers": 76,
+    "paths": {
+     "translation": 38,
+     "rotation": 38
+    },
+    "duration_s": 3.983
+   }
+  ]
+ },
+ {
+  "file": "exports/opendms-tackle-hero_armature_60fps.glb",
+  "bytes": 133668,
+  "version": 2,
+  "chunks": [
+   {
+    "type": "JSON",
+    "bytes": 14128
+   },
+   {
+    "type": "BIN",
+    "bytes": 119512
+   }
+  ],
+  "asset": {
+   "version": "2.0",
+   "generator": "THREE.GLTFExporter r170"
+  },
+  "scenes": 1,
+  "nodes": 21,
+  "node_names_sample": [
+   "Head",
+   "Neck",
+   "LeftHand",
+   "LeftForearm",
+   "LeftUpperArm",
+   "LeftShoulder",
+   "RightHand",
+   "RightForearm",
+   "RightUpperArm",
+   "RightShoulder",
+   "UpperSpine",
+   "LowerSpine",
+   "LeftFoot",
+   "LeftCalf",
+   "LeftThigh",
+   "RightFoot",
+   "RightCalf",
+   "RightThigh",
+   "Pelvis",
+   "Hero_Humanoid_Mesh",
+   "Hero_Armature"
+  ],
+  "meshes": 1,
+  "skins": [
+   {
+    "name": null,
+    "joints": 19
+   }
+  ],
+  "accessors": 46,
+  "bufferViews": 46,
+  "animations": [
+   {
+    "name": "OpenDMS_Armature_Motion",
+    "channels": 20,
+    "samplers": 20,
+    "paths": {
+     "translation": 1,
+     "rotation": 19
+    },
+    "duration_s": 3.983
+   }
+  ]
+ }
+]

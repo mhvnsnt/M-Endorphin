@@ -1,0 +1,935 @@
+{
+ "clips": {
+  "9DEF765962FFEF25": {
+   "motion_id": 4759,
+   "file_given_name": "Reach - Left Arm Clothesline 2",
+   "bundle": "anim26_22_base",
+   "record_indexes": [
+    8253
+   ],
+   "frames": 136,
+   "fps": 60,
+   "tracks": 70,
+   "source_file": "MotionArea_04650_05000.clips",
+   "sha256": "4b5eb0a4c2802127f8978e6e68a9875f0a8b75da97ea47a0b59ba89363b28240",
+   "has_j_opponent": true,
+   "j_opponent_frame0_stored": [
+    0.3016,
+    -1.45,
+    -1.6973
+   ],
+   "j_opponent_yaw_deg_frame0": -171.2,
+   "pelvis_travel_m": 3.599,
+   "pelvis_y_range_m": [
+    0.757,
+    0.983
+   ],
+   "role_source": "unknown (record_index role=unknown)"
+  },
+  "4F213CDEDBC0103E": {
+   "motion_id": 938,
+   "file_given_name": "Spear opp on Apron",
+   "bundle": "anim26_23_base",
+   "record_indexes": [
+    100,
+    473,
+    5806,
+    12096,
+    13349
+   ],
+   "frames": 116,
+   "fps": 60,
+   "tracks": 24,
+   "source_file": "MotionArea_00760_00975.clips",
+   "sha256": "e964ea1abc3b93dd9d83e5d80be3eee4c27d8e087c74e0e1e3cf4c4c8a312494",
+   "has_j_opponent": false,
+   "j_opponent_frame0_stored": null,
+   "j_opponent_yaw_deg_frame0": null,
+   "pelvis_travel_m": 2.937,
+   "pelvis_y_range_m": [
+    -0.986,
+    0.878
+   ],
+   "role_source": "unknown (record_index role=unknown)"
+  },
+  "4F2140DEDBC0170A": {
+   "motion_id": 938,
+   "file_given_name": "Spear opp on Apron",
+   "bundle": "anim26_23_base",
+   "record_indexes": [
+    100,
+    473,
+    5806,
+    12096,
+    13349
+   ],
+   "frames": 75,
+   "fps": 60,
+   "tracks": 24,
+   "source_file": "MotionArea_00760_00975.clips",
+   "sha256": "2bd7f46f67a25313f19f98c43a223969eef9b4fc17442c6498066eb61378c8eb",
+   "has_j_opponent": false,
+   "j_opponent_frame0_stored": null,
+   "j_opponent_yaw_deg_frame0": null,
+   "pelvis_travel_m": 2.396,
+   "pelvis_y_range_m": [
+    -0.307,
+    0.859
+   ],
+   "role_source": "unknown (record_index role=unknown)"
+  },
+  "4F2141DEDBC018BD": {
+   "motion_id": 938,
+   "file_given_name": "Spear opp on Apron",
+   "bundle": "anim26_23_base",
+   "record_indexes": [
+    100,
+    473,
+    5806,
+    12096,
+    13349
+   ],
+   "frames": 266,
+   "fps": 60,
+   "tracks": 70,
+   "source_file": "MotionArea_00760_00975.clips",
+   "sha256": "1db1327c5a055140ead40dce663921c1d68fb969c13de8db0d4613b13db6411b",
+   "has_j_opponent": true,
+   "j_opponent_frame0_stored": [
+    -0.1934,
+    0.0,
+    -2.3582
+   ],
+   "j_opponent_yaw_deg_frame0": 180.0,
+   "pelvis_travel_m": 2.732,
+   "pelvis_y_range_m": [
+    -1.026,
+    1.022
+   ],
+   "role_source": "unknown (record_index role=unknown)"
+  },
+  "4F392BDEDBD4853C": {
+   "motion_id": 938,
+   "file_given_name": "Spear opp on Apron",
+   "bundle": "anim26_23_base",
+   "record_indexes": [
+    100,
+    473,
+    5806,
+    12096,
+    13349
+   ],
+   "frames": 265,
+   "fps": 60,
+   "tracks": 24,
+   "source_file": "MotionArea_00760_00975.clips",
+   "sha256": "155e3cb1392403f61ff400d58eaa2f1cf33b248369438757b761b6d1d17207d5",
+   "has_j_opponent": false,
+   "j_opponent_frame0_stored": null,
+   "j_opponent_yaw_deg_frame0": null,
+   "pelvis_travel_m": 1.366,
+   "pelvis_y_range_m": [
+    0.894,
+    1.083
+   ],
+   "role_source": "unknown (record_index role=unknown)"
+  },
+  "4F392CDEDBD486EF": {
+   "motion_id": 938,
+   "file_given_name": "Spear opp on Apron",
+   "bundle": "anim26_23_base",
+   "record_indexes": [
+    100,
+    473,
+    5806,
+    12096,
+    13349
+   ],
+   "frames": 259,
+   "fps": 60,
+   "tracks": 70,
+   "source_file": "MotionArea_00760_00975.clips",
+   "sha256": "b1a5a82a2b9588242ad4efd381b4530029bc971b768cba227fee80f03e6ba197",
+   "has_j_opponent": true,
+   "j_opponent_frame0_stored": [
+    -0.2018,
+    0.0,
+    -3.0064
+   ],
+   "j_opponent_yaw_deg_frame0": 180.0,
+   "pelvis_travel_m": 0.679,
+   "pelvis_y_range_m": [
+    0.796,
+    1.043
+   ],
+   "role_source": "unknown (record_index role=unknown)"
+  },
+  "AF7622E55AE253BC": {
+   "motion_id": 938,
+   "file_given_name": "Spear opp on Apron",
+   "bundle": "anim26_23_base",
+   "record_indexes": [
+    100,
+    473,
+    5806,
+    12096,
+    13349
+   ],
+   "frames": 259,
+   "fps": 60,
+   "tracks": 70,
+   "source_file": "MotionArea_00760_00975.clips",
+   "sha256": "5e963258f408bc2aaeb8c8601ecc3e21198934c4bdf5316c5d7b875ffeff0752",
+   "has_j_opponent": true,
+   "j_opponent_frame0_stored": [
+    -0.2018,
+    0.0,
+    -3.0064
+   ],
+   "j_opponent_yaw_deg_frame0": 180.0,
+   "pelvis_travel_m": 2.441,
+   "pelvis_y_range_m": [
+    0.805,
+    1.026
+   ],
+   "role_source": "unknown (record_index role=unknown)"
+  },
+  "AF7623E55AE2556F": {
+   "motion_id": 938,
+   "file_given_name": "Spear opp on Apron",
+   "bundle": "anim26_23_base",
+   "record_indexes": [
+    100,
+    473,
+    5806,
+    12096,
+    13349
+   ],
+   "frames": 265,
+   "fps": 60,
+   "tracks": 24,
+   "source_file": "MotionArea_00760_00975.clips",
+   "sha256": "a343e61533657e5be30ab6c5fb557025775cf72cba2236f7fd8f9b9806077bfa",
+   "has_j_opponent": false,
+   "j_opponent_frame0_stored": null,
+   "j_opponent_yaw_deg_frame0": null,
+   "pelvis_travel_m": 2.893,
+   "pelvis_y_range_m": [
+    0.088,
+    0.973
+   ],
+   "role_source": "unknown (record_index role=unknown)"
+  },
+  "AF8E2DE55AF6F84E": {
+   "motion_id": 938,
+   "file_given_name": "Spear opp on Apron",
+   "bundle": "anim26_23_base",
+   "record_indexes": [
+    100,
+    473,
+    5806,
+    12096,
+    13349
+   ],
+   "frames": 266,
+   "fps": 60,
+   "tracks": 70,
+   "source_file": "MotionArea_00760_00975.clips",
+   "sha256": "a7394efe44302fd970f5160a85b440054345d17f927b282b966a5916c87e4e7b",
+   "has_j_opponent": true,
+   "j_opponent_frame0_stored": [
+    -0.1934,
+    0.0,
+    -2.3582
+   ],
+   "j_opponent_yaw_deg_frame0": 180.0,
+   "pelvis_travel_m": 1.902,
+   "pelvis_y_range_m": [
+    0.814,
+    0.987
+   ],
+   "role_source": "unknown (record_index role=unknown)"
+  },
+  "AF8E2EE55AF6FA01": {
+   "motion_id": 938,
+   "file_given_name": "Spear opp on Apron",
+   "bundle": "anim26_23_base",
+   "record_indexes": [
+    100,
+    473,
+    5806,
+    12096,
+    13349
+   ],
+   "frames": 91,
+   "fps": 60,
+   "tracks": 24,
+   "source_file": "MotionArea_00760_00975.clips",
+   "sha256": "de201d62d282d8758eaebb8b61238063c7398e47021e26ce27de4b351c1b0102",
+   "has_j_opponent": false,
+   "j_opponent_frame0_stored": null,
+   "j_opponent_yaw_deg_frame0": null,
+   "pelvis_travel_m": 0.437,
+   "pelvis_y_range_m": [
+    0.828,
+    1.008
+   ],
+   "role_source": "unknown (record_index role=unknown)"
+  },
+  "AF8E32E55AF700CD": {
+   "motion_id": 938,
+   "file_given_name": "Spear opp on Apron",
+   "bundle": "anim26_23_base",
+   "record_indexes": [
+    100,
+    473,
+    5806,
+    12096,
+    13349
+   ],
+   "frames": 116,
+   "fps": 60,
+   "tracks": 24,
+   "source_file": "MotionArea_00760_00975.clips",
+   "sha256": "2bf6948aaa28f9e199fd2e6149b9d9015cda8888b2543b7edd3c1d9c17ec154a",
+   "has_j_opponent": false,
+   "j_opponent_frame0_stored": null,
+   "j_opponent_yaw_deg_frame0": null,
+   "pelvis_travel_m": 0.613,
+   "pelvis_y_range_m": [
+    0.79,
+    0.962
+   ],
+   "role_source": "unknown (record_index role=unknown)"
+  },
+  "A43A3845A276BFBD": {
+   "motion_id": 1284,
+   "file_given_name": "Spear vs Double Stacked Opp in Corner",
+   "bundle": "anim26_24_base",
+   "record_indexes": [
+    1624,
+    3253,
+    5887,
+    11115,
+    13889
+   ],
+   "frames": 64,
+   "fps": 60,
+   "tracks": 70,
+   "source_file": "MotionArea_01000_01300.clips",
+   "sha256": "4f5a270ecda519375a6a32548fa0451ae6a2ba53f42952765d7744e858464928",
+   "has_j_opponent": true,
+   "j_opponent_frame0_stored": [
+    -0.0264,
+    0.0,
+    -1.547
+   ],
+   "j_opponent_yaw_deg_frame0": 180.0,
+   "pelvis_travel_m": 1.182,
+   "pelvis_y_range_m": [
+    0.677,
+    1.003
+   ],
+   "role_source": "unknown (record_index role=unknown)"
+  },
+  "A455A145A28E39E0": {
+   "motion_id": 1284,
+   "file_given_name": "Spear vs Double Stacked Opp in Corner",
+   "bundle": "anim26_24_base",
+   "record_indexes": [
+    1624,
+    3253,
+    5887,
+    11115,
+    13889
+   ],
+   "frames": 286,
+   "fps": 60,
+   "tracks": 70,
+   "source_file": "MotionArea_01000_01300.clips",
+   "sha256": "c3f3f2eb61d365160a846e81c84f65886c8da8aa78370f353e74f51a083ed60e",
+   "has_j_opponent": true,
+   "j_opponent_frame0_stored": [
+    0.044,
+    0.0,
+    -1.0934
+   ],
+   "j_opponent_yaw_deg_frame0": 0.0,
+   "pelvis_travel_m": 1.609,
+   "pelvis_y_range_m": [
+    0.775,
+    1.013
+   ],
+   "role_source": "unknown (record_index role=unknown)"
+  },
+  "A455A245A28E3B93": {
+   "motion_id": 1284,
+   "file_given_name": "Spear vs Double Stacked Opp in Corner",
+   "bundle": "anim26_24_base",
+   "record_indexes": [
+    1624,
+    3253,
+    5887,
+    11115,
+    13889
+   ],
+   "frames": 198,
+   "fps": 60,
+   "tracks": 70,
+   "source_file": "MotionArea_01000_01300.clips",
+   "sha256": "e206344dd00dfabe6678a74a5a73e8a8c686e53a22bd94ce09a68c52c14cbc92",
+   "has_j_opponent": true,
+   "j_opponent_frame0_stored": [
+    0.0377,
+    0.0,
+    -1.1005
+   ],
+   "j_opponent_yaw_deg_frame0": 180.0,
+   "pelvis_travel_m": 1.768,
+   "pelvis_y_range_m": [
+    0.674,
+    1.013
+   ],
+   "role_source": "unknown (record_index role=unknown)"
+  },
+  "A455AF45A28E51AA": {
+   "motion_id": 1284,
+   "file_given_name": "Spear vs Double Stacked Opp in Corner",
+   "bundle": "anim26_24_base",
+   "record_indexes": [
+    1624,
+    3253,
+    5887,
+    11115,
+    13889
+   ],
+   "frames": 206,
+   "fps": 60,
+   "tracks": 24,
+   "source_file": "MotionArea_01000_01300.clips",
+   "sha256": "4cf56b6510f69da90b9930417e40a030c42459f033402a2357e8f6e7415ca714",
+   "has_j_opponent": false,
+   "j_opponent_frame0_stored": null,
+   "j_opponent_yaw_deg_frame0": null,
+   "pelvis_travel_m": 0.685,
+   "pelvis_y_range_m": [
+    0.775,
+    1.002
+   ],
+   "role_source": "unknown (record_index role=unknown)"
+  },
+  "A455B045A28E535D": {
+   "motion_id": 1284,
+   "file_given_name": "Spear vs Double Stacked Opp in Corner",
+   "bundle": "anim26_24_base",
+   "record_indexes": [
+    1624,
+    3253,
+    5887,
+    11115,
+    13889
+   ],
+   "frames": 103,
+   "fps": 60,
+   "tracks": 24,
+   "source_file": "MotionArea_01000_01300.clips",
+   "sha256": "3d558a6fa0a98a116f5a01fdaab4798ec6895dd5340971a111675082422623ee",
+   "has_j_opponent": false,
+   "j_opponent_frame0_stored": null,
+   "j_opponent_yaw_deg_frame0": null,
+   "pelvis_travel_m": 0.366,
+   "pelvis_y_range_m": [
+    0.674,
+    1.003
+   ],
+   "role_source": "unknown (record_index role=unknown)"
+  },
+  "BB329755160F6A9C": {
+   "motion_id": 1284,
+   "file_given_name": "Spear vs Double Stacked Opp in Corner",
+   "bundle": "anim26_24_base",
+   "record_indexes": [
+    1624,
+    3253,
+    5887,
+    11115,
+    13889
+   ],
+   "frames": 206,
+   "fps": 60,
+   "tracks": 24,
+   "source_file": "MotionArea_01000_01300.clips",
+   "sha256": "0b6227a12fbd01b4cbb9243997be20fb05edfcfc3b1b6674e1675edc605eb7ff",
+   "has_j_opponent": false,
+   "j_opponent_frame0_stored": null,
+   "j_opponent_yaw_deg_frame0": null,
+   "pelvis_travel_m": 0.137,
+   "pelvis_y_range_m": [
+    0.935,
+    0.963
+   ],
+   "role_source": "unknown (record_index role=unknown)"
+  },
+  "BB329855160F6C4F": {
+   "motion_id": 1284,
+   "file_given_name": "Spear vs Double Stacked Opp in Corner",
+   "bundle": "anim26_24_base",
+   "record_indexes": [
+    1624,
+    3253,
+    5887,
+    11115,
+    13889
+   ],
+   "frames": 103,
+   "fps": 60,
+   "tracks": 24,
+   "source_file": "MotionArea_01000_01300.clips",
+   "sha256": "e73d1acd885bf1c3c43e29f97c2900efef8b5a483ab9ab8b33bb905eed0bcf08",
+   "has_j_opponent": false,
+   "j_opponent_frame0_stored": null,
+   "j_opponent_yaw_deg_frame0": null,
+   "pelvis_travel_m": 0.109,
+   "pelvis_y_range_m": [
+    0.889,
+    0.953
+   ],
+   "role_source": "unknown (record_index role=unknown)"
+  },
+  "BB329D55160F74CE": {
+   "motion_id": 1284,
+   "file_given_name": "Spear vs Double Stacked Opp in Corner",
+   "bundle": "anim26_24_base",
+   "record_indexes": [
+    1624,
+    3253,
+    5887,
+    11115,
+    13889
+   ],
+   "frames": 286,
+   "fps": 60,
+   "tracks": 70,
+   "source_file": "MotionArea_01000_01300.clips",
+   "sha256": "efcb9a6b14cb85e776c14cc0d1b5b67de358dd56e3de588b610edb503047f975",
+   "has_j_opponent": true,
+   "j_opponent_frame0_stored": [
+    -0.073,
+    0.0,
+    0.3332
+   ],
+   "j_opponent_yaw_deg_frame0": 0.0,
+   "pelvis_travel_m": 2.844,
+   "pelvis_y_range_m": [
+    0.087,
+    1.034
+   ],
+   "role_source": "unknown (record_index role=unknown)"
+  },
+  "BB329E55160F7681": {
+   "motion_id": 1284,
+   "file_given_name": "Spear vs Double Stacked Opp in Corner",
+   "bundle": "anim26_24_base",
+   "record_indexes": [
+    1624,
+    3253,
+    5887,
+    11115,
+    13889
+   ],
+   "frames": 198,
+   "fps": 60,
+   "tracks": 70,
+   "source_file": "MotionArea_01000_01300.clips",
+   "sha256": "5b7257f3830d18f300d1f918fd6b743d3308d07ae8e809bdd649798a80848b36",
+   "has_j_opponent": true,
+   "j_opponent_frame0_stored": [
+    -0.049,
+    0.0,
+    -0.2534
+   ],
+   "j_opponent_yaw_deg_frame0": 0.0,
+   "pelvis_travel_m": 2.622,
+   "pelvis_y_range_m": [
+    0.088,
+    1.007
+   ],
+   "role_source": "unknown (record_index role=unknown)"
+  },
+  "2F14D2D6B2C62A23": {
+   "motion_id": 50723,
+   "file_given_name": "Triple Clotheslines",
+   "bundle": "anim26_24_base",
+   "record_indexes": [
+    7966
+   ],
+   "frames": 527,
+   "fps": 60,
+   "tracks": 62,
+   "source_file": "MotionArea_50375_50990.clips",
+   "sha256": "d6dedc2446be059dbd44e1bae288d216d477b55e0d0d579b6531854c2ac6b541",
+   "has_j_opponent": false,
+   "j_opponent_frame0_stored": null,
+   "j_opponent_yaw_deg_frame0": null,
+   "pelvis_travel_m": 1.553,
+   "pelvis_y_range_m": [
+    0.748,
+    1.022
+   ],
+   "role_source": "unknown (record_index role=unknown)"
+  },
+  "64C0EEBE4D812EF0": {
+   "motion_id": 50723,
+   "file_given_name": "Triple Clotheslines",
+   "bundle": "anim26_24_base",
+   "record_indexes": [
+    7966
+   ],
+   "frames": 527,
+   "fps": 60,
+   "tracks": 62,
+   "source_file": "MotionArea_50375_50990.clips",
+   "sha256": "17e30a723b1916a08e8ddf0891f4e03643a34f8e8f6b14e78f4f86db2c1cc02a",
+   "has_j_opponent": false,
+   "j_opponent_frame0_stored": null,
+   "j_opponent_yaw_deg_frame0": null,
+   "pelvis_travel_m": 1.498,
+   "pelvis_y_range_m": [
+    0.071,
+    1.006
+   ],
+   "role_source": "unknown (record_index role=unknown)"
+  }
+ },
+ "pairs": [
+  {
+   "guide_file": "guide_motion1284_spear-vs-double-stacked-opp-in-corner_198f_A455A245-BB329E55.json",
+   "motion_id": 1284,
+   "file_given_name": "Spear vs Double Stacked Opp in Corner",
+   "label": "variant segment pair of 'Spear vs Double Stacked Opp in Corner' (motion 1284), branch identity unknown; not the plain named move",
+   "attacker_clip": "A455A245A28E3B93",
+   "defender_clip": "BB329E55160F7681",
+   "frames": 198,
+   "duration_s": 3.3,
+   "alignment_mode": "defender_at_attacker_j_opponent_frame0_yaw_rotated",
+   "alignment_quality_min_dist_m": 0.0349,
+   "closest_frame": 25,
+   "closest_pair": "haL->pelvis",
+   "contact_frame_first_within_0.45m": 2,
+   "contact_t_s": 0.033,
+   "j_opponent_yaw_deg_frame0_applied": -180.0,
+   "samples_30hz": 100,
+   "checklist": {
+    "segment_branch": "variant segment pair of 'Spear vs Double Stacked Opp in Corner' (motion 1284), branch identity unknown; not the plain named move",
+    "pairing": "A455A245A28E3B93 + BB329E55160F7681, same motion 1284, same frames 198, alignment defender_at_attacker_j_opponent_frame0_yaw_rotated",
+    "facing_orientation": "defender rotated by J_Opponent frame0 yaw -180.0 deg about placement; facing angles in guide alignment.facing_check; facing arrows in proof/pairs-contact-sheet.jpg eye-checked",
+    "alignment": "closest 0.0349 m at frame 25 (haL->pelvis), first within 0.45 m frame 2",
+    "verified_by_eye_side_by_side": "proof/pairs-contact-sheet.jpg (source guide skeletons, facing arrows) checked by eye; see GUIDE_BULK_REPORT.md"
+   }
+  },
+  {
+   "guide_file": "guide_motion1284_spear-vs-double-stacked-opp-in-corner_286f_A455A145-BB329D55.json",
+   "motion_id": 1284,
+   "file_given_name": "Spear vs Double Stacked Opp in Corner",
+   "label": "variant segment pair of 'Spear vs Double Stacked Opp in Corner' (motion 1284), branch identity unknown; not the plain named move",
+   "attacker_clip": "A455A145A28E39E0",
+   "defender_clip": "BB329D55160F74CE",
+   "frames": 286,
+   "duration_s": 4.767,
+   "alignment_mode": "attacker_at_defender_j_opponent_frame0_yaw_rotated",
+   "alignment_quality_min_dist_m": 0.0389,
+   "closest_frame": 108,
+   "closest_pair": "kneeL->kneeR",
+   "contact_frame_first_within_0.45m": 0,
+   "contact_t_s": 0.0,
+   "j_opponent_yaw_deg_frame0_applied": 0.0,
+   "samples_30hz": 144,
+   "checklist": {
+    "segment_branch": "variant segment pair of 'Spear vs Double Stacked Opp in Corner' (motion 1284), branch identity unknown; not the plain named move",
+    "pairing": "A455A145A28E39E0 + BB329D55160F74CE, same motion 1284, same frames 286, alignment attacker_at_defender_j_opponent_frame0_yaw_rotated",
+    "facing_orientation": "defender rotated by J_Opponent frame0 yaw 0.0 deg about placement; facing angles in guide alignment.facing_check; facing arrows in proof/pairs-contact-sheet.jpg eye-checked",
+    "alignment": "closest 0.0389 m at frame 108 (kneeL->kneeR), first within 0.45 m frame 0",
+    "verified_by_eye_side_by_side": "proof/pairs-contact-sheet.jpg (source guide skeletons, facing arrows) checked by eye; see GUIDE_BULK_REPORT.md"
+   }
+  },
+  {
+   "guide_file": "guide_motion938_spear-opp-on-apron_265f_4F392BDE-AF7623E5.json",
+   "motion_id": 938,
+   "file_given_name": "Spear opp on Apron",
+   "label": "variant segment pair of 'Spear opp on Apron' (motion 938, 265f), branch identity unknown; observed spear connect, opponent falls off apron. The 259f pair is the owner-identified opponent REVERSAL branch",
+   "attacker_clip": "4F392BDEDBD4853C",
+   "defender_clip": "AF7623E55AE2556F",
+   "frames": 265,
+   "duration_s": 4.417,
+   "alignment_mode": "as_is_shared_space_no_j_opponent",
+   "alignment_quality_min_dist_m": 0.0412,
+   "closest_frame": 133,
+   "closest_pair": "haL->chest",
+   "contact_frame_first_within_0.45m": 122,
+   "contact_t_s": 2.033,
+   "j_opponent_yaw_deg_frame0_applied": 0.0,
+   "samples_30hz": 133,
+   "checklist": {
+    "segment_branch": "variant segment pair of 'Spear opp on Apron' (motion 938, 265f), branch identity unknown; observed spear connect, opponent falls off apron. The 259f pair is the owner-identified opponent REVERSAL branch",
+    "pairing": "4F392BDEDBD4853C + AF7623E55AE2556F, same motion 938, same frames 265, alignment as_is_shared_space_no_j_opponent",
+    "facing_orientation": "defender rotated by J_Opponent frame0 yaw 0.0 deg about placement; facing angles in guide alignment.facing_check; facing arrows in proof/pairs-contact-sheet.jpg eye-checked",
+    "alignment": "closest 0.0412 m at frame 133 (haL->chest), first within 0.45 m frame 122",
+    "verified_by_eye_side_by_side": "proof/pairs-contact-sheet.jpg (source guide skeletons, facing arrows) checked by eye; see GUIDE_BULK_REPORT.md"
+   }
+  },
+  {
+   "guide_file": "guide_motion938_spear-opp-on-apron_266f_AF8E2DE5-4F2141DE.json",
+   "motion_id": 938,
+   "file_given_name": "Spear opp on Apron",
+   "label": "variant segment pair of 'Spear opp on Apron' (motion 938, 266f), branch identity unknown; observed spear connect, opponent falls off apron. The 259f pair is the owner-identified opponent REVERSAL branch",
+   "attacker_clip": "AF8E2DE55AF6F84E",
+   "defender_clip": "4F2141DEDBC018BD",
+   "frames": 266,
+   "duration_s": 4.433,
+   "alignment_mode": "defender_at_attacker_j_opponent_frame0_yaw_rotated",
+   "alignment_quality_min_dist_m": 0.0556,
+   "closest_frame": 25,
+   "closest_pair": "chest->pelvis",
+   "contact_frame_first_within_0.45m": 18,
+   "contact_t_s": 0.3,
+   "j_opponent_yaw_deg_frame0_applied": -180.0,
+   "samples_30hz": 134,
+   "checklist": {
+    "segment_branch": "variant segment pair of 'Spear opp on Apron' (motion 938, 266f), branch identity unknown; observed spear connect, opponent falls off apron. The 259f pair is the owner-identified opponent REVERSAL branch",
+    "pairing": "AF8E2DE55AF6F84E + 4F2141DEDBC018BD, same motion 938, same frames 266, alignment defender_at_attacker_j_opponent_frame0_yaw_rotated",
+    "facing_orientation": "defender rotated by J_Opponent frame0 yaw -180.0 deg about placement; facing angles in guide alignment.facing_check; facing arrows in proof/pairs-contact-sheet.jpg eye-checked",
+    "alignment": "closest 0.0556 m at frame 25 (chest->pelvis), first within 0.45 m frame 18",
+    "verified_by_eye_side_by_side": "proof/pairs-contact-sheet.jpg (source guide skeletons, facing arrows) checked by eye; see GUIDE_BULK_REPORT.md"
+   }
+  },
+  {
+   "guide_file": "guide_motion50723_triple-clotheslines_527f_2F14D2D6-64C0EEBE.json",
+   "motion_id": 50723,
+   "file_given_name": "Triple Clotheslines",
+   "label": "variant segment pair of 'Triple Clotheslines' (motion 50723), branch identity unknown; not the plain named move",
+   "attacker_clip": "2F14D2D6B2C62A23",
+   "defender_clip": "64C0EEBE4D812EF0",
+   "frames": 527,
+   "duration_s": 8.783,
+   "alignment_mode": "as_is_shared_space_no_j_opponent",
+   "alignment_quality_min_dist_m": 0.0894,
+   "closest_frame": 89,
+   "closest_pair": "elL->chest",
+   "contact_frame_first_within_0.45m": 24,
+   "contact_t_s": 0.4,
+   "j_opponent_yaw_deg_frame0_applied": 0.0,
+   "samples_30hz": 264,
+   "checklist": {
+    "segment_branch": "variant segment pair of 'Triple Clotheslines' (motion 50723), branch identity unknown; not the plain named move",
+    "pairing": "2F14D2D6B2C62A23 + 64C0EEBE4D812EF0, same motion 50723, same frames 527, alignment as_is_shared_space_no_j_opponent",
+    "facing_orientation": "defender rotated by J_Opponent frame0 yaw 0.0 deg about placement; facing angles in guide alignment.facing_check; facing arrows in proof/pairs-contact-sheet.jpg eye-checked",
+    "alignment": "closest 0.0894 m at frame 89 (elL->chest), first within 0.45 m frame 24",
+    "verified_by_eye_side_by_side": "proof/pairs-contact-sheet.jpg (source guide skeletons, facing arrows) checked by eye; see GUIDE_BULK_REPORT.md"
+   }
+  },
+  {
+   "guide_file": "guide_motion1284_spear-vs-double-stacked-opp-in-corner_103f_A455B045-BB329855.json",
+   "motion_id": 1284,
+   "file_given_name": "Spear vs Double Stacked Opp in Corner",
+   "label": "variant segment pair of 'Spear vs Double Stacked Opp in Corner' (motion 1284), branch identity unknown; not the plain named move",
+   "attacker_clip": "A455B045A28E535D",
+   "defender_clip": "BB329855160F6C4F",
+   "frames": 103,
+   "duration_s": 1.717,
+   "alignment_mode": "as_is_shared_space_no_j_opponent",
+   "alignment_quality_min_dist_m": 0.119,
+   "closest_frame": 19,
+   "closest_pair": "haL->pelvis",
+   "contact_frame_first_within_0.45m": 7,
+   "contact_t_s": 0.117,
+   "j_opponent_yaw_deg_frame0_applied": 0.0,
+   "samples_30hz": 52,
+   "checklist": {
+    "segment_branch": "variant segment pair of 'Spear vs Double Stacked Opp in Corner' (motion 1284), branch identity unknown; not the plain named move",
+    "pairing": "A455B045A28E535D + BB329855160F6C4F, same motion 1284, same frames 103, alignment as_is_shared_space_no_j_opponent",
+    "facing_orientation": "defender rotated by J_Opponent frame0 yaw 0.0 deg about placement; facing angles in guide alignment.facing_check; facing arrows in proof/pairs-contact-sheet.jpg eye-checked",
+    "alignment": "closest 0.119 m at frame 19 (haL->pelvis), first within 0.45 m frame 7",
+    "verified_by_eye_side_by_side": "proof/pairs-contact-sheet.jpg (source guide skeletons, facing arrows) checked by eye; see GUIDE_BULK_REPORT.md"
+   }
+  },
+  {
+   "guide_file": "guide_motion938_spear-opp-on-apron_259f_AF7622E5-4F392CDE.json",
+   "motion_id": 938,
+   "file_given_name": "Spear opp on Apron",
+   "label": "opponent REVERSAL branch of Spear opp on Apron, owner-identified reversal segment, file name kept",
+   "attacker_clip": "AF7622E55AE253BC",
+   "defender_clip": "4F392CDEDBD486EF",
+   "frames": 259,
+   "duration_s": 4.317,
+   "alignment_mode": "defender_at_attacker_j_opponent_frame0_yaw_rotated",
+   "alignment_quality_min_dist_m": 0.1443,
+   "closest_frame": 43,
+   "closest_pair": "haR->kneeR",
+   "contact_frame_first_within_0.45m": 21,
+   "contact_t_s": 0.35,
+   "j_opponent_yaw_deg_frame0_applied": 180.0,
+   "samples_30hz": 130,
+   "checklist": {
+    "segment_branch": "opponent REVERSAL branch of Spear opp on Apron, owner-identified reversal segment, file name kept",
+    "pairing": "AF7622E55AE253BC + 4F392CDEDBD486EF, same motion 938, same frames 259, alignment defender_at_attacker_j_opponent_frame0_yaw_rotated",
+    "facing_orientation": "defender rotated by J_Opponent frame0 yaw 180.0 deg about placement; facing angles in guide alignment.facing_check; facing arrows in proof/pairs-contact-sheet.jpg eye-checked",
+    "alignment": "closest 0.1443 m at frame 43 (haR->kneeR), first within 0.45 m frame 21",
+    "verified_by_eye_side_by_side": "proof/pairs-contact-sheet.jpg (source guide skeletons, facing arrows) checked by eye; see GUIDE_BULK_REPORT.md"
+   }
+  },
+  {
+   "guide_file": "guide_motion938_spear-opp-on-apron_116f_AF8E32E5-4F213CDE.json",
+   "motion_id": 938,
+   "file_given_name": "Spear opp on Apron",
+   "label": "variant segment pair of 'Spear opp on Apron' (motion 938, 116f), branch identity unknown; observed spear connect, opponent falls off apron. The 259f pair is the owner-identified opponent REVERSAL branch",
+   "attacker_clip": "AF8E32E55AF700CD",
+   "defender_clip": "4F213CDEDBC0103E",
+   "frames": 116,
+   "duration_s": 1.933,
+   "alignment_mode": "as_is_shared_space_no_j_opponent",
+   "alignment_quality_min_dist_m": 0.2455,
+   "closest_frame": 8,
+   "closest_pair": "elL->pelvis",
+   "contact_frame_first_within_0.45m": 0,
+   "contact_t_s": 0.0,
+   "j_opponent_yaw_deg_frame0_applied": 0.0,
+   "samples_30hz": 59,
+   "checklist": {
+    "segment_branch": "variant segment pair of 'Spear opp on Apron' (motion 938, 116f), branch identity unknown; observed spear connect, opponent falls off apron. The 259f pair is the owner-identified opponent REVERSAL branch",
+    "pairing": "AF8E32E55AF700CD + 4F213CDEDBC0103E, same motion 938, same frames 116, alignment as_is_shared_space_no_j_opponent",
+    "facing_orientation": "defender rotated by J_Opponent frame0 yaw 0.0 deg about placement; facing angles in guide alignment.facing_check; facing arrows in proof/pairs-contact-sheet.jpg eye-checked",
+    "alignment": "closest 0.2455 m at frame 8 (elL->pelvis), first within 0.45 m frame 0",
+    "verified_by_eye_side_by_side": "proof/pairs-contact-sheet.jpg (source guide skeletons, facing arrows) checked by eye; see GUIDE_BULK_REPORT.md"
+   }
+  }
+ ],
+ "singles": [
+  {
+   "guide_file": "guide_motion4759_reach---left-arm-clothesline-2_136f_single_9DEF7659.json",
+   "motion_id": 4759,
+   "file_given_name": "Reach - Left Arm Clothesline 2",
+   "clip_id": "9DEF765962FFEF25",
+   "frames": 136,
+   "duration_s": 2.267,
+   "tracks": 70,
+   "samples_30hz": 69,
+   "pairing_failure": "no same-motion same-frame partner with measured alignment <=0.35 m held locally (partner segment not in local bundles, or multi-performer segment set incomplete)",
+   "checklist": {
+    "segment_branch": "single segment of 'Reach - Left Arm Clothesline 2' (motion 4759), no measured pair partner held locally; branch/role unknown",
+    "pairing": "UNPAIRED single; see pairing_failure",
+    "facing_orientation": "J_Opponent q yaw frame0 = -171.2; FK facing in guide",
+    "alignment": "n/a single actor, no measured contact",
+    "verified_by_eye_side_by_side": "proof/pairs-contact-sheet.jpg singles row checked by eye"
+   }
+  },
+  {
+   "guide_file": "guide_motion938_spear-opp-on-apron_75f_single_4F2140DE.json",
+   "motion_id": 938,
+   "file_given_name": "Spear opp on Apron",
+   "clip_id": "4F2140DEDBC0170A",
+   "frames": 75,
+   "duration_s": 1.25,
+   "tracks": 24,
+   "samples_30hz": 38,
+   "pairing_failure": "no same-motion same-frame partner with measured alignment <=0.35 m held locally (partner segment not in local bundles, or multi-performer segment set incomplete)",
+   "checklist": {
+    "segment_branch": "single segment of 'Spear opp on Apron' (motion 938), no measured pair partner held locally; branch/role unknown; motion 938 is the opponent REVERSAL branch of Spear opp on Apron per owner identification of the 259f pair, file name kept",
+    "pairing": "UNPAIRED single; see pairing_failure",
+    "facing_orientation": "J_Opponent q yaw frame0 = None; FK facing in guide",
+    "alignment": "n/a single actor, no measured contact",
+    "verified_by_eye_side_by_side": "proof/pairs-contact-sheet.jpg singles row checked by eye"
+   }
+  },
+  {
+   "guide_file": "guide_motion938_spear-opp-on-apron_91f_single_AF8E2EE5.json",
+   "motion_id": 938,
+   "file_given_name": "Spear opp on Apron",
+   "clip_id": "AF8E2EE55AF6FA01",
+   "frames": 91,
+   "duration_s": 1.517,
+   "tracks": 24,
+   "samples_30hz": 46,
+   "pairing_failure": "no same-motion same-frame partner with measured alignment <=0.35 m held locally (partner segment not in local bundles, or multi-performer segment set incomplete)",
+   "checklist": {
+    "segment_branch": "single segment of 'Spear opp on Apron' (motion 938), no measured pair partner held locally; branch/role unknown; motion 938 is the opponent REVERSAL branch of Spear opp on Apron per owner identification of the 259f pair, file name kept",
+    "pairing": "UNPAIRED single; see pairing_failure",
+    "facing_orientation": "J_Opponent q yaw frame0 = None; FK facing in guide",
+    "alignment": "n/a single actor, no measured contact",
+    "verified_by_eye_side_by_side": "proof/pairs-contact-sheet.jpg singles row checked by eye"
+   }
+  },
+  {
+   "guide_file": "guide_motion1284_spear-vs-double-stacked-opp-in-corner_64f_single_A43A3845.json",
+   "motion_id": 1284,
+   "file_given_name": "Spear vs Double Stacked Opp in Corner",
+   "clip_id": "A43A3845A276BFBD",
+   "frames": 64,
+   "duration_s": 1.067,
+   "tracks": 70,
+   "samples_30hz": 33,
+   "pairing_failure": "no same-motion same-frame partner with measured alignment <=0.35 m held locally (partner segment not in local bundles, or multi-performer segment set incomplete)",
+   "checklist": {
+    "segment_branch": "single segment of 'Spear vs Double Stacked Opp in Corner' (motion 1284), no measured pair partner held locally; branch/role unknown",
+    "pairing": "UNPAIRED single; see pairing_failure",
+    "facing_orientation": "J_Opponent q yaw frame0 = 180.0; FK facing in guide",
+    "alignment": "n/a single actor, no measured contact",
+    "verified_by_eye_side_by_side": "proof/pairs-contact-sheet.jpg singles row checked by eye"
+   }
+  },
+  {
+   "guide_file": "guide_motion1284_spear-vs-double-stacked-opp-in-corner_206f_single_A455AF45.json",
+   "motion_id": 1284,
+   "file_given_name": "Spear vs Double Stacked Opp in Corner",
+   "clip_id": "A455AF45A28E51AA",
+   "frames": 206,
+   "duration_s": 3.433,
+   "tracks": 24,
+   "samples_30hz": 104,
+   "pairing_failure": "no same-motion same-frame partner with measured alignment <=0.35 m held locally (partner segment not in local bundles, or multi-performer segment set incomplete)",
+   "checklist": {
+    "segment_branch": "single segment of 'Spear vs Double Stacked Opp in Corner' (motion 1284), no measured pair partner held locally; branch/role unknown",
+    "pairing": "UNPAIRED single; see pairing_failure",
+    "facing_orientation": "J_Opponent q yaw frame0 = None; FK facing in guide",
+    "alignment": "n/a single actor, no measured contact",
+    "verified_by_eye_side_by_side": "proof/pairs-contact-sheet.jpg singles row checked by eye"
+   }
+  },
+  {
+   "guide_file": "guide_motion1284_spear-vs-double-stacked-opp-in-corner_206f_single_BB329755.json",
+   "motion_id": 1284,
+   "file_given_name": "Spear vs Double Stacked Opp in Corner",
+   "clip_id": "BB329755160F6A9C",
+   "frames": 206,
+   "duration_s": 3.433,
+   "tracks": 24,
+   "samples_30hz": 104,
+   "pairing_failure": "no same-motion same-frame partner with measured alignment <=0.35 m held locally (partner segment not in local bundles, or multi-performer segment set incomplete)",
+   "checklist": {
+    "segment_branch": "single segment of 'Spear vs Double Stacked Opp in Corner' (motion 1284), no measured pair partner held locally; branch/role unknown",
+    "pairing": "UNPAIRED single; see pairing_failure",
+    "facing_orientation": "J_Opponent q yaw frame0 = None; FK facing in guide",
+    "alignment": "n/a single actor, no measured contact",
+    "verified_by_eye_side_by_side": "proof/pairs-contact-sheet.jpg singles row checked by eye"
+   }
+  }
+ ],
+ "failures": [],
+ "standing_rule_verbatim": "PULL ANIMATIONS CORRECTLY (user, 2026-12-15): move animations pulled from WWE 2K and commercial games must come through correctly: right segment/branch (hit vs reversal vs miss), right pairing, right facing/orientation, right alignment, verified by eye side by side against source before presenting. A technically complete clip presented as the wrong move is a failure. Headline proof uses the plain named move first; variants labelled as variants.",
+ "per_clip_checklist": [
+  "right segment/branch (hit/reversal/miss)",
+  "pairing",
+  "facing/orientation",
+  "alignment",
+  "verified by eye side by side"
+ ],
+ "plain_spear_search": {
+  "plain_named_spear_motion_id": 33965,
+  "file_given_names": [
+   "Spear",
+   "Spear 17"
+  ],
+  "held_converted_locally": false,
+  "evidence": "move-clip-linkage.json: status file-known, clip_records 0, records [7634, 13885], source Animation/Acts/Basic/MotionArea_33901_34000.clips (bakedfile01/bakedfile03); no clip with source_motion_id 33965 in any local anim26 zip (bundles 20/22/23/24/25 scanned). Numbered Spear 2-18 motions likewise file-known only. Verified spear motions in linkage: 54 'Spear vs Apron' (clips listed, not in local zips), 938, 1284.",
+  "next_action": "extract MotionArea_33901_34000.clips from bakedfile01/03 on Oracle (Lane E REAL_SPEAR_REPORT s6); until then headline plain named spear is Spear 4 motion 42596 (Lane E guide_spear-4_motion42596.json, verified held bank clips 9136324C8228224D + 457A6A6449AEB78E, facing corrected)"
+ }
+}

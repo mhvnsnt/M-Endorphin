@@ -1,0 +1,122 @@
+{
+ "staging": {
+  "actor-1": {
+   "role": "defender",
+   "spawn": {
+    "x": 0,
+    "y": 0.95,
+    "z": 1.5065825732431661
+   },
+   "facing": -1
+  },
+  "actor-2": {
+   "role": "attacker",
+   "spawn": {
+    "x": 0,
+    "y": 0.95,
+    "z": -1.5065825732431661
+   },
+   "facing": 1
+  }
+ },
+ "layers": [
+  {
+   "type": "ANIMATION",
+   "actorId": "actor-2",
+   "clipId": "motion_938-attacker-approach",
+   "loop": false,
+   "name": "OUR approach (guide joint targets)",
+   "startFrame": 0,
+   "endFrame": 30,
+   "blendIn": 0,
+   "blendOut": 6
+  },
+  {
+   "type": "ANIMATION",
+   "actorId": "actor-1",
+   "clipId": "motion_938-defender-approach",
+   "loop": false,
+   "name": "Defender guide pose",
+   "startFrame": 0,
+   "endFrame": 30,
+   "blendIn": 0,
+   "blendOut": 6
+  },
+  {
+   "type": "BEHAVIOR",
+   "behavior": "tackle",
+   "actorId": "actor-2",
+   "name": "OpenDMS tackle (proximity, fired by our approach)",
+   "startFrame": 0,
+   "endFrame": 240,
+   "durationFrames": 120,
+   "triggerType": "proximity",
+   "triggerThreshold": 1.25,
+   "triggerTarget": "actor-1",
+   "targetActorId": "actor-1",
+   "targetBone": "UpperSpine",
+   "grabTarget": "actor-1",
+   "grabBodyPart": "Pelvis",
+   "grabBreakForce": 520,
+   "intensity": 1.1,
+   "muscleStrength": 0.55
+  },
+  {
+   "type": "BEHAVIOR",
+   "behavior": "reachHold",
+   "actorId": "actor-2",
+   "name": "Arm wrap reach (guide hand IK targets)",
+   "startFrame": 0,
+   "endFrame": 240,
+   "durationFrames": 110,
+   "triggerType": "proximity",
+   "triggerThreshold": 1.6,
+   "triggerTarget": "actor-1",
+   "targetActorId": "actor-1",
+   "targetBone": "Pelvis",
+   "intensity": 1
+  },
+  {
+   "type": "BEHAVIOR",
+   "behavior": "hitReaction",
+   "actorId": "actor-1",
+   "name": "Defender hit reaction (impact)",
+   "startFrame": 0,
+   "endFrame": 240,
+   "durationFrames": 120,
+   "triggerType": "impact",
+   "triggerThreshold": 30,
+   "intensity": 1,
+   "muscleStrength": 0.45
+  },
+  {
+   "type": "BEHAVIOR",
+   "behavior": "catchFall",
+   "actorId": "actor-1",
+   "name": "Defender catch fall (loss of balance)",
+   "startFrame": 0,
+   "endFrame": 240,
+   "durationFrames": 140,
+   "triggerType": "loss_of_balance",
+   "triggerThreshold": 35,
+   "intensity": 1,
+   "muscleStrength": 0.3
+  },
+  {
+   "type": "BEHAVIOR",
+   "behavior": "catchFall",
+   "actorId": "actor-2",
+   "name": "Attacker catch fall",
+   "startFrame": 0,
+   "endFrame": 240,
+   "durationFrames": 140,
+   "triggerType": "loss_of_balance",
+   "triggerThreshold": 35,
+   "intensity": 0.9
+  }
+ ],
+ "clipFrames": {
+  "attacker": 29,
+  "defender": 29
+ }
+}

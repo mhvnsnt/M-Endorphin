@@ -1,0 +1,444 @@
+{
+ "frames": 240,
+ "fps": 60,
+ "bakeMs": 5303,
+ "minPelvisDist": 0.283,
+ "minPelvisFrame": 50,
+ "attackerHandToDefenderPelvisMin": {
+  "LeftHand": 0.896,
+  "RightHand": 0.135
+ },
+ "triggers": [
+  {
+   "name": "OpenDMS tackle (proximity, fired by our approach)",
+   "behavior": "tackle",
+   "actorId": "actor-2",
+   "triggerType": "proximity",
+   "triggeredAtFrame": 28
+  },
+  {
+   "name": "Arm wrap reach (guide hand IK targets)",
+   "behavior": "reachHold",
+   "actorId": "actor-2",
+   "triggerType": "proximity",
+   "triggeredAtFrame": 23
+  },
+  {
+   "name": "Defender hit reaction (impact)",
+   "behavior": "hitReaction",
+   "actorId": "actor-1",
+   "triggerType": "impact",
+   "triggeredAtFrame": 48
+  },
+  {
+   "name": "Defender catch fall (loss of balance)",
+   "behavior": "catchFall",
+   "actorId": "actor-1",
+   "triggerType": "loss_of_balance",
+   "triggeredAtFrame": 32
+  },
+  {
+   "name": "Attacker catch fall",
+   "behavior": "catchFall",
+   "actorId": "actor-2",
+   "triggerType": "loss_of_balance",
+   "triggeredAtFrame": 24
+  }
+ ],
+ "traj": [
+  {
+   "f": 0,
+   "defenderPelvis": [
+    -0.2,
+    1.02,
+    1.5
+   ],
+   "attackerPelvis": [
+    0,
+    0.86,
+    -1.51
+   ],
+   "pelvisDist": 3.02,
+   "defenderHeadY": 1.68,
+   "attackerHeadY": 1.34
+  },
+  {
+   "f": 10,
+   "defenderPelvis": [
+    -0.2,
+    1.02,
+    1.5
+   ],
+   "attackerPelvis": [
+    0.01,
+    0.86,
+    -0.8
+   ],
+   "pelvisDist": 2.31,
+   "defenderHeadY": 1.68,
+   "attackerHeadY": 1.36
+  },
+  {
+   "f": 20,
+   "defenderPelvis": [
+    -0.39,
+    0.87,
+    1.66
+   ],
+   "attackerPelvis": [
+    0.06,
+    0.81,
+    -0.02
+   ],
+   "pelvisDist": 1.74,
+   "defenderHeadY": 1.49,
+   "attackerHeadY": 1.3
+  },
+  {
+   "f": 30,
+   "defenderPelvis": [
+    -0.58,
+    1.04,
+    1.23
+   ],
+   "attackerPelvis": [
+    -0.07,
+    0.83,
+    0.71
+   ],
+   "pelvisDist": 0.76,
+   "defenderHeadY": 1.52,
+   "attackerHeadY": 1.19
+  },
+  {
+   "f": 40,
+   "defenderPelvis": [
+    -0.76,
+    1.08,
+    1.21
+   ],
+   "attackerPelvis": [
+    -0.57,
+    0.87,
+    1.13
+   ],
+   "pelvisDist": 0.3,
+   "defenderHeadY": 0.99,
+   "attackerHeadY": 1.38
+  },
+  {
+   "f": 50,
+   "defenderPelvis": [
+    -1.03,
+    0.78,
+    1.49
+   ],
+   "attackerPelvis": [
+    -0.88,
+    0.54,
+    1.47
+   ],
+   "pelvisDist": 0.28,
+   "defenderHeadY": 0.75,
+   "attackerHeadY": 1.1
+  },
+  {
+   "f": 60,
+   "defenderPelvis": [
+    -1.36,
+    0.33,
+    1.83
+   ],
+   "attackerPelvis": [
+    -1.17,
+    0.13,
+    1.7
+   ],
+   "pelvisDist": 0.31,
+   "defenderHeadY": 0.2,
+   "attackerHeadY": 0.6
+  },
+  {
+   "f": 70,
+   "defenderPelvis": [
+    -1.47,
+    0.28,
+    1.88
+   ],
+   "attackerPelvis": [
+    -1.19,
+    0.13,
+    1.7
+   ],
+   "pelvisDist": 0.37,
+   "defenderHeadY": 0.11,
+   "attackerHeadY": 0.52
+  },
+  {
+   "f": 80,
+   "defenderPelvis": [
+    -1.46,
+    0.25,
+    1.83
+   ],
+   "attackerPelvis": [
+    -1.18,
+    0.12,
+    1.68
+   ],
+   "pelvisDist": 0.35,
+   "defenderHeadY": 0.11,
+   "attackerHeadY": 0.48
+  },
+  {
+   "f": 90,
+   "defenderPelvis": [
+    -1.45,
+    0.25,
+    1.8
+   ],
+   "attackerPelvis": [
+    -1.17,
+    0.1,
+    1.66
+   ],
+   "pelvisDist": 0.34,
+   "defenderHeadY": 0.11,
+   "attackerHeadY": 0.42
+  },
+  {
+   "f": 100,
+   "defenderPelvis": [
+    -1.45,
+    0.25,
+    1.79
+   ],
+   "attackerPelvis": [
+    -1.17,
+    0.1,
+    1.66
+   ],
+   "pelvisDist": 0.34,
+   "defenderHeadY": 0.11,
+   "attackerHeadY": 0.3
+  },
+  {
+   "f": 110,
+   "defenderPelvis": [
+    -1.45,
+    0.25,
+    1.8
+   ],
+   "attackerPelvis": [
+    -1.17,
+    0.1,
+    1.66
+   ],
+   "pelvisDist": 0.35,
+   "defenderHeadY": 0.11,
+   "attackerHeadY": 0.21
+  },
+  {
+   "f": 120,
+   "defenderPelvis": [
+    -1.45,
+    0.25,
+    1.8
+   ],
+   "attackerPelvis": [
+    -1.17,
+    0.1,
+    1.66
+   ],
+   "pelvisDist": 0.35,
+   "defenderHeadY": 0.11,
+   "attackerHeadY": 0.15
+  },
+  {
+   "f": 130,
+   "defenderPelvis": [
+    -1.45,
+    0.25,
+    1.8
+   ],
+   "attackerPelvis": [
+    -1.17,
+    0.1,
+    1.66
+   ],
+   "pelvisDist": 0.35,
+   "defenderHeadY": 0.11,
+   "attackerHeadY": 0.12
+  },
+  {
+   "f": 140,
+   "defenderPelvis": [
+    -1.45,
+    0.25,
+    1.8
+   ],
+   "attackerPelvis": [
+    -1.16,
+    0.1,
+    1.66
+   ],
+   "pelvisDist": 0.35,
+   "defenderHeadY": 0.11,
+   "attackerHeadY": 0.11
+  },
+  {
+   "f": 150,
+   "defenderPelvis": [
+    -1.45,
+    0.25,
+    1.8
+   ],
+   "attackerPelvis": [
+    -1.16,
+    0.1,
+    1.66
+   ],
+   "pelvisDist": 0.35,
+   "defenderHeadY": 0.11,
+   "attackerHeadY": 0.11
+  },
+  {
+   "f": 160,
+   "defenderPelvis": [
+    -1.45,
+    0.25,
+    1.8
+   ],
+   "attackerPelvis": [
+    -1.16,
+    0.1,
+    1.66
+   ],
+   "pelvisDist": 0.35,
+   "defenderHeadY": 0.11,
+   "attackerHeadY": 0.11
+  },
+  {
+   "f": 170,
+   "defenderPelvis": [
+    -1.45,
+    0.25,
+    1.8
+   ],
+   "attackerPelvis": [
+    -1.16,
+    0.11,
+    1.66
+   ],
+   "pelvisDist": 0.36,
+   "defenderHeadY": 0.11,
+   "attackerHeadY": 0.12
+  },
+  {
+   "f": 180,
+   "defenderPelvis": [
+    -1.46,
+    0.24,
+    1.78
+   ],
+   "attackerPelvis": [
+    -1.16,
+    0.1,
+    1.65
+   ],
+   "pelvisDist": 0.35,
+   "defenderHeadY": 0.11,
+   "attackerHeadY": 0.12
+  },
+  {
+   "f": 190,
+   "defenderPelvis": [
+    -1.46,
+    0.24,
+    1.77
+   ],
+   "attackerPelvis": [
+    -1.16,
+    0.1,
+    1.65
+   ],
+   "pelvisDist": 0.35,
+   "defenderHeadY": 0.11,
+   "attackerHeadY": 0.11
+  },
+  {
+   "f": 200,
+   "defenderPelvis": [
+    -1.46,
+    0.24,
+    1.76
+   ],
+   "attackerPelvis": [
+    -1.15,
+    0.1,
+    1.65
+   ],
+   "pelvisDist": 0.35,
+   "defenderHeadY": 0.11,
+   "attackerHeadY": 0.11
+  },
+  {
+   "f": 210,
+   "defenderPelvis": [
+    -1.46,
+    0.24,
+    1.76
+   ],
+   "attackerPelvis": [
+    -1.15,
+    0.1,
+    1.65
+   ],
+   "pelvisDist": 0.35,
+   "defenderHeadY": 0.11,
+   "attackerHeadY": 0.11
+  },
+  {
+   "f": 220,
+   "defenderPelvis": [
+    -1.46,
+    0.24,
+    1.76
+   ],
+   "attackerPelvis": [
+    -1.15,
+    0.1,
+    1.65
+   ],
+   "pelvisDist": 0.35,
+   "defenderHeadY": 0.11,
+   "attackerHeadY": 0.11
+  },
+  {
+   "f": 230,
+   "defenderPelvis": [
+    -1.46,
+    0.24,
+    1.76
+   ],
+   "attackerPelvis": [
+    -1.15,
+    0.1,
+    1.65
+   ],
+   "pelvisDist": 0.35,
+   "defenderHeadY": 0.11,
+   "attackerHeadY": 0.11
+  }
+ ],
+ "endDefenderPelvis": [
+  -1.46,
+  0.24,
+  1.76
+ ],
+ "endAttackerPelvis": [
+  -1.15,
+  0.1,
+  1.65
+ ]
+}
