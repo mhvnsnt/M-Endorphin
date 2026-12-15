@@ -9,3 +9,4 @@
 - 14:47 owner: "why don't you just handle the flag... just handle that stuff and then get everything pushed?"
 - 14:47 owner visual correction: playable went 3D to 2D, why does it keep changing how it looks; flat side-view is a regression, playable proof must be 3D.
 Full phase-2 verbatim in docs/phase2/arena/VERBATIM_LOG.md + lane VERBATIM_LOG_ADDITION.md files.
+- 14:50 owner standing rule: no shortcut regressions; speed never justifies downgrading look/systems/correctness.

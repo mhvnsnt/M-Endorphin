@@ -231,3 +231,5 @@ proof, denominators stated.
 - Owner visual correction 14:47 CST: playable went 3D->2D flat side-view, visual regression. PLAYABLE IN 3D lane ordered: same systems, Three.js 3D ring/bodies/broadcast camera, checked video. Visual standard locked: every playable proof 3D, no flat side-view regressions.
 - Board: 23/42 = 55% LANDED (vendor 4/4, running 3/4, video 3/4, docs 5/5, inventory 1/1, retail wired 0/4, exports 2/2, core 4/6, moves 1/8, adapters 0/4). Benchmark last honest 6/35 vs floor 28/35, rescore owed.
 - Ranked next: 1) playable3d land+video 2) hand IK into grab range OpenDMS wiring 3) chair state+slam video, clothesline reactions, rope/springboard 4) Oracle motion 33965 plain Spear 5) skinned models, pin/submission, more families.
+
+- Standing rule 14:50 CST: NO SHORTCUT REGRESSIONS. Speed is not a race; industry-standard quality on existing work; never downgrade look/systems/correctness to ship faster. Playable proof 3D, phase-1 video visual standard.
