@@ -233,3 +233,5 @@ proof, denominators stated.
 - Ranked next: 1) playable3d land+video 2) hand IK into grab range OpenDMS wiring 3) chair state+slam video, clothesline reactions, rope/springboard 4) Oracle motion 33965 plain Spear 5) skinned models, pin/submission, more families.
 
 - Standing rule 14:50 CST: NO SHORTCUT REGRESSIONS. Speed is not a race; industry-standard quality on existing work; never downgrade look/systems/correctness to ship faster. Playable proof 3D, phase-1 video visual standard.
+
+- PLAYABLE IN 3D landed: playable3d/index.html Three.js ring/ropes/apron, 3D bodies, broadcast camera, same controls/AI/moves; proof playable3d/proof/playable3d-demo.mp4 + contact-sheet eye-checked. 2D playable/ kept as systems reference only, not the game look.
