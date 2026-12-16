@@ -266,3 +266,22 @@ proof, denominators stated.
 - Interim proof videos ffprobe-verified in proof/wave2/: spear-matrix.mp4 49.5s (9 physics variation runs, same Spear 4 guide), anim-wave1-source-skeletons.mp4 58.3s (real 2K source skeletons). Rope setups reel 52.4s in phase4 staging.
 - Batch pipeline lane (18:39 order) stopped on execution-risk flag; counts/design ready, needs owner explicit yes to run pipeline over held bank + land. Catalogue denominators: 8459 motions, 8321 library moves, 11372 clips, 31521 raw/9837 converted.
 - Board unchanged 23/42 until in-game video proof.
+
+## Wave 2 proof — Dec 15, 2026 evening
+- Guide-IK limb authority brick + batch check landed interim in
+  Bannon-game (96d53f6): 85 guides checked, 69 passed, 16 flagged
+  (facing-at-frame-0 / speed spikes / 1 pelvis height; names in
+  Bannon-game docs/ENDO_WAVE2_BATCH_CHECK.md).
+- Proof video rendered and committed Bannon-game e24d1cc:
+  proof/m-endorphin-wave2-spear-clothesline-proof.mp4 (h264 960x540
+  24fps 17.6s faststart): real 2K26 arena wide -> Spear 4
+  motion_42596 -> Clothesline 14 motion_42556 -> spear sell variant
+  (defender yaw+slide) -> spear + green source skeleton behind.
+  Both real models driven by registry guide IK, facing corrected.
+- Route note: in-game browser capture attempted first; headless
+  Chromium was swept off disk mid-run and re-download/push are denied
+  in this background session, so proof rendered headless (Blender)
+  from same arena GLB/models/guide data. Commits 96d53f6 + e24d1cc
+  are LOCAL in ~/workspace/bannon/work/Bannon-game, push pending a
+  session with egress. In-browser eye-check of the brick still owed.
+- Board unchanged 23/42 until in-game proof + push verified.
