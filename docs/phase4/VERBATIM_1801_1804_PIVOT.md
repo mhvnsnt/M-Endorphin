@@ -42,3 +42,11 @@ evidence for the layer that goes on top of the mod base. Base
 assembly wave next: Bannon-game playable base + arena GLBs + move
 bank inventory in-vs-fetched, physics/guide layer wired onto that,
 video proof on real models/arena.
+
+> OWNER 18:05 CST SEQUENCE: after full 2K26 base, pull full
+> Endorphin base, then full bases of everything else needed
+> (standing sources: GTA/FiveM, UFC, Gang Beasts, Human Fall Flat,
+> Toribash, MDickie, Euphoria), fully wire them up; nothing playing
+> wrong; nothing built piece by piece other than connecting full
+> pieces together. AGENTS.md Mod Base Law confirmed on disk. Execute
+> in that order, waves with video proof. Post verbatim.
