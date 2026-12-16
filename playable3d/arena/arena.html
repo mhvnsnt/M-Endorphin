@@ -1,0 +1,66 @@
+<!doctype html><html><head><meta charset=utf-8><style>
+body{margin:0;background:#05060f;overflow:hidden;font-family:Arial}
+#hud{position:fixed;inset:0;pointer-events:none;color:#fff}
+.bar{position:absolute;top:18px;width:340px;height:16px;background:#222;border:2px solid #fff}
+#a{left:24px}#d{right:24px}.fill{height:100%}
+.name{position:absolute;top:40px;font-weight:bold;text-shadow:2px 2px #000}
+#move{position:absolute;bottom:22px;left:0;right:0;text-align:center;font-size:26px;font-weight:bold;text-shadow:2px 2px #000}
+</style>
+<script type=importmap>{"imports":{"three":"/m-endorphin-wave2/tools/node_modules/three/build/three.module.js","three/addons/":"/m-endorphin-wave2/tools/node_modules/three/examples/jsm/"}}</script>
+</head><body><div id=hud>
+<div class=bar id=a><div class=fill style="width:88%;background:#2b7fff"></div></div>
+<div class=bar id=d><div class=fill style="width:76%;background:#ff7a1a"></div></div>
+<div class=name style="left:24px">ATTACKER</div><div class=name style="right:24px">DEFENDER</div>
+<div id=move></div></div>
+<script src="/m-endorphin-facing/corrected/guides_wave1.js"></script>
+<script type=module>
+import * as THREE from 'three';import{GLTFLoader}from'three/addons/loaders/GLTFLoader.js';
+const A='/bannon-pack/assets/reference/wwe2k26/glb/arena/',P='/bannon-pack/assets/';
+const renderer=new THREE.WebGLRenderer({antialias:true});renderer.setSize(960,540);document.body.appendChild(renderer.domElement);
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x070a1c);scene.fog=new THREE.Fog(0x070a1c,25,70);
+const cam=new THREE.PerspectiveCamera(42,960/540,.1,200);cam.position.set(6.5,4.4,-8.2);cam.lookAt(0,1.25,0);
+scene.add(new THREE.HemisphereLight(0xffffff,0x223366,2.2));
+for(const p of[[0,12,0],[-8,8,-8],[8,8,8]]){const l=new THREE.PointLight(0xffffff,900);l.position.set(...p);scene.add(l)}
+const loader=new GLTFLoader();window.__loaded=[];
+async function imp(url,loc=[0,0,0],ry=0){try{const g=await loader.loadAsync(url);
+ g.scene.traverse(o=>{if(o.name=='Icosphere'||o.name.startsWith('GI_'))o.visible=false});
+ g.scene.position.set(...loc);g.scene.rotation.y=ry;scene.add(g.scene);window.__loaded.push(url.split('/').pop());}
+ catch(e){console.log('LOADFAIL',url,e.message)}}
+// three.js Y-up: glTF pieces already Y-up. Ring mat top y=1.067.
+await imp(A+'floor.glb');await imp(A+'floor_mattress.glb');await imp(A+'ring_mat.glb');
+await imp(A+'led_corner_post.glb');
+for(let i=0;i<4;i++)await imp(A+'led_apron.glb',[0,0,0],i*Math.PI/2);
+for(let s=0;s<4;s++)for(const h of[1.52,1.92,2.32]){
+ const loc=[[0,h,-2.516],[2.516,h,0],[0,h,2.516],[-2.516,h,0]][s];
+ await imp(A+'rope.glb',loc,s*Math.PI/2);}
+await imp(A+'barricade_modern_led_lod2.glb');await imp(A+'titantron.glb');
+await imp(P+'models/props/wwe2k22_announcer_desk.glb',[0,0,-6.4],Math.PI);
+await imp(A+'0003_ringbell.glb',[3.6,.75,-3.6]);await imp(A+'arena_chair.glb',[4.2,0,-4.2]);
+const SEG=[['pelvis','chest',.17],['chest','head',.13],['chest','shL',.09],['chest','shR',.09],
+['shL','elL',.075],['elL','haL',.06],['shR','elR',.075],['elR','haR',.06],
+['pelvis','hipL',.1],['pelvis','hipR',.1],['hipL','kneeL',.09],['kneeL','footL',.07],
+['hipR','kneeR',.09],['kneeR','footR',.07]];
+const body=[];
+for(const[who,col]of[['a',0x2b7fff],['d',0xff7a1a]]){
+ const m=new THREE.MeshStandardMaterial({color:col,roughness:.55});
+ for(const[a,b,r]of SEG){const o=new THREE.Mesh(new THREE.CylinderGeometry(r,r,1,12),m);scene.add(o);body.push([who,a,b,o])}
+ const h=new THREE.Mesh(new THREE.SphereGeometry(.145,20,16),m);scene.add(h);body.push([who,'head','head',h]);}
+const moves=[GUIDES_WAVE1['clothesline_motion42556_64EC6B67'],GUIDES_WAVE1['lariat_motion42670_3B39B104']];
+let mi=0,fi=0,hold=0;const MAT=1.067;
+function center(mv){let xs=[],zs=[];for(const f of mv.frames)for(const w of'ad'){xs.push(f[w].pelvis[0]);zs.push(f[w].pelvis[2])}
+ return[(Math.min(...xs)+Math.max(...xs))/2,(Math.min(...zs)+Math.max(...zs))/2]}
+let cen=center(moves[0]);
+window.__step=()=>{const mv=moves[mi];document.getElementById('move').textContent=mv.name+'  •  WWE 2K26 arena pieces';
+ const f=mv.frames[Math.min(fi,mv.frames.length-1)];
+ for(const[who,a,b,o]of body){const pa=f[who][a],pb=f[who][b];
+  const va=new THREE.Vector3(pa[0]-cen[0],MAT+pa[1],pa[2]-cen[1]);
+  const vb=new THREE.Vector3(pb[0]-cen[0],MAT+pb[1],pb[2]-cen[1]);
+  if(a==b)o.position.copy(va);else{o.position.copy(va).add(vb).multiplyScalar(.5);
+   o.scale.set(1,Math.max(va.distanceTo(vb),.01),1);
+   o.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),vb.sub(va).normalize())}}
+ renderer.render(scene,cam);
+ if(fi<mv.frames.length-1){fi+=2;return true}
+ if(hold++<30)return true;
+ mi++;fi=0;hold=0;if(mi>=moves.length)return false;cen=center(moves[mi]);return true};
+window.__ready=true;
+</script></body></html>

@@ -1,0 +1,134 @@
+<!doctype html><html><head><meta charset=utf-8><style>
+body{margin:0;background:#05060f;overflow:hidden;font-family:Arial}
+#hud{position:fixed;inset:0;pointer-events:none;color:#fff}
+.bar{position:absolute;top:18px;width:340px;height:16px;background:#222;border:2px solid #fff}
+#a{left:24px}#d{right:24px}.fill{height:100%}
+.name{position:absolute;top:40px;font-weight:bold;text-shadow:2px 2px #000}
+#move{position:absolute;bottom:22px;left:0;right:0;text-align:center;font-size:24px;font-weight:bold;text-shadow:2px 2px #000}
+#cam{position:absolute;top:64px;left:24px;font-size:15px;font-weight:bold;text-shadow:2px 2px #000;color:#ffd75e}
+</style>
+<script type=importmap>{"imports":{"three":"/m-endorphin-wave2/tools/node_modules/three/build/three.module.js","three/addons/":"/m-endorphin-wave2/tools/node_modules/three/examples/jsm/"}}</script>
+</head><body><div id=hud>
+<div class=bar id=a><div class=fill style="width:88%;background:#2b7fff"></div></div>
+<div class=bar id=d><div class=fill style="width:76%;background:#ff7a1a"></div></div>
+<div class=name style="left:24px">ATTACKER</div><div class=name style="right:24px">DEFENDER</div>
+<div id=cam></div><div id=move></div></div>
+<script src="/m-endorphin-facing/corrected/guides_wave1.js"></script>
+<script type=module>
+import * as THREE from 'three';import{GLTFLoader}from'three/addons/loaders/GLTFLoader.js';
+import{CameraDirector}from'./camera_system.js';
+import{RopePhysics}from'./rope_physics.js';
+import{MatPhysics}from'./mat_physics.js';
+const A='/bannon-pack/assets/reference/wwe2k26/glb/arena/',P='/bannon-pack/assets/';
+const renderer=new THREE.WebGLRenderer({antialias:true});renderer.setSize(960,540);document.body.appendChild(renderer.domElement);
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x070a1c);scene.fog=new THREE.Fog(0x070a1c,30,90);
+const cam=new THREE.PerspectiveCamera(50,960/540,.1,200);
+scene.add(new THREE.HemisphereLight(0xffffff,0x223366,2.2));
+for(const p of[[0,12,0],[-8,8,-8],[8,8,8]]){const l=new THREE.PointLight(0xffffff,900);l.position.set(...p);scene.add(l)}
+const loader=new GLTFLoader();window.__loaded=[];
+async function imp(url,loc=[0,0,0],ry=0){try{const g=await loader.loadAsync(url);
+ g.scene.traverse(o=>{if(o.name=='Icosphere'||o.name.startsWith('GI_'))o.visible=false});
+ g.scene.position.set(...loc);g.scene.rotation.y=ry;scene.add(g.scene);window.__loaded.push(url.split('/').pop());}
+ catch(e){console.log('LOADFAIL',url,e.message)}}
+await imp(A+'floor.glb');await imp(A+'floor_mattress.glb');await imp(A+'ring_mat.glb');
+await imp(A+'led_corner_post.glb');
+for(let i=0;i<4;i++)await imp(A+'led_apron.glb',[0,0,0],i*Math.PI/2);
+// TURNBUCKLES+PADS: held 2K pieces baked in arena coords at one corner,
+// origin ring centre, y=rope centreline. Rotate about origin + height only.
+for(const h of[1.5168,1.9168,2.3168])for(let c=0;c<4;c++){
+ await imp(A+'turnbuckle.glb',[0,h,0],c*Math.PI/2);
+ await imp(A+'turnbuckle_cover.glb',[0,h,0],c*Math.PI/2);}
+await imp(A+'barricade_modern_led_lod2.glb');await imp(A+'titantron.glb');
+await imp(P+'models/props/wwe2k22_announcer_desk.glb',[0,0,-6.4],Math.PI);
+await imp(A+'0003_ringbell.glb',[3.6,.75,-3.6]);await imp(A+'arena_chair.glb',[4.2,0,-4.2]);
+// dynamic ropes: tube per rope from RopePhysics polylines (held Rapier law)
+const ropes=new RopePhysics(), mat=new MatPhysics();
+const ropeMeshes=[];
+const ropeMat=new THREE.MeshStandardMaterial({color:0xcc2222,roughness:.5});
+for(let i=0;i<12;i++){const m=new THREE.Mesh(new THREE.BufferGeometry(),ropeMat);scene.add(m);ropeMeshes.push(m)}
+function drawRopes(){const polys=ropes.allPolylines();
+ polys.forEach((p,i)=>{const pts=p.points.map(q=>new THREE.Vector3(...q));
+  const curve=new THREE.CatmullRomCurve3(pts);
+  ropeMeshes[i].geometry.dispose();
+  ropeMeshes[i].geometry=new THREE.TubeGeometry(curve,32,0.0163,6,false)});}
+// mat dent overlay: subdivided plane at mat top, vertex offsets from MatPhysics
+const matGeo=new THREE.PlaneGeometry(5.9593,5.9593,24,24);matGeo.rotateX(-Math.PI/2);
+const matMesh=new THREE.Mesh(matGeo,new THREE.MeshStandardMaterial({color:0x9aa3b5,roughness:.9,transparent:true,opacity:.55}));
+matMesh.position.y=1.0668+0.002;scene.add(matMesh);
+function drawMat(){const off=mat.vertexOffsets(),pos=matGeo.attributes.position;
+ // plane local x right, z toward viewer after rotateX; grid row-major x fastest, z rows
+ for(let k=0;k<pos.count;k++){pos.setY(k,off[k])}pos.needsUpdate=true;matGeo.computeVertexNormals();}
+const SEG=[['pelvis','chest',.17],['chest','head',.13],['chest','shL',.09],['chest','shR',.09],
+['shL','elL',.075],['elL','haL',.06],['shR','elR',.075],['elR','haR',.06],
+['pelvis','hipL',.1],['pelvis','hipR',.1],['hipL','kneeL',.09],['kneeL','footL',.07],
+['hipR','kneeR',.09],['kneeR','footR',.07]];
+const body=[];
+for(const[who,col]of[['a',0x2b7fff],['d',0xff7a1a]]){
+ const m=new THREE.MeshStandardMaterial({color:col,roughness:.55});
+ for(const[a,b,r]of SEG){const o=new THREE.Mesh(new THREE.CylinderGeometry(r,r,1,12),m);scene.add(o);body.push([who,a,b,o])}
+ const h=new THREE.Mesh(new THREE.SphereGeometry(.145,20,16),m);scene.add(h);body.push([who,'head','head',h]);}
+const mv=GUIDES_WAVE1['clothesline_motion42556_64EC6B67'];
+let cen;{let xs=[],zs=[];for(const f of mv.frames)for(const w of'ad'){xs.push(f[w].pelvis[0]);zs.push(f[w].pelvis[2])}
+ cen=[(Math.min(...xs)+Math.max(...xs))/2,(Math.min(...zs)+Math.max(...zs))/2]}
+const MAT=1.067, director=new CameraDirector();
+let phase=0,fi=0,t=0,hold=0,contactFired=false;
+// rope-run body: defender capsule run into +X ropes, physics rebound, then landing dent
+const runner={id:'d',pos:[-1.2,MAT+0.95,0],vel:[3.8,0,0],mass:70,radius:.28};
+let landBody=null,landDone=false;
+const DT=1/30;
+window.__log=[];
+function poseGuide(f){for(const[who,a,b,o]of body){const pa=f[who][a],pb=f[who][b];
+ const va=new THREE.Vector3(pa[0]-cen[0],MAT+pa[1],pa[2]-cen[1]);
+ const vb=new THREE.Vector3(pb[0]-cen[0],MAT+pb[1],pb[2]-cen[1]);
+ if(a==b)o.position.copy(va);else{o.position.copy(va).add(vb).multiplyScalar(.5);
+  o.scale.set(1,Math.max(va.distanceTo(vb),.01),1);
+  o.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),vb.sub(va).normalize())}}
+ return f}
+function poseRunner(){ // simple running capsule body from runner pos (defender), attacker idle at centre-left
+ const lean=Math.min(Math.abs(runner.vel[0])*.06,.25)*(runner.vel[0]>=0?1:-1);
+ const P0={pelvis:runner.pos,chest:[runner.pos[0]+lean,runner.pos[1]+.5,0],head:[runner.pos[0]+lean*1.4,runner.pos[1]+.85,0],
+  shL:[runner.pos[0]+lean,runner.pos[1]+.45,.22],shR:[runner.pos[0]+lean,runner.pos[1]+.45,-.22],
+  elL:[runner.pos[0]+lean-.2,runner.pos[1]+.15,.3],elR:[runner.pos[0]+lean+.2,runner.pos[1]+.15,-.3],
+  haL:[runner.pos[0]+lean+.15,runner.pos[1]-.05,.32],haR:[runner.pos[0]+lean-.15,runner.pos[1]-.05,-.32],
+  hipL:[runner.pos[0],runner.pos[1]-.05,.12],hipR:[runner.pos[0],runner.pos[1]-.05,-.12],
+  kneeL:[runner.pos[0]+.3,runner.pos[1]-.5,.14],kneeR:[runner.pos[0]-.3,runner.pos[1]-.5,-.14],
+  footL:[runner.pos[0]+.15,MAT+.02,.15],footR:[runner.pos[0]-.35,MAT+.02,-.15]};
+ const A0={pelvis:[-1.6,MAT+.95,1.2],chest:[-1.6,MAT+1.45,1.2],head:[-1.6,MAT+1.8,1.2],
+  shL:[-1.6,MAT+1.4,1.42],shR:[-1.6,MAT+1.4,.98],elL:[-1.6,MAT+1.1,1.5],elR:[-1.6,MAT+1.1,.9],
+  haL:[-1.6,MAT+.85,1.52],haR:[-1.6,MAT+.85,.88],hipL:[-1.6,MAT+.9,1.32],hipR:[-1.6,MAT+.9,1.08],
+  kneeL:[-1.6,MAT+.45,1.34],kneeR:[-1.6,MAT+.45,1.06],footL:[-1.6,MAT+.02,1.35],footR:[-1.6,MAT+.02,1.05]};
+ for(const[who,a,b,o]of body){const S=who=='d'?P0:A0;const va=new THREE.Vector3(...S[a]),vb=new THREE.Vector3(...S[b]);
+  if(a==b)o.position.copy(va);else{o.position.copy(va).add(vb).multiplyScalar(.5);
+   o.scale.set(1,Math.max(va.distanceTo(vb),.01),1);
+   o.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),vb.sub(va).normalize())}}}
+window.__step=()=>{t+=DT;let label='',fighters;
+ if(phase==0){label='Clothesline 14 • 2K26 arena + turnbuckles/pads';
+  const f=poseGuide(mv.frames[Math.min(fi,mv.frames.length-1)]);
+  fighters=[{pos:[f.a.pelvis[0]-cen[0],MAT+f.a.pelvis[1],f.a.pelvis[2]-cen[1]]},
+            {pos:[f.d.pelvis[0]-cen[0],MAT+f.d.pelvis[1],f.d.pelvis[2]-cen[1]]}];
+  if(!contactFired&&fi>=Math.floor(mv.frames.length*.45)){director.onEvent('contact');contactFired=true;
+   mat.impact(fighters[1].pos[0],fighters[1].pos[2],-3.2,82);window.__log.push({t,event:'contact+matdent'})}
+  if(fi<mv.frames.length-1)fi+=2;else if(hold++>45){phase=1;hold=0;director.onEvent('ropeRun');window.__log.push({t,event:'ropeRun'})}
+ }else if(phase==1){label='Rope rebound • held Rapier rope law';
+  const capsule={id:'d',a:[runner.pos[0],runner.pos[1]-.4,0],b:[runner.pos[0],runner.pos[1]+.55,0],
+   radius:.28,mass:70,vel:runner.vel,dynamic:true};
+  const ev=ropes.step(DT,[capsule],[]);runner.vel=capsule.vel;
+  runner.pos[0]+=runner.vel[0]*DT;
+  if(ev.length)window.__log.push({t,event:'ropeContact',ev});
+  poseRunner();fighters=[{pos:[-1.6,MAT+.95,1.2]},{pos:runner.pos}];
+  if(hold++>150){phase=2;hold=0;director.onEvent('knockdown');
+   landBody={pos:[0.6,MAT+1.5,0.4],vel:[0,-4.65,0],mass:90,radius:.25};window.__log.push({t,event:'landing'})}
+ }else{label='Mat landing dent • recovery';
+  if(landBody&&!landDone){landBody.vel[1]-=9.8*DT;landBody.pos[1]+=landBody.vel[1]*DT;
+   const r=mat.applyLanding(landBody);if(r){landDone=true;window.__log.push({t,event:'matLanding',r})}
+   runner.pos=[landBody.pos[0],Math.max(landBody.pos[1],MAT+.35),landBody.pos[2]];runner.vel=[0,0,0];}
+  poseRunner();fighters=[{pos:[-1.6,MAT+.95,1.2]},{pos:runner.pos}];
+  if(hold++>90)return false;}
+ ropes.step(phase==1?0:DT,[],[]);mat.step(DT);drawRopes();drawMat();
+ const shot=director.update(DT,{fighters,aspect:960/540,lowAction:phase>0});
+ cam.position.set(...shot.pos);cam.lookAt(...shot.look);cam.fov=shot.fovDeg;cam.updateProjectionMatrix();
+ document.getElementById('move').textContent=label;
+ document.getElementById('cam').textContent='CAM: '+shot.shot.toUpperCase()+'  FOV '+shot.fovDeg.toFixed(0);
+ renderer.render(scene,cam);return true};
+window.__ready=true;
+</script></body></html>
