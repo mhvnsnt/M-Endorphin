@@ -100,9 +100,9 @@ def measure(A,B):
     modes=[]
     pa,ya=opp_placement_yaw(A["clip"])
     if pa is not None: modes.append(("defender_at_attacker_j_opponent_frame0_yaw_rotated",pa,ya))
-    pb,yb=opp_placement_yaw(B["clip"])
-    if pb is not None: modes.append(("attacker_at_defender_j_opponent_frame0_yaw_rotated",-pb,yb))
-    modes.append(("as_is_shared_space_no_j_opponent",np.zeros(3),0.0))
+    # FACING GATE (2026-12-15): as_is mode leaves defender unrotated (back turned);
+    # attacker_at_defender mode applied defender offset/yaw to defender (back-to-back).
+    # Both removed as placement modes; facing is scored below and gated in process().
     n=min(len(A["poses"]),len(B["poses"])); res=[]
     Aa=np.array([[A["poses"][f][j] for j in AJ] for f in range(n)])  # n,10,3
     for mode,off,yaw in modes:
@@ -209,6 +209,12 @@ def process(rig,family,motion,cap,cids):
             a,b=b,a; A,B=B,A; m=measure(A,B)
         elif B["ymin"]>=0.35 and B["travel"]>A["travel"]+0.6:
             a,b=b,a; A,B=B,A; m=measure(A,B)
+        # PERMANENT FACING+POSITIONING GATE: recompute, correct rigidly, or reject.
+        from facing_gate import gate_pair
+        _doc_frames=frames15(A,B,m)
+        _verdict,_corr,_fr,_m=gate_pair(A["name"] or family,_doc_frames)
+        if _verdict!="PASS":
+            print("GATE FAIL quarantined",family,A["motion"],_m); continue
         out.append(write_guide(family,A,B,m)); used.add(a); used.add(b)
     if not out and data:
         # single: longest clip
