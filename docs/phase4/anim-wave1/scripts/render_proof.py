@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Source skeleton proof video: labelled sequence, side view (x fwd, y up),
 attacker cyan, defender orange, facing arrow from pelvis.
-Guides are 15 Hz; render at 15 fps, each guide capped 4 s (trim label)."""
+Guides are 15 Hz; render at 15 fps, each guide FULL LENGTH + end hold; per-move videos via render_moves.py."""
 import json, os, subprocess, glob
 from PIL import Image, ImageDraw, ImageFont
 ROOT="/tmp/anim-wave1"; FR=os.path.join(ROOT,"proof","frames")
@@ -32,7 +32,8 @@ except: font2=font
 idx=0; sheet=[]
 for g in picked:
     doc=json.load(open(os.path.join(ROOT,"guides",g["guide_file"])))
-    frames=doc["frames"][:60]  # 4 s cap
+    frames=doc["frames"]  # FULL MOVE, no cap (boss 2026-12-15: never chop a move)
+    assert len(frames)>=1
     # bounds
     xs=[];ys=[]
     for fr in frames:
