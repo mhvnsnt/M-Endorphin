@@ -1,0 +1,1218 @@
+[
+ {
+  "file": "guides.js",
+  "key": "rev938",
+  "name": "Spear opp on Apron",
+  "motion": "motion_938",
+  "pair": true,
+  "frames": 21,
+  "mode": null,
+  "before": {
+   "pair": true,
+   "facing_frame0_deg": [
+    60.1,
+    96.9
+   ],
+   "facing_contact_deg": [
+    12.2,
+    56.5
+   ],
+   "contact_frame": 4,
+   "contact_dist_m": 0.145,
+   "contact_pair": "haR->kneeR",
+   "hand_hand_min_m": 0.325,
+   "sep0_m": 1.035,
+   "sep_min_m": 0.879,
+   "sep_max_m": 2.503,
+   "a_pelvis_y": [
+    0.856,
+    1.023
+   ],
+   "d_pelvis_y": [
+    0.796,
+    1.04
+   ]
+  },
+  "verdict": "FAIL",
+  "correction": "none",
+  "after": {
+   "pair": true,
+   "facing_frame0_deg": [
+    60.1,
+    96.9
+   ],
+   "facing_contact_deg": [
+    12.2,
+    56.5
+   ],
+   "contact_frame": 4,
+   "contact_dist_m": 0.145,
+   "contact_pair": "haR->kneeR",
+   "hand_hand_min_m": 0.325,
+   "sep0_m": 1.035,
+   "sep_min_m": 0.879,
+   "sep_max_m": 2.503,
+   "a_pelvis_y": [
+    0.856,
+    1.023
+   ],
+   "d_pelvis_y": [
+    0.796,
+    1.04
+   ]
+  },
+  "class_": "face_to_face"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "big_boot_motion42597_C79B14F2",
+  "name": "Big Boot 12",
+  "motion": "motion_42597",
+  "pair": true,
+  "frames": 40,
+  "mode": "attacker_at_defender_j_opponent_frame0_yaw_rotated",
+  "before": {
+   "pair": true,
+   "facing_frame0_deg": [
+    174.0,
+    176.8
+   ],
+   "facing_contact_deg": [
+    127.9,
+    172.7
+   ],
+   "contact_frame": 5,
+   "contact_dist_m": 0.073,
+   "contact_pair": "elL->haR",
+   "hand_hand_min_m": 0.298,
+   "sep0_m": 1.655,
+   "sep_min_m": 1.095,
+   "sep_max_m": 1.755,
+   "a_pelvis_y": [
+    0.867,
+    1.067
+   ],
+   "d_pelvis_y": [
+    0.07,
+    0.761
+   ]
+  },
+  "verdict": "FAIL",
+  "correction": "none",
+  "after": {
+   "pair": true,
+   "facing_frame0_deg": [
+    174.0,
+    176.8
+   ],
+   "facing_contact_deg": [
+    127.9,
+    172.7
+   ],
+   "contact_frame": 5,
+   "contact_dist_m": 0.073,
+   "contact_pair": "elL->haR",
+   "hand_hand_min_m": 0.298,
+   "sep0_m": 1.655,
+   "sep_min_m": 1.095,
+   "sep_max_m": 1.755,
+   "a_pelvis_y": [
+    0.867,
+    1.067
+   ],
+   "d_pelvis_y": [
+    0.07,
+    0.761
+   ]
+  },
+  "class_": "face_to_face"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "lariat_motion50451_7292019E",
+  "name": "Seven Star Lariat 1 2",
+  "motion": "motion_50451",
+  "pair": true,
+  "frames": 32,
+  "mode": "as_is_shared_space_no_j_opponent",
+  "before": {
+   "pair": true,
+   "facing_frame0_deg": [
+    27.5,
+    137.9
+   ],
+   "facing_contact_deg": [
+    75.1,
+    119.6
+   ],
+   "contact_frame": 27,
+   "contact_dist_m": 0.026,
+   "contact_pair": "haR->kneeR",
+   "hand_hand_min_m": 0.256,
+   "sep0_m": 1.2,
+   "sep_min_m": 0.436,
+   "sep_max_m": 1.316,
+   "a_pelvis_y": [
+    0.17,
+    0.659
+   ],
+   "d_pelvis_y": [
+    0.079,
+    0.238
+   ]
+  },
+  "verdict": "QUARANTINE_DUPLICATE",
+  "correction": "defender_rot180_own_pelvis",
+  "after": {
+   "pair": true,
+   "facing_frame0_deg": [
+    27.5,
+    42.1
+   ],
+   "facing_contact_deg": [
+    78.4,
+    104.7
+   ],
+   "contact_frame": 19,
+   "contact_dist_m": 0.01,
+   "contact_pair": "elR->hipR",
+   "hand_hand_min_m": 0.484,
+   "sep0_m": 1.2,
+   "sep_min_m": 0.547,
+   "sep_max_m": 1.2,
+   "a_pelvis_y": [
+    0.17,
+    0.659
+   ],
+   "d_pelvis_y": [
+    0.079,
+    0.238
+   ]
+  },
+  "class_": "face_to_face"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "grapple_throw_motion50501_4156E6C7",
+  "name": "Suplex 1",
+  "motion": "motion_50501",
+  "pair": true,
+  "frames": 27,
+  "mode": "as_is_shared_space_no_j_opponent",
+  "before": {
+   "pair": true,
+   "facing_frame0_deg": [
+    2.8,
+    159.5
+   ],
+   "facing_contact_deg": [
+    52.9,
+    113.3
+   ],
+   "contact_frame": 26,
+   "contact_dist_m": 0.16,
+   "contact_pair": "kneeR->kneeL",
+   "hand_hand_min_m": 1.116,
+   "sep0_m": 1.054,
+   "sep_min_m": 0.829,
+   "sep_max_m": 1.122,
+   "a_pelvis_y": [
+    0.037,
+    0.148
+   ],
+   "d_pelvis_y": [
+    0.154,
+    0.514
+   ]
+  },
+  "verdict": "QUARANTINE_DUPLICATE",
+  "correction": "defender_rot180_own_pelvis",
+  "after": {
+   "pair": true,
+   "facing_frame0_deg": [
+    2.8,
+    20.5
+   ],
+   "facing_contact_deg": [
+    16.7,
+    15.3
+   ],
+   "contact_frame": 4,
+   "contact_dist_m": 0.093,
+   "contact_pair": "kneeR->haL",
+   "hand_hand_min_m": 0.353,
+   "sep0_m": 1.054,
+   "sep_min_m": 0.943,
+   "sep_max_m": 1.804,
+   "a_pelvis_y": [
+    0.037,
+    0.148
+   ],
+   "d_pelvis_y": [
+    0.154,
+    0.514
+   ]
+  },
+  "class_": "face_to_face"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "reversal_motion40_5D8F5546",
+  "name": "Punch reversal - Hogan / Reversal - Venom Strike Payback - Left / Reversal - Venom Strike Payback - Right / Reversal - gutkick - humberto carillo / Reversal - punch - keith lee / Reversal - punch - trent seven",
+  "motion": "motion_40",
+  "pair": true,
+  "frames": 47,
+  "mode": "as_is_shared_space_no_j_opponent",
+  "before": {
+   "pair": true,
+   "facing_frame0_deg": [
+    114.4,
+    1.0
+   ],
+   "facing_contact_deg": [
+    39.2,
+    153.4
+   ],
+   "contact_frame": 38,
+   "contact_dist_m": 0.028,
+   "contact_pair": "shR->chest",
+   "hand_hand_min_m": 0.177,
+   "sep0_m": 0.37,
+   "sep_min_m": 0.214,
+   "sep_max_m": 0.37,
+   "a_pelvis_y": [
+    0.874,
+    1.089
+   ],
+   "d_pelvis_y": [
+    0.909,
+    1.074
+   ]
+  },
+  "verdict": "FAIL",
+  "correction": "none",
+  "after": {
+   "pair": true,
+   "facing_frame0_deg": [
+    114.4,
+    1.0
+   ],
+   "facing_contact_deg": [
+    39.2,
+    153.4
+   ],
+   "contact_frame": 38,
+   "contact_dist_m": 0.028,
+   "contact_pair": "shR->chest",
+   "hand_hand_min_m": 0.177,
+   "sep0_m": 0.37,
+   "sep_min_m": 0.214,
+   "sep_max_m": 0.37,
+   "a_pelvis_y": [
+    0.874,
+    1.089
+   ],
+   "d_pelvis_y": [
+    0.909,
+    1.074
+   ]
+  },
+  "class_": "face_to_face"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "spear_motion938_AF8E2DE5",
+  "name": "Reversal - Running Spear to Opp on Apron / Spear opp on Apron",
+  "motion": "motion_938",
+  "pair": true,
+  "frames": 68,
+  "mode": "defender_at_attacker_j_opponent_frame0_yaw_rotated",
+  "before": {
+   "pair": true,
+   "facing_frame0_deg": [
+    14.4,
+    4.4
+   ],
+   "facing_contact_deg": [
+    2.5,
+    8.9
+   ],
+   "contact_frame": 6,
+   "contact_dist_m": 0.043,
+   "contact_pair": "shR->hipL",
+   "hand_hand_min_m": 0.433,
+   "sep0_m": 2.372,
+   "sep_min_m": 0.113,
+   "sep_max_m": 2.372,
+   "a_pelvis_y": [
+    0.831,
+    0.987
+   ],
+   "d_pelvis_y": [
+    -1.013,
+    1.022
+   ]
+  },
+  "verdict": "QUARANTINE_DUPLICATE",
+  "correction": "identity",
+  "after": {
+   "pair": true,
+   "facing_frame0_deg": [
+    14.4,
+    4.4
+   ],
+   "facing_contact_deg": [
+    2.5,
+    8.9
+   ],
+   "contact_frame": 6,
+   "contact_dist_m": 0.043,
+   "contact_pair": "shR->hipL",
+   "hand_hand_min_m": 0.433,
+   "sep0_m": 2.372,
+   "sep_min_m": 0.113,
+   "sep_max_m": 2.372,
+   "a_pelvis_y": [
+    0.831,
+    0.987
+   ],
+   "d_pelvis_y": [
+    -1.013,
+    1.022
+   ]
+  },
+  "class_": "face_to_face"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "spear_motion1284_A455A145",
+  "name": "Spear vs Double Stacked Opp in Corner",
+  "motion": "motion_1284",
+  "pair": true,
+  "frames": 73,
+  "mode": "attacker_at_defender_j_opponent_frame0_yaw_rotated",
+  "before": {
+   "pair": true,
+   "facing_frame0_deg": [
+    42.0,
+    174.7
+   ],
+   "facing_contact_deg": [
+    84.4,
+    69.0
+   ],
+   "contact_frame": 27,
+   "contact_dist_m": 0.039,
+   "contact_pair": "kneeL->kneeR",
+   "hand_hand_min_m": 0.151,
+   "sep0_m": 0.377,
+   "sep_min_m": 0.269,
+   "sep_max_m": 2.603,
+   "a_pelvis_y": [
+    0.775,
+    1.013
+   ],
+   "d_pelvis_y": [
+    0.087,
+    1.034
+   ]
+  },
+  "verdict": "QUARANTINE_DUPLICATE",
+  "correction": "defender_rot180_own_pelvis",
+  "after": {
+   "pair": true,
+   "facing_frame0_deg": [
+    42.0,
+    5.3
+   ],
+   "facing_contact_deg": [
+    42.0,
+    5.3
+   ],
+   "contact_frame": 0,
+   "contact_dist_m": 0.069,
+   "contact_pair": "shL->chest",
+   "hand_hand_min_m": 0.463,
+   "sep0_m": 0.377,
+   "sep_min_m": 0.306,
+   "sep_max_m": 3.77,
+   "a_pelvis_y": [
+    0.775,
+    1.013
+   ],
+   "d_pelvis_y": [
+    0.087,
+    1.034
+   ]
+  },
+  "class_": "face_to_face"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "movement_motion63_13811027",
+  "name": "non-move motion 63",
+  "motion": "motion_63",
+  "pair": false,
+  "frames": 77,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 169.2,
+   "pelvis_y_min": 0.776,
+   "pelvis_y_max": 1.089
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "movement_motion63_13811127",
+  "name": "non-move motion 63",
+  "motion": "motion_63",
+  "pair": false,
+  "frames": 52,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 172.5,
+   "pelvis_y_min": 0.787,
+   "pelvis_y_max": 1.093
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "movement_motion63_13811427",
+  "name": "non-move motion 63",
+  "motion": "motion_63",
+  "pair": false,
+  "frames": 52,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 172.5,
+   "pelvis_y_min": 0.787,
+   "pelvis_y_max": 1.093
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "movement_motion68_36EE57BE",
+  "name": "non-move motion 68",
+  "motion": "motion_68",
+  "pair": false,
+  "frames": 13,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 177.4,
+   "pelvis_y_min": 0.881,
+   "pelvis_y_max": 1.229
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "movement_motion68_36EE58BE",
+  "name": "non-move motion 68",
+  "motion": "motion_68",
+  "pair": false,
+  "frames": 13,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 177.5,
+   "pelvis_y_min": 0.881,
+   "pelvis_y_max": 1.229
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "movement_motion50_5650EBD5",
+  "name": "non-move motion 50",
+  "motion": "motion_50",
+  "pair": false,
+  "frames": 11,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 173.4,
+   "pelvis_y_min": 0.924,
+   "pelvis_y_max": 1.052
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "movement_motion50_5650ECD5",
+  "name": "non-move motion 50",
+  "motion": "motion_50",
+  "pair": false,
+  "frames": 16,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 173.7,
+   "pelvis_y_min": 0.926,
+   "pelvis_y_max": 1.034
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "movement_motion50_5650F2D5",
+  "name": "non-move motion 50",
+  "motion": "motion_50",
+  "pair": false,
+  "frames": 31,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 177.4,
+   "pelvis_y_min": 0.918,
+   "pelvis_y_max": 1.023
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "movement_motion219_63EB12DB",
+  "name": "motion 219",
+  "motion": "motion_219",
+  "pair": false,
+  "frames": 29,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 174.2,
+   "pelvis_y_min": 0.882,
+   "pelvis_y_max": 1.046
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "movement_motion103_9DCFBEA9",
+  "name": "motion 103",
+  "motion": "motion_103",
+  "pair": false,
+  "frames": 57,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 151.0,
+   "pelvis_y_min": 0.825,
+   "pelvis_y_max": 1.086
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "movement_motion218_AB0BA9D7",
+  "name": "motion 218",
+  "motion": "motion_218",
+  "pair": false,
+  "frames": 59,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 166.4,
+   "pelvis_y_min": 0.833,
+   "pelvis_y_max": 1.07
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "movement_motion62_E3BE1816",
+  "name": "non-move motion 62",
+  "motion": "motion_62",
+  "pair": false,
+  "frames": 32,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 173.5,
+   "pelvis_y_min": 0.782,
+   "pelvis_y_max": 1.099
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "movement_motion62_E3BE1916",
+  "name": "non-move motion 62",
+  "motion": "motion_62",
+  "pair": false,
+  "frames": 26,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 156.8,
+   "pelvis_y_min": 0.864,
+   "pelvis_y_max": 1.038
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "movement_motion62_E3BE1616",
+  "name": "non-move motion 62",
+  "motion": "motion_62",
+  "pair": false,
+  "frames": 22,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 165.7,
+   "pelvis_y_min": 0.763,
+   "pelvis_y_max": 0.958
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "movement_motion141_1292BD88",
+  "name": "non-move motion 141",
+  "motion": "motion_141",
+  "pair": false,
+  "frames": 15,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 171.5,
+   "pelvis_y_min": 0.459,
+   "pelvis_y_max": 1.028
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "movement_motion141_1292BE88",
+  "name": "non-move motion 141",
+  "motion": "motion_141",
+  "pair": false,
+  "frames": 12,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 131.6,
+   "pelvis_y_min": 0.455,
+   "pelvis_y_max": 1.028
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "movement_motion141_1292C088",
+  "name": "non-move motion 141",
+  "motion": "motion_141",
+  "pair": false,
+  "frames": 12,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 148.3,
+   "pelvis_y_min": 0.419,
+   "pelvis_y_max": 1.028
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "movement_motion141_12A3BF88",
+  "name": "non-move motion 141",
+  "motion": "motion_141",
+  "pair": false,
+  "frames": 23,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 121.6,
+   "pelvis_y_min": 0.434,
+   "pelvis_y_max": 0.55
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "movement_motion141_12A3BE88",
+  "name": "non-move motion 141",
+  "motion": "motion_141",
+  "pair": false,
+  "frames": 23,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 165.6,
+   "pelvis_y_min": 0.417,
+   "pelvis_y_max": 0.547
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "movement_motion153_80269246",
+  "name": "non-move motion 153",
+  "motion": "motion_153",
+  "pair": false,
+  "frames": 21,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 129.8,
+   "pelvis_y_min": 0.456,
+   "pelvis_y_max": 0.822
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "movement_motion177_99714EA2",
+  "name": "motion 177",
+  "motion": "motion_177",
+  "pair": false,
+  "frames": 16,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 97.4,
+   "pelvis_y_min": 0.488,
+   "pelvis_y_max": 0.97
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "movement_motion177_99714FA2",
+  "name": "motion 177",
+  "motion": "motion_177",
+  "pair": false,
+  "frames": 16,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 5.4,
+   "pelvis_y_min": 0.488,
+   "pelvis_y_max": 1.005
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "movement_motion177_996E43A2",
+  "name": "motion 177",
+  "motion": "motion_177",
+  "pair": false,
+  "frames": 7,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 179.0,
+   "pelvis_y_min": 0.833,
+   "pelvis_y_max": 1.014
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "grapple_lockup_motion170_19A4E6BD",
+  "name": "motion 170",
+  "motion": "motion_170",
+  "pair": false,
+  "frames": 46,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 83.8,
+   "pelvis_y_min": 0.826,
+   "pelvis_y_max": 1.056
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "grapple_lockup_motion170_19A851BD",
+  "name": "motion 170",
+  "motion": "motion_170",
+  "pair": false,
+  "frames": 39,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 19.3,
+   "pelvis_y_min": 0.659,
+   "pelvis_y_max": 0.956
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "grapple_lockup_motion191_04667D60",
+  "name": "motion 191",
+  "motion": "motion_191",
+  "pair": false,
+  "frames": 46,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 12.8,
+   "pelvis_y_min": 0.905,
+   "pelvis_y_max": 1.046
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "grapple_lockup_motion191_04667E60",
+  "name": "motion 191",
+  "motion": "motion_191",
+  "pair": false,
+  "frames": 32,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 118.1,
+   "pelvis_y_min": 0.883,
+   "pelvis_y_max": 1.023
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "grapple_lockup_motion102_1EB3544C",
+  "name": "motion 102",
+  "motion": "motion_102",
+  "pair": false,
+  "frames": 22,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 176.4,
+   "pelvis_y_min": 0.691,
+   "pelvis_y_max": 0.98
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "grapple_lockup_motion102_1EB3574C",
+  "name": "motion 102",
+  "motion": "motion_102",
+  "pair": false,
+  "frames": 19,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 179.6,
+   "pelvis_y_min": 0.691,
+   "pelvis_y_max": 0.911
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "grapple_lockup_motion220_05F324BC",
+  "name": "TBD",
+  "motion": "motion_220",
+  "pair": false,
+  "frames": 36,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 118.8,
+   "pelvis_y_min": 0.901,
+   "pelvis_y_max": 1.148
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "grapple_lockup_motion220_05F321BC",
+  "name": "TBD",
+  "motion": "motion_220",
+  "pair": false,
+  "frames": 22,
+  "mode": "single_actor",
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 157.4,
+   "pelvis_y_min": 0.808,
+   "pelvis_y_max": 0.94
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "grapple_lockup_motion100_80B93559",
+  "name": "Waist Lock Grab & Lockup (2k22)",
+  "motion": "motion_100",
+  "pair": true,
+  "frames": 31,
+  "mode": "as_is_shared_space_no_j_opponent",
+  "before": {
+   "pair": true,
+   "facing_frame0_deg": [
+    115.1,
+    21.8
+   ],
+   "facing_contact_deg": [
+    131.8,
+    76.7
+   ],
+   "contact_frame": 10,
+   "contact_dist_m": 0.037,
+   "contact_pair": "pelvis->haL",
+   "hand_hand_min_m": 0.137,
+   "sep0_m": 0.665,
+   "sep_min_m": 0.418,
+   "sep_max_m": 0.665,
+   "a_pelvis_y": [
+    0.944,
+    0.999
+   ],
+   "d_pelvis_y": [
+    0.992,
+    1.017
+   ]
+  },
+  "verdict": "QUARANTINE_DUPLICATE",
+  "correction": "identity",
+  "after": {
+   "pair": true,
+   "facing_frame0_deg": [
+    115.1,
+    21.8
+   ],
+   "facing_contact_deg": [
+    131.8,
+    76.7
+   ],
+   "contact_frame": 10,
+   "contact_dist_m": 0.037,
+   "contact_pair": "pelvis->haL",
+   "hand_hand_min_m": 0.137,
+   "sep0_m": 0.665,
+   "sep_min_m": 0.418,
+   "sep_max_m": 0.665,
+   "a_pelvis_y": [
+    0.944,
+    0.999
+   ],
+   "d_pelvis_y": [
+    0.992,
+    1.017
+   ]
+  },
+  "class_": "behind_grapple"
+ },
+ {
+  "file": "guides_wave1.js",
+  "key": "reversal_motion938_AF7622E5",
+  "name": "Reversal - Running Spear to Opp on Apron / Spear opp on Apron",
+  "motion": "motion_938",
+  "pair": true,
+  "frames": 66,
+  "mode": "defender_at_attacker_j_opponent_frame0_yaw_rotated",
+  "before": {
+   "pair": true,
+   "facing_frame0_deg": [
+    13.6,
+    3.8
+   ],
+   "facing_contact_deg": [
+    12.2,
+    56.4
+   ],
+   "contact_frame": 11,
+   "contact_dist_m": 0.145,
+   "contact_pair": "haR->kneeR",
+   "hand_hand_min_m": 0.325,
+   "sep0_m": 3.018,
+   "sep_min_m": 0.879,
+   "sep_max_m": 3.186,
+   "a_pelvis_y": [
+    0.81,
+    1.023
+   ],
+   "d_pelvis_y": [
+    0.796,
+    1.04
+   ]
+  },
+  "verdict": "QUARANTINE_DUPLICATE",
+  "correction": "identity",
+  "after": {
+   "pair": true,
+   "facing_frame0_deg": [
+    13.6,
+    3.8
+   ],
+   "facing_contact_deg": [
+    12.2,
+    56.4
+   ],
+   "contact_frame": 11,
+   "contact_dist_m": 0.145,
+   "contact_pair": "haR->kneeR",
+   "hand_hand_min_m": 0.325,
+   "sep0_m": 3.018,
+   "sep_min_m": 0.879,
+   "sep_max_m": 3.186,
+   "a_pelvis_y": [
+    0.81,
+    1.023
+   ],
+   "d_pelvis_y": [
+    0.796,
+    1.04
+   ]
+  },
+  "class_": "face_to_face"
+ },
+ {
+  "file": "guides_rope.js",
+  "key": "rope_grab_135",
+  "name": "Grab Reversal - Rope Stunned",
+  "motion": "motion_135",
+  "pair": true,
+  "frames": 75,
+  "mode": "defender_at_attacker_j_opponent_frame0_yaw_rotated",
+  "before": {
+   "pair": true,
+   "facing_frame0_deg": [
+    41.7,
+    24.6
+   ],
+   "facing_contact_deg": [
+    119.0,
+    112.7
+   ],
+   "contact_frame": 51,
+   "contact_dist_m": 0.058,
+   "contact_pair": "kneeR->elR",
+   "hand_hand_min_m": 0.084,
+   "sep0_m": 1.827,
+   "sep_min_m": 0.794,
+   "sep_max_m": 2.074,
+   "a_pelvis_y": [
+    0.786,
+    1.096
+   ],
+   "d_pelvis_y": [
+    0.043,
+    2.05
+   ]
+  },
+  "verdict": "QUARANTINE_DUPLICATE",
+  "correction": "identity",
+  "after": {
+   "pair": true,
+   "facing_frame0_deg": [
+    41.7,
+    24.6
+   ],
+   "facing_contact_deg": [
+    119.0,
+    112.7
+   ],
+   "contact_frame": 51,
+   "contact_dist_m": 0.058,
+   "contact_pair": "kneeR->elR",
+   "hand_hand_min_m": 0.084,
+   "sep0_m": 1.827,
+   "sep_min_m": 0.794,
+   "sep_max_m": 2.074,
+   "a_pelvis_y": [
+    0.786,
+    1.096
+   ],
+   "d_pelvis_y": [
+    0.043,
+    2.05
+   ]
+  },
+  "class_": "face_to_face"
+ },
+ {
+  "file": "guides_rope.js",
+  "key": "old_school_rope_walk_33008",
+  "name": "Old School",
+  "motion": "motion_33008",
+  "pair": true,
+  "frames": 169,
+  "mode": "defender_at_attacker_j_opponent_frame0_yaw_rotated",
+  "before": {
+   "pair": true,
+   "facing_frame0_deg": [
+    6.9,
+    4.1
+   ],
+   "facing_contact_deg": [
+    6.9,
+    4.1
+   ],
+   "contact_frame": 0,
+   "contact_dist_m": 0.194,
+   "contact_pair": "elL->haL",
+   "hand_hand_min_m": 0.226,
+   "sep0_m": 1.272,
+   "sep_min_m": 1.272,
+   "sep_max_m": 2.885,
+   "a_pelvis_y": [
+    0.851,
+    2.28
+   ],
+   "d_pelvis_y": [
+    0.108,
+    1.053
+   ]
+  },
+  "verdict": "FAIL",
+  "correction": "none",
+  "after": {
+   "pair": true,
+   "facing_frame0_deg": [
+    6.9,
+    4.1
+   ],
+   "facing_contact_deg": [
+    6.9,
+    4.1
+   ],
+   "contact_frame": 0,
+   "contact_dist_m": 0.194,
+   "contact_pair": "elL->haL",
+   "hand_hand_min_m": 0.226,
+   "sep0_m": 1.272,
+   "sep_min_m": 1.272,
+   "sep_max_m": 2.885,
+   "a_pelvis_y": [
+    0.851,
+    2.28
+   ],
+   "d_pelvis_y": [
+    0.108,
+    1.053
+   ]
+  },
+  "class_": "face_to_face"
+ },
+ {
+  "file": "guides_rope.js",
+  "key": "tbd220_turnbuckle_segment",
+  "name": "TBD",
+  "motion": "motion_220",
+  "pair": false,
+  "frames": 20,
+  "mode": null,
+  "before": {
+   "pair": false,
+   "performer_facing_vs_travel_deg": 179.7,
+   "pelvis_y_min": 0.729,
+   "pelvis_y_max": 1.917
+  },
+  "verdict": "QUARANTINE_UNNAMED"
+ }
+]
