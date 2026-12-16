@@ -1,0 +1,1602 @@
+{
+ "status": "PARTIAL: placement math measured+render-verified; alternate cover colour/logo variants and in-situ full-arena check not held (fetch list below)",
+ "coordinate_systems": {
+  "gltf_three_js": "Y-up; baked corner at x<0,z>0; origin=ring centre; y=0 is rope centreline",
+  "blender": "Z-up; (x,y,z)=(gltf.x,-gltf.z,gltf.y); baked corner at x<0,y<0"
+ },
+ "measured": {
+  "turnbuckle": {
+   "file": "turnbuckle.glb",
+   "bytes": 94644,
+   "sha256": "c795163dae7678364cd69ca2db4b71d8635e513eda8ffcae034481d8bb93f333",
+   "meshes": [
+    {
+     "name": "_turnbuckle",
+     "verts": 794,
+     "min": [
+      -2.8959686279296877,
+      -0.04534337043762207,
+      2.469799041748047
+     ],
+     "max": [
+      -2.469384460449219,
+      0.04488125801086426,
+      2.89642333984375
+     ],
+     "dims": [
+      0.4266,
+      0.0902,
+      0.4266
+     ],
+     "center": [
+      -2.6827,
+      -0.0002,
+      2.6831
+     ]
+    }
+   ],
+   "bones": {
+    "root": {
+     "translation": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone01": {
+     "translation": [
+      -2.9030950927734374,
+      6.444749790258941e-16,
+      2.902457275390625
+     ],
+     "rotation_quat_xyzw": [
+      -2.1097660042572175e-16,
+      0.3826833873935926,
+      -1.9579474498162386e-16,
+      0.9238795511390895
+     ]
+    },
+    "bone02": {
+     "translation": [
+      -2.4901751708984374,
+      5.527883719888029e-16,
+      2.489537506103516
+     ],
+     "rotation_quat_xyzw": [
+      -2.1097660042572175e-16,
+      0.3826833873935926,
+      -1.9579474498162386e-16,
+      0.9238795511390895
+     ]
+    }
+   },
+   "materials": [
+    "2k26_turnbuckle_color"
+   ],
+   "images": 1
+  },
+  "turnbuckle_cover": {
+   "file": "turnbuckle_cover.glb",
+   "bytes": 643440,
+   "sha256": "4a06dc8a291575d8961d8c5c1d9869a3f970ac6b7aedacc6567f28588e88c764",
+   "meshes": [
+    {
+     "name": "_tb_cover",
+     "verts": 255,
+     "min": [
+      -2.556151123046875,
+      -0.13453232765197753,
+      2.302859649658203
+     ],
+     "max": [
+      -2.306980895996094,
+      0.09651415824890137,
+      2.5557263183593752
+     ],
+     "dims": [
+      0.2492,
+      0.231,
+      0.2529
+     ],
+     "center": [
+      -2.4316,
+      -0.019,
+      2.4293
+     ]
+    }
+   ],
+   "bones": {
+    "root": {
+     "translation": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone49": {
+     "translation": [
+      -2.4899356079101564,
+      5.528851370326972e-16,
+      2.489973297119141
+     ],
+     "rotation_quat_xyzw": [
+      -2.3841857910156025e-07,
+      0.0,
+      0.0,
+      0.9999999999999716
+     ]
+    }
+   },
+   "materials": [
+    "2k26_tb_cover_color"
+   ],
+   "images": 2
+  },
+  "corner_post": {
+   "file": "corner_post.glb",
+   "bytes": 138936,
+   "sha256": "ae843a5bb135a844356b2bc00720cb729d792fa27f42f4b794ca4e37680ba0ba",
+   "meshes": [
+    {
+     "name": "_ar_post",
+     "verts": 1788,
+     "min": [
+      -3.065553894042969,
+      -0.02500000238418579,
+      2.8196844482421874
+     ],
+     "max": [
+      -2.8194705200195314,
+      2.464716339111328,
+      3.0657684326171877
+     ],
+     "dims": [
+      0.2461,
+      2.4897,
+      0.2461
+     ],
+     "center": [
+      -2.9425,
+      1.2199,
+      2.9427
+     ]
+    }
+   ],
+   "bones": {
+    "root": {
+     "translation": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone01": {
+     "translation": [
+      -2.9425143432617187,
+      1.11,
+      2.94291015625
+     ],
+     "rotation_quat_xyzw": [
+      -1.1102230246251565e-16,
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   },
+   "materials": [
+    "2k26_rin_pos00_color"
+   ],
+   "images": 1
+  },
+  "rope": {
+   "file": "rope.glb",
+   "bytes": 524680,
+   "sha256": "dcfc38bc35ab54f4f35f45fc40670e4fa3081c3d3616089935e9bb6efd676967",
+   "meshes": [
+    {
+     "name": "_rope",
+     "verts": 2457,
+     "min": [
+      -2.515810241699219,
+      -0.016217719316482544,
+      -0.016124093532562257
+     ],
+     "max": [
+      2.5158364868164065,
+      0.015987305641174315,
+      0.016401865482330323
+     ],
+     "dims": [
+      5.0316,
+      0.0322,
+      0.0325
+     ],
+     "center": [
+      0.0,
+      -0.0001,
+      0.0001
+     ]
+    },
+    {
+     "name": "_rope_low",
+     "verts": 243,
+     "min": [
+      -2.5158094787597656,
+      -0.015996854305267334,
+      -0.015996854305267334
+     ],
+     "max": [
+      2.5158363342285157,
+      0.015996850728988647,
+      0.01599684715270996
+     ],
+     "dims": [
+      5.0316,
+      0.032,
+      0.032
+     ],
+     "center": [
+      0.0,
+      -0.0,
+      -0.0
+     ]
+    }
+   ],
+   "bones": {
+    "_root": {
+     "translation": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone73": {
+     "translation": [
+      2.4960302734375,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone72": {
+     "translation": [
+      2.288465270996094,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone71": {
+     "translation": [
+      2.080025177001953,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone70": {
+     "translation": [
+      1.8724604797363282,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone69": {
+     "translation": [
+      1.6640200805664063,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone68": {
+     "translation": [
+      1.4564553833007812,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone67": {
+     "translation": [
+      1.2480149841308594,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone66": {
+     "translation": [
+      1.040450439453125,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone65": {
+     "translation": [
+      0.8320100402832031,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone64": {
+     "translation": [
+      0.6235695648193359,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone63": {
+     "translation": [
+      0.41600502014160157,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone62": {
+     "translation": [
+      0.20844039916992188,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone61": {
+     "translation": [
+      2.580854343250394e-05,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone60": {
+     "translation": [
+      -0.20756460189819337,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone59": {
+     "translation": [
+      -0.41600502014160157,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone58": {
+     "translation": [
+      -0.6235695648193359,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone57": {
+     "translation": [
+      -0.8320100402832031,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone56": {
+     "translation": [
+      -1.0395746612548828,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone55": {
+     "translation": [
+      -1.2480149841308594,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone54": {
+     "translation": [
+      -1.4555795288085938,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone53": {
+     "translation": [
+      -1.6640200805664063,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone52": {
+     "translation": [
+      -1.8715846252441406,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone51": {
+     "translation": [
+      -2.080024871826172,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone50": {
+     "translation": [
+      -2.2875897216796877,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone49": {
+     "translation": [
+      -2.496004180908203,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   },
+   "materials": [
+    "2k26_rope_color"
+   ],
+   "images": 2
+  },
+  "led_corner_post": {
+   "file": "led_corner_post.glb",
+   "bytes": 1205620,
+   "sha256": "aa7e3bc4897484505fad68e91ca06f63ab8b072b29d1c1a50b6dce04b306ed9e",
+   "meshes": [
+    {
+     "name": "_movie_817",
+     "verts": 72,
+     "min": [
+      -3.0504779052734374,
+      0.0014920896291732788,
+      -3.0504776000976563
+     ],
+     "max": [
+      3.0504772949218752,
+      2.465140075683594,
+      3.050478515625
+     ],
+     "dims": [
+      6.101,
+      2.4636,
+      6.101
+     ],
+     "center": [
+      -0.0,
+      1.2333,
+      0.0
+     ]
+    },
+    {
+     "name": "_movie_818",
+     "verts": 72,
+     "min": [
+      -3.0504779052734374,
+      0.0014920896291732788,
+      -3.0504776000976563
+     ],
+     "max": [
+      3.0504772949218752,
+      2.465140075683594,
+      3.050478515625
+     ],
+     "dims": [
+      6.101,
+      2.4636,
+      6.101
+     ],
+     "center": [
+      -0.0,
+      1.2333,
+      0.0
+     ]
+    },
+    {
+     "name": "LED_Corner_Post",
+     "verts": 3386,
+     "min": [
+      -3.0487991333007813,
+      -4.902824226791191e-16,
+      -3.0487985229492187
+     ],
+     "max": [
+      3.0487994384765624,
+      2.469266815185547,
+      3.0487991333007813
+     ],
+     "dims": [
+      6.0976,
+      2.4693,
+      6.0976
+     ],
+     "center": [
+      0.0,
+      1.2346,
+      0.0
+     ]
+    },
+    {
+     "name": "_caa_scroll",
+     "verts": 72,
+     "min": [
+      -3.0504779052734374,
+      0.0014920896291732788,
+      -3.0504776000976563
+     ],
+     "max": [
+      3.0504772949218752,
+      2.465140075683594,
+      3.050478515625
+     ],
+     "dims": [
+      6.101,
+      2.4636,
+      6.101
+     ],
+     "center": [
+      -0.0,
+      1.2333,
+      0.0
+     ]
+    }
+   ],
+   "bones": {
+    "root": {
+     "translation": [
+      0.0,
+      0.0,
+      -0.0
+     ],
+     "rotation_quat_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone01": {
+     "translation": [
+      -2.9425143432617187,
+      1.11,
+      2.94291015625
+     ],
+     "rotation_quat_xyzw": [
+      -1.1102230246251565e-16,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone02": {
+     "translation": [
+      -2.9425143432617187,
+      1.11,
+      -2.9429998779296875
+     ],
+     "rotation_quat_xyzw": [
+      -1.1102230246251565e-16,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone03": {
+     "translation": [
+      2.9429998779296875,
+      1.11,
+      -2.9429998779296875
+     ],
+     "rotation_quat_xyzw": [
+      -1.1102230246251565e-16,
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    "bone04": {
+     "translation": [
+      2.9429998779296875,
+      1.11,
+      2.94291015625
+     ],
+     "rotation_quat_xyzw": [
+      -1.1102230246251565e-16,
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   },
+   "materials": [
+    "2k26_LED_Bulb_01_color",
+    "2k26_LED_post_color",
+    "2k26_caa_ptn_1_color"
+   ],
+   "images": 6
+  }
+ },
+ "derived": {
+  "post_center_abs_m": 2.9425,
+  "post_center_note": "CORRECTION to parameters.json/task brief: post CENTRES are +-2.9425 (corner_post bbox centre + led_corner_post bones bone01..04 at +-2.9425/2.9430); +-3.0505 is the LED post OUTER bbox extent, not the centre",
+  "post_section_m": 0.2461,
+  "post_inner_corner_abs_m": 2.8194,
+  "rope_line_m": 2.516,
+  "rope_corner_diag_m": 3.5582,
+  "cover_center_diag_m": 3.4372,
+  "turnbuckle_center_diag_m": 3.7942,
+  "post_center_diag_m": 4.1615,
+  "cover_y_span_m": [
+   -0.13453232765197753,
+   0.09651415824890137
+  ],
+  "cover_y_note": "pad hangs 0.1345 below / 0.0965 above rope centreline (centre -0.019): do NOT re-centre vertically, y=rope height as-is",
+  "turnbuckle_y_span_m": [
+   -0.04534337043762207,
+   0.04488125801086426
+  ],
+  "orientation": "both pieces lie on the corner diagonal: turnbuckle bone01 (-2.903,0,2.902, post end) -> bone02 (-2.490,0,2.490, rope end), quat y=0.3827 = 45deg about Y; cover bone49 (-2.490,0,2.490); perpendicular width: hardware 0.051m, pad 0.241m",
+  "rope_heights_m": [
+   1.52,
+   1.92,
+   2.32
+  ],
+  "rope_heights_exact_m": [
+   1.5168,
+   1.9168,
+   2.3168
+  ]
+ },
+ "diagnosis_previous_float": {
+  "cause": "origin offset double-applied (not scale: scale was 1 and dims are correct metres). Cover is baked at arena corner centre (-2.4316,-2.4293 Blender), but render_arena.py also translated it to a guessed (+-2.68,+-2.68) and instanced it per rope-side-end (24 covers, not 12)",
+  "resulting_cover_centres_blender_xy_per_height": [
+   [
+    -5.112,
+    -5.109
+   ],
+   [
+    0.248,
+    -5.109
+   ],
+   [
+    5.109,
+    -5.112
+   ],
+   [
+    5.109,
+    0.248
+   ],
+   [
+    -0.248,
+    5.109
+   ],
+   [
+    5.112,
+    5.109
+   ],
+   [
+    -5.109,
+    -0.248
+   ],
+   [
+    -5.109,
+    5.112
+   ]
+  ],
+  "effect": "centres land at |coord| ~5.11m on one axis (outside apron_outer 3.1, over floor/barricade gap) at rope height = floating pads; arena_measure.txt also polluted dims (3.5072x3.5557x2.0) by including the Blender-import Icosphere dummy (+-0.951/+-1/+-1), hiding the true 0.2492x0.2529x0.231 pad",
+  "fix": "position=[0,rope_height,0], rotation about ring-centre origin only, 4 corners x 3 heights = 12 covers + 12 hardware; hide Icosphere/GI_ dummies"
+ },
+ "corners": [
+  {
+   "corner": 0,
+   "rotation_y_deg": 0,
+   "rotation_z_blender_deg": 0,
+   "turnbuckle_center_xz": [
+    -2.6827,
+    2.6831
+   ],
+   "cover_center_xz": [
+    -2.4316,
+    2.4293
+   ],
+   "post_center_xz": [
+    -2.9425,
+    2.9427
+   ],
+   "blender_cover_center_xy": [
+    -2.4316,
+    -2.4293
+   ]
+  },
+  {
+   "corner": 1,
+   "rotation_y_deg": 90,
+   "rotation_z_blender_deg": 90,
+   "turnbuckle_center_xz": [
+    2.6831,
+    2.6827
+   ],
+   "cover_center_xz": [
+    2.4293,
+    2.4316
+   ],
+   "post_center_xz": [
+    2.9427,
+    2.9425
+   ],
+   "blender_cover_center_xy": [
+    2.4293,
+    -2.4316
+   ]
+  },
+  {
+   "corner": 2,
+   "rotation_y_deg": 180,
+   "rotation_z_blender_deg": 180,
+   "turnbuckle_center_xz": [
+    2.6827,
+    -2.6831
+   ],
+   "cover_center_xz": [
+    2.4316,
+    -2.4293
+   ],
+   "post_center_xz": [
+    2.9425,
+    -2.9427
+   ],
+   "blender_cover_center_xy": [
+    2.4316,
+    2.4293
+   ]
+  },
+  {
+   "corner": 3,
+   "rotation_y_deg": 270,
+   "rotation_z_blender_deg": 270,
+   "turnbuckle_center_xz": [
+    -2.6831,
+    -2.6827
+   ],
+   "cover_center_xz": [
+    -2.4293,
+    -2.4316
+   ],
+   "post_center_xz": [
+    -2.9427,
+    -2.9425
+   ],
+   "blender_cover_center_xy": [
+    -2.4293,
+    2.4316
+   ]
+  }
+ ],
+ "instances": [
+  {
+   "piece": "turnbuckle.glb",
+   "corner": 0,
+   "rope_height_m": 1.52,
+   "three_js": {
+    "position": [
+     0,
+     1.52,
+     0
+    ],
+    "rotation_y_deg": 0,
+    "scale": 1
+   },
+   "blender": {
+    "location": [
+     0,
+     0,
+     1.52
+    ],
+    "rotation_z_deg": 0,
+    "scale": 1
+   },
+   "resulting_center_xz": [
+    -2.6827,
+    2.6831
+   ]
+  },
+  {
+   "piece": "turnbuckle_cover.glb",
+   "corner": 0,
+   "rope_height_m": 1.52,
+   "three_js": {
+    "position": [
+     0,
+     1.52,
+     0
+    ],
+    "rotation_y_deg": 0,
+    "scale": 1
+   },
+   "blender": {
+    "location": [
+     0,
+     0,
+     1.52
+    ],
+    "rotation_z_deg": 0,
+    "scale": 1
+   },
+   "resulting_center_xz": [
+    -2.4316,
+    2.4293
+   ]
+  },
+  {
+   "piece": "turnbuckle.glb",
+   "corner": 0,
+   "rope_height_m": 1.92,
+   "three_js": {
+    "position": [
+     0,
+     1.92,
+     0
+    ],
+    "rotation_y_deg": 0,
+    "scale": 1
+   },
+   "blender": {
+    "location": [
+     0,
+     0,
+     1.92
+    ],
+    "rotation_z_deg": 0,
+    "scale": 1
+   },
+   "resulting_center_xz": [
+    -2.6827,
+    2.6831
+   ]
+  },
+  {
+   "piece": "turnbuckle_cover.glb",
+   "corner": 0,
+   "rope_height_m": 1.92,
+   "three_js": {
+    "position": [
+     0,
+     1.92,
+     0
+    ],
+    "rotation_y_deg": 0,
+    "scale": 1
+   },
+   "blender": {
+    "location": [
+     0,
+     0,
+     1.92
+    ],
+    "rotation_z_deg": 0,
+    "scale": 1
+   },
+   "resulting_center_xz": [
+    -2.4316,
+    2.4293
+   ]
+  },
+  {
+   "piece": "turnbuckle.glb",
+   "corner": 0,
+   "rope_height_m": 2.32,
+   "three_js": {
+    "position": [
+     0,
+     2.32,
+     0
+    ],
+    "rotation_y_deg": 0,
+    "scale": 1
+   },
+   "blender": {
+    "location": [
+     0,
+     0,
+     2.32
+    ],
+    "rotation_z_deg": 0,
+    "scale": 1
+   },
+   "resulting_center_xz": [
+    -2.6827,
+    2.6831
+   ]
+  },
+  {
+   "piece": "turnbuckle_cover.glb",
+   "corner": 0,
+   "rope_height_m": 2.32,
+   "three_js": {
+    "position": [
+     0,
+     2.32,
+     0
+    ],
+    "rotation_y_deg": 0,
+    "scale": 1
+   },
+   "blender": {
+    "location": [
+     0,
+     0,
+     2.32
+    ],
+    "rotation_z_deg": 0,
+    "scale": 1
+   },
+   "resulting_center_xz": [
+    -2.4316,
+    2.4293
+   ]
+  },
+  {
+   "piece": "turnbuckle.glb",
+   "corner": 1,
+   "rope_height_m": 1.52,
+   "three_js": {
+    "position": [
+     0,
+     1.52,
+     0
+    ],
+    "rotation_y_deg": 90,
+    "scale": 1
+   },
+   "blender": {
+    "location": [
+     0,
+     0,
+     1.52
+    ],
+    "rotation_z_deg": 90,
+    "scale": 1
+   },
+   "resulting_center_xz": [
+    2.6831,
+    2.6827
+   ]
+  },
+  {
+   "piece": "turnbuckle_cover.glb",
+   "corner": 1,
+   "rope_height_m": 1.52,
+   "three_js": {
+    "position": [
+     0,
+     1.52,
+     0
+    ],
+    "rotation_y_deg": 90,
+    "scale": 1
+   },
+   "blender": {
+    "location": [
+     0,
+     0,
+     1.52
+    ],
+    "rotation_z_deg": 90,
+    "scale": 1
+   },
+   "resulting_center_xz": [
+    2.4293,
+    2.4316
+   ]
+  },
+  {
+   "piece": "turnbuckle.glb",
+   "corner": 1,
+   "rope_height_m": 1.92,
+   "three_js": {
+    "position": [
+     0,
+     1.92,
+     0
+    ],
+    "rotation_y_deg": 90,
+    "scale": 1
+   },
+   "blender": {
+    "location": [
+     0,
+     0,
+     1.92
+    ],
+    "rotation_z_deg": 90,
+    "scale": 1
+   },
+   "resulting_center_xz": [
+    2.6831,
+    2.6827
+   ]
+  },
+  {
+   "piece": "turnbuckle_cover.glb",
+   "corner": 1,
+   "rope_height_m": 1.92,
+   "three_js": {
+    "position": [
+     0,
+     1.92,
+     0
+    ],
+    "rotation_y_deg": 90,
+    "scale": 1
+   },
+   "blender": {
+    "location": [
+     0,
+     0,
+     1.92
+    ],
+    "rotation_z_deg": 90,
+    "scale": 1
+   },
+   "resulting_center_xz": [
+    2.4293,
+    2.4316
+   ]
+  },
+  {
+   "piece": "turnbuckle.glb",
+   "corner": 1,
+   "rope_height_m": 2.32,
+   "three_js": {
+    "position": [
+     0,
+     2.32,
+     0
+    ],
+    "rotation_y_deg": 90,
+    "scale": 1
+   },
+   "blender": {
+    "location": [
+     0,
+     0,
+     2.32
+    ],
+    "rotation_z_deg": 90,
+    "scale": 1
+   },
+   "resulting_center_xz": [
+    2.6831,
+    2.6827
+   ]
+  },
+  {
+   "piece": "turnbuckle_cover.glb",
+   "corner": 1,
+   "rope_height_m": 2.32,
+   "three_js": {
+    "position": [
+     0,
+     2.32,
+     0
+    ],
+    "rotation_y_deg": 90,
+    "scale": 1
+   },
+   "blender": {
+    "location": [
+     0,
+     0,
+     2.32
+    ],
+    "rotation_z_deg": 90,
+    "scale": 1
+   },
+   "resulting_center_xz": [
+    2.4293,
+    2.4316
+   ]
+  },
+  {
+   "piece": "turnbuckle.glb",
+   "corner": 2,
+   "rope_height_m": 1.52,
+   "three_js": {
+    "position": [
+     0,
+     1.52,
+     0
+    ],
+    "rotation_y_deg": 180,
+    "scale": 1
+   },
+   "blender": {
+    "location": [
+     0,
+     0,
+     1.52
+    ],
+    "rotation_z_deg": 180,
+    "scale": 1
+   },
+   "resulting_center_xz": [
+    2.6827,
+    -2.6831
+   ]
+  },
+  {
+   "piece": "turnbuckle_cover.glb",
+   "corner": 2,
+   "rope_height_m": 1.52,
+   "three_js": {
+    "position": [
+     0,
+     1.52,
+     0
+    ],
+    "rotation_y_deg": 180,
+    "scale": 1
+   },
+   "blender": {
+    "location": [
+     0,
+     0,
+     1.52
+    ],
+    "rotation_z_deg": 180,
+    "scale": 1
+   },
+   "resulting_center_xz": [
+    2.4316,
+    -2.4293
+   ]
+  },
+  {
+   "piece": "turnbuckle.glb",
+   "corner": 2,
+   "rope_height_m": 1.92,
+   "three_js": {
+    "position": [
+     0,
+     1.92,
+     0
+    ],
+    "rotation_y_deg": 180,
+    "scale": 1
+   },
+   "blender": {
+    "location": [
+     0,
+     0,
+     1.92
+    ],
+    "rotation_z_deg": 180,
+    "scale": 1
+   },
+   "resulting_center_xz": [
+    2.6827,
+    -2.6831
+   ]
+  },
+  {
+   "piece": "turnbuckle_cover.glb",
+   "corner": 2,
+   "rope_height_m": 1.92,
+   "three_js": {
+    "position": [
+     0,
+     1.92,
+     0
+    ],
+    "rotation_y_deg": 180,
+    "scale": 1
+   },
+   "blender": {
+    "location": [
+     0,
+     0,
+     1.92
+    ],
+    "rotation_z_deg": 180,
+    "scale": 1
+   },
+   "resulting_center_xz": [
+    2.4316,
+    -2.4293
+   ]
+  },
+  {
+   "piece": "turnbuckle.glb",
+   "corner": 2,
+   "rope_height_m": 2.32,
+   "three_js": {
+    "position": [
+     0,
+     2.32,
+     0
+    ],
+    "rotation_y_deg": 180,
+    "scale": 1
+   },
+   "blender": {
+    "location": [
+     0,
+     0,
+     2.32
+    ],
+    "rotation_z_deg": 180,
+    "scale": 1
+   },
+   "resulting_center_xz": [
+    2.6827,
+    -2.6831
+   ]
+  },
+  {
+   "piece": "turnbuckle_cover.glb",
+   "corner": 2,
+   "rope_height_m": 2.32,
+   "three_js": {
+    "position": [
+     0,
+     2.32,
+     0
+    ],
+    "rotation_y_deg": 180,
+    "scale": 1
+   },
+   "blender": {
+    "location": [
+     0,
+     0,
+     2.32
+    ],
+    "rotation_z_deg": 180,
+    "scale": 1
+   },
+   "resulting_center_xz": [
+    2.4316,
+    -2.4293
+   ]
+  },
+  {
+   "piece": "turnbuckle.glb",
+   "corner": 3,
+   "rope_height_m": 1.52,
+   "three_js": {
+    "position": [
+     0,
+     1.52,
+     0
+    ],
+    "rotation_y_deg": 270,
+    "scale": 1
+   },
+   "blender": {
+    "location": [
+     0,
+     0,
+     1.52
+    ],
+    "rotation_z_deg": 270,
+    "scale": 1
+   },
+   "resulting_center_xz": [
+    -2.6831,
+    -2.6827
+   ]
+  },
+  {
+   "piece": "turnbuckle_cover.glb",
+   "corner": 3,
+   "rope_height_m": 1.52,
+   "three_js": {
+    "position": [
+     0,
+     1.52,
+     0
+    ],
+    "rotation_y_deg": 270,
+    "scale": 1
+   },
+   "blender": {
+    "location": [
+     0,
+     0,
+     1.52
+    ],
+    "rotation_z_deg": 270,
+    "scale": 1
+   },
+   "resulting_center_xz": [
+    -2.4293,
+    -2.4316
+   ]
+  },
+  {
+   "piece": "turnbuckle.glb",
+   "corner": 3,
+   "rope_height_m": 1.92,
+   "three_js": {
+    "position": [
+     0,
+     1.92,
+     0
+    ],
+    "rotation_y_deg": 270,
+    "scale": 1
+   },
+   "blender": {
+    "location": [
+     0,
+     0,
+     1.92
+    ],
+    "rotation_z_deg": 270,
+    "scale": 1
+   },
+   "resulting_center_xz": [
+    -2.6831,
+    -2.6827
+   ]
+  },
+  {
+   "piece": "turnbuckle_cover.glb",
+   "corner": 3,
+   "rope_height_m": 1.92,
+   "three_js": {
+    "position": [
+     0,
+     1.92,
+     0
+    ],
+    "rotation_y_deg": 270,
+    "scale": 1
+   },
+   "blender": {
+    "location": [
+     0,
+     0,
+     1.92
+    ],
+    "rotation_z_deg": 270,
+    "scale": 1
+   },
+   "resulting_center_xz": [
+    -2.4293,
+    -2.4316
+   ]
+  },
+  {
+   "piece": "turnbuckle.glb",
+   "corner": 3,
+   "rope_height_m": 2.32,
+   "three_js": {
+    "position": [
+     0,
+     2.32,
+     0
+    ],
+    "rotation_y_deg": 270,
+    "scale": 1
+   },
+   "blender": {
+    "location": [
+     0,
+     0,
+     2.32
+    ],
+    "rotation_z_deg": 270,
+    "scale": 1
+   },
+   "resulting_center_xz": [
+    -2.6831,
+    -2.6827
+   ]
+  },
+  {
+   "piece": "turnbuckle_cover.glb",
+   "corner": 3,
+   "rope_height_m": 2.32,
+   "three_js": {
+    "position": [
+     0,
+     2.32,
+     0
+    ],
+    "rotation_y_deg": 270,
+    "scale": 1
+   },
+   "blender": {
+    "location": [
+     0,
+     0,
+     2.32
+    ],
+    "rotation_z_deg": 270,
+    "scale": 1
+   },
+   "resulting_center_xz": [
+    -2.4293,
+    -2.4316
+   ]
+  }
+ ],
+ "instance_count": {
+  "turnbuckle": 12,
+  "turnbuckle_cover": 12
+ },
+ "fetch_list_missing": [
+  "turnbuckle_cover colour/logo variants per show/arena set (only 2k26_tb_cover_color held; e.g. WM41/other-event pads matching held 9404/9409/9422 announcer tables)",
+  "arena2k26_lod.glb in-situ full arena (HANDOFF fetch #1) to verify pad/hardware against the assembled ring, incl. whether a movie/LED cover variant exists like led_corner_post _movie_817/818",
+  "J_Cam1/J_Cam2/J_Cam*_fov/J_Cam_Offset animation tracks (rest pose all-zero in atlas_175_skeleton.json; extraction SKIP regex drops J_Cam*) for authored per-move camera",
+  "NOT missing: connecting strap/chain - largest turnbuckle island (81 verts) spans the full diagonal -2.869..-2.529; pad+hardware are complete for a standard corner"
+ ]
+}
