@@ -8,7 +8,7 @@ import { chromium } from '/home/hatch/workspace/m-endorphin-lanes/prototype/node
 import fs from 'node:fs';
 const ROOT = '/home/hatch/workspace/m-endorphin/playable3d';
 const FRAMES = process.env.FRAMES_DIR || '/tmp/playable3d-frames';
-const FPS = 30, SECONDS = Number(process.env.SECONDS || 28);
+const FPS = 30, SECONDS = Number(process.env.SECONDS || 100);
 const START = Number(process.env.SEG_START || 0);
 const COUNT = Number(process.env.SEG_COUNT || FPS * SECONDS);
 fs.mkdirSync(FRAMES, { recursive: true });
@@ -21,11 +21,12 @@ page.on('pageerror', e => console.log('PAGEERROR', e.message));
 await page.goto('file://' + ROOT + '/index.html?demo=1&capture=1',
   { waitUntil: 'domcontentloaded', timeout: 90000 });
 await page.waitForFunction(() => window.__step, null, { timeout: 90000 });
+const STEP_N = Number(process.env.STEP_N || 1);
 if (START > 0) await page.evaluate(n => window.__step(n, false), START);
 const cdp = await page.context().newCDPSession(page);
 const log = [];
 for (let i = START; i < START + COUNT; i++) {
-  await page.evaluate(() => window.__step(1)); // 2 x 1/60 sim steps = 1/30 s
+  await page.evaluate(n => window.__step(n), STEP_N); // STEP_N=2 => 15 fps capture
   const r = await cdp.send('Page.captureScreenshot',
     { format: 'jpeg', quality: 82, fromSurface: true });
   fs.writeFileSync(`${FRAMES}/f${String(i).padStart(4, '0')}.jpg`,

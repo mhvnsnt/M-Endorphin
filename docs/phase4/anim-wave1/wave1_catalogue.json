@@ -1,0 +1,2208 @@
+[
+ {
+  "guide_file": "guide_clothesline_motion42556_clothesline-14_166f_64EC6B67-1A77237F.json",
+  "family": "clothesline",
+  "motion_id": 42556,
+  "file_given_name": "Clothesline 14",
+  "label": "variant segment pair of 'Clothesline 14' (motion 42556), branch identity unknown; file-given name kept, not presented as plain/generic clothesline",
+  "a_clip": "64EC6B6798AA4671",
+  "d_clip": "1A77237F614677D2",
+  "frames": 166,
+  "duration_s": 2.767,
+  "alignment_mode": "defender_at_attacker_j_opponent_frame0_yaw_rotated",
+  "closest": {
+   "dist_m": 0.178,
+   "frame": 25,
+   "pair": "elR->head",
+   "first_within_0.45m_frame": 2,
+   "initial_pelvis_separation_m": 0.9
+  },
+  "relative_yaw_deg": 180.0,
+  "facing_check": {
+   "attacker_facing_2k": [
+    0.005,
+    -0.0,
+    1.0
+   ],
+   "defender_facing_2k": [
+    0.27,
+    0.0,
+    -0.963
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 26.8,
+   "defender_facing_vs_direction_to_attacker_deg": 10.9,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 2.64,
+  "a_pelvis_y_min": 0.29,
+  "d_travel_m": 0.94,
+  "d_pelvis_y_min": 0.03
+ },
+ {
+  "guide_file": "guide_clothesline_motion42610_clothesline-12_191f_78223E70_single.json",
+  "family": "clothesline",
+  "motion_id": 42610,
+  "file_given_name": "Clothesline 12",
+  "label": "variant segment single of 'Clothesline 12' (motion 42610), branch identity unknown; file-given name kept, not presented as plain/generic clothesline",
+  "a_clip": "78223E70CD0F7FB6",
+  "d_clip": null,
+  "frames": 191,
+  "duration_s": 3.183,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    0.143,
+    -0.0,
+    0.99
+   ]
+  },
+  "a_travel_m": 1.87,
+  "a_pelvis_y_min": 0.12,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_clothesline_motion50469_short-arm-clothesline-1_221f_6CB53227_single.json",
+  "family": "clothesline",
+  "motion_id": 50469,
+  "file_given_name": "Short-Arm Clothesline 1",
+  "label": "variant segment single of 'Short-Arm Clothesline 1' (motion 50469), branch identity unknown; file-given name kept, not presented as plain/generic clothesline",
+  "a_clip": "6CB5322785C75B14",
+  "d_clip": null,
+  "frames": 221,
+  "duration_s": 3.683,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    -0.07,
+    0.0,
+    0.998
+   ]
+  },
+  "a_travel_m": 1.45,
+  "a_pelvis_y_min": 0.8,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_big_boot_motion42569_big-boot-10_176f_26B5202E-C6422827.json",
+  "family": "big_boot",
+  "motion_id": 42569,
+  "file_given_name": "Big Boot 10",
+  "label": "variant segment pair of 'Big Boot 10' (motion 42569), branch identity unknown; file-given name kept, not presented as plain/generic big_boot",
+  "a_clip": "26B5202E16331957",
+  "d_clip": "C642282796F7B9B4",
+  "frames": 176,
+  "duration_s": 2.933,
+  "alignment_mode": "defender_at_attacker_j_opponent_frame0_yaw_rotated",
+  "closest": {
+   "dist_m": 0.0732,
+   "frame": 44,
+   "pair": "kneeL->chest",
+   "first_within_0.45m_frame": 20,
+   "initial_pelvis_separation_m": 1.512
+  },
+  "relative_yaw_deg": 201.7,
+  "facing_check": {
+   "attacker_facing_2k": [
+    -0.234,
+    0.0,
+    0.972
+   ],
+   "defender_facing_2k": [
+    -0.524,
+    0.0,
+    -0.852
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 7.7,
+   "defender_facing_vs_direction_to_attacker_deg": 37.4,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 2.65,
+  "a_pelvis_y_min": 0.42,
+  "d_travel_m": 1.73,
+  "d_pelvis_y_min": 0.1
+ },
+ {
+  "guide_file": "guide_big_boot_motion42597_big-boot-12_156f_C79B14F2-FD4E1CD9.json",
+  "family": "big_boot",
+  "motion_id": 42597,
+  "file_given_name": "Big Boot 12",
+  "label": "variant segment pair of 'Big Boot 12' (motion 42597), branch identity unknown; file-given name kept, not presented as plain/generic big_boot",
+  "a_clip": "C79B14F20837C6FA",
+  "d_clip": "FD4E1CD9A2F8C879",
+  "frames": 156,
+  "duration_s": 2.6,
+  "alignment_mode": "attacker_at_defender_j_opponent_frame0_yaw_rotated",
+  "closest": {
+   "dist_m": 0.0737,
+   "frame": 14,
+   "pair": "elL->head",
+   "first_within_0.45m_frame": 11,
+   "initial_pelvis_separation_m": 1.655
+  },
+  "relative_yaw_deg": 180.0,
+  "facing_check": {
+   "attacker_facing_2k": [
+    -0.105,
+    0.0,
+    0.994
+   ],
+   "defender_facing_2k": [
+    0.152,
+    0.0,
+    -0.988
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 174.1,
+   "defender_facing_vs_direction_to_attacker_deg": 176.8,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 1.32,
+  "a_pelvis_y_min": 0.87,
+  "d_travel_m": 1.79,
+  "d_pelvis_y_min": 0.07
+ },
+ {
+  "guide_file": "guide_spear_motion42552_spear-11_239f_6C613A25-7715F240.json",
+  "family": "spear",
+  "motion_id": 42552,
+  "file_given_name": "Spear 11",
+  "label": "variant segment pair of 'Spear 11' (motion 42552), branch identity unknown; file-given name kept, not presented as plain/generic spear",
+  "a_clip": "6C613A25E1B43B5D",
+  "d_clip": "7715F2401EABBA9E",
+  "frames": 239,
+  "duration_s": 3.983,
+  "alignment_mode": "defender_at_attacker_j_opponent_frame0_yaw_rotated",
+  "closest": {
+   "dist_m": 0.0527,
+   "frame": 9,
+   "pair": "shL->pelvis",
+   "first_within_0.45m_frame": 1,
+   "initial_pelvis_separation_m": 1.042
+  },
+  "relative_yaw_deg": -180.0,
+  "facing_check": {
+   "attacker_facing_2k": [
+    -0.183,
+    0.0,
+    0.983
+   ],
+   "defender_facing_2k": [
+    0.161,
+    0.0,
+    -0.987
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 10.1,
+   "defender_facing_vs_direction_to_attacker_deg": 8.8,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 2.96,
+  "a_pelvis_y_min": 0.08,
+  "d_travel_m": 1.15,
+  "d_pelvis_y_min": 0.07
+ },
+ {
+  "guide_file": "guide_spear_motion42635_spear-18_96f_0CC9CB28-6CFFD72F.json",
+  "family": "spear",
+  "motion_id": 42635,
+  "file_given_name": "Spear 18",
+  "label": "variant segment pair of 'Spear 18' (motion 42635), branch identity unknown; file-given name kept, not presented as plain/generic spear",
+  "a_clip": "0CC9CB2891187909",
+  "d_clip": "6CFFD72F10204C8A",
+  "frames": 96,
+  "duration_s": 1.6,
+  "alignment_mode": "attacker_at_defender_j_opponent_frame0_yaw_rotated",
+  "closest": {
+   "dist_m": 0.0624,
+   "frame": 16,
+   "pair": "elR->pelvis",
+   "first_within_0.45m_frame": 0,
+   "initial_pelvis_separation_m": 0.57
+  },
+  "relative_yaw_deg": -133.9,
+  "facing_check": {
+   "attacker_facing_2k": [
+    0.025,
+    -0.0,
+    1.0
+   ],
+   "defender_facing_2k": [
+    -0.647,
+    0.0,
+    -0.763
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 136.6,
+   "defender_facing_vs_direction_to_attacker_deg": 175.5,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 0.23,
+  "a_pelvis_y_min": 0.04,
+  "d_travel_m": 0.28,
+  "d_pelvis_y_min": 0.27
+ },
+ {
+  "guide_file": "guide_spear_motion54_running-forearm-vs-apron_311f_FB7035FF_single.json",
+  "family": "spear",
+  "motion_id": 54,
+  "file_given_name": "Basement Dropkick vs Apron / Running Forearm vs Apron / Spear vs Apron",
+  "label": "variant segment single of 'Running Forearm vs Apron' (motion 54), branch identity unknown; file-given name kept, not presented as plain/generic spear",
+  "a_clip": "FB7035FF45875C7E",
+  "d_clip": null,
+  "frames": 311,
+  "duration_s": 5.183,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    -0.244,
+    0.0,
+    0.97
+   ]
+  },
+  "a_travel_m": 2.47,
+  "a_pelvis_y_min": 0.05,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_lariat_motion42670_running-lariat_230f_3B39B104-9BAD290A.json",
+  "family": "lariat",
+  "motion_id": 42670,
+  "file_given_name": "Running Lariat",
+  "label": "variant segment pair of 'Running Lariat' (motion 42670), branch identity unknown; file-given name kept, not presented as plain/generic lariat",
+  "a_clip": "3B39B104564DEB60",
+  "d_clip": "9BAD290AD58A2483",
+  "frames": 230,
+  "duration_s": 3.833,
+  "alignment_mode": "defender_at_attacker_j_opponent_frame0_yaw_rotated",
+  "closest": {
+   "dist_m": 0.1136,
+   "frame": 11,
+   "pair": "haR->head",
+   "first_within_0.45m_frame": 0,
+   "initial_pelvis_separation_m": 0.808
+  },
+  "relative_yaw_deg": 178.1,
+  "facing_check": {
+   "attacker_facing_2k": [
+    0.277,
+    -0.0,
+    0.961
+   ],
+   "defender_facing_2k": [
+    0.266,
+    0.0,
+    -0.964
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 14.1,
+   "defender_facing_vs_direction_to_attacker_deg": 45.6,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 2.05,
+  "a_pelvis_y_min": 0.89,
+  "d_travel_m": 0.95,
+  "d_pelvis_y_min": 0.03
+ },
+ {
+  "guide_file": "guide_lariat_motion50577_short-arm-lariat-2_321f_8F69C829-5B042C42.json",
+  "family": "lariat",
+  "motion_id": 50577,
+  "file_given_name": "Short-Arm Lariat 2",
+  "label": "variant segment pair of 'Short-Arm Lariat 2' (motion 50577), branch identity unknown; file-given name kept, not presented as plain/generic lariat",
+  "a_clip": "8F69C829AD3BF4FC",
+  "d_clip": "5B042C4213968C4F",
+  "frames": 321,
+  "duration_s": 5.35,
+  "alignment_mode": "attacker_at_defender_j_opponent_frame0_yaw_rotated",
+  "closest": {
+   "dist_m": 0.1439,
+   "frame": 127,
+   "pair": "kneeL->head",
+   "first_within_0.45m_frame": 72,
+   "initial_pelvis_separation_m": 1.051
+  },
+  "relative_yaw_deg": 174.2,
+  "facing_check": {
+   "attacker_facing_2k": [
+    -0.637,
+    0.0,
+    0.771
+   ],
+   "defender_facing_2k": [
+    0.63,
+    0.0,
+    -0.776
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 153.3,
+   "defender_facing_vs_direction_to_attacker_deg": 153.9,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 1.11,
+  "a_pelvis_y_min": 0.84,
+  "d_travel_m": 1.33,
+  "d_pelvis_y_min": 0.04
+ },
+ {
+  "guide_file": "guide_strike_motion42583_running-forearm-smash-3_158f_BB695FE7-5BD737F0.json",
+  "family": "strike",
+  "motion_id": 42583,
+  "file_given_name": "Running Forearm Smash 3",
+  "label": "variant segment pair of 'Running Forearm Smash 3' (motion 42583), branch identity unknown; file-given name kept, not presented as plain/generic strike",
+  "a_clip": "BB695FE7D0728B5C",
+  "d_clip": "5BD737F02709D03F",
+  "frames": 158,
+  "duration_s": 2.633,
+  "alignment_mode": "defender_at_attacker_j_opponent_frame0_yaw_rotated",
+  "closest": {
+   "dist_m": 0.0796,
+   "frame": 23,
+   "pair": "kneeL->kneeL",
+   "first_within_0.45m_frame": 2,
+   "initial_pelvis_separation_m": 1.004
+  },
+  "relative_yaw_deg": 180.0,
+  "facing_check": {
+   "attacker_facing_2k": [
+    -0.379,
+    0.0,
+    0.926
+   ],
+   "defender_facing_2k": [
+    -0.539,
+    0.0,
+    -0.842
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 44.9,
+   "defender_facing_vs_direction_to_attacker_deg": 10.0,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 1.03,
+  "a_pelvis_y_min": 0.07,
+  "d_travel_m": 1.55,
+  "d_pelvis_y_min": -0.34
+ },
+ {
+  "guide_file": "guide_strike_motion42590_rebound-elbow-strike-3_185f_3312F90C-7E4E8103.json",
+  "family": "strike",
+  "motion_id": 42590,
+  "file_given_name": "Rebound Elbow Strike 3",
+  "label": "variant segment pair of 'Rebound Elbow Strike 3' (motion 42590), branch identity unknown; file-given name kept, not presented as plain/generic strike",
+  "a_clip": "3312F90C4C45979B",
+  "d_clip": "7E4E810359660158",
+  "frames": 185,
+  "duration_s": 3.083,
+  "alignment_mode": "as_is_shared_space_no_j_opponent",
+  "closest": {
+   "dist_m": 0.1611,
+   "frame": 9,
+   "pair": "shR->head",
+   "first_within_0.45m_frame": 6,
+   "initial_pelvis_separation_m": 0.808
+  },
+  "relative_yaw_deg": 0.0,
+  "facing_check": {
+   "attacker_facing_2k": [
+    0.986,
+    -0.0,
+    0.165
+   ],
+   "defender_facing_2k": [
+    -0.58,
+    0.0,
+    0.815
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 102.7,
+   "defender_facing_vs_direction_to_attacker_deg": 166.7,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 0.81,
+  "a_pelvis_y_min": 0.9,
+  "d_travel_m": 1.41,
+  "d_pelvis_y_min": 0.07
+ },
+ {
+  "guide_file": "guide_reversal_motion42555_reversal---running-knee-lift-4_226f_3FACEDF6-F47165FF.json",
+  "family": "reversal",
+  "motion_id": 42555,
+  "file_given_name": "Reversal - Running Knee Lift 4 / Running Knee Lift 4",
+  "label": "variant segment pair of 'Reversal - Running Knee Lift 4' (motion 42555), branch identity unknown; file-given name kept, not presented as plain/generic reversal",
+  "a_clip": "3FACEDF6F67E9F18",
+  "d_clip": "F47165FFE95E355B",
+  "frames": 226,
+  "duration_s": 3.767,
+  "alignment_mode": "defender_at_attacker_j_opponent_frame0_yaw_rotated",
+  "closest": {
+   "dist_m": 0.1606,
+   "frame": 94,
+   "pair": "kneeR->pelvis",
+   "first_within_0.45m_frame": 75,
+   "initial_pelvis_separation_m": 3.357
+  },
+  "relative_yaw_deg": -180.0,
+  "facing_check": {
+   "attacker_facing_2k": [
+    -0.637,
+    0.0,
+    0.771
+   ],
+   "defender_facing_2k": [
+    0.637,
+    0.0,
+    -0.771
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 37.8,
+   "defender_facing_vs_direction_to_attacker_deg": 37.8,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 3.8,
+  "a_pelvis_y_min": 0.68,
+  "d_travel_m": 1.72,
+  "d_pelvis_y_min": 0.05
+ },
+ {
+  "guide_file": "guide_reversal_motion42592_reversal---shotgun-dropkick_348f_3658E176_single.json",
+  "family": "reversal",
+  "motion_id": 42592,
+  "file_given_name": "Reversal - Shotgun Dropkick / Shotgun Dropkick (Sync) / Shotgun Dropkick 1",
+  "label": "variant segment single of 'Reversal - Shotgun Dropkick' (motion 42592), branch identity unknown; file-given name kept, not presented as plain/generic reversal",
+  "a_clip": "3658E17637AFB3A1",
+  "d_clip": null,
+  "frames": 348,
+  "duration_s": 5.8,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    0.04,
+    -0.0,
+    0.999
+   ]
+  },
+  "a_travel_m": 2.6,
+  "a_pelvis_y_min": -0.01,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_clothesline_motion50723_triple-clotheslines_527f_2F14D2D6-64C0EEBE.json",
+  "family": "clothesline",
+  "motion_id": 50723,
+  "file_given_name": "Triple Clotheslines",
+  "label": "variant segment pair of 'Triple Clotheslines' (motion 50723), branch identity unknown; file-given name kept, not presented as plain/generic clothesline",
+  "a_clip": "2F14D2D6B2C62A23",
+  "d_clip": "64C0EEBE4D812EF0",
+  "frames": 527,
+  "duration_s": 8.783,
+  "alignment_mode": "as_is_shared_space_no_j_opponent",
+  "closest": {
+   "dist_m": 0.0894,
+   "frame": 89,
+   "pair": "elL->chest",
+   "first_within_0.45m_frame": 24,
+   "initial_pelvis_separation_m": 0.987
+  },
+  "relative_yaw_deg": 0.0,
+  "facing_check": {
+   "attacker_facing_2k": [
+    -0.329,
+    0.0,
+    0.944
+   ],
+   "defender_facing_2k": [
+    -0.101,
+    0.0,
+    0.995
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 19.7,
+   "defender_facing_vs_direction_to_attacker_deg": 173.8,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 1.55,
+  "a_pelvis_y_min": 0.75,
+  "d_travel_m": 1.5,
+  "d_pelvis_y_min": 0.07
+ },
+ {
+  "guide_file": "guide_clothesline_motion4759_reach---left-arm-clothesline-2_136f_9DEF7659_single.json",
+  "family": "clothesline",
+  "motion_id": 4759,
+  "file_given_name": "Reach - Left Arm Clothesline 2",
+  "label": "reach/miss segment, single, no defender partner held; not a connected clothesline",
+  "a_clip": "9DEF765962FFEF25",
+  "d_clip": null,
+  "frames": 136,
+  "duration_s": 2.267,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    -0.11,
+    0.0,
+    0.994
+   ]
+  },
+  "a_travel_m": 3.6,
+  "a_pelvis_y_min": 0.76,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_lariat_motion50451_seven-star-lariat-1-2_340f_7276F19E-A6DC8D85.json",
+  "family": "lariat",
+  "motion_id": 50451,
+  "file_given_name": "Seven Star Lariat 1 2",
+  "label": "variant segment pair of 'Seven Star Lariat 1 2' (motion 50451), branch identity unknown; file-given name kept, not presented as plain/generic lariat",
+  "a_clip": "7276F19E5FC1B30F",
+  "d_clip": "A6DC8D85F9671BBC",
+  "frames": 340,
+  "duration_s": 5.667,
+  "alignment_mode": "as_is_shared_space_no_j_opponent",
+  "closest": {
+   "dist_m": 0.0108,
+   "frame": 122,
+   "pair": "elL->pelvis",
+   "first_within_0.45m_frame": 80,
+   "initial_pelvis_separation_m": 1.267
+  },
+  "relative_yaw_deg": 0.0,
+  "facing_check": {
+   "attacker_facing_2k": [
+    -0.41,
+    0.0,
+    0.912
+   ],
+   "defender_facing_2k": [
+    -0.408,
+    0.0,
+    0.913
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 22.6,
+   "defender_facing_vs_direction_to_attacker_deg": 157.6,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 1.13,
+  "a_pelvis_y_min": 0.48,
+  "d_travel_m": 1.38,
+  "d_pelvis_y_min": 0.06
+ },
+ {
+  "guide_file": "guide_lariat_motion50451_seven-star-lariat-1-2_122f_7292019E-A6C19D85.json",
+  "family": "lariat",
+  "motion_id": 50451,
+  "file_given_name": "Seven Star Lariat 1 2",
+  "label": "variant segment pair of 'Seven Star Lariat 1 2' (motion 50451), branch identity unknown; file-given name kept, not presented as plain/generic lariat",
+  "a_clip": "7292019E5FD895F7",
+  "d_clip": "A6C19D85F9506F34",
+  "frames": 122,
+  "duration_s": 2.033,
+  "alignment_mode": "as_is_shared_space_no_j_opponent",
+  "closest": {
+   "dist_m": 0.0236,
+   "frame": 109,
+   "pair": "haR->kneeR",
+   "first_within_0.45m_frame": 17,
+   "initial_pelvis_separation_m": 1.2
+  },
+  "relative_yaw_deg": 0.0,
+  "facing_check": {
+   "attacker_facing_2k": [
+    -0.391,
+    0.0,
+    0.92
+   ],
+   "defender_facing_2k": [
+    -0.148,
+    0.0,
+    0.989
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 27.5,
+   "defender_facing_vs_direction_to_attacker_deg": 137.9,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 1.04,
+  "a_pelvis_y_min": 0.17,
+  "d_travel_m": 0.34,
+  "d_pelvis_y_min": 0.08
+ },
+ {
+  "guide_file": "guide_lariat_motion4660_reach---leg-lariat_117f_290EC203_single.json",
+  "family": "lariat",
+  "motion_id": 4660,
+  "file_given_name": "Reach - Leg Lariat",
+  "label": "reach segment, single, no defender partner held",
+  "a_clip": "290EC20383A1F43A",
+  "d_clip": null,
+  "frames": 117,
+  "duration_s": 1.95,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    -0.512,
+    0.0,
+    0.859
+   ]
+  },
+  "a_travel_m": 2.16,
+  "a_pelvis_y_min": 0.83,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_grapple_throw_motion50501_suplex-1_401f_A0D48ABF-413BD6C7.json",
+  "family": "grapple_throw",
+  "motion_id": 50501,
+  "file_given_name": "Suplex 1",
+  "label": "variant segment pair of 'Suplex 1' (motion 50501), branch identity unknown; file-given name kept, not presented as plain/generic grapple_throw",
+  "a_clip": "A0D48ABF2A21A8B5",
+  "d_clip": "413BD6C780B39406",
+  "frames": 401,
+  "duration_s": 6.683,
+  "alignment_mode": "attacker_at_defender_j_opponent_frame0_yaw_rotated",
+  "closest": {
+   "dist_m": 0.016,
+   "frame": 212,
+   "pair": "haR->pelvis",
+   "first_within_0.45m_frame": 194,
+   "initial_pelvis_separation_m": 1.274
+  },
+  "relative_yaw_deg": 181.3,
+  "facing_check": {
+   "attacker_facing_2k": [
+    -0.408,
+    0.0,
+    0.913
+   ],
+   "defender_facing_2k": [
+    0.388,
+    0.0,
+    -0.922
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 164.0,
+   "defender_facing_vs_direction_to_attacker_deg": 165.3,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 1.12,
+  "a_pelvis_y_min": 0.12,
+  "d_travel_m": 2.11,
+  "d_pelvis_y_min": 0.07
+ },
+ {
+  "guide_file": "guide_grapple_throw_motion50501_suplex-1_104f_4156E6C7-A0B91ABF.json",
+  "family": "grapple_throw",
+  "motion_id": 50501,
+  "file_given_name": "Suplex 1",
+  "label": "variant segment pair of 'Suplex 1' (motion 50501), branch identity unknown; file-given name kept, not presented as plain/generic grapple_throw",
+  "a_clip": "4156E6C780CA76EE",
+  "d_clip": "A0B91ABF2A0A22AD",
+  "frames": 104,
+  "duration_s": 1.733,
+  "alignment_mode": "as_is_shared_space_no_j_opponent",
+  "closest": {
+   "dist_m": 0.1601,
+   "frame": 103,
+   "pair": "kneeR->kneeL",
+   "first_within_0.45m_frame": 49,
+   "initial_pelvis_separation_m": 1.054
+  },
+  "relative_yaw_deg": 0.0,
+  "facing_check": {
+   "attacker_facing_2k": [
+    0.076,
+    -0.0,
+    0.997
+   ],
+   "defender_facing_2k": [
+    0.462,
+    -0.0,
+    0.887
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 2.7,
+   "defender_facing_vs_direction_to_attacker_deg": 159.6,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 0.11,
+  "a_pelvis_y_min": 0.04,
+  "d_travel_m": 0.94,
+  "d_pelvis_y_min": 0.15
+ },
+ {
+  "guide_file": "guide_grapple_throw_motion50254_hip-toss-1_156f_6A0FAF0D-C9A86305.json",
+  "family": "grapple_throw",
+  "motion_id": 50254,
+  "file_given_name": "Hip Toss 1",
+  "label": "variant segment pair of 'Hip Toss 1' (motion 50254), branch identity unknown; file-given name kept, not presented as plain/generic grapple_throw",
+  "a_clip": "6A0FAF0D67954DC6",
+  "d_clip": "C9A8630511036275",
+  "frames": 156,
+  "duration_s": 2.6,
+  "alignment_mode": "as_is_shared_space_no_j_opponent",
+  "closest": {
+   "dist_m": 0.0151,
+   "frame": 59,
+   "pair": "shL->chest",
+   "first_within_0.45m_frame": 7,
+   "initial_pelvis_separation_m": 1.137
+  },
+  "relative_yaw_deg": 0.0,
+  "facing_check": {
+   "attacker_facing_2k": [
+    0.398,
+    -0.0,
+    0.917
+   ],
+   "defender_facing_2k": [
+    0.039,
+    -0.0,
+    0.999
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 29.9,
+   "defender_facing_vs_direction_to_attacker_deg": 171.3,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 0.8,
+  "a_pelvis_y_min": 0.49,
+  "d_travel_m": 2.67,
+  "d_pelvis_y_min": 0.05
+ },
+ {
+  "guide_file": "guide_grapple_throw_motion50024_scoop-slam-7_276f_D97DBDBF-CEC1F9A5.json",
+  "family": "grapple_throw",
+  "motion_id": 50024,
+  "file_given_name": "Scoop Slam 7",
+  "label": "variant segment pair of 'Scoop Slam 7' (motion 50024), branch identity unknown; file-given name kept, not presented as plain/generic grapple_throw",
+  "a_clip": "D97DBDBFEEF55D37",
+  "d_clip": "CEC1F9A5B1F7AAE4",
+  "frames": 276,
+  "duration_s": 4.6,
+  "alignment_mode": "as_is_shared_space_no_j_opponent",
+  "closest": {
+   "dist_m": 0.0649,
+   "frame": 97,
+   "pair": "head->pelvis",
+   "first_within_0.45m_frame": 0,
+   "initial_pelvis_separation_m": 0.745
+  },
+  "relative_yaw_deg": 0.0,
+  "facing_check": {
+   "attacker_facing_2k": [
+    -0.408,
+    0.0,
+    0.913
+   ],
+   "defender_facing_2k": [
+    -0.408,
+    0.0,
+    0.913
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 55.0,
+   "defender_facing_vs_direction_to_attacker_deg": 125.0,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 1.01,
+  "a_pelvis_y_min": 0.75,
+  "d_travel_m": 1.49,
+  "d_pelvis_y_min": 0.05
+ },
+ {
+  "guide_file": "guide_strike_motion4794_reach---double-chop_259f_2B43F430_single.json",
+  "family": "strike",
+  "motion_id": 4794,
+  "file_given_name": "Reach - Double Chop / Reversal - Dbl Throat Chop",
+  "label": "variant segment single of 'Reach - Double Chop' (motion 4794), branch identity unknown; file-given name kept, not presented as plain/generic strike",
+  "a_clip": "2B43F4305C58E37F",
+  "d_clip": null,
+  "frames": 259,
+  "duration_s": 4.317,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    -0.408,
+    0.0,
+    0.913
+   ]
+  },
+  "a_travel_m": 0.63,
+  "a_pelvis_y_min": 0.86,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_strike_motion4808_reach---right-forearm-2_199f_ACBE8F16_single.json",
+  "family": "strike",
+  "motion_id": 4808,
+  "file_given_name": "Reach - Right Forearm 2",
+  "label": "reach segment pair/single as measured; branch identity unknown",
+  "a_clip": "ACBE8F167136ECED",
+  "d_clip": null,
+  "frames": 199,
+  "duration_s": 3.317,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    -0.886,
+    0.0,
+    0.464
+   ]
+  },
+  "a_travel_m": 3.57,
+  "a_pelvis_y_min": 0.88,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_strike_motion4812_reach---left-forearm_66f_6528445F_single.json",
+  "family": "strike",
+  "motion_id": 4812,
+  "file_given_name": "Reach - Left Forearm",
+  "label": "reach segment, single, no defender partner held",
+  "a_clip": "6528445F9DA9C105",
+  "d_clip": null,
+  "frames": 66,
+  "duration_s": 1.1,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    -0.439,
+    0.0,
+    0.898
+   ]
+  },
+  "a_travel_m": 0.58,
+  "a_pelvis_y_min": 0.85,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_reversal_motion40_reversal---punch---trent-seven_184f_5D8F5546-5D8F5346.json",
+  "family": "reversal",
+  "motion_id": 40,
+  "file_given_name": "Punch reversal - Hogan / Reversal - Venom Strike Payback - Left / Reversal - Venom Strike Payback - Right / Reversal - gutkick - humberto carillo / Reversal - punch - keith lee / Reversal - punch - trent seven",
+  "label": "variant segment pair of 'Reversal - punch - trent seven' (motion 40), branch identity unknown; file-given name kept, not presented as plain/generic reversal",
+  "a_clip": "5D8F554640B81191",
+  "d_clip": "5D8F534640B80E2B",
+  "frames": 184,
+  "duration_s": 3.067,
+  "alignment_mode": "as_is_shared_space_no_j_opponent",
+  "closest": {
+   "dist_m": 0.0263,
+   "frame": 153,
+   "pair": "shR->chest",
+   "first_within_0.45m_frame": 0,
+   "initial_pelvis_separation_m": 0.37
+  },
+  "relative_yaw_deg": 0.0,
+  "facing_check": {
+   "attacker_facing_2k": [
+    -0.763,
+    0.0,
+    0.646
+   ],
+   "defender_facing_2k": [
+    0.288,
+    -0.0,
+    0.957
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 114.5,
+   "defender_facing_vs_direction_to_attacker_deg": 1.0,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 1.76,
+  "a_pelvis_y_min": 0.87,
+  "d_travel_m": 1.24,
+  "d_pelvis_y_min": 0.9
+ },
+ {
+  "guide_file": "guide_reversal_motion135_grab-reversal---rope-stunned_386f_65F7CA89-C5F7B690.json",
+  "family": "reversal",
+  "motion_id": 135,
+  "file_given_name": "Apron Grab Breaker (placeholder) / Grab Reversal - Rope Stunned / Rope Grab",
+  "label": "variant segment pair of 'Grab Reversal - Rope Stunned' (motion 135), branch identity unknown; file-given name kept, not presented as plain/generic reversal",
+  "a_clip": "65F7CA89ECF32131",
+  "d_clip": "C5F7B6906BCD2EE2",
+  "frames": 386,
+  "duration_s": 6.433,
+  "alignment_mode": "attacker_at_defender_j_opponent_frame0_yaw_rotated",
+  "closest": {
+   "dist_m": 0.0295,
+   "frame": 258,
+   "pair": "kneeL->kneeR",
+   "first_within_0.45m_frame": 220,
+   "initial_pelvis_separation_m": 1.328
+  },
+  "relative_yaw_deg": -180.0,
+  "facing_check": {
+   "attacker_facing_2k": [
+    -0.514,
+    0.0,
+    0.858
+   ],
+   "defender_facing_2k": [
+    0.761,
+    0.0,
+    -0.649
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 157.1,
+   "defender_facing_vs_direction_to_attacker_deg": 138.4,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 1.04,
+  "a_pelvis_y_min": 0.82,
+  "d_travel_m": 0.76,
+  "d_pelvis_y_min": 0.84
+ },
+ {
+  "guide_file": "guide_reversal_motion18164_reversal---bro-ton_356f_78B1E911-2CF62129.json",
+  "family": "reversal",
+  "motion_id": 18164,
+  "file_given_name": "Reversal - Bro-Ton / SYCN - Bro-Ton / Seated PK/Senton Combo",
+  "label": "variant segment pair of 'Reversal - Bro-Ton' (motion 18164), branch identity unknown; file-given name kept, not presented as plain/generic reversal",
+  "a_clip": "78B1E9116B195A0D",
+  "d_clip": "2CF62129329FEF4E",
+  "frames": 356,
+  "duration_s": 5.933,
+  "alignment_mode": "as_is_shared_space_no_j_opponent",
+  "closest": {
+   "dist_m": 0.073,
+   "frame": 230,
+   "pair": "haL->kneeR",
+   "first_within_0.45m_frame": 11,
+   "initial_pelvis_separation_m": 1.633
+  },
+  "relative_yaw_deg": 0.0,
+  "facing_check": {
+   "attacker_facing_2k": [
+    -0.44,
+    0.0,
+    0.898
+   ],
+   "defender_facing_2k": [
+    0.016,
+    -0.0,
+    1.0
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 51.3,
+   "defender_facing_vs_direction_to_attacker_deg": 155.7,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 2.67,
+  "a_pelvis_y_min": 0.13,
+  "d_travel_m": 1.42,
+  "d_pelvis_y_min": 0.06
+ },
+ {
+  "guide_file": "guide_reversal_motion41_reversal---venom-strike---left_269f_8FF43541-451E414A.json",
+  "family": "reversal",
+  "motion_id": 41,
+  "file_given_name": "Reversal - Venom Strike - Left / Reversal - Venom Strike - Right",
+  "label": "variant segment pair of 'Reversal - Venom Strike - Left' (motion 41), branch identity unknown; file-given name kept, not presented as plain/generic reversal",
+  "a_clip": "8FF43541FDA53489",
+  "d_clip": "451E414AF0DAC67A",
+  "frames": 269,
+  "duration_s": 4.483,
+  "alignment_mode": "as_is_shared_space_no_j_opponent",
+  "closest": {
+   "dist_m": 0.107,
+   "frame": 44,
+   "pair": "haR->head",
+   "first_within_0.45m_frame": 9,
+   "initial_pelvis_separation_m": 1.274
+  },
+  "relative_yaw_deg": 0.0,
+  "facing_check": {
+   "attacker_facing_2k": [
+    0.853,
+    -0.0,
+    0.522
+   ],
+   "defender_facing_2k": [
+    -0.371,
+    0.0,
+    0.929
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 64.3,
+   "defender_facing_vs_direction_to_attacker_deg": 164.0,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 0.6,
+  "a_pelvis_y_min": 0.79,
+  "d_travel_m": 0.54,
+  "d_pelvis_y_min": 0.92
+ },
+ {
+  "guide_file": "guide_spear_motion938_spear-opp-on-apron_265f_4F392BDE-AF7623E5.json",
+  "family": "spear",
+  "motion_id": 938,
+  "file_given_name": "Reversal - Running Spear to Opp on Apron / Spear opp on Apron",
+  "label": "opponent REVERSAL branch of Spear opp on Apron, owner-identified reversal segment (259f pair), file name kept; other 938 pairs are variant segments, branch identity unknown",
+  "a_clip": "4F392BDEDBD4853C",
+  "d_clip": "AF7623E55AE2556F",
+  "frames": 265,
+  "duration_s": 4.417,
+  "alignment_mode": "as_is_shared_space_no_j_opponent",
+  "closest": {
+   "dist_m": 0.0412,
+   "frame": 133,
+   "pair": "haL->chest",
+   "first_within_0.45m_frame": 122,
+   "initial_pelvis_separation_m": 3.26
+  },
+  "relative_yaw_deg": 0.0,
+  "facing_check": {
+   "attacker_facing_2k": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "defender_facing_2k": [
+    -0.185,
+    0.0,
+    0.983
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 172.9,
+   "defender_facing_vs_direction_to_attacker_deg": 3.6,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 1.37,
+  "a_pelvis_y_min": 0.89,
+  "d_travel_m": 2.89,
+  "d_pelvis_y_min": 0.09
+ },
+ {
+  "guide_file": "guide_spear_motion938_spear-opp-on-apron_266f_AF8E2DE5-4F2141DE.json",
+  "family": "spear",
+  "motion_id": 938,
+  "file_given_name": "Reversal - Running Spear to Opp on Apron / Spear opp on Apron",
+  "label": "opponent REVERSAL branch of Spear opp on Apron, owner-identified reversal segment (259f pair), file name kept; other 938 pairs are variant segments, branch identity unknown",
+  "a_clip": "AF8E2DE55AF6F84E",
+  "d_clip": "4F2141DEDBC018BD",
+  "frames": 266,
+  "duration_s": 4.433,
+  "alignment_mode": "defender_at_attacker_j_opponent_frame0_yaw_rotated",
+  "closest": {
+   "dist_m": 0.0556,
+   "frame": 25,
+   "pair": "chest->pelvis",
+   "first_within_0.45m_frame": 18,
+   "initial_pelvis_separation_m": 2.372
+  },
+  "relative_yaw_deg": -180.0,
+  "facing_check": {
+   "attacker_facing_2k": [
+    0.169,
+    -0.0,
+    0.986
+   ],
+   "defender_facing_2k": [
+    0.004,
+    0.0,
+    -1.0
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 14.4,
+   "defender_facing_vs_direction_to_attacker_deg": 4.5,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 1.9,
+  "a_pelvis_y_min": 0.81,
+  "d_travel_m": 2.73,
+  "d_pelvis_y_min": -1.03
+ },
+ {
+  "guide_file": "guide_spear_motion1284_spear-vs-double-stacked-opp-in-corner_198f_A455A245-BB329E55.json",
+  "family": "spear",
+  "motion_id": 1284,
+  "file_given_name": "Spear vs Double Stacked Opp in Corner",
+  "label": "variant segment pair of 'Spear vs Double Stacked Opp in Corner' (motion 1284), branch identity unknown; file-given name kept, not presented as plain/generic spear",
+  "a_clip": "A455A245A28E3B93",
+  "d_clip": "BB329E55160F7681",
+  "frames": 198,
+  "duration_s": 3.3,
+  "alignment_mode": "defender_at_attacker_j_opponent_frame0_yaw_rotated",
+  "closest": {
+   "dist_m": 0.0349,
+   "frame": 25,
+   "pair": "haL->pelvis",
+   "first_within_0.45m_frame": 2,
+   "initial_pelvis_separation_m": 1.11
+  },
+  "relative_yaw_deg": -180.0,
+  "facing_check": {
+   "attacker_facing_2k": [
+    -0.495,
+    0.0,
+    0.869
+   ],
+   "defender_facing_2k": [
+    0.02,
+    0.0,
+    -1.0
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 31.6,
+   "defender_facing_vs_direction_to_attacker_deg": 3.1,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 1.77,
+  "a_pelvis_y_min": 0.67,
+  "d_travel_m": 2.62,
+  "d_pelvis_y_min": 0.09
+ },
+ {
+  "guide_file": "guide_spear_motion1284_spear-vs-double-stacked-opp-in-corner_286f_A455A145-BB329D55.json",
+  "family": "spear",
+  "motion_id": 1284,
+  "file_given_name": "Spear vs Double Stacked Opp in Corner",
+  "label": "variant segment pair of 'Spear vs Double Stacked Opp in Corner' (motion 1284), branch identity unknown; file-given name kept, not presented as plain/generic spear",
+  "a_clip": "A455A145A28E39E0",
+  "d_clip": "BB329D55160F74CE",
+  "frames": 286,
+  "duration_s": 4.767,
+  "alignment_mode": "attacker_at_defender_j_opponent_frame0_yaw_rotated",
+  "closest": {
+   "dist_m": 0.0389,
+   "frame": 108,
+   "pair": "kneeL->kneeR",
+   "first_within_0.45m_frame": 0,
+   "initial_pelvis_separation_m": 0.377
+  },
+  "relative_yaw_deg": 0.0,
+  "facing_check": {
+   "attacker_facing_2k": [
+    -0.495,
+    0.0,
+    0.869
+   ],
+   "defender_facing_2k": [
+    0.122,
+    -0.0,
+    0.993
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 42.0,
+   "defender_facing_vs_direction_to_attacker_deg": 174.7,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 1.61,
+  "a_pelvis_y_min": 0.77,
+  "d_travel_m": 2.84,
+  "d_pelvis_y_min": 0.09
+ },
+ {
+  "guide_file": "guide_movement_motion63_non-move-motion-63_304f_13811027_single.json",
+  "family": "movement",
+  "motion_id": 63,
+  "file_given_name": "non-move motion 63",
+  "label": "single locomotion/turn segment, motion 63, no file-given move name (non-move motion); observed role in label only",
+  "a_clip": "13811027B4FCDEBE",
+  "d_clip": null,
+  "frames": 304,
+  "duration_s": 5.067,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    0.045,
+    -0.0,
+    0.999
+   ]
+  },
+  "a_travel_m": 4.1,
+  "a_pelvis_y_min": 0.78,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_movement_motion63_non-move-motion-63_204f_13811127_single.json",
+  "family": "movement",
+  "motion_id": 63,
+  "file_given_name": "non-move motion 63",
+  "label": "single locomotion/turn segment, motion 63, no file-given move name (non-move motion); observed role in label only",
+  "a_clip": "13811127B4FCE071",
+  "d_clip": null,
+  "frames": 204,
+  "duration_s": 3.4,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    0.045,
+    -0.0,
+    0.999
+   ]
+  },
+  "a_travel_m": 4.27,
+  "a_pelvis_y_min": 0.78,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_movement_motion63_non-move-motion-63_204f_13811427_single.json",
+  "family": "movement",
+  "motion_id": 63,
+  "file_given_name": "non-move motion 63",
+  "label": "single locomotion/turn segment, motion 63, no file-given move name (non-move motion); observed role in label only",
+  "a_clip": "13811427B4FCE58A",
+  "d_clip": null,
+  "frames": 204,
+  "duration_s": 3.4,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    0.045,
+    -0.0,
+    0.999
+   ]
+  },
+  "a_travel_m": 4.27,
+  "a_pelvis_y_min": 0.78,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_movement_motion68_non-move-motion-68_47f_36EE57BE_single.json",
+  "family": "movement",
+  "motion_id": 68,
+  "file_given_name": "non-move motion 68",
+  "label": "single locomotion/turn segment, motion 68, no file-given move name (non-move motion); observed role in label only",
+  "a_clip": "36EE57BE15C14450",
+  "d_clip": null,
+  "frames": 47,
+  "duration_s": 0.783,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    0.062,
+    -0.0,
+    0.998
+   ]
+  },
+  "a_travel_m": 2.6,
+  "a_pelvis_y_min": 0.88,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_movement_motion68_non-move-motion-68_47f_36EE58BE_single.json",
+  "family": "movement",
+  "motion_id": 68,
+  "file_given_name": "non-move motion 68",
+  "label": "single locomotion/turn segment, motion 68, no file-given move name (non-move motion); observed role in label only",
+  "a_clip": "36EE58BE15C14603",
+  "d_clip": null,
+  "frames": 47,
+  "duration_s": 0.783,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    -0.062,
+    0.0,
+    0.998
+   ]
+  },
+  "a_travel_m": 2.61,
+  "a_pelvis_y_min": 0.88,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_movement_motion50_non-move-motion-50_38f_5650EBD5_single.json",
+  "family": "movement",
+  "motion_id": 50,
+  "file_given_name": "non-move motion 50",
+  "label": "single locomotion/turn segment, motion 50, no file-given move name (non-move motion); observed role in label only",
+  "a_clip": "5650EBD59002ACA0",
+  "d_clip": null,
+  "frames": 38,
+  "duration_s": 0.633,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    -0.116,
+    0.0,
+    0.993
+   ]
+  },
+  "a_travel_m": 2.77,
+  "a_pelvis_y_min": 0.89,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_movement_motion50_non-move-motion-50_59f_5650ECD5_single.json",
+  "family": "movement",
+  "motion_id": 50,
+  "file_given_name": "non-move motion 50",
+  "label": "single locomotion/turn segment, motion 50, no file-given move name (non-move motion); observed role in label only",
+  "a_clip": "5650ECD59002AE53",
+  "d_clip": null,
+  "frames": 59,
+  "duration_s": 0.983,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    0.111,
+    -0.0,
+    0.994
+   ]
+  },
+  "a_travel_m": 2.8,
+  "a_pelvis_y_min": 0.92,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_movement_motion50_non-move-motion-50_120f_5650F2D5_single.json",
+  "family": "movement",
+  "motion_id": 50,
+  "file_given_name": "non-move motion 50",
+  "label": "single locomotion/turn segment, motion 50, no file-given move name (non-move motion); observed role in label only",
+  "a_clip": "5650F2D59002B885",
+  "d_clip": null,
+  "frames": 120,
+  "duration_s": 2.0,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    0.046,
+    -0.0,
+    0.999
+   ]
+  },
+  "a_travel_m": 9.72,
+  "a_pelvis_y_min": 0.92,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_movement_motion219_motion-219_112f_63EB12DB_single.json",
+  "family": "movement",
+  "motion_id": 219,
+  "file_given_name": "motion 219",
+  "label": "single locomotion/turn segment, motion 219, no file-given move name (non-move motion); observed role in label only",
+  "a_clip": "63EB12DB295BC886",
+  "d_clip": null,
+  "frames": 112,
+  "duration_s": 1.867,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    0.794,
+    -0.0,
+    0.609
+   ]
+  },
+  "a_travel_m": 2.91,
+  "a_pelvis_y_min": 0.87,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_movement_motion103_motion-103_225f_9DCFBEA9_single.json",
+  "family": "movement",
+  "motion_id": 103,
+  "file_given_name": "motion 103",
+  "label": "single locomotion/turn segment, motion 103, no file-given move name (non-move motion); observed role in label only",
+  "a_clip": "9DCFBEA9605B0438",
+  "d_clip": null,
+  "frames": 225,
+  "duration_s": 3.75,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    -0.076,
+    0.0,
+    0.997
+   ]
+  },
+  "a_travel_m": 3.17,
+  "a_pelvis_y_min": 0.82,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_movement_motion218_motion-218_232f_AB0BA9D7_single.json",
+  "family": "movement",
+  "motion_id": 218,
+  "file_given_name": "motion 218",
+  "label": "single locomotion/turn segment, motion 218, no file-given move name (non-move motion); observed role in label only",
+  "a_clip": "AB0BA9D782E66425",
+  "d_clip": null,
+  "frames": 232,
+  "duration_s": 3.867,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    -0.426,
+    0.0,
+    0.905
+   ]
+  },
+  "a_travel_m": 4.67,
+  "a_pelvis_y_min": 0.83,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_movement_motion62_non-move-motion-62_125f_E3BE1816_single.json",
+  "family": "movement",
+  "motion_id": 62,
+  "file_given_name": "non-move motion 62",
+  "label": "single locomotion/turn segment, motion 62, no file-given move name (non-move motion); observed role in label only",
+  "a_clip": "E3BE18166BBB5372",
+  "d_clip": null,
+  "frames": 125,
+  "duration_s": 2.083,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    0.045,
+    -0.0,
+    0.999
+   ]
+  },
+  "a_travel_m": 4.3,
+  "a_pelvis_y_min": 0.78,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_movement_motion62_non-move-motion-62_100f_E3BE1916_single.json",
+  "family": "movement",
+  "motion_id": 62,
+  "file_given_name": "non-move motion 62",
+  "label": "single locomotion/turn segment, motion 62, no file-given move name (non-move motion); observed role in label only",
+  "a_clip": "E3BE19166BBB5525",
+  "d_clip": null,
+  "frames": 100,
+  "duration_s": 1.667,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    -0.234,
+    0.0,
+    0.972
+   ]
+  },
+  "a_travel_m": 3.11,
+  "a_pelvis_y_min": 0.86,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_movement_motion62_non-move-motion-62_85f_E3BE1616_single.json",
+  "family": "movement",
+  "motion_id": 62,
+  "file_given_name": "non-move motion 62",
+  "label": "single locomotion/turn segment, motion 62, no file-given move name (non-move motion); observed role in label only; measured root yaw -180.0 deg, travel 0.4 m (turn candidate, observed)",
+  "a_clip": "E3BE16166BBB500C",
+  "d_clip": null,
+  "frames": 85,
+  "duration_s": 1.417,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    0.239,
+    -0.0,
+    0.971
+   ]
+  },
+  "a_travel_m": 1.86,
+  "a_pelvis_y_min": 0.76,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_movement_motion141_non-move-motion-141_54f_1292BD88_single.json",
+  "family": "movement",
+  "motion_id": 141,
+  "file_given_name": "non-move motion 141",
+  "label": "single locomotion/turn segment, motion 141, no file-given move name (non-move motion); observed role in label only; measured root yaw 180.0 deg, travel 0.395 m (turn candidate, observed)",
+  "a_clip": "1292BD88AE5D04EC",
+  "d_clip": null,
+  "frames": 54,
+  "duration_s": 0.9,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    -0.01,
+    0.0,
+    1.0
+   ]
+  },
+  "a_travel_m": 0.71,
+  "a_pelvis_y_min": 0.46,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_movement_motion141_non-move-motion-141_45f_1292BE88_single.json",
+  "family": "movement",
+  "motion_id": 141,
+  "file_given_name": "non-move motion 141",
+  "label": "single locomotion/turn segment, motion 141, no file-given move name (non-move motion); observed role in label only; measured root yaw -90.0 deg, travel 0.346 m (turn candidate, observed)",
+  "a_clip": "1292BE88AE5D069F",
+  "d_clip": null,
+  "frames": 45,
+  "duration_s": 0.75,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    -0.01,
+    0.0,
+    1.0
+   ]
+  },
+  "a_travel_m": 0.71,
+  "a_pelvis_y_min": 0.45,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_movement_motion141_non-move-motion-141_42f_1292C088_single.json",
+  "family": "movement",
+  "motion_id": 141,
+  "file_given_name": "non-move motion 141",
+  "label": "single locomotion/turn segment, motion 141, no file-given move name (non-move motion); observed role in label only; measured root yaw 90.0 deg, travel 0.276 m (turn candidate, observed)",
+  "a_clip": "1292C088AE5D0A05",
+  "d_clip": null,
+  "frames": 42,
+  "duration_s": 0.7,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    -0.01,
+    0.0,
+    1.0
+   ]
+  },
+  "a_travel_m": 0.7,
+  "a_pelvis_y_min": 0.41,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_movement_motion141_non-move-motion-141_86f_12A3BF88_single.json",
+  "family": "movement",
+  "motion_id": 141,
+  "file_given_name": "non-move motion 141",
+  "label": "single locomotion/turn segment, motion 141, no file-given move name (non-move motion); observed role in label only; measured root yaw 90.0 deg, travel 0.386 m (turn candidate, observed)",
+  "a_clip": "12A3BF88AE6B7B85",
+  "d_clip": null,
+  "frames": 86,
+  "duration_s": 1.433,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    -0.154,
+    0.0,
+    0.988
+   ]
+  },
+  "a_travel_m": 0.39,
+  "a_pelvis_y_min": 0.43,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_movement_motion141_non-move-motion-141_88f_12A3BE88_single.json",
+  "family": "movement",
+  "motion_id": 141,
+  "file_given_name": "non-move motion 141",
+  "label": "single locomotion/turn segment, motion 141, no file-given move name (non-move motion); observed role in label only; measured root yaw -90.0 deg, travel 0.193 m (turn candidate, observed)",
+  "a_clip": "12A3BE88AE6B79D2",
+  "d_clip": null,
+  "frames": 88,
+  "duration_s": 1.467,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    -0.154,
+    0.0,
+    0.988
+   ]
+  },
+  "a_travel_m": 0.2,
+  "a_pelvis_y_min": 0.42,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_movement_motion153_non-move-motion-153_79f_80269246_single.json",
+  "family": "movement",
+  "motion_id": 153,
+  "file_given_name": "non-move motion 153",
+  "label": "single locomotion/turn segment, motion 153, no file-given move name (non-move motion); observed role in label only; measured root yaw 179.8 deg, travel 0.237 m (turn candidate, observed)",
+  "a_clip": "8026924645E7FEC7",
+  "d_clip": null,
+  "frames": 79,
+  "duration_s": 1.317,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    0.627,
+    -0.0,
+    0.779
+   ]
+  },
+  "a_travel_m": 0.39,
+  "a_pelvis_y_min": 0.46,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_movement_motion177_motion-177_61f_99714EA2_single.json",
+  "family": "movement",
+  "motion_id": 177,
+  "file_given_name": "motion 177",
+  "label": "single locomotion/turn segment, motion 177, no file-given move name (non-move motion); observed role in label only; measured root yaw -90.0 deg, travel 0.04 m (turn candidate, observed)",
+  "a_clip": "99714EA29AB924FE",
+  "d_clip": null,
+  "frames": 61,
+  "duration_s": 1.017,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    0.627,
+    -0.0,
+    0.779
+   ]
+  },
+  "a_travel_m": 0.49,
+  "a_pelvis_y_min": 0.49,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_movement_motion177_motion-177_61f_99714FA2_single.json",
+  "family": "movement",
+  "motion_id": 177,
+  "file_given_name": "motion 177",
+  "label": "single locomotion/turn segment, motion 177, no file-given move name (non-move motion); observed role in label only; measured root yaw 90.0 deg, travel 0.016 m (turn candidate, observed)",
+  "a_clip": "99714FA29AB926B1",
+  "d_clip": null,
+  "frames": 61,
+  "duration_s": 1.017,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    -0.627,
+    0.0,
+    0.779
+   ]
+  },
+  "a_travel_m": 0.52,
+  "a_pelvis_y_min": 0.49,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_movement_motion177_motion-177_25f_996E43A2_single.json",
+  "family": "movement",
+  "motion_id": 177,
+  "file_given_name": "motion 177",
+  "label": "single locomotion/turn segment, motion 177, no file-given move name (non-move motion); observed role in label only; measured root yaw 180.0 deg, travel 0.073 m (turn candidate, observed)",
+  "a_clip": "996E43A29AB6DC76",
+  "d_clip": null,
+  "frames": 25,
+  "duration_s": 0.417,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    -0.026,
+    0.0,
+    1.0
+   ]
+  },
+  "a_travel_m": 0.2,
+  "a_pelvis_y_min": 0.83,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_grapple_lockup_motion170_motion-170_181f_19A4E6BD_single.json",
+  "family": "grapple_lockup",
+  "motion_id": 170,
+  "file_given_name": "motion 170",
+  "label": "single tie-up segment, motion 170, no file-given move name; observed role from role-map, not a file name",
+  "a_clip": "19A4E6BD7B64692D",
+  "d_clip": null,
+  "frames": 181,
+  "duration_s": 3.017,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    -0.709,
+    0.0,
+    0.705
+   ]
+  },
+  "a_travel_m": 0.3,
+  "a_pelvis_y_min": 0.83,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_grapple_lockup_motion170_motion-170_151f_19A851BD_single.json",
+  "family": "grapple_lockup",
+  "motion_id": 170,
+  "file_given_name": "motion 170",
+  "label": "single tie-up segment, motion 170, no file-given move name; observed role from role-map, not a file name",
+  "a_clip": "19A851BD7B6754D5",
+  "d_clip": null,
+  "frames": 151,
+  "duration_s": 2.517,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    0.096,
+    -0.0,
+    0.995
+   ]
+  },
+  "a_travel_m": 0.5,
+  "a_pelvis_y_min": 0.66,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_grapple_lockup_motion191_motion-191_178f_04667D60_single.json",
+  "family": "grapple_lockup",
+  "motion_id": 191,
+  "file_given_name": "motion 191",
+  "label": "single tie-up segment, motion 191, no file-given move name; observed role from role-map, not a file name",
+  "a_clip": "04667D60EB0136E0",
+  "d_clip": null,
+  "frames": 178,
+  "duration_s": 2.967,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    0.036,
+    -0.0,
+    0.999
+   ]
+  },
+  "a_travel_m": 0.78,
+  "a_pelvis_y_min": 0.9,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_grapple_lockup_motion191_motion-191_124f_04667E60_single.json",
+  "family": "grapple_lockup",
+  "motion_id": 191,
+  "file_given_name": "motion 191",
+  "label": "single tie-up segment, motion 191, no file-given move name; observed role from role-map, not a file name",
+  "a_clip": "04667E60EB013893",
+  "d_clip": null,
+  "frames": 124,
+  "duration_s": 2.067,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    0.053,
+    -0.0,
+    0.999
+   ]
+  },
+  "a_travel_m": 0.61,
+  "a_pelvis_y_min": 0.88,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_grapple_lockup_motion102_motion-102_82f_1EB3544C_single.json",
+  "family": "grapple_lockup",
+  "motion_id": 102,
+  "file_given_name": "motion 102",
+  "label": "single tie-up segment, motion 102, no file-given move name; observed role from role-map, not a file name",
+  "a_clip": "1EB3544CAC67A2B0",
+  "d_clip": null,
+  "frames": 82,
+  "duration_s": 1.367,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    0.272,
+    -0.0,
+    0.962
+   ]
+  },
+  "a_travel_m": 0.46,
+  "a_pelvis_y_min": 0.69,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_grapple_lockup_motion102_motion-102_72f_1EB3574C_single.json",
+  "family": "grapple_lockup",
+  "motion_id": 102,
+  "file_given_name": "motion 102",
+  "label": "single tie-up segment, motion 102, no file-given move name; observed role from role-map, not a file name",
+  "a_clip": "1EB3574CAC67A7C9",
+  "d_clip": null,
+  "frames": 72,
+  "duration_s": 1.2,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    0.272,
+    -0.0,
+    0.962
+   ]
+  },
+  "a_travel_m": 0.39,
+  "a_pelvis_y_min": 0.69,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_grapple_lockup_motion220_tbd_139f_05F324BC_single.json",
+  "family": "grapple_lockup",
+  "motion_id": 220,
+  "file_given_name": "TBD",
+  "label": "single tie-up segment, motion 220, no file-given move name; observed role from role-map, not a file name",
+  "a_clip": "05F324BC0C44AEF5",
+  "d_clip": null,
+  "frames": 139,
+  "duration_s": 2.317,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    -0.158,
+    0.0,
+    0.987
+   ]
+  },
+  "a_travel_m": 0.67,
+  "a_pelvis_y_min": 0.9,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_grapple_lockup_motion220_tbd_82f_05F321BC_single.json",
+  "family": "grapple_lockup",
+  "motion_id": 220,
+  "file_given_name": "TBD",
+  "label": "single tie-up segment, motion 220, no file-given move name; observed role from role-map, not a file name",
+  "a_clip": "05F321BC0C44A9DC",
+  "d_clip": null,
+  "frames": 82,
+  "duration_s": 1.367,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    -0.594,
+    0.0,
+    0.805
+   ]
+  },
+  "a_travel_m": 0.84,
+  "a_pelvis_y_min": 0.79,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_grapple_lockup_motion100_waist-lock-grab---lockup--2k22_101f_7050E259-CFE99151.json",
+  "family": "grapple_lockup",
+  "motion_id": 100,
+  "file_given_name": "Waist Lock Grab & Lockup (2k22)",
+  "label": "variant segment pair of 'Waist Lock Grab & Lockup (2k22)' (motion 100), branch identity unknown; file-given name kept, not presented as plain/generic grapple_lockup",
+  "a_clip": "7050E259A970F56F",
+  "d_clip": "CFE9915152DF019F",
+  "frames": 101,
+  "duration_s": 1.683,
+  "alignment_mode": "as_is_shared_space_no_j_opponent",
+  "closest": {
+   "dist_m": 0.0912,
+   "frame": 12,
+   "pair": "kneeL->kneeR",
+   "first_within_0.45m_frame": 0,
+   "initial_pelvis_separation_m": 0.383
+  },
+  "relative_yaw_deg": 0.0,
+  "facing_check": {
+   "attacker_facing_2k": [
+    0.144,
+    -0.0,
+    0.99
+   ],
+   "defender_facing_2k": [
+    -0.571,
+    0.0,
+    0.821
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 96.6,
+   "defender_facing_vs_direction_to_attacker_deg": 40.3,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 1.54,
+  "a_pelvis_y_min": 0.85,
+  "d_travel_m": 0.43,
+  "d_pelvis_y_min": 0.83
+ },
+ {
+  "guide_file": "guide_grapple_lockup_motion100_waist-lock-grab---lockup--2k22_121f_80B93559-E20BF651.json",
+  "family": "grapple_lockup",
+  "motion_id": 100,
+  "file_given_name": "Waist Lock Grab & Lockup (2k22)",
+  "label": "variant segment pair of 'Waist Lock Grab & Lockup (2k22)' (motion 100), branch identity unknown; file-given name kept, not presented as plain/generic grapple_lockup",
+  "a_clip": "80B93559B27979D9",
+  "d_clip": "E20BF6515D5F57CD",
+  "frames": 121,
+  "duration_s": 2.017,
+  "alignment_mode": "as_is_shared_space_no_j_opponent",
+  "closest": {
+   "dist_m": 0.0782,
+   "frame": 88,
+   "pair": "kneeL->kneeR",
+   "first_within_0.45m_frame": 19,
+   "initial_pelvis_separation_m": 0.665
+  },
+  "relative_yaw_deg": 0.0,
+  "facing_check": {
+   "attacker_facing_2k": [
+    0.117,
+    -0.0,
+    0.993
+   ],
+   "defender_facing_2k": [
+    -0.592,
+    0.0,
+    0.806
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 115.1,
+   "defender_facing_vs_direction_to_attacker_deg": 21.8,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 1.17,
+  "a_pelvis_y_min": 0.94,
+  "d_travel_m": 0.16,
+  "d_pelvis_y_min": 0.99
+ },
+ {
+  "guide_file": "guide_reversal_motion40_reversal---punch---trent-seven_221f_5D8F5946-A868D23D.json",
+  "family": "reversal",
+  "motion_id": 40,
+  "file_given_name": "Punch reversal - Hogan / Reversal - Venom Strike Payback - Left / Reversal - Venom Strike Payback - Right / Reversal - gutkick - humberto carillo / Reversal - punch - keith lee / Reversal - punch - trent seven",
+  "label": "variant segment pair of 'Reversal - punch - trent seven' (motion 40), branch identity unknown; file-given name kept, not presented as plain/generic reversal",
+  "a_clip": "5D8F594640B8185D",
+  "d_clip": "A868D23D4D859E42",
+  "frames": 221,
+  "duration_s": 3.683,
+  "alignment_mode": "attacker_at_defender_j_opponent_frame0_yaw_rotated",
+  "closest": {
+   "dist_m": 0.0421,
+   "frame": 33,
+   "pair": "head->head",
+   "first_within_0.45m_frame": 0,
+   "initial_pelvis_separation_m": 0.347
+  },
+  "relative_yaw_deg": -180.0,
+  "facing_check": {
+   "attacker_facing_2k": [
+    -0.408,
+    0.0,
+    0.913
+   ],
+   "defender_facing_2k": [
+    0.282,
+    0.0,
+    -0.959
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 138.4,
+   "defender_facing_vs_direction_to_attacker_deg": 146.1,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 0.65,
+  "a_pelvis_y_min": 0.84,
+  "d_travel_m": 0.78,
+  "d_pelvis_y_min": 0.88
+ },
+ {
+  "guide_file": "guide_reversal_motion4832_reach-reversal_245f_2D036314_single.json",
+  "family": "reversal",
+  "motion_id": 4832,
+  "file_given_name": "Reach Reversal",
+  "label": "variant segment single of 'Reach Reversal' (motion 4832), branch identity unknown; file-given name kept, not presented as plain/generic reversal",
+  "a_clip": "2D0363147BCF4C8D",
+  "d_clip": null,
+  "frames": 245,
+  "duration_s": 4.083,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    0.073,
+    -0.0,
+    0.997
+   ]
+  },
+  "a_travel_m": 1.14,
+  "a_pelvis_y_min": 0.73,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_spear_motion42578_spear-6_266f_B6C9689C_single.json",
+  "family": "spear",
+  "motion_id": 42578,
+  "file_given_name": "Spear 6",
+  "label": "variant segment single of 'Spear 6' (motion 42578), branch identity unknown; file-given name kept, not presented as plain/generic spear",
+  "a_clip": "B6C9689CF947630D",
+  "d_clip": null,
+  "frames": 266,
+  "duration_s": 4.433,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    0.062,
+    -0.0,
+    0.998
+   ]
+  },
+  "a_travel_m": 1.93,
+  "a_pelvis_y_min": 0.4,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_spear_motion42591_spear-8_184f_64856C1D_single.json",
+  "family": "spear",
+  "motion_id": 42591,
+  "file_given_name": "Spear 8",
+  "label": "variant segment single of 'Spear 8' (motion 42591), branch identity unknown; file-given name kept, not presented as plain/generic spear",
+  "a_clip": "64856C1D96F59F91",
+  "d_clip": null,
+  "frames": 184,
+  "duration_s": 3.067,
+  "alignment_mode": "single_actor",
+  "closest": null,
+  "relative_yaw_deg": null,
+  "facing_check": {
+   "performer_facing_2k": [
+    0.024,
+    -0.0,
+    1.0
+   ]
+  },
+  "a_travel_m": 3.81,
+  "a_pelvis_y_min": 0.35,
+  "d_travel_m": null,
+  "d_pelvis_y_min": null
+ },
+ {
+  "guide_file": "guide_reversal_motion938_spear-opp-on-apron_259f_AF7622E5-4F392CDE.json",
+  "family": "reversal",
+  "motion_id": 938,
+  "file_given_name": "Reversal - Running Spear to Opp on Apron / Spear opp on Apron",
+  "label": "opponent REVERSAL branch of Spear opp on Apron, owner-identified reversal segment, file name kept",
+  "a_clip": "AF7622E55AE253BC",
+  "d_clip": "4F392CDEDBD486EF",
+  "frames": 259,
+  "duration_s": 4.317,
+  "alignment_mode": "defender_at_attacker_j_opponent_frame0_yaw_rotated",
+  "closest": {
+   "dist_m": 0.1443,
+   "frame": 43,
+   "pair": "haR->kneeR",
+   "first_within_0.45m_frame": 21,
+   "initial_pelvis_separation_m": 3.018
+  },
+  "relative_yaw_deg": 180.0,
+  "facing_check": {
+   "attacker_facing_2k": [
+    0.169,
+    -0.0,
+    0.986
+   ],
+   "defender_facing_2k": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "attacker_facing_vs_direction_to_defender_deg": 13.6,
+   "defender_facing_vs_direction_to_attacker_deg": 3.8,
+   "basis": "shoulder/hip-axis facing at source frame 0 after J_Opponent yaw rotation; small angle = facing the other body; as-is pairs carry no J_Opponent rotation, facing as-authored"
+  },
+  "a_travel_m": 2.44,
+  "a_pelvis_y_min": 0.8,
+  "d_travel_m": 0.68,
+  "d_pelvis_y_min": 0.8
+ }
+]

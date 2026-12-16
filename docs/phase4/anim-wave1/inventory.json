@@ -1,0 +1,1375 @@
+{
+ "grapple_lockup": {
+  "named_motions": 6,
+  "verified_motions": 2,
+  "linkage_clips_verified_bank": 99,
+  "local_converted_clips_zips20_22_25": 96,
+  "local_motions": [
+   100,
+   4745,
+   4840
+  ],
+  "owed_fileknown_motions_no_local_no_verified": 2,
+  "owed_sample": [
+   {
+    "motion_id": 5000,
+    "names": [
+     "Reach - Collar & Elbow"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_05000_05640.clips",
+    "caks": [
+     "bakedfile01"
+    ]
+   },
+   {
+    "motion_id": 15055,
+    "names": [
+     "Tombstone Grapple Attack"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_15037_15340.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   }
+  ],
+  "local_tie_up_role_clips": 51
+ },
+ "clothesline": {
+  "named_motions": 116,
+  "verified_motions": 17,
+  "linkage_clips_verified_bank": 57,
+  "local_converted_clips_zips20_22_25": 3,
+  "local_motions": [
+   4759,
+   50723
+  ],
+  "owed_fileknown_motions_no_local_no_verified": 98,
+  "owed_sample": [
+   {
+    "motion_id": 2900,
+    "names": [
+     "Contextual Apron Clothesline"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_02500_03000.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 4778,
+    "names": [
+     "reach - Keith Lee - left clothesline lariat"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_04650_05000.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 4842,
+    "names": [
+     "Reach - Left Arm Clothesline"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_04650_05000.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 6538,
+    "names": [
+     "Reversal - Clothesline",
+     "Reversal - Clothesline "
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_06502_06801.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 6540,
+    "names": [
+     "Clotheslines reversal - The Fiend",
+     "Reversal - clothesline into STO",
+     "Reversal - clothesline into tranquillo taunt",
+     "Reversal - clothesline into uranage / rock bottom"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_06502_06801.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 6550,
+    "names": [
+     "Matt Riddle Clothesline Reversal"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_06502_06801.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 11704,
+    "names": [
+     "Sliding Clothesline 1"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_11700_11750.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 11706,
+    "names": [
+     "Kneeling Clothesline"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_11700_11750.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 11762,
+    "names": [
+     "Gut Kick/Clothesline Combo"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_11750_11800.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 11765,
+    "names": [
+     "Pull-Back Clotheslines"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_11750_11800.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 18152,
+    "names": [
+     "Sliding Clothesline 2"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_18150_18200.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 18162,
+    "names": [
+     "Seated Clothesline"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_18150_18200.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   }
+  ]
+ },
+ "lariat": {
+  "named_motions": 56,
+  "verified_motions": 10,
+  "linkage_clips_verified_bank": 43,
+  "local_converted_clips_zips20_22_25": 5,
+  "local_motions": [
+   4660,
+   50451
+  ],
+  "owed_fileknown_motions_no_local_no_verified": 45,
+  "owed_sample": [
+   {
+    "motion_id": 4778,
+    "names": [
+     "reach - Keith Lee - left clothesline lariat"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_04650_05000.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 11796,
+    "names": [
+     "Juggernaut Lariats "
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_11750_11800.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 11807,
+    "names": [
+     "Ripcord Lariat 1"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_11800_12000.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 11808,
+    "names": [
+     "Headlock Lariat Neckbreaker 1"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_11800_12000.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 13187,
+    "names": [
+     "Running Lariat/Suplex Combo"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_13100_13200.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 16025,
+    "names": [
+     "Seven Star Lariat 1"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_16000_16300.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 18155,
+    "names": [
+     "Seated Leg Lariat"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_18150_18200.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 34193,
+    "names": [
+     "Assisted Lariats "
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_34100_34400.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 34299,
+    "names": [
+     "Knee Strike/Northern Lariat Combo"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_34100_34400.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 39955,
+    "names": [
+     "Moscow Lariat"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_39900_40000.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 39993,
+    "names": [
+     "Leg Lariat 3"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_39900_40000.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 40065,
+    "names": [
+     "Southpaw Lariat 2 "
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_40000_40124.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   }
+  ]
+ },
+ "big_boot": {
+  "named_motions": 34,
+  "verified_motions": 4,
+  "linkage_clips_verified_bank": 35,
+  "local_converted_clips_zips20_22_25": 0,
+  "local_motions": [],
+  "owed_fileknown_motions_no_local_no_verified": 30,
+  "owed_sample": [
+   {
+    "motion_id": 4025,
+    "names": [
+     "Barricade Hung Big Boot"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_04020_04050.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 11654,
+    "names": [
+     "Big Boot 3"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_11650_11700.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 11705,
+    "names": [
+     "Big Boot 4"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_11700_11750.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 11779,
+    "names": [
+     "Wrist Clutch Big Boot"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_11750_11800.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 18153,
+    "names": [
+     "Seated Big Boot"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_18150_18200.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 33920,
+    "names": [
+     "Discus Big Boot 1"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 34120,
+    "names": [
+     "Whip into Big Boot"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_34100_34400.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 34128,
+    "names": [
+     "Thrown into Big Boot"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_34100_34400.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 34209,
+    "names": [
+     "Atomic Drop/Big Boot Combo"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_34100_34400.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 34229,
+    "names": [
+     "Assisted Big Boot"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_34100_34400.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 34238,
+    "names": [
+     "Sidewalk Slam/Big Boot Combo"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_34100_34400.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 34249,
+    "names": [
+     "Stereo Big Boots"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_34100_34400.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   }
+  ]
+ },
+ "spear": {
+  "named_motions": 35,
+  "verified_motions": 8,
+  "linkage_clips_verified_bank": 48,
+  "local_converted_clips_zips20_22_25": 19,
+  "local_motions": [
+   938,
+   1284
+  ],
+  "owed_fileknown_motions_no_local_no_verified": 27,
+  "owed_sample": [
+   {
+    "motion_id": 13010,
+    "names": [
+     "Running Springboard Spear",
+     "Springboard Spear"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_13000_13100.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 15665,
+    "names": [
+     "Spear vs Table in Corner"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_15590_15800.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 33901,
+    "names": [
+     "Spear 5"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 33916,
+    "names": [
+     "Spear 2"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 33927,
+    "names": [
+     "Spear 7"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 33943,
+    "names": [
+     "Spear 13"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 33947,
+    "names": [
+     "Spear 15"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 33965,
+    "names": [
+     "Spear",
+     "Spear 17"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 34136,
+    "names": [
+     "Clothesline & Spear"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_34100_34400.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 40003,
+    "names": [
+     "Knee Spear"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_40000_40124.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 40304,
+    "names": [
+     "Dual Spears",
+     "Dual Spears - reversal"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_40300_40500.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 40305,
+    "names": [
+     "Dual Spears (female)",
+     "Dual Spears (female) - reversal"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_40300_40500.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   }
+  ]
+ },
+ "reversal": {
+  "named_motions": 248,
+  "verified_motions": 26,
+  "linkage_clips_verified_bank": 224,
+  "local_converted_clips_zips20_22_25": 70,
+  "local_motions": [
+   28,
+   29,
+   30,
+   31,
+   40,
+   41,
+   135,
+   4793,
+   4832,
+   18164
+  ],
+  "owed_fileknown_motions_no_local_no_verified": 217,
+  "owed_sample": [
+   {
+    "motion_id": 1335,
+    "names": [
+     "Reversal - Diving Senton",
+     "Reversal - Diving Senton ",
+     "Reversal - Moonsault? "
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_01330_01370.clips",
+    "caks": [
+     "bakedfile01"
+    ]
+   },
+   {
+    "motion_id": 5800,
+    "names": [
+     "Reversal",
+     "Reversal - Deadly Drive vs Top Rope Stand In"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_05800_05847.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 6407,
+    "names": [
+     "Reversal - Right Punch - Low Blow"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_06400_06500.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 6421,
+    "names": [
+     "Beauty Shot Reversal"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_06400_06500.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 6425,
+    "names": [
+     "Reversal - Avalanche Fisherman Buster"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_06400_06500.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 6477,
+    "names": [
+     "Reversal - arm wringer into enzuigiri"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_06400_06500.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 6478,
+    "names": [
+     "Reversal - Left Ankle Pick"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_06400_06500.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 6479,
+    "names": [
+     "Combo Breaker reversal light"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_06400_06500.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 6507,
+    "names": [
+     "Reversal - Double Axe Handle "
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_06502_06801.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 6512,
+    "names": [
+     "Reversal - Right Punch to Body"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_06502_06801.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 6524,
+    "names": [
+     "roundhouse reversal - io shirai"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_06502_06801.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 6529,
+    "names": [
+     "reversal - superkick into ddt"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_06502_06801.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   }
+  ]
+ },
+ "swanton_dive": {
+  "named_motions": 124,
+  "verified_motions": 0,
+  "linkage_clips_verified_bank": 0,
+  "local_converted_clips_zips20_22_25": 0,
+  "local_motions": [],
+  "owed_fileknown_motions_no_local_no_verified": 124,
+  "owed_sample": [
+   {
+    "motion_id": 1335,
+    "names": [
+     "Reversal - Diving Senton",
+     "Reversal - Diving Senton "
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_01330_01370.clips",
+    "caks": [
+     "bakedfile01"
+    ]
+   },
+   {
+    "motion_id": 21090,
+    "names": [
+     "Diving Splash from Top of Steel Cage"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_21000_22000.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 22400,
+    "names": [
+     "Diving Crossbody 5"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_22400_22450.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 22401,
+    "names": [
+     "Diving Double Axe Handle 4"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_22400_22450.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 22402,
+    "names": [
+     "Diving Elbow Drop 8"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_22400_22450.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 22403,
+    "names": [
+     "Diving Seated Senton 2"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_22400_22450.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 22450,
+    "names": [
+     "Diving Body Splash 6"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_22450_22500.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 22451,
+    "names": [
+     "Diving Forearm Drop"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_22450_22500.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 22452,
+    "names": [
+     "Diving Double Foot Stomp"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_22450_22500.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 22453,
+    "names": [
+     "Diving Leg Drop 5"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_22450_22500.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 28460,
+    "names": [
+     "Diving Elbow Drop 5"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_28450_28470.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 28461,
+    "names": [
+     "Diving Body Press"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_28450_28470.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   }
+  ]
+ },
+ "strike": {
+  "named_motions": 479,
+  "verified_motions": 60,
+  "linkage_clips_verified_bank": 257,
+  "local_converted_clips_zips20_22_25": 97,
+  "local_motions": [
+   40,
+   41,
+   4669,
+   4684,
+   4741,
+   4749,
+   4779,
+   4793,
+   4794,
+   4808,
+   4812,
+   4820,
+   4836,
+   4850,
+   4990,
+   50049,
+   50059,
+   50189,
+   50263,
+   50316,
+   50482,
+   50496,
+   50508,
+   50689,
+   50726,
+   50731,
+   50759,
+   50865,
+   50953
+  ],
+  "owed_fileknown_motions_no_local_no_verified": 401,
+  "owed_sample": [
+   {
+    "motion_id": 4052,
+    "names": [
+     "Running Strike"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_04050_04100.clips",
+    "caks": [
+     "bakedfile01"
+    ]
+   },
+   {
+    "motion_id": 4662,
+    "names": [
+     "Reach  - Chop"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_04650_05000.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 4703,
+    "names": [
+     "Reach - Right Forearm"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_04650_05000.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 4785,
+    "names": [
+     "Reach - Right Punch To Stomach"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_04650_05000.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 4787,
+    "names": [
+     "Reach - Knife Edge Chop"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_04650_05000.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 4828,
+    "names": [
+     "Reach - Chop (Charlotte)"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_04650_05000.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 6407,
+    "names": [
+     "Reversal - Right Punch - Low Blow"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_06400_06500.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 6512,
+    "names": [
+     "Reversal - Right Punch to Body"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_06502_06801.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 11600,
+    "names": [
+     "Right Forearm Club"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_11600_11650.clips",
+    "caks": [
+     "bakedfile01"
+    ]
+   },
+   {
+    "motion_id": 11601,
+    "names": [
+     "Left Forearm Club"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_11600_11650.clips",
+    "caks": [
+     "bakedfile01"
+    ]
+   },
+   {
+    "motion_id": 11604,
+    "names": [
+     "Knife Edge Chop 13"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_11600_11650.clips",
+    "caks": [
+     "bakedfile01"
+    ]
+   },
+   {
+    "motion_id": 11607,
+    "names": [
+     "Mongolian Chop 2",
+     "Mongolian Chop 2 - Reversal"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_11600_11650.clips",
+    "caks": [
+     "bakedfile01"
+    ]
+   }
+  ]
+ },
+ "grapple_throw": {
+  "named_motions": 550,
+  "verified_motions": 114,
+  "linkage_clips_verified_bank": 447,
+  "local_converted_clips_zips20_22_25": 98,
+  "local_motions": [
+   4712,
+   4713,
+   4788,
+   4801,
+   50000,
+   50024,
+   50061,
+   50066,
+   50074,
+   50095,
+   50106,
+   50134,
+   50189,
+   50254,
+   50256,
+   50311,
+   50323,
+   50408,
+   50501,
+   50549,
+   50620,
+   50632,
+   50701,
+   50827,
+   50828,
+   50833,
+   50885,
+   50935,
+   50943
+  ],
+  "owed_fileknown_motions_no_local_no_verified": 419,
+  "owed_sample": [
+   {
+    "motion_id": 4022,
+    "names": [
+     "Suplex 8"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_04020_04050.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 4028,
+    "names": [
+     "Head Slam"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_04020_04050.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 4032,
+    "names": [
+     "Barricade Back Suplex"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_04020_04050.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 4719,
+    "names": [
+     "Reach - Chokeslam, Right Hand"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_04650_05000.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 4839,
+    "names": [
+     "Reach - Chokeslam"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_04650_05000.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 6621,
+    "names": [
+     "REV - into Dragon Suplex"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_06502_06801.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 6627,
+    "names": [
+     "suplex reversal - trent sevent"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_06502_06801.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 11709,
+    "names": [
+     "Single Underhook Suplex"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_11700_11750.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 11752,
+    "names": [
+     "Suplex 11"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_11750_11800.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 11754,
+    "names": [
+     "Reverse Mat Slam 1"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_11750_11800.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 11770,
+    "names": [
+     "Hip Toss/Armbreaker"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_11750_11800.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   },
+   {
+    "motion_id": 11772,
+    "names": [
+     "Gutwrench Suplex 6"
+    ],
+    "status": "file-known",
+    "clip_file": "Animation/Acts/Basic/MotionArea_11750_11800.clips",
+    "caks": [
+     "bakedfile01",
+     "bakedfile03"
+    ]
+   }
+  ]
+ },
+ "movement_walk_run_turn": {
+  "named_motions": "non-move motions (no file-given walk/run/turn names in CAMMoveData)",
+  "nonmove_motions": 292,
+  "nonmove_linkage_clips": 1748,
+  "local_locomotion_role_clips": 13,
+  "local_turn_candidates_yaw90_travel0.6": 10,
+  "turn_measurements_total": 75
+ },
+ "_bank": {
+  "linkage_motions": 8167,
+  "local_converted_unique_clips": 1991,
+  "raw_clips_record": 31521,
+  "converted_unique_record": 9837,
+  "cam_records": 14999,
+  "named_records": 8526,
+  "j_opponent_moves_record": 976
+ }
+}

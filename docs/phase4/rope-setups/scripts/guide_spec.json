@@ -1,0 +1,13 @@
+[
+{"key":"rope_grab_135","atk":"CF0A6B90710E7924","def":"5CE51589E7B1D6EF","label":"REAL 2K pair: Grab Reversal - Rope Stunned / Rope Grab (motion 135), observed standing actor vs actor thrown up/over and down"},
+{"key":"reach_grab_top_rope_corner_4852","atk":"DC9580F1106F5C69","label":"REAL 2K single: Reach - Grab Top Rope (Corner) with Both Hands (motion 4852) springboard/corner setup grab"},
+{"key":"reach_corner_grab_rope_left_4848","atk":"2809AE4EA71ADF0E","label":"REAL 2K single: Reach - Corner - Grab Rope To Left (motion 4848)"},
+{"key":"reach_grab_top_rope_near_corner_4763","atk":"68011C7C30BA0CEC","label":"REAL 2K single: Reach - Grab top rope near corner (motion 4763)"},
+{"key":"rope_climb_154","atk":"ACD3D17531176647","label":"REAL 2K single: IYO SKY Rope Climb 2 / Quick Rear Rope Climb / Slow Rear Rope Climb (motion 154), observed climb to top-rope perch, pelvis end 1.77m"},
+{"key":"rope_climb_155","atk":"DC96AF867A58C565","label":"REAL 2K single: Normal Rope Climb family (motion 155: Five Star/Giant/IYO SKY 1/Normal/Quick/Slow Rope Climb), shortest full segment 211f"},
+{"key":"old_school_rope_walk_33008","atk":"A23D2B386122CEB1","def":"57C7E35029BF0012","label":"REAL 2K pair: Old School (motion 33008) rope walk, observed climb, balance-walk top rope arms out, drop; receiver arm held up then down"},
+{"key":"slingshot_dropkick_42565","atk":"82E3E8EED3394A3A","label":"REAL 2K single segment: Slingshot Single Leg Dropkick (motion 42565) apron springboard segment, observed launch kick and land"},
+{"key":"slingshot_backbreaker_50411","atk":"6CC6BD2C8634C120","def":"8BD821475F7911D3","label":"REAL 2K pair: Slingshot Backbreaker 3 (motion 50411) apron springboard"},
+{"key":"middle_rope_draped_recovery_250","atk":"775F47F29596C8DE","label":"REAL 2K single: Middle Rope Draped Recovery (motion 250)"},
+{"key":"tbd220_turnbuckle_segment","atk":"05F322BC0C44AB8F","label":"REAL 2K single, file name TBD (motion 220), role-map turnbuckle_climb segment, observed jump up to perch height then down; name unknown, do not rename"}
+]

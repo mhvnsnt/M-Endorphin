@@ -30,6 +30,12 @@ border-radius:10px;padding:11px 2px;cursor:pointer}#btns button:active{backgroun
 #pad{left:12px;bottom:74px;display:grid;grid-template-columns:repeat(3,52px);gap:6px;pointer-events:auto}
 #pad button{font:900 17px system-ui;color:#fff;background:rgba(28,39,66,.8);border:1px solid #5b74b5;border-radius:10px;padding:12px 0;cursor:pointer}
 #pad .blank{visibility:hidden}
+#phys{left:12px;top:96px;background:rgba(4,7,14,.78);border:1px solid #46598a;border-radius:10px;
+padding:8px 11px;font:700 13px/1.5 ui-monospace,Menlo,monospace;color:#cfe6ff;white-space:pre}
+#phys b{color:#ffd166}
+#matrixLabel{top:96px;left:0;right:0;text-align:center;font-size:26px;font-weight:950;
+color:#fff;text-shadow:0 2px 12px #000,0 0 22px #2f7bff}
+#matrixLabel div{font-size:15px;color:#ffd166}
 @media(max-width:760px){#controls{font-size:11.5px}.fname{font-size:15px}#banner b{font-size:27px}}
 </style></head><body>
 <canvas id="view" width="1280" height="720"></canvas>
@@ -41,6 +47,8 @@ border-radius:10px;padding:11px 2px;cursor:pointer}#btns button:active{backgroun
   <div class="bar"><i id="hp1"></i></div><div class="stam"><i id="st1"></i></div></div>
 </div>
 <div class="hud" id="banner"><b id="bannerT"></b><div id="bannerS"></div></div>
+<div class="hud" id="phys"></div>
+<div class="hud" id="matrixLabel"></div>
 <div class="hud" id="prompt">⚡ PRESS R — REVERSAL! ⚡</div>
 <div class="hud" id="pad">
  <span class="blank"></span><button data-k="up">▲</button><span class="blank"></span>
@@ -48,16 +56,22 @@ border-radius:10px;padding:11px 2px;cursor:pointer}#btns button:active{backgroun
 </div>
 <div class="hud" id="btns">
  <button data-a="strike">STRIKE</button><button data-a="grapple">GRAPPLE</button><button data-a="spear">SPEAR</button>
- <button data-a="clothes">CLOTHES-</button><button data-a="dive">DIVE</button><button data-a="reversal">REVERSE</button>
- <button data-a="jump">JUMP</button><button data-a="bail">BAIL</button><button data-a="reset">RESET</button>
+ <button data-a="clothes">CLOTHESLINE</button><button data-a="lariat">LARIAT</button><button data-a="bigboot">BIG BOOT</button>
+ <button data-a="throw">THROW</button><button data-a="rope">ROPE</button><button data-a="reversal">REVERSE</button>
+ <button data-a="dive">DIVE*</button><button data-a="bail">BAIL</button><button data-a="reset">RESET</button>
 </div>
 <div class="hud" id="controls">
- <b>WASD / ←↑↓→</b> move &nbsp;<b>Shift</b> run &nbsp;<b>Space</b> jump &nbsp;<b>J</b> strike &nbsp;<b>K</b> grapple/grab
- &nbsp;<b>L</b> spear &nbsp;<b>I</b> clothesline &nbsp;<b>O</b> dive / Swanton off ropes &nbsp;<b>R</b> reversal
- &nbsp;<b>B</b> bail &nbsp;<b>T</b> reset match
+ <b>WASD / ←↑↓→</b> move &nbsp;<b>Shift</b> run &nbsp;<b>J</b> strike &nbsp;<b>K</b> grapple lock-up &nbsp;<b>G</b> throw
+ &nbsp;<b>L</b> spear &nbsp;<b>I</b> clothesline &nbsp;<b>H</b> lariat &nbsp;<b>U</b> big boot &nbsp;<b>Y</b> rope setup
+ &nbsp;<b>M</b> movement guide &nbsp;<b>N</b> next guide in registry (all 85) &nbsp;<b>R</b> reversal &nbsp;<b>O</b> dive*
+ &nbsp;<b>B</b> bail &nbsp;<b>T</b> reset &nbsp;(repeat a move key to cycle its real variants)<br>
+ <span style="color:#9fe8b0">Every move above = REAL WWE 2K guide data, file-given name + motion id on the banner, both bodies.</span>
+ <span style="color:#ffb84d">* DIVE/Swanton only = NOT-YET-REAL placeholder (0 real guides held, fetch job F3) — never presented as the move.</span>
 </div>
 <script src="vendor/three.global.js"></script>
 <script src="guides.js"></script>
+<script src="guides_wave1.js"></script>
+<script src="guides_rope.js"></script>
 <script>
 const THREE=window.THREE;
 'use strict';
@@ -75,7 +89,23 @@ const STAND={pelvis:[0,0,0],chest:[0,.5,0],head:[.01,.8,0],shL:[0,.44,.21],elL:[
 shR:[0,.44,-.21],elR:[-.02,.16,-.26],haR:[.04,-.1,-.27],hipL:[0,-.06,.11],kneeL:[.01,-.5,.12],footL:[.05,-.92,.12],
 hipR:[0,-.06,-.11],kneeR:[.01,-.5,-.12],footR:[.05,-.92,-.12]};
 const RAD={pelvis:.16,chest:.16,head:.13,shL:.09,elL:.07,haL:.07,shR:.09,elR:.07,haR:.07,hipL:.09,kneeL:.07,footL:.07,hipR:.09,kneeR:.07,footR:.07};
-const MASS={pelvis:3.2,chest:3,head:1.1,shL:.8,elL:.55,haL:.4,shR:.8,elR:.55,haR:.4,hipL:1,kneeL:.7,footL:.5,hipR:1,kneeR:.7,footR:.5};
+/* PHYSICS CORE (phase 4): real units — metres, kg, seconds, N, J.
+   Segment mass fractions: de Leva (1996) adjusted Zatsiorsky-Seluyanov
+   proportions (head .0694, trunk .4346 = lower .1117+middle .1633+upper
+   .1596, upper arm .0271, forearm .0162, hand .0061, thigh .1416,
+   shank .0433, foot .0137; sums to 1.000). Joint point mass = half of
+   each adjacent segment. Solver: XPBD-style mass-weighted constraints
+   + impulse contact (normal restitution + Coulomb friction) — see
+   PHYSICS_REPORT.md for the Rapier evaluation and why this route. */
+const SEG_MASS=[['pelvis','chest',.2749],['chest','head',.1596],['head','head',.0694],
+['chest','shL',.0271],['shL','elL',.0271],['elL','haL',.0223],['chest','shR',.0271],
+['shR','elR',.0271],['elR','haR',.0223],['pelvis','hipL',.1416],['hipL','kneeL',.1416],
+['kneeL','footL',.057],['pelvis','hipR',.1416],['hipR','kneeR',.1416],['kneeR','footR',.057]];
+const MASS_FRAC={};for(const j of JOINTS)MASS_FRAC[j]=0;
+for(const[a,b,f]of SEG_MASS){if(a===b)MASS_FRAC[a]+=f;else{MASS_FRAC[a]+=f/2;MASS_FRAC[b]+=f/2}}
+{const t=JOINTS.reduce((x,j)=>x+MASS_FRAC[j],0);for(const j of JOINTS)MASS_FRAC[j]/=t}
+const GRAV=9.81,MU_BODY=.55,E_BODY=.15,MU_GROUND=.85,E_GROUND=.12;
+const PHYS={impactJ:0,sustainedJ:0,peakJ:0,lastJ:0,lastTorque:0,contacts:0,window:true,reset(){this.impactJ=0;this.sustainedJ=0;this.peakJ=0;this.lastJ=0;this.lastTorque=0;this.peakTorque=0;this.contacts=0;this.window=true}};
 const CONS=[['pelvis','chest',1],['chest','head',1],['chest','shL',1],['chest','shR',1],['shL','shR',1],
 ['shL','elL',1],['elL','haL',1],['shR','elR',1],['elR','haR',1],['pelvis','hipL',1],['pelvis','hipR',1],['hipL','hipR',1],
 ['hipL','kneeL',1],['kneeL','footL',1],['hipR','kneeR',1],['kneeR','footR',1],['pelvis','shL',.65],['pelvis','shR',.65],
@@ -86,16 +116,58 @@ const sub=(a,b)=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]],add=(a,b)=>[a[0]+b[0],a[1]+b[1]
 scl=(a,s)=>[a[0]*s,a[1]*s,a[2]*s],dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],
 len=a=>Math.hypot(a[0],a[1],a[2])||1e-9,clamp=(v,a,b)=>Math.min(b,Math.max(a,v)),lerp=(a,b,t)=>a+(b-a)*t;
 class Ragdoll{
- constructor(pose,m=1){this.p={};this.prev={};this.inv={};this.targets=null;this.motorK={};
-  for(const j of JOINTS){this.p[j]=[...pose[j]];this.prev[j]=[...pose[j]];this.inv[j]=1/(MASS[j]*m);this.motorK[j]=0}
+ constructor(pose,totalKg=90){this.p={};this.prev={};this.inv={};this.m={};this.targets=null;this.motorK={};
+  this.lastDt=1/240;
+  for(const j of JOINTS){this.p[j]=[...pose[j]];this.prev[j]=[...pose[j]];this.motorK[j]=0}
+  this.setMass(totalKg);
   this.cons=CONS.map(([a,b,s])=>({a,b,s,rest:len(sub(STAND[a],STAND[b]))}))}
+ setMass(totalKg){this.totalMass=totalKg;
+  for(const j of JOINTS){this.m[j]=MASS_FRAC[j]*totalKg;this.inv[j]=1/this.m[j]}}
+ vel(j,dt){return scl(sub(this.p[j],this.prev[j]),1/(dt||this.lastDt))}
+ frameVel(j){const fp=this.lastEndP&&this.lastEndP[j];
+  return fp?scl(sub(this.p[j],fp),60):this.vel(j)}
+ /* Rigid-body diagnostics from the particle state: centre of mass,
+    linear momentum p=M*v_com, kinetic energy (particle sum, so it
+    includes rotation), angular momentum about COM, inertia tensor
+    approx (point-mass sum), omega=I^-1 L (diagonal approx), and the
+    body orientation axes (up pelvis->chest, side shL->shR, fwd=up x side)
+    with pitch/roll/yaw on all axes. */
+ diag(dt){dt=dt||this.lastDt;let M=0,com=[0,0,0],mom=[0,0,0],ke=0;
+  for(const j of JOINTS){const m=this.m[j],p=this.p[j],v=this.frameVel(j);M+=m;
+   for(let i=0;i<3;i++){com[i]+=m*p[i];mom[i]+=m*v[i]}ke+=.5*m*dot(v,v)}
+  com=scl(com,1/M);const vcom=scl(mom,1/M);
+  let L=[0,0,0];const I=[0,0,0];
+  for(const j of JOINTS){const m=this.m[j],r=sub(this.p[j],com),v=sub(this.frameVel(j),vcom);
+   const cr=[r[1]*v[2]-r[2]*v[1],r[2]*v[0]-r[0]*v[2],r[0]*v[1]-r[1]*v[0]];
+   for(let i=0;i<3;i++)L[i]+=m*cr[i];
+   I[0]+=m*(r[1]*r[1]+r[2]*r[2]);I[1]+=m*(r[0]*r[0]+r[2]*r[2]);I[2]+=m*(r[0]*r[0]+r[1]*r[1])}
+  const omega=[L[0]/Math.max(I[0],.01),L[1]/Math.max(I[1],.01),L[2]/Math.max(I[2],.01)];
+  const up0=sub(this.p.chest,this.p.pelvis),up=scl(up0,1/len(up0));
+  const sd0=sub(this.p.shL,this.p.shR),side=scl(sd0,1/len(sd0));
+  const fwd=[up[1]*side[2]-up[2]*side[1],up[2]*side[0]-up[0]*side[2],up[0]*side[1]-up[1]*side[0]];
+  let torsoOmega=this.torsoOmegaCache||0;
+  if(this.prevFwd&&simT>this.prevFwdT){const d=clamp(dot(fwd,this.prevFwd),-1,1);
+   torsoOmega=Math.acos(d)/Math.max(simT-this.prevFwdT,1/240);
+   this.torsoOmegaCache=Math.min(12,(this.torsoOmegaCache||0)*.75+torsoOmega*.25);torsoOmega=this.torsoOmegaCache}
+  if(!this.prevFwdT||simT>this.prevFwdT){this.prevFwd=fwd;this.prevFwdT=simT}
+  return{mass:M,com,vcom,speed:len(vcom),momentum:len(mom),momVec:mom,ke,torsoOmega,
+   angMom:len(L),omega,omegaMag:len(omega),inertia:I,up,side,fwd,
+   pitch:Math.asin(clamp(-fwd[1],-1,1))*180/Math.PI,
+   roll:Math.asin(clamp(side[1],-1,1))*180/Math.PI,
+   yaw:Math.atan2(fwd[2],fwd[0])*180/Math.PI}}
  setVel(v,dt){for(const j of JOINTS)this.prev[j]=sub(this.p[j],scl(v,dt))}
  addVel(v,dt){for(const j of JOINTS)this.prev[j]=sub(this.prev[j],scl(v,dt))}
- integrate(dt){const damp=this.p.pelvis[1]<.55?.9982:.999;
+ integrate(dt){this.lastDt=dt;
+  /* semi-implicit Euler in verlet form: x' = x + v*dt + a*dt^2,
+     a = gravity 9.81 m/s^2 + quadratic air drag (k=0.004 /m approx
+     for a human body) applied as velocity damping. */
   for(const j of JOINTS){const p=this.p[j],pr=this.prev[j];
-   let vx=(p[0]-pr[0])*damp,vy=(p[1]-pr[1])*damp,vz=(p[2]-pr[2])*damp;
-   const ms=5.6*dt,sl=Math.hypot(vx,vy,vz);if(sl>ms){const s=ms/sl;vx*=s;vy*=s;vz*=s}
-   pr[0]=p[0];pr[1]=p[1];pr[2]=p[2];p[0]+=vx;p[1]+=vy-12.5*dt*dt;p[2]+=vz}}
+   let vx=p[0]-pr[0],vy=p[1]-pr[1],vz=p[2]-pr[2];
+   const sp=Math.hypot(vx,vy,vz)/dt,drag=Math.max(0,1-.004*sp*dt);
+   vx*=drag;vy*=drag;vz*=drag;
+   const ms=16*dt,sl=Math.hypot(vx,vy,vz);if(sl>ms){const s=ms/sl;vx*=s;vy*=s;vz*=s}
+   pr[0]=p[0];pr[1]=p[1];pr[2]=p[2];
+   p[0]+=vx;p[1]+=vy-GRAV*dt*dt;p[2]+=vz}}
  motors(dt){if(!this.targets)return;for(const j of JOINTS){const k60=this.motorK[j];if(k60<=0)continue;
    const k=1-Math.pow(1-Math.min(k60,.95),dt*60),p=this.p[j],t=this.targets[j];
    p[0]+=(t[0]-p[0])*k;p[1]+=(t[1]-p[1])*k;p[2]+=(t[2]-p[2])*k}}
@@ -103,8 +175,16 @@ class Ragdoll{
    wa=this.inv[c.a],wb=this.inv[c.b],diff=((dist-c.rest)/dist)*c.s;
    const sa=diff*wa/(wa+wb),sb=diff*wb/(wa+wb);
    pa[0]+=d[0]*sa;pa[1]+=d[1]*sa;pa[2]+=d[2]*sa;pb[0]-=d[0]*sb;pb[1]-=d[1]*sb;pb[2]-=d[2]*sb}}
- ground(){for(const j of JOINTS){const p=this.p[j],pr=this.prev[j],r=RAD[j];
-   if(p[1]<r){p[1]=r;pr[0]+=(p[0]-pr[0])*.65;pr[2]+=(p[2]-pr[2])*.65;if(pr[1]>p[1])pr[1]=p[1]}
+ ground(dt){dt=dt||this.lastDt;
+  /* contact impulse vs mat: normal restitution E_GROUND (only above
+     1 m/s impact, else inelastic rest), Coulomb friction MU_GROUND:
+     tangential delta-v clamped to mu*(1+e)*|v_n|. */
+  for(const j of JOINTS){const p=this.p[j],pr=this.prev[j],r=RAD[j];
+   if(p[1]<r){const vy=(p[1]-pr[1])/dt;p[1]=r;
+    pr[1]=p[1]+(vy<-1?-E_GROUND*vy:0)*dt;
+    const maxDv=MU_GROUND*(1+(vy<-1?E_GROUND:0))*Math.abs(vy);
+    for(const i of[0,2]){const vt=(p[i]-pr[i])/dt,dv=clamp(-vt,-maxDv,maxDv);
+     pr[i]=p[i]-(vt+dv)*dt}}
    p[0]=clamp(p[0],-4.1,4.1);p[2]=clamp(p[2],-4.1,4.1)}}
 }
 function closest(p1,q1,p2,q2){const d1=sub(q1,p1),d2=sub(q2,p2),r=sub(p1,p2),a=dot(d1,d1),e=dot(d2,d2),f=dot(d2,r);
@@ -113,23 +193,39 @@ function closest(p1,q1,p2,q2){const d1=sub(q1,p1),d2=sub(q2,p2),r=sub(p1,p2),a=d
  else{const b=dot(d1,d2),dn=a*e-b*b;s=dn>1e-9?clamp((b*f-c*e)/dn,0,1):0;t=(b*s+f)/e;
   if(t<0){t=0;s=clamp(-c/a,0,1)}else if(t>1){t=1;s=clamp((b-c)/a,0,1)}}}
  return{c1:add(p1,scl(d1,s)),c2:add(p2,scl(d2,t)),u:s,v:t}}
-function collide(A,B,dt,impulse){let deep=0,dc=null;
+function collide(A,B,dt){
+ /* Capsule-capsule contact between the two bodies. Every penetrating
+    segment pair gets: positional correction split by inverse mass
+    (XPBD), then a real contact impulse at the contact point —
+    normal Jn = -(1+e)*v_n / (wA+wB) with e=E_BODY, tangential
+    Coulomb friction Jt clamped to mu*Jn, mu=MU_BODY. w = effective
+    inverse mass at the contact point along the segment. Impulse is
+    distributed to segment endpoints by barycentric weights, so an
+    off-centre hit produces real torque (r x J about each COM,
+    recorded in PHYS). Returns deepest penetration. */
+ let deep=0;
+ const velAt=(bd,a1,a2,u)=>add(scl(bd.vel(a1,dt),1-u),scl(bd.vel(a2,dt),u));
+ const applyJ=(bd,a1,a2,u,J,sg)=>{for(const[j,w]of[[a1,1-u],[a2,u]]){
+   const dv=sg*w*bd.inv[j];
+   bd.prev[j][0]-=J[0]*dv*dt;bd.prev[j][1]-=J[1]*dv*dt;bd.prev[j][2]-=J[2]*dv*dt}};
  for(const[a1,a2,ra]of SEGS)for(const[b1,b2,rb]of SEGS){
   const{c1,c2,u,v}=closest(A.p[a1],A.p[a2],B.p[b1],B.p[b2]),d=sub(c1,c2),dist=len(d),md=ra+rb;
   if(dist>=md)continue;const pen=md-dist,n=scl(d,1/dist);
   const wa=(1-u)**2*A.inv[a1]+u*u*A.inv[a2],wb=(1-v)**2*B.inv[b1]+v*v*B.inv[b2];
-  const cA=pen*wa/(wa+wb),cB=pen*wb/(wa+wb);
+  const corr=Math.max(pen-.002,0)*.8,cA=corr*wa/(wa+wb),cB=corr*wb/(wa+wb);
   const push=(bd,j,w,amt,sg)=>{bd.p[j][0]+=n[0]*amt*w*sg;bd.p[j][1]+=n[1]*amt*w*sg;bd.p[j][2]+=n[2]*amt*w*sg};
   push(A,a1,1-u,cA,1);push(A,a2,u,cA,1);push(B,b1,1-v,cB,-1);push(B,b2,v,cB,-1);
-  if(pen>deep){deep=pen;dc={a1,a2,b1,b2,u,v,n,wa,wb}}}
- if(impulse&&dc){const{a1,a2,b1,b2,u,v,n,wa,wb}=dc;
-  const vel=(bd,j)=>scl(sub(bd.p[j],bd.prev[j]),1/dt);
-  const vA=add(scl(vel(A,a1),1-u),scl(vel(A,a2),u)),vB=add(scl(vel(B,b1),1-v),scl(vel(B,b2),v));
-  const vn=dot(sub(vA,vB),n);
-  if(vn<0){const jI=Math.min(-1.05*vn/(wa+wb),40)*.05;
-   const kick=(bd,j,w,sg)=>{const dv=jI*w*bd.inv[j]*sg;
-    bd.prev[j][0]-=n[0]*dv*dt;bd.prev[j][1]-=n[1]*dv*dt;bd.prev[j][2]-=n[2]*dv*dt};
-   kick(A,a1,1-u,1);kick(A,a2,u,1);kick(B,b1,1-v,-1);kick(B,b2,v,-1)}}
+  const vrel=sub(velAt(A,a1,a2,u),velAt(B,b1,b2,v)),vn=dot(vrel,n);
+  if(vn<0){const Jn=Math.min(-(1+E_BODY)*vn/(wa+wb),6000);
+   const vt=sub(vrel,scl(n,vn)),vtl=len(vt);
+   let J=scl(n,Jn);
+   if(vtl>1e-6){const Jt=Math.min(vtl/(wa+wb),MU_BODY*Jn);
+    J=sub(J,scl(vt,Jt/vtl))}
+   applyJ(A,a1,a2,u,J,1);applyJ(B,b1,b2,v,J,-1);
+   if(PHYS.window)PHYS.impactJ+=Jn;else PHYS.sustainedJ+=Jn;PHYS.lastJ=Jn;PHYS.peakJ=Math.max(PHYS.peakJ,Jn);PHYS.contacts++;
+   const cp=scl(add(c1,c2),.5),rB=sub(cp,B.diagCache?B.diagCache.com:B.p.pelvis);
+   PHYS.lastTorque=len([rB[1]*J[2]-rB[2]*J[1],rB[2]*J[0]-rB[0]*J[2],rB[0]*J[1]-rB[1]*J[0]]);PHYS.peakTorque=Math.max(PHYS.peakTorque||0,PHYS.lastTorque)}
+  if(pen>deep)deep=pen}
  return deep}
 /* ---- poses (local: x fwd, y up, z left, origin pelvis) ---- */
 const clone=o=>JSON.parse(JSON.stringify(o));
@@ -146,16 +242,8 @@ function guardPose(t){const p=clone(STAND),sw=Math.sin(t*2.2)*.02,bo=Math.sin(t*
  p.chest=[.06,.47,sw];p.head=[.1,.76,sw];
  p.elL=[.18,.12+bo,.32];p.haL=[.32,.34+bo,.25];p.elR=[.18,.12+bo,-.32];p.haR=[.32,.34+bo,-.25];
  p.kneeL=[.16,-.48,.14];p.footL=[.02,-.9,.16];p.kneeR=[.1,-.48,-.14];p.footR=[-.14,-.9,-.16];return p}
-function spearPose(){const p=clone(STAND); /* arms fork forward + wrap */
- p.chest=[.05,.5,0];p.head=[.1,.78,.02];
- p.elL=[.3,.33,.27];p.haL=[.55,.13,.21];p.elR=[.3,.33,-.27];p.haR=[.55,.13,-.21];
- p.kneeL=[-.16,-.48,.15];p.footL=[-.36,-.85,.18];p.kneeR=[-.04,-.5,-.14];p.footR=[-.18,-.9,-.19];return p}
-function punchPose(u){const p=guardPose(0),e=Math.sin(clamp(u,0,1)*Math.PI);
- p.elR=[.18+.25*e,.3,-.3+.1*e];p.haR=[.32+.55*e,.42,-.25+.18*e];p.chest=[.06+.1*e,.47,0];return p}
-function clothesPose(){const p=runPose(1.2);p.elR=[.05,.46,-.55];p.haR=[.02,.48,-.85];
- p.elL=[-.2,.1,.3];p.haL=[-.35,-.05,.32];p.chest=[0,.5,0];return p}
-function grapplePose(t){const p=guardPose(t);
- p.elL=[.3,.3,.3];p.haL=[.55,.45,.18];p.elR=[.3,.3,-.3];p.haR=[.55,.45,-.18];return p}
+/* NOT-YET-REAL placeholder pose: dive/Swanton only, fetch job F3.
+   Never presented as a real 2K move; banner/HUD say so. */
 function divePoseF(){const p=clone(STAND);p.chest=[.02,.52,0];p.head=[.05,.82,0];
  p.elL=[.1,.55,.55];p.haL=[.05,.6,.85];p.elR=[.1,.55,-.55];p.haR=[.05,.6,-.85];
  p.kneeL=[-.05,-.5,.13];p.footL=[-.08,-.92,.14];p.kneeR=[-.05,-.5,-.13];p.footR=[-.08,-.92,-.14];return p}
@@ -178,11 +266,46 @@ function placeGuide(pose,origin,a){const F=[Math.cos(a),Math.sin(a)],L=[Math.sin
 function guideFrame(g,t){const fr=g.frames;
  if(t<=0)return fr[0];if(t>=fr[fr.length-1].t)return fr[fr.length-1];
  let i=0;while(fr[i+1].t<t)i++;const A=fr[i],B=fr[i+1],u=(t-A.t)/Math.max(1e-6,B.t-A.t),o={a:{},d:{}};
- for(const side of['a','d'])for(const j of JOINTS)
-  o[side][j]=[lerp(A[side][j][0],B[side][j][0],u),lerp(A[side][j][1],B[side][j][1],u),lerp(A[side][j][2],B[side][j][2],u)];
+ for(const side of['a','d']){if(!A[side]){o[side]=null;continue}for(const j of JOINTS)
+  o[side][j]=[lerp(A[side][j][0],B[side][j][0],u),lerp(A[side][j][1],B[side][j][1],u),lerp(A[side][j][2],B[side][j][2],u)]}
  return o}
+
+/* ---- PHASE 4 GUIDE REGISTRY (ORGANIZATION_PLAN generalized) ----
+   Every extracted real WWE 2K guide is playable: guides.js (Spear 4
+   42596 + 938 reversal branch) + guides_wave1.js (72) +
+   guides_rope.js (11) = 85 guides. Banner name/motion always come
+   from the guide's own file-given fields, so a placeholder can
+   never wear a real move's name. N cycles the whole registry. */
+const GUIDE_REGISTRY={};
+for(const src of[window.GUIDES||{},window.GUIDES_WAVE1||{},window.ROPE_GUIDES||{}])
+ for(const[k,g]of Object.entries(src)){const fr=g.frames,f0=fr[0],fN=fr[fr.length-1];
+  g.key=k;g.paired=!!f0.d;g.dur=fN.t;
+  g.sep0=g.paired?Math.hypot(f0.d.pelvis[0]-f0.a.pelvis[0],f0.d.pelvis[2]-f0.a.pelvis[2]):0;
+  g.endAy=fN.a.pelvis[1];g.endDy=g.paired?fN.d.pelvis[1]:null;
+  g.travel=[fN.a.pelvis[0]-f0.a.pelvis[0],fN.a.pelvis[2]-f0.a.pelvis[2]];
+  GUIDE_REGISTRY[k]=g}
+const REG_KEYS=Object.keys(GUIDE_REGISTRY).sort();
+window.__guideRegistry=REG_KEYS.map(k=>{const g=GUIDE_REGISTRY[k];
+ return{key:k,name:g.name,move_id:g.move_id,family:g.family||null,paired:g.paired,dur:+g.dur.toFixed(2)}});
+window.__guideLog=[];
+/* headline move table: input -> real variant guides (repeat = cycle) */
+const MOVE_TABLE={
+ strike:{dmg:7,speed:3.9,variants:['strike_motion42583_BB695FE7','strike_motion42590_3312F90C']},
+ clothes:{dmg:12,speed:4.6,variants:['clothesline_motion42556_64EC6B67','clothesline_motion50723_2F14D2D6']},
+ lariat:{dmg:12,speed:4.4,variants:['lariat_motion42670_3B39B104','lariat_motion50451_7292019E','lariat_motion50577_8F69C829','lariat_motion50451_7276F19E']},
+ bigboot:{dmg:11,speed:3.4,variants:['big_boot_motion42569_26B5202E','big_boot_motion42597_C79B14F2']},
+ spear:{dmg:14,speed:5.1,variants:['spear4','spear_motion42552_6C613A25','spear_motion42635_0CC9CB28','spear_motion1284_A455A245']},
+ grapple:{dmg:2,speed:2.7,variants:['grapple_lockup_motion100_80B93559','grapple_lockup_motion100_7050E259']},
+ throw:{dmg:12,speed:2.7,variants:['grapple_throw_motion50254_6A0FAF0D','grapple_throw_motion50024_D97DBDBF','grapple_throw_motion50501_A0D48ABF']},
+ rope:{dmg:10,speed:0,variants:['rope_climb_155','rope_climb_154','reach_grab_top_rope_corner_4852','reach_corner_grab_rope_left_4848','reach_grab_top_rope_near_corner_4763','old_school_rope_walk_33008','rope_grab_135','slingshot_dropkick_42565','slingshot_backbreaker_50411','middle_rope_draped_recovery_250','tbd220_turnbuckle_segment']},
+ movement:{dmg:0,speed:0,variants:REG_KEYS.filter(k=>k.startsWith('movement_'))},
+};
+const variantIdx={};
+function nextVariant(act){const v=MOVE_TABLE[act].variants;
+ const i=(variantIdx[act]=(variantIdx[act]??-1)+1)%v.length;return v[i]}
+
 /* ---- game state ---- */
-const Q=new URLSearchParams(location.search),DEMO=Q.has('demo'),CAPTURE=Q.has('capture');
+const Q=new URLSearchParams(location.search),DEMO=Q.has('demo'),CAPTURE=Q.has('capture'),MATRIX=Q.has('matrix');
 let seed=1234567;const rnd=()=>{seed=(seed*1103515245+12345)&0x7fffffff;return seed/0x7fffffff};
 const keys={};let simT=0,matchT=0,bannerUntil=0,shake=0,guideMove=null,winner=null;
 function banner(t,s=''){document.getElementById('bannerT').textContent=t;
@@ -194,7 +317,8 @@ class Fighter{
  reset(){this.root=[...this.home];this.rootY=.95;this.vy=0;this.air=false;this.angle=this.homeA;
   this.hp=100;this.stam=100;this.state='stand';this.t=0;this.phase=rnd()*6;this.stiff=.9;
   this.vel=[0,0];this.move=[0,0];this.run=false;this.hitDone=false;this.downDur=1.6;this.aiT=0;this.atkCd=1;
-  this.body=new Ragdoll(place(guardPose(0),[this.root[0],.95,this.root[1]],.12,this.angle),this.isAI?1:1.15)}
+  this.spearSpeed=5.1;this.pendingGuide=null;
+  this.body=new Ragdoll(place(guardPose(0),[this.root[0],.95,this.root[1]],.12,this.angle),this.isAI?88:98)}
  get opp(){return this===P?C:P}
  dist(){return Math.hypot(this.opp.root[0]-this.root[0],this.opp.root[1]-this.root[1])}
  faceOpp(){this.angle=Math.atan2(this.opp.root[1]-this.root[1],this.opp.root[0]-this.root[0])}
@@ -211,7 +335,7 @@ let P,C;
 function resetMatch(msg=true){P=new Fighter('YOU',-1.9,0,'#e8a06a','#ff7a2f','#222',false);
  C=new Fighter('CPU · VIPER',1.9,Math.PI,'#8a5a3b','#2f7bff','#111',true);
  guideMove=null;winner=null;matchT=0;if(msg)banner('FIGHT!','First to empty the other health bar')}
-resetMatch(false);banner('FIGHT!','J strike · K grapple · L spear · O dive off the ropes');
+resetMatch(false);banner('FIGHT!','J strike · K grapple · G throw · L spear · I clothesline · H lariat · U big boot · Y rope');
 /* ---- moves ---- */
 function tryAction(f,act){const o=f.opp;
  if(act==='reset'){resetMatch();return}
@@ -221,70 +345,103 @@ function tryAction(f,act){const o=f.opp;
  if(act==='jump'&&!f.air){f.vy=3.6;f.air=true;f.stam=clamp(f.stam-4,0,100);return}
  if(act==='bail'){f.setState('bail',2);f.stiff=.07;const fw=f.fwd();
    f.body.addVel([fw[0]*2.2,2.4,fw[1]*2.2],1/60);banner(f.name+' BAILS!','motors loose — ragdoll');return}
- if(act==='strike'){f.faceOpp();f.setState('strike',.48);return}
- if(act==='grapple'){f.faceOpp();
-   if(f.dist()<1.25&&!o.busy()){f.setState('grappleAtk',1.05);o.setState('grappleDef',1.05);
-     o.faceOpp();banner('GRAPPLE!','defender: R in the window to reverse')}
-   else{f.setState('strike',.48)}return}
- if(act==='spear'){if(o.state==='down'||o.state==='ko'){banner('SPEAR — NO TARGET','opponent is down');return}
-   f.faceOpp();f.setState('spearRun',2.2);f.stam=clamp(f.stam-14,0,100);
-   banner('SPEAR CHARGE!',f===P?'CPU may reverse…':'PRESS R TO REVERSE!');return}
- if(act==='clothes'){f.faceOpp();f.setState('clothes',.75);f.stam=clamp(f.stam-8,0,100);return}
  if(act==='dive'){startDive(f);return}
+ if(act==='nextguide'){const i=(variantIdx.__reg=(variantIdx.__reg??-1)+1)%REG_KEYS.length;
+   playGuideKey(REG_KEYS[i],f);return}
+ if(MOVE_TABLE[act]){playGuideKey(MATRIX&&act==='spear'?'spear4':nextVariant(act),f,act);return}
 }
+/* Play any registry guide: paired guides run in to source separation
+   then both bodies perform the guide; singles perform on the actor
+   (receiver sell is not in a single-actor source clip, none faked). */
+function playGuideKey(key,f,act){const g=GUIDE_REGISTRY[key];if(!g)return false;
+ const o=f.opp;
+ if(g.paired&&(o.state==='down'||o.state==='ko')){banner(g.name.toUpperCase()+' — NO TARGET','opponent is down');return false}
+ f.faceOpp();f.stam=clamp(f.stam-8,0,100);
+ const speed=act&&MOVE_TABLE[act]?MOVE_TABLE[act].speed:(key==='spear4'?f.spearSpeed||5.1:4.2);
+ if(!g.paired||speed===0||f.dist()<=Math.max(.55,g.sep0)+.15){startGuide(key,f,o,{act});return true}
+ f.pendingKey={key,act,speed};f.setState('guideRun',2.4);
+ banner(g.name.toUpperCase()+'!',f===P?'closing in — R reverses for CPU':'PRESS R TO REVERSE!');
+ return true}
+window.__playGuide=(key,who)=>playGuideKey(key,who==='C'?C:P);
 function startDive(f){const nearRope=Math.abs(f.root[0])>2.45||Math.abs(f.root[1])>2.45;
  f.faceOpp();
  if(nearRope){f.setState('climb',.55);
    f.ropeTop=[clamp(f.root[0],-3.35,3.35),clamp(f.root[1],-3.35,3.35)];
-   banner('TO THE TOP ROPE!','Swanton dive incoming')}
+   banner('TO THE TOP ROPE! *','*placeholder climb+dive, NOT-YET-REAL — real climb = Y rope guides')}
  else{f.setState('dive',1.15);f.diveFrom=[...f.root];f.diveTo=[...f.opp.root];f.diveH=1.5;
-   banner('DIVING ATTACK!','')}
+   banner('DIVING ATTACK* — NOT-YET-REAL','placeholder pose, no real dive guide held (fetch job F3)')}
  f.stam=clamp(f.stam-12,0,100)}
-function startGuide(kind,atk,def){ /* kind: 'spear4' | 'rev938' */
- const g=window.GUIDES[kind],fr=g.frames[0];atk.faceOpp();const a=atk.angle,F=atk.fwd(),L=[Math.sin(a),-Math.cos(a)];
- let origin;
- if(kind==='spear4'){ /* defender guide pelvis lands on real defender (J_Opponent alignment) */
-   const dp=fr.d.pelvis;
-   origin=[def.root[0]-(F[0]*dp[0]-L[0]*dp[2]),def.root[1]-(F[1]*dp[0]-L[1]*dp[2])];
-   banner('SPEAR!','real guide: “Spear 4” motion 42596 · arms fork + wrap · drive through');
- }else{const dp=fr.d.pelvis;
-   origin=[def.root[0]-(F[0]*dp[0]-L[0]*dp[2]),def.root[1]-(F[1]*dp[0]-L[1]*dp[2])];
-   banner('REVERSAL — KNEE!','motion 938 opponent REVERSAL branch of “Spear opp on Apron” — attacker bounces back');
- }
- guideMove={kind,g,t:0,origin,angle:a,atk,def,dur:g.frames[g.frames.length-1].t};
- atk.setState('guideAtk',guideMove.dur);def.setState('guideDef',guideMove.dur);def.faceOpp();
- shake=Math.max(shake,kind==='spear4'?.35:.2)}
+function startGuide(kind,atk,def,optsIn){ /* any registry key */
+ const g=GUIDE_REGISTRY[kind];if(!g)return;
+ const fr=g.frames[0];atk.faceOpp();
+ const opts=Object.assign({},(kind==='spear4'&&atk.pendingGuide)||{},optsIn||{});
+ atk.pendingGuide=null;atk.pendingKey=null;
+ let a=atk.angle+(opts.entryAngleDeg||0)*Math.PI/180;
+ if(!g.paired&&Math.hypot(g.travel[0],g.travel[1])>.8)
+   a=atk.angle-Math.atan2(-g.travel[1],g.travel[0]); /* face travel dir */
+ const F=[Math.cos(a),Math.sin(a)],L=[Math.sin(a),-Math.cos(a)];
+ /* paired: defender guide pelvis lands on real defender (J_Opponent
+    alignment); single: attacker guide pelvis lands on the actor */
+ const anchor=g.paired?fr.d.pelvis:fr.a.pelvis,home=g.paired?def.root:atk.root;
+ const origin=[home[0]-(F[0]*anchor[0]-L[0]*anchor[2]),home[1]-(F[1]*anchor[0]-L[1]*anchor[2])];
+ const motion=String(g.move_id||'').replace('motion_','motion ');
+ if(kind==='rev938')banner('REVERSAL — KNEE!','motion 938 opponent REVERSAL branch of “Spear opp on Apron” — attacker bounces back');
+ else banner(g.name.toUpperCase()+'!','real WWE 2K guide · '+motion+(g.paired?' · paired, both bodies':' · single-actor guide')+' · '+(g.family||'rope/setup'));
+ PHYS.reset();
+ const entry=atk.body.diag(),defEntry=def.body.diag();
+ const speed=opts.speed||atk.spearSpeed||5.1;
+ const mf=clamp((atk.body.totalMass*speed)/(98*5.1)*(88/def.body.totalMass),.3,2.2);
+ guideMove={kind,g,t:0,origin,angle:a,atk,def,opts,speed,mf,act:opts.act||null,
+  rate:kind==='spear4'?clamp(speed/5.1,.8,1.5):1,dur:g.dur,
+  entrySpeed:entry.speed,entryMomentum:atk.body.totalMass*speed,
+  entryKE:.5*atk.body.totalMass*speed*speed,
+  defStart:[...defEntry.com],defMom0:defEntry.momVec,defYaw0:defEntry.yaw,defPeakSpeed:0,defPeakOmega:0,atkPeakOmega:0,
+  defDrift:opts.defVel?[opts.defVel[0],0,opts.defVel[1]]:[0,0,0]};
+ if(opts.defVel)def.body.addVel([opts.defVel[0],opts.defVel[2]||0,opts.defVel[1]],1/60);
+ if(opts.turnDeg)def.angle+=opts.turnDeg*Math.PI/180;
+ guideMove.blendFrom={atk:{},def:{}};
+ for(const j of JOINTS){guideMove.blendFrom.atk[j]=[...atk.body.p[j]];
+   guideMove.blendFrom.def[j]=[...def.body.p[j]]}
+ atk.setState('guideAtk',guideMove.dur);
+ if(g.paired){def.setState('guideDef',guideMove.dur);def.faceOpp()}
+ shake=Math.max(shake,kind==='spear4'?.35:.22)}
 function tryReversal(f){const o=f.opp;
- if(o.state==='grappleAtk'&&f.state==='grappleDef'&&o.t>.12&&o.t<.8){
-   o.setState('stumble',.85);const fw=f.fwd();o.body.addVel([fw[0]*2.6,.6,fw[1]*2.6],1/60);
-   o.vel=[fw[0]*2.2,fw[1]*2.2];f.setState('stand');banner('REVERSAL!','grapple broken — attacker shoved off');return true}
- if(o.state==='spearRun'&&f.dist()<2.3&&f.state==='stand'){
+ /* vs a running-in spear/clothesline/lariat or an early spear guide:
+    the real motion-938 opponent REVERSAL branch pair */
+ if(o.state==='guideRun'&&f.state==='stand'&&f.dist()<2.6&&
+    ['spear','clothes','lariat'].includes(o.pendingKey&&o.pendingKey.act)){
    startGuide('rev938',o,f);o.damage(7);return true}
- if(guideMove&&guideMove.kind==='spear4'&&guideMove.def===f&&guideMove.t<0.18){
+ if(guideMove&&guideMove.def===f&&guideMove.t<Math.min(.5,guideMove.dur*.22)&&
+    (guideMove.g.family==='spear'||guideMove.kind==='spear4')){
    const atk=guideMove.atk;guideMove=null;startGuide('rev938',atk,f);atk.damage(7);return true}
- if(o.state==='clothes'&&f.state==='stand'&&f.dist()<1.5){
-   o.setState('stumble',.8);f.setState('sell',.35);banner('REVERSAL!','ducked the clothesline');return true}
+ /* vs other early paired guides: real reversal pair, reverser = a */
+ if(guideMove&&guideMove.def===f&&guideMove.t<Math.min(.6,guideMove.dur*.25)&&
+    guideMove.kind!=='rev938'){
+   const atk=guideMove.atk;guideMove=null;
+   startGuide('reversal_motion42555_3FACEDF6',f,atk);atk.damage(6);return true}
+ if(o.state==='guideRun'&&f.state==='stand'&&f.dist()<1.8){
+   o.setState('stumble',.85);f.setState('sell',.35);
+   banner('REVERSAL!','ducked it — attacker stumbles past');return true}
  return false}
 /* ---- AI ---- */
 let demoForceReverse=false,demoAIHold=false,demoAITarget=null;
-function aiThink(dt){const f=C,o=P;f.aiT-=dt;f.atkCd-=dt;f.move=[0,0];f.run=false;
+function aiThink(dt){if(DEMO)return; /* demo director drives both fighters */
+ const f=C,o=P;f.aiT-=dt;f.atkCd-=dt;f.move=[0,0];f.run=false;
  /* reversal attempts (must run while grappled / being speared) */
- if(o.state==='grappleAtk'&&f.state==='grappleDef'){
-   if(demoForceReverse&&o.t>.35){demoForceReverse=false;tryReversal(f);return}
-   if(!DEMO&&o.t>.3&&rnd()<.012){tryReversal(f);return}}
- if(o.state==='spearRun'&&f.state==='stand'&&f.dist()<2.1&&!DEMO&&rnd()<.02){tryReversal(f);return}
+ if(guideMove&&guideMove.def===f&&guideMove.t<.4){
+   if(demoForceReverse){demoForceReverse=false;tryReversal(f);return}
+   if(!DEMO&&rnd()<.02){tryReversal(f);return}}
+ if(o.state==='guideRun'&&f.state==='stand'&&f.dist()<2.1&&!DEMO&&rnd()<.02){tryReversal(f);return}
  if(f.busy()||f.state==='ko')return;
- if(DEMO){if(demoAITarget){const dx=demoAITarget[0]-f.root[0],dz=demoAITarget[1]-f.root[1],d=Math.hypot(dx,dz);
-    if(d>.25){f.move=[dx/d,dz/d];f.run=d>1.6}}return}
  if(o.state==='down'||o.state==='ko'){ /* stalk, keep distance */
    const d=f.dist();if(d>1.7){f.move=[(o.root[0]-f.root[0])/d,(o.root[1]-f.root[1])/d]}return}
  const d=f.dist(),dx=(o.root[0]-f.root[0])/Math.max(d,.01),dz=(o.root[1]-f.root[1])/Math.max(d,.01);
  if(d>1.15){f.move=[dx,dz];f.run=d>2.4}
  else if(rnd()<.01){f.move=[-dz,dx]} /* circle */
  if(f.atkCd<=0&&o.state!=='down'){
-   if(d<1.2){const r=rnd();tryAction(f,r<.45?'strike':r<.8?'grapple':'clothes');f.atkCd=1.1+rnd()*1.4}
-   else if(d>2.2&&d<4.6&&rnd()<.5){tryAction(f,rnd()<.65?'spear':'clothes');f.atkCd=2.2+rnd()*2}
-   else if(d>1.2&&d<2.2&&rnd()<.4){tryAction(f,'clothes');f.atkCd=1.6+rnd()}}
+   const pool=d<1.3?['strike','grapple','throw','bigboot','lariat']:
+     d<2.4?['clothes','lariat','bigboot','strike']:['spear','clothes','lariat','rope'];
+   tryAction(f,pool[(rnd()*pool.length)|0]);f.atkCd=1.6+rnd()*2.2}
 }
 /* ---- per-fighter update: sets pose targets, stiffness, root motion ---- */
 function updateFighter(f,dt){const o=f.opp;f.t+=dt;
@@ -299,49 +456,26 @@ function updateFighter(f,dt){const o=f.opp;f.t+=dt;
    else pose=guardPose(simT+(f.isAI?2:0));
    if(f.air){f.vy-=11*dt;f.rootY+=f.vy*dt;pose=blend(pose,divePoseF(),.45);pitch=.25;stiff=.55;
      if(f.rootY<=.95){f.rootY=.95;f.air=false;f.vy=0}}
-   else f.rootY=lerp(f.rootY,.95,dt*10);
+   else f.rootY=lerp(f.rootY,f.holdY||.95,dt*10);
    rootY=f.rootY;break}
- case 'strike':{pose=punchPose(f.t/f.dur);pitch=.22;stiff=.95;
-   f.root[0]+=fw[0]*1.5*dt;f.root[1]+=fw[1]*1.5*dt;
-   if(!f.hitDone&&f.t>.16){f.hitDone=true;
-     if(f.dist()<1.25&&o.state!=='down'&&o.state!=='ko'){shake=Math.max(shake,.12);
-       o.damage(6);o.body.addVel([fw[0]*1.8,.4,fw[1]*1.8],1/60);
-       if(o.hp<28||(!DEMO&&rnd()<.18))o.knockDown([fw[0]*2.4,1,fw[1]*2.4],1.8);
-       else if(!o.busy())o.setState('sell',.55);
-       banner('STRIKE CONNECTS!',o.name+' sells it')}}
-   if(f.t>=f.dur)f.setState('stand');break}
- case 'grappleAtk':case 'grappleDef':{pose=grapplePose(simT*3);pitch=.3;stiff=.95;
-   /* locked pair, struggle shuffle */
-   const mid=[(f.root[0]+o.root[0])/2,(f.root[1]+o.root[1])/2];
-   const want=f.state==='grappleAtk'?.3:-.3,of=o.fwd();
-   f.root[0]=lerp(f.root[0],mid[0]-fw[0]*.3+Math.sin(simT*7)*.03,dt*8);
-   f.root[1]=lerp(f.root[1],mid[1]-fw[1]*.3+Math.cos(simT*7)*.03,dt*8);
-   f.faceOpp();
-   if(f.state==='grappleAtk'&&f.t>=f.dur){ /* throw */
-     o.knockDown([fw[0]*3.6,2.2,fw[1]*3.6],2.4,10);shake=Math.max(shake,.25);
-     banner('GRAPPLE THROW!',o.name+' dumped to the mat');f.setState('stand')}
+ case 'guideRun':{pose=runPose(f.phase);pitch=.42;stiff=.92;f.phase+=dt*11;f.faceOpp();
+   const pk=f.pendingKey;
+   if(!pk){f.setState('stand');break}
+   if(o.state==='down'||o.state==='ko'){f.pendingKey=null;f.setState('stumble',.9);
+     banner('WHIFFS!','target down — stumble');break}
+   const g=GUIDE_REGISTRY[pk.key],trig=Math.max(.55,g.sep0)+.12;
+   if(f.dist()<=trig){startGuide(pk.key,f,o,{act:pk.act,speed:pk.speed});break}
+   const sp=pk.key==='spear4'?(f.spearSpeed||5.1):pk.speed;
+   rootY=.95+((f.pendingGuide&&f.pendingGuide.atkYOff)||0);
+   f.root[0]+=fw[0]*sp*dt;f.root[1]+=fw[1]*sp*dt;
+   if(f.t>=f.dur){f.pendingKey=null;f.setState('stumble',.9);
+     banner(g.name.toUpperCase()+' WHIFFS!','ran past — stumble + catch')}
    break}
- case 'spearRun':{pose=blend(runPose(f.phase),spearPose(),clamp(f.t*2.2,0,1));
-   f.phase+=dt*12;pitch=.55;stiff=.9;f.faceOpp();
-   const sp=5.1;f.root[0]+=fw[0]*sp*dt;f.root[1]+=fw[1]*sp*dt;
-   if(o.state==='down'||o.state==='ko'){f.setState('stumble',.9);banner('SPEAR WHIFFS!','target down — stumble')}
-   else if(f.dist()<1.3){startGuide('spear4',f,o)}
-   else if(f.t>=f.dur){f.setState('stumble',.9);banner('SPEAR WHIFFS!','ran past — stumble + catch')}
-   break}
- case 'clothes':{pose=clothesPose();pitch=.18;stiff=.92;
-   f.root[0]+=fw[0]*3.9*dt;f.root[1]+=fw[1]*3.9*dt;
-   if(!f.hitDone&&f.t>.14&&f.t<.5&&f.dist()<1.05&&o.state!=='down'&&o.state!=='ko'){
-     f.hitDone=true;shake=Math.max(shake,.3);
-     o.knockDown([fw[0]*4.2,2.6,fw[1]*4.2],2.6,12);
-     banner('CLOTHESLINE!',o.name+' flipped to the mat')}
-   if(f.t>=f.dur){if(!f.hitDone){f.setState('stumble',.8);banner('CLOTHESLINE WHIFFS!','momentum stumble')}
-     else f.setState('stand')}
-   break}
- case 'climb':{pose=grapplePose(simT*2);pitch=.1;stiff=.95;
+ case 'climb':{pose=guardPose(simT*2); /* NOT-YET-REAL placeholder climb */pitch=.1;stiff=.95;
    f.root[0]=lerp(f.root[0],f.ropeTop[0],dt*7);f.root[1]=lerp(f.root[1],f.ropeTop[1],dt*7);
    rootY=lerp(.95,1.62,f.t/f.dur);f.rootY=rootY;
    if(f.t>=f.dur){f.setState('dive',1.25);f.diveFrom=[...f.root];f.diveTo=[...o.root];f.diveH=2.5;
-     banner('SWANTON DIVE!','off the top rope')}
+     banner('DIVE* — NOT-YET-REAL','placeholder only, no real Swanton guide held (fetch job F3)')}
    break}
  case 'dive':{const u=clamp(f.t/f.dur,0,1);pose=divePoseF();
    pitch=-u*Math.PI*2*.92;stiff=.6; /* backflip rotation */
@@ -349,7 +483,7 @@ function updateFighter(f,dt){const o=f.opp;f.t+=dt;
    rootY=lerp(f.diveH>2?1.62:.95,.32,u)+Math.sin(u*Math.PI)*f.diveH*.55;f.rootY=rootY;
    if(u>=1){shake=Math.max(shake,.35);
      if(f.dist()<1.25&&o.state!=='ko'){o.knockDown([fw[0]*1.5,.8,fw[1]*1.5],3,15);
-       f.knockDown([0,.5,0],1.7,4);banner('SWANTON CONNECTS!','both bodies to the mat')}
+       f.knockDown([0,.5,0],1.7,4);banner('DIVE* CONNECTS — NOT-YET-REAL','placeholder pose, NOT a real 2K Swanton (fetch job F3)')}
      else{f.knockDown([fw[0]*1,.5,fw[1]*1],2.6,7);banner('DIVE CRASHES!','nobody home — full sell')}}
    break}
  case 'bail':{stiff=.07;pose=null;
@@ -385,9 +519,34 @@ function updateFighter(f,dt){const o=f.opp;f.t+=dt;
  else if(f.state!=='guideAtk'&&f.state!=='guideDef'){
    for(const j of JOINTS)f.body.motorK[j]=stiff}
 }
-function updateGuide(dt){if(!guideMove)return;const gm=guideMove;gm.t+=dt;
+function updateGuide(dt){if(!guideMove)return;const gm=guideMove;gm.t+=dt*gm.rate;
  const fr=guideFrame(gm.g,gm.t),u=clamp(gm.t/gm.dur,0,1);
- const atkT=placeGuide(fr.a,gm.origin,gm.angle),defT=placeGuide(fr.d,gm.origin,gm.angle);
+ const atkT=placeGuide(fr.a,gm.origin,gm.angle),defT=fr.d?placeGuide(fr.d,gm.origin,gm.angle):null;
+ const o=gm.opts||{};
+ /* physics carry on top of the source core: momentum factor mf>1
+    carries the receiver further through the drive; mf<0.6 the
+    attacker is stuffed and deflects back off the receiver */
+ const carry=(gm.mf-1)*.38*Math.min(gm.t,1)**2,
+       deflect=Math.max(0,.6-gm.mf)*.9*Math.min(gm.t,1),
+       Fx=Math.cos(gm.angle),Fz=Math.sin(gm.angle);
+ for(const j of JOINTS){atkT[j][1]+=(o.atkYOff||0);
+  atkT[j][0]-=Fx*deflect;atkT[j][2]-=Fz*deflect;
+  if(defT){defT[j][0]+=Fx*carry;defT[j][2]+=Fz*carry;
+  defT[j][0]+=gm.defDrift[0]*Math.min(gm.t,.5);defT[j][2]+=gm.defDrift[2]*Math.min(gm.t,.5);
+  defT[j][1]+=(o.defYOff||0)*Math.max(0,1-gm.t*1.4)}}
+ PHYS.window=gm.t<.45; /* impact window: first 0.45 s of guide */
+ {const dd=gm.def.body.diag(),da=gm.atk.body.diag();
+  if(gm.t>=.45&&!gm.momTransfer){const dp=sub(dd.momVec,gm.defMom0);
+   gm.momTransfer=Math.hypot(dp[0],dp[2]);gm.momVec=dp}
+  gm.def.body.diagCache=dd;gm.atk.body.diagCache=da;
+  gm.defSpeedEMA=gm.defSpeedEMA===undefined?dd.speed:gm.defSpeedEMA*.7+dd.speed*.3;
+  if(gm.t>.1)gm.defPeakSpeed=Math.max(gm.defPeakSpeed,gm.defSpeedEMA);
+  gm.yawHist=gm.yawHist||[];gm.yawHist.push(dd.yaw);
+  if(gm.yawHist.length>7){let dy=dd.yaw-gm.yawHist[gm.yawHist.length-7];
+   while(dy>180)dy-=360;while(dy<-180)dy+=360;
+   gm.defPeakOmega=Math.max(gm.defPeakOmega,Math.abs(dy)*Math.PI/180/(6/60))}
+  gm.defPeakLimbOmega=Math.max(gm.defPeakLimbOmega||0,dd.omegaMag);
+  gm.atkPeakOmega=Math.max(gm.atkPeakOmega,da.omegaMag)}
  let sa,sd;
  /* BASE-EXACT guide tracking (owner Dec 15 16:49 CST): when an
     animation is happening, BOTH models must actually perform it,
@@ -395,29 +554,70 @@ function updateGuide(dt){if(!guideMove)return;const gm=guideMove;gm.t+=dt;
     strong through the move; physics variation rides on top via
     contact, it does not replace the animation with loose ragdoll. */
  if(gm.kind==='spear4'){sa=gm.t<.15?.88:gm.t<.7?.78:.84;
-   sd=gm.t<.15?.85:gm.t<.9?.68:.78}
- else{sa=gm.t<.4?.8:.72;sd=.9}
- gm.atk.body.targets=atkT;gm.def.body.targets=defT;
+   /* receiver motor = muscle resistance vs incoming momentum:
+      heavy/slow/glancing entries fold him less; light receiver at
+      high momentum follows the full source fold/flip */
+   const glance=Math.cos((o.entryAngleDeg||0)*Math.PI/180);
+   sd=(gm.t<.15?.85:gm.t<.9?.68:.78)*clamp(.35+.65*gm.mf*glance,.3,1.12);
+   sa*=clamp(.7+.3*gm.mf,.75,1.05)}
+ else{sa=.86;sd=.82} /* base-exact both bodies, every guide */
+ {const bu=clamp(gm.t/.16,0,1),bs=bu*bu*(3-2*bu);
+  if(bs<1)for(const j of JOINTS){
+   atkT[j]=atkT[j].map((v,i)=>lerp(gm.blendFrom.atk[j][i],v,bs));
+   if(defT)defT[j]=defT[j].map((v,i)=>lerp(gm.blendFrom.def[j][i],v,bs))}}
+ gm.atk.body.targets=atkT;if(defT)gm.def.body.targets=defT;
  {let ea=0,ed=0;for(const j of JOINTS){
-   ea+=len(sub(gm.atk.body.p[j],atkT[j]));ed+=len(sub(gm.def.body.p[j],defT[j]))}
+   ea+=len(sub(gm.atk.body.p[j],atkT[j]));if(defT)ed+=len(sub(gm.def.body.p[j],defT[j]))}
   gm.errA=ea/JOINTS.length;gm.errD=ed/JOINTS.length;
   gm.errMaxA=Math.max(gm.errMaxA||0,gm.errA);
   gm.errMaxD=Math.max(gm.errMaxD||0,gm.errD);
   window.__lastGuide={kind:gm.kind,errA:gm.errA,errD:gm.errD,
    errMaxA:gm.errMaxA,errMaxD:gm.errMaxD}}
- for(const j of JOINTS){gm.atk.body.motorK[j]=sa;gm.def.body.motorK[j]=sd}
+ for(const j of JOINTS){gm.atk.body.motorK[j]=sa;if(defT)gm.def.body.motorK[j]=sd}
  gm.atk.stiff=sa;gm.def.stiff=sd;
  gm.atk.root=[gm.atk.body.p.pelvis[0],gm.atk.body.p.pelvis[2]];
  gm.def.root=[gm.def.body.p.pelvis[0],gm.def.body.p.pelvis[2]];
  if(gm.t>=gm.dur){const{atk,def,kind}=gm;guideMove=null;
-   if(kind==='spear4'){def.damage(16);def.setState('down',3);
-     atk.setState('getup',.8);shake=Math.max(shake,.3);
-     banner('SPEAR CONNECTS!','defender down · attacker catch / push-up recovery')}
-   else{atk.setState('stumble',1);const fw=def.fwd();atk.vel=[fw[0]*2.4,fw[1]*2.4];
-     def.setState('stand');banner('KNEE REVERSAL WORKS!','attacker bounced back, stumbling')}}
+   if(kind==='spear4'){const J=PHYS.impactJ,F=[Math.cos(gm.angle),Math.sin(gm.angle)];
+     const dP=gm.momTransfer||0,dmg=clamp(Math.round(3+(dP/def.body.totalMass)*5+gm.mf*2.5),3,30);def.damage(dmg);
+     const kb=clamp(dP/def.body.totalMass*.8,0,4.5); /* measured momentum transfer -> knockback */
+     def.setState('down',clamp(1.4+gm.mf*1.1,1.6,3.6));
+     def.body.addVel([F[0]*kb,clamp(kb*.35,0,1.6),F[1]*kb],1/60);
+     if(gm.mf<.55){atk.setState('stumble',1.15);atk.vel=[-F[0]*1.9,-F[1]*1.9];
+      banner('SPEAR STUFFED BY MASS!','light attacker bounces off heavy receiver · Δp '+Math.round(dP)+' kg·m/s')}
+     else{atk.setState('getup',.8);
+      banner('SPEAR CONNECTS!','momentum transfer Δp '+Math.round(dP)+' kg·m/s · contact impulse '+Math.round(J)+' N·s · dmg '+dmg)}
+     shake=Math.max(shake,clamp(.15+gm.mf*.18,.15,.5));
+     gm.result={impactJ:J,sustainedJ:PHYS.sustainedJ,momTransfer:dP,peakJ:PHYS.peakJ,torque:PHYS.peakTorque||0,dmg,kb,
+      defDisp:Math.hypot(def.body.p.pelvis[0]-gm.defStart[0],def.body.p.pelvis[2]-gm.defStart[2]),
+      defPeakSpeed:gm.defPeakSpeed,defPeakLimbOmega:gm.defPeakLimbOmega||0,
+      defYawChange:(()=>{let dy=def.body.diag().yaw-gm.defYaw0;
+       while(dy>180)dy-=360;while(dy<-180)dy+=360;return dy})()};
+     window.__lastSpear={...gm.result,entrySpeed:gm.entrySpeed,
+      entryMomentum:gm.entryMomentum,entryKE:gm.entryKE,mf:gm.mf,opts:gm.opts}}
+   else if(kind==='rev938'){atk.setState('stumble',1);const fw=def.fwd();atk.vel=[fw[0]*2.4,fw[1]*2.4];
+     def.setState('stand');banner('KNEE REVERSAL WORKS!','attacker bounced back, stumbling')}
+   else{/* end states read from the source guide's own final pelvis
+     heights; damage from the move table; physics knockback from
+     measured momentum transfer */
+     const endState=(f,y)=>{if(f.state==='ko')return;
+       if(y<.4)f.setState('down',2.2);else if(y<.75)f.setState('getup',.9);else f.setState('stand')};
+     const dmg=gm.act&&MOVE_TABLE[gm.act]?MOVE_TABLE[gm.act].dmg:8;
+     if(gm.g.paired&&dmg)def.damage(dmg);
+     endState(atk,gm.g.endAy);if(gm.g.paired)endState(def,gm.g.endDy);
+     banner(gm.g.name.toUpperCase()+(gm.g.paired?' CONNECTS!':' — DONE'),
+       'real guide '+String(gm.g.move_id).replace('motion_','motion ')+
+       ' · tracking err atk '+((gm.errMaxA||0)*100).toFixed(0)+'cm'+
+       (gm.g.paired?' / def '+((gm.errMaxD||0)*100).toFixed(0)+'cm · dmg '+dmg:' · single-actor'))}
+   window.__guideLog.push({key:kind,name:gm.g.name,move_id:gm.g.move_id,
+     paired:gm.g.paired,dur:+gm.dur.toFixed(2),
+     errMaxA:+(gm.errMaxA||0).toFixed(3),errMaxD:+(gm.errMaxD||0).toFixed(3)});
+ }
 }
 /* ---- input ---- */
-const KEYMAP={KeyJ:'strike',KeyK:'grapple',KeyL:'spear',KeyI:'clothes',KeyO:'dive',
+/* ---- input ---- */
+const KEYMAP={KeyJ:'strike',KeyK:'grapple',KeyG:'throw',KeyL:'spear',KeyI:'clothes',
+ KeyH:'lariat',KeyU:'bigboot',KeyY:'rope',KeyM:'movement',KeyN:'nextguide',KeyO:'dive',
  KeyR:'reversal',KeyB:'bail',KeyT:'reset',Space:'jump'};
 addEventListener('keydown',e=>{if(e.repeat)return;keys[e.code]=true;
  if(KEYMAP[e.code]){e.preventDefault();if(!DEMO)tryAction(P,KEYMAP[e.code])}});
@@ -434,52 +634,113 @@ function playerInput(){if(DEMO)return;let x=0,z=0;
  if(keys.KeyW||keys.ArrowUp||keys.pad_up)z-=1;
  if(keys.KeyS||keys.ArrowDown||keys.pad_down)z+=1;
  P.move=[x,z];P.run=!!(keys.ShiftLeft||keys.ShiftRight)}
-/* ---- demo director: scripted inputs through the same action system ---- */
-let demoT=0,demoStep=0;
-const DEMO_SCRIPT=[
- [0.2,()=>{banner('DEMO MATCH','scripted inputs driving the playable build')}],
- [0.4,()=>{demoAITarget=[0.6,0]}],
- [1.5,()=>tryAction(P,'strike')],
- [2.3,()=>tryAction(P,'strike')],
- [3.2,()=>{demoForceReverse=true;tryAction(P,'grapple')}],
- [5.4,()=>{demoAITarget=[0.9,0]}],
- [7.0,()=>tryAction(P,'clothes')],
- [10.2,()=>{demoAITarget=[1.2,0]}],
- [11.2,()=>tryAction(P,'spear')],
- [15.8,()=>{demoAITarget=[1.5,0]}],
- [18.2,()=>tryAction(C,'spear')],
- [18.4,()=>tryAction(P,'reversal')],
- [20.0,()=>{demoAITarget=[-1.7,0.2]}],
- [21.3,()=>tryAction(P,'dive')],
- [25.4,()=>{resetMatch();banner('MATCH RESET','both wrestlers fresh — FIGHT!');demoAITarget=[0.4,0]}],
+
+/* ---- live physics readout (real units) ---- */
+let physFrame=0;
+function fmtDiag(name,f,d){return name+' '+Math.round(d.mass)+'kg  v '+d.speed.toFixed(2)+' m/s'+
+ '  p '+Math.round(d.momentum)+' kg·m/s  KE '+Math.round(d.ke)+' J\n'+
+ '   COM y '+d.com[1].toFixed(2)+'m  torso |omega| '+d.torsoOmega.toFixed(2)+' rad/s'+
+ '  pitch '+d.pitch.toFixed(0)+'° roll '+d.roll.toFixed(0)+'° yaw '+d.yaw.toFixed(0)+'°'}
+function updatePhysReadout(){if(++physFrame%4)return;
+ const dp=P.body.diag(),dc=C.body.diag();P.body.diagCache=dp;C.body.diagCache=dc;
+ document.getElementById('phys').innerHTML='<b>PHYSICS</b> g=9.81 m/s² · impact-window contact impulse '+
+  Math.round(PHYS.impactJ)+' N·s (peak '+Math.round(PHYS.peakJ)+', torque |r×J| '+
+  Math.round(PHYS.peakTorque||0)+' N·m·s)\n'+fmtDiag('YOU ',P,dp)+'\n'+fmtDiag('CPU ',C,dc)}
+/* ---- SPEAR VARIATION MATRIX (?matrix=1): same real Spear 4 guide
+   (motion 42596) every run; only entry speed / masses / entry angle /
+   receiver stance / height change. Physics decides connect + land. ---- */
+const MATRIX_RUNS=[
+ {label:'RUN 1 · BASELINE',sub:'5.1 m/s · 98 kg into 88 kg · receiver facing',speed:5.1,atkKg:98,defKg:88},
+ {label:'RUN 2 · SLOW ENTRY',sub:'2.8 m/s · 98 kg into 88 kg · receiver facing',speed:2.8,atkKg:98,defKg:88},
+ {label:'RUN 3 · FAST ENTRY',sub:'7.5 m/s · 98 kg into 88 kg · receiver facing',speed:7.5,atkKg:98,defKg:88},
+ {label:'RUN 4 · LIGHT INTO HEAVY',sub:'5.1 m/s · 65 kg into 140 kg · receiver facing',speed:5.1,atkKg:65,defKg:140},
+ {label:'RUN 5 · HEAVY INTO LIGHT',sub:'5.1 m/s · 140 kg into 65 kg · receiver facing',speed:5.1,atkKg:140,defKg:65},
+ {label:'RUN 6 · GLANCING ANGLE',sub:'5.1 m/s · 98 into 88 kg · 40° off-centre entry',speed:5.1,atkKg:98,defKg:88,entryAngleDeg:40},
+ {label:'RUN 7 · RECEIVER BACKING + TURNING',sub:'5.1 m/s · 98 into 88 kg · backing 1.6 m/s, turning 65°',speed:5.1,atkKg:98,defKg:88,defVel:[1.6,0],turnDeg:65},
+ {label:'RUN 8 · RECEIVER AIRBORNE',sub:'5.1 m/s · 98 into 88 kg · receiver +0.45 m in the air',speed:5.1,atkKg:98,defKg:88,defYOff:.45},
+ {label:'RUN 9 · LOW ENTRY HEIGHT',sub:'5.1 m/s · 98 into 88 kg · entry 0.28 m lower (hips/knees)',speed:5.1,atkKg:98,defKg:88,atkYOff:-.28},
+];
+let matrixT=0,matrixRun=-1;window.__matrixResults=[];
+function matrixSetup(i){const r=MATRIX_RUNS[i];resetMatch(false);guideMove=null;window.__lastSpear=null;window.__curRun=r;
+ P.root=[-2.3,0];P.angle=0;C.root=[.9,0];C.angle=Math.PI;
+ P.body=new Ragdoll(place(guardPose(0),[-2.3,.95,0],.12,0),r.atkKg);
+ C.body=new Ragdoll(place(guardPose(0),[.9,.95+(r.defYOff||0),0],.12,Math.PI),r.defKg);C.rootY=.95+(r.defYOff||0);C.holdY=r.defYOff?.95+r.defYOff:0;
+ P.spearSpeed=r.speed;
+ P.pendingGuide={speed:r.speed,entryAngleDeg:r.entryAngleDeg||0,
+  defVel:r.defVel||null,turnDeg:r.turnDeg||0,defYOff:r.defYOff||0,atkYOff:r.atkYOff||0};
+ PHYS.reset();
+ document.getElementById('matrixLabel').innerHTML=r.label+'<div>'+r.sub+
+  ' · real Spear 4 guide, motion 42596</div>';
+ banner(r.label,r.sub)}
+function matrixUpdate(dt){matrixT+=dt;const RUN_DUR=5.4,i=Math.floor(matrixT/RUN_DUR);
+ if(i!==matrixRun&&i<MATRIX_RUNS.length){matrixRun=i;matrixSetup(i)}
+ if(i>=MATRIX_RUNS.length){document.getElementById('matrixLabel').innerHTML=
+   'MATRIX COMPLETE<div>same Spear 4 core — physics decided every connect + land</div>';return}
+ const lt=matrixT-i*RUN_DUR,r=MATRIX_RUNS[i];
+ if(lt>.55&&P.state==='stand'&&window.__matrixFired!==i){window.__matrixFired=i;tryAction(P,'spear')}
+ if(C.state==='stand'&&r.defVel&&lt>.55){C.root[0]+=r.defVel[0]*dt*.55;C.angle=Math.PI+(r.turnDeg||0)*Math.PI/180*Math.min(1,lt)}
+ if(window.__lastSpear&&window.__matrixResults.length===i){
+  window.__matrixResults.push({run:r.label,sub:r.sub,speed:r.speed,atkKg:r.atkKg,defKg:r.defKg,
+   ...window.__lastSpear});window.__lastSpear=null}}
+
+/* ---- demo director: scripted inputs through the same action
+   system a player uses; queue advances on guide completion ---- */
+let demoT=0,demoStep=0,demoPhase='wait',demoWait=1.2,demoMarks=null;
+const DEMO_QUEUE=[
+ {banner:['DEMO MATCH','real WWE 2K guides only — file-given name + motion on every banner']},
+ {act:'strike',who:'P'},                 /* Running Forearm Smash 3 */
+ {act:'clothes',who:'P'},                /* Clothesline 14 */
+ {act:'bigboot',who:'C'},                /* Big Boot 10 */
+ {act:'lariat',who:'P'},                 /* Running Lariat */
+ {act:'grapple',who:'P'},                /* Waist Lock Grab & Lockup */
+ {act:'throw',who:'P'},                  /* Hip Toss 1 */
+ {act:'spear',who:'P'},                  /* Spear 4 + physics */
+ {act:'spear',who:'C',reverse:true},     /* CPU spear -> 938 reversal */
+ {key:'rope_climb_155',who:'P'},         /* Five Star Rope Climb */
+ {key:'old_school_rope_walk_33008',who:'P'}, /* Old School rope walk */
+ {key:'slingshot_dropkick_42565',who:'P'},   /* apron slingshot single */
+ {key:'movement_motion63_13811027',who:'P'}, /* movement single, id only */
+ {act:'dive',who:'P',rope:true},         /* NOT-YET-REAL labelled */
+ {banner:['DEMO COMPLETE','85 real guides in registry (N cycles all) · dive* NOT-YET-REAL fetch F3']},
 ];
 function demoUpdate(dt){demoT+=dt;
- /* player walks toward CPU / ropes between scripted moves */
- if(P.state==='stand'){
-   let tx,tz;
-   if(demoT>19.8&&demoT<21.3){tx=-3.3;tz=0.2}        /* to the ropes for Swanton */
-   else if(demoT<1.5||demoT>25.4){tx=C.root[0]-1.0;tz=C.root[1]}
-   else if(demoT>5.2&&demoT<7.0){tx=C.root[0]-1.5;tz=C.root[1]}
-   else if(demoT>9.4&&demoT<11.2){tx=C.root[0]-2.6;tz=C.root[1]}
-   else if(demoT>16.4&&demoT<18.2){tx=-1.9;tz=0}
-   else{tx=P.root[0];tz=P.root[1]}
-   const dx=tx-P.root[0],dz=tz-P.root[1],d=Math.hypot(dx,dz);
-   P.move=d>.22?[dx/d,dz/d]:[0,0];P.run=d>1.4;
- }
- while(demoStep<DEMO_SCRIPT.length&&demoT>=DEMO_SCRIPT[demoStep][0]){
-   DEMO_SCRIPT[demoStep][1]();demoStep++}
+ const item=DEMO_QUEUE[demoStep];if(!item){P.move=[0,0];return}
+ const busy=guideMove||['guideRun','guideAtk','guideDef','down','getup','dive','climb','stumble','sell','bail'].includes(P.state)||
+   ['guideRun','guideAtk','guideDef','down','getup','dive','climb','stumble','sell','bail'].includes(C.state);
+ if(demoPhase==='wait'){demoWait-=dt;P.move=[0,0];
+   if(demoWait<=0&&!busy){demoPhase='position';
+     demoMarks=item.rope?{P:[-3.1,0],C:[.6,0]}:{P:[-1.7,0],C:[.9,0]};
+     P.hp=C.hp=100}return}
+ if(demoPhase==='position'){
+   let done=true;
+   for(const[f,m]of[[P,demoMarks.P],[C,demoMarks.C]]){
+     const dx=m[0]-f.root[0],dz=m[1]-f.root[1],d=Math.hypot(dx,dz);
+     if(d>.3){done=false;f.move=[dx/d,dz/d];f.run=d>1.5}else f.move=[0,0]}
+   if(done&&!busy){demoPhase='fire'}return}
+ if(demoPhase==='fire'){
+   if(item.banner)banner(item.banner[0],item.banner[1]);
+   else if(item.key)playGuideKey(item.key,item.who==='C'?C:P);
+   else tryAction(item.who==='C'?C:P,item.act);
+   if(item.reverse)setTimeout(()=>{},0),demoForceReverse=true;
+   demoPhase='run';demoWait=0;return}
+ if(demoPhase==='run'){demoWait+=dt;
+   if(item.reverse&&guideMove&&guideMove.def===P&&guideMove.t>.05){
+     demoForceReverse=false;tryReversal(P)}
+   if((!busy&&demoWait>1)||demoWait>16){demoStep++;demoPhase='wait';demoWait=.7}}
 }
 /* ---- sim step ---- */
 function step(dt){simT+=dt;if(!winner)matchT+=dt;
- if(DEMO)demoUpdate(dt);else playerInput();
- aiThink(dt);
+ const startP={};for(const f of[P,C]){startP[f.name]={};for(const j of JOINTS)startP[f.name][j]=[...f.body.p[j]]}
+ if(MATRIX)matrixUpdate(dt);else if(DEMO)demoUpdate(dt);else playerInput();
+ if(!MATRIX)aiThink(dt);
  updateGuide(dt);
  updateFighter(P,dt);updateFighter(C,dt);
  const sub=4,h=dt/sub;
  for(let i=0;i<sub;i++){for(const f of[P,C]){f.body.motors(h);f.body.integrate(h)}
    for(let k=0;k<3;k++){P.body.solve();C.body.solve()}
-   collide(P.body,C.body,h,i===0);
-   P.body.ground();C.body.ground()}
+   collide(P.body,C.body,h);
+   P.body.ground(h);C.body.ground(h)}
+ for(const f of[P,C])f.body.lastEndP=startP[f.name];
  if(shake>0)shake=Math.max(0,shake-dt*.7);
  /* HUD */
  document.getElementById('hp0').style.width=P.hp+'%';
@@ -489,8 +750,9 @@ function step(dt){simT+=dt;if(!winner)matchT+=dt;
  const m=Math.floor(matchT/60),s=Math.floor(matchT%60);
  document.getElementById('clock').textContent=m+':'+String(s).padStart(2,'0');
  if(simT>bannerUntil)document.getElementById('banner').style.opacity=0;
- const revWindow=(C.state==='grappleAtk'&&P.state==='grappleDef')||
-   (C.state==='spearRun'&&P.dist()<2.6);
+ updatePhysReadout();
+ const revWindow=(C.state==='guideRun'&&P.dist()<2.6)||
+   (guideMove&&guideMove.def===P&&guideMove.t<.6);
  document.getElementById('prompt').style.opacity=revWindow?1:0;
 }
 /* ---- render: REAL 3D Three.js broadcast scene ----
@@ -746,10 +1008,8 @@ function render(){
        mz=clamp((P.root[1]+C.root[1])/2,-1.8,1.8),
        spread=clamp(P.dist(),0,7);
  /* contact/moves push in; grapple/guide/dive/down read close */
- const hot=guideMove||['strike','grappleAtk','grappleDef','clothes',
-   'spearRun','dive','climb','down','ko','getup'].includes(P.state)||
-   ['strike','grappleAtk','grappleDef','clothes','spearRun','dive',
-   'climb','down','ko','getup'].includes(C.state);
+ const hot=guideMove||['guideRun','guideAtk','guideDef','dive','climb','down','ko','getup'].includes(P.state)||
+   ['guideRun','guideAtk','guideDef','dive','climb','down','ko','getup'].includes(C.state);
  camZoom=lerp(camZoom,hot?.8:1,.045);
  const dist=clamp(4.55+spread*.82,4.7,8.4)*camZoom;
  _a.set(mx*.92+dist*.16,1.55+dist*.30,dist+mz*.42);
@@ -772,6 +1032,8 @@ if(!CAPTURE)requestAnimationFrame(frame);else render();
 window.__step=(n,doRender=true)=>{for(let i=0;i<n;i++){step(1/60);step(1/60)}if(doRender)render()};
 window.__state=()=>({t:simT,demoT,player:{hp:P.hp,state:P.state,root:P.root,pelvisY:P.body.p.pelvis[1]},
  cpu:{hp:C.hp,state:C.state,root:C.root,pelvisY:C.body.p.pelvis[1]},
- guide:guideMove?guideMove.kind:null,lastGuide:window.__lastGuide||null,
+ guide:guideMove?guideMove.kind:null,lastGuide:window.__lastGuide||null,guideLog:window.__guideLog,registry:REG_KEYS.length,demoStep,
+ phys:{impactJ:PHYS.impactJ,peakJ:PHYS.peakJ,P:P.body.diag(),C:C.body.diag()},
+ matrixResults:window.__matrixResults||[],lastSpear:window.__lastSpear||null,
  winner:winner?winner.name:null});
 </script></body></html>

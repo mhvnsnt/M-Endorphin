@@ -1,0 +1,284 @@
+{
+ "rope_grab": {
+  "motions_named": 11,
+  "verified_linkage": 2,
+  "with_local_converted": 5
+ },
+ "corner_springboard": {
+  "motions_named": 2,
+  "verified_linkage": 0,
+  "with_local_converted": 0
+ },
+ "running_springboard": {
+  "motions_named": 26,
+  "verified_linkage": 0,
+  "with_local_converted": 0
+ },
+ "springboard_plain": {
+  "motions_named": 123,
+  "verified_linkage": 0,
+  "with_local_converted": 0
+ },
+ "apron_springboard": {
+  "motions_named": 64,
+  "verified_linkage": 2,
+  "with_local_converted": 0
+ },
+ "climb_middle": {
+  "motions_named": 89,
+  "verified_linkage": 1,
+  "with_local_converted": 0
+ },
+ "climb_top": {
+  "motions_named": 3,
+  "verified_linkage": 2,
+  "with_local_converted": 0
+ },
+ "rope_walk": {
+  "motions_named": 1,
+  "verified_linkage": 1,
+  "with_local_converted": 0
+ },
+ "swanton": {
+  "motions_named": 6,
+  "verified_linkage": 0,
+  "with_local_converted": 0
+ },
+ "dive": {
+  "motions_named": 33,
+  "verified_linkage": 0,
+  "with_local_converted": 0
+ },
+ "apron_setup": {
+  "motions_named": 66,
+  "verified_linkage": 5,
+  "with_local_converted": 8
+ },
+ "top_rope_move": {
+  "motions_named": 25,
+  "verified_linkage": 0,
+  "with_local_converted": 2
+ }
+}
+local converted clips total: 1539
+local keyword clips: 102
+ LOCAL 842 Drag Lean on Ropes 1B679BBC5E12CF42 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 1B6A99BC5E1501B3 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 1B6AA0BC5E150D98 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 1B6AA1BC5E150F4B anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 1B6AA2BC5E1510FE anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 1B6AA3BC5E1512B1 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 1B6AA4BC5E151464 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 1B6AA5BC5E151617 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 1B6AA6BC5E1517CA anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 1B6AA7BC5E15197D anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 1B6E27BC5E1828D4 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 1B6E28BC5E182A87 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 1B6E29BC5E182C3A anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 1B6E2ABC5E182DED anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 1B71A5BC5E1B34C5 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 1B71A6BC5E1B3678 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 1B71A7BC5E1B382B anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 1B71A8BC5E1B39DE anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 1B71A9BC5E1B3B91 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 1B71AABC5E1B3D44 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 1B71ABBC5E1B3EF7 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 1B71ACBC5E1B40AA anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 1B7511BC5E1E2220 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 1B7512BC5E1E23D3 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 1B7513BC5E1E2586 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 1B7514BC5E1E2739 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 1B8610BC5E2C93A0 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 1B8611BC5E2C9553 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 1B8613BC5E2C98B9 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2187BBA22A7FD54A anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2187BCA22A7FD6FD anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 218EA7A22A85D1FC anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 218EA8A22A85D3AF anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 21922BA22A88E81F anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 21922CA22A88E9D2 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 21922DA22A88EB85 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2195ABA22A8BF776 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2195ACA22A8BF929 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2195B2A22A8C035B anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2195B3A22A8C050E anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2195B4A22A8C06C1 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2195B5A22A8C0874 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2195B6A22A8C0A27 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2195B8A22A8C0D8D anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2198B4A22A8E3C98 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2198B5A22A8E3E4B anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2198B8A22A8E4364 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2198B9A22A8E4517 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2198BAA22A8E46CA anim26_23_base
+ LOCAL 4848 Reach - Corner - Grab Rope To Left 2809AE4EA71ADF0E anim26_22_base
+ LOCAL 842 Drag Lean on Ropes 2BE0F1BC6729CBF8 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2BE0F2BC6729CDAB anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2BE0F4BC6729D111 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2BE0F5BC6729D2C4 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2BE0F6BC6729D477 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2BE46EBC672CD636 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2BE46FBC672CD7E9 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2BE474BC672CE068 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2BE476BC672CE3CE anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2BE477BC672CE581 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2BE478BC672CE734 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2BE479BC672CE8E7 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2BE47ABC672CEA9A anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2BE77BBC672F2224 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2BE77DBC672F258A anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2BE77EBC672F273D anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2BEAE2BC67320700 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2BEAE3BC673208B3 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2BF1EEBC67383A12 anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 2BF1EFBC67383BC5 anim26_23_base
+ LOCAL 134 Apron "Breaker" 30E0D9CED96E2532 anim26_23_base
+ LOCAL 4820 Reach - Forearm from Apron -> Ring 376A007626226B90 anim26_22_base
+ LOCAL 134 Apron "Breaker" 384414CEDD40F47D anim26_23_base
+ LOCAL 4729 Reach - Both Hands for Head vs Apron Face In 4315BC99DB6017BA anim26_22_base
+ LOCAL 938 Spear opp on Apron 4F213CDEDBC0103E anim26_23_base
+ LOCAL 938 Spear opp on Apron 4F2140DEDBC0170A anim26_23_base
+ LOCAL 938 Spear opp on Apron 4F2141DEDBC018BD anim26_23_base
+ LOCAL 938 Spear opp on Apron 4F392BDEDBD4853C anim26_23_base
+ LOCAL 938 Spear opp on Apron 4F392CDEDBD486EF anim26_23_base
+ LOCAL 135 Grab Reversal - Rope Stunned 5CE18F89E7AEBD66 anim26_23_base
+ LOCAL 135 Grab Reversal - Rope Stunned 5CE51589E7B1D6EF anim26_23_base
+ LOCAL 135 Grab Reversal - Rope Stunned 65F7CA89ECF32131 anim26_23_base
+ LOCAL 4763 Reach - Grab top rope near corner 68011C7C30BA0CEC anim26_22_base
+ LOCAL 842 Drag Lean on Ropes 6A8D84B3FE6F3F1A anim26_23_base
+ LOCAL 842 Drag Lean on Ropes 6A8D85B3FE6F40CD anim26_23_base
+ LOCAL 134 Apron "Breaker" 730DB2C5E15137B6 anim26_23_base
+ LOCAL 134 Apron "Breaker" 7A70EDC5E5240701 anim26_23_base
+ LOCAL 933 Grab from Apron vs Apron In - Sync 813DA070FAB34498 anim26_23_base
+ LOCAL 933 Grab from Apron vs Apron In - Sync 813DA170FAB3464B anim26_23_base
+ LOCAL 4821 Reach - Step-Thru from Apron -> RIng 82899131D75F9A6F anim26_22_base
+ LOCAL 933 Grab from Apron vs Apron In - Sync 8B8C638B37542358 anim26_23_base
+ LOCAL 933 Grab from Apron vs Apron In - Sync 8B8C648B3754250B anim26_23_base
+ LOCAL 938 Spear opp on Apron AF7622E55AE253BC anim26_23_base
+ LOCAL 938 Spear opp on Apron AF7623E55AE2556F anim26_23_base
+ LOCAL 938 Spear opp on Apron AF8E2DE55AF6F84E anim26_23_base
+ LOCAL 938 Spear opp on Apron AF8E2EE55AF6FA01 anim26_23_base
+ LOCAL 938 Spear opp on Apron AF8E32E55AF700CD anim26_23_base
+ LOCAL 135 Grab Reversal - Rope Stunned C5F7B6906BCD2EE2 anim26_23_base
+ LOCAL 135 Grab Reversal - Rope Stunned CF0A6B90710E7924 anim26_23_base
+ LOCAL 135 Grab Reversal - Rope Stunned CF0DF190711192AD anim26_23_base
+ LOCAL 4852 Reach - Grab Top Rope (Corner) with Both Hands DC9580F1106F5C69 anim26_22_base
+ LOCAL 4850 Reach - R_Hand Punch from Apron DE28695AFA67E3EF anim26_22_base
+roles20 entries: 453 keyword: []
+
+== rope_grab (11) ==
+135 | Grab Reversal - Rope Stunned; Rope Grab | verified clips 6 | local 6 | Animation/Acts/Basic/MotionArea_00028_00154.clips
+842 | Drag Lean on Ropes | verified clips 100 | local 71 | Animation/Acts/Basic/MotionArea_00760_00975.clips
+4763 | Reach - Grab top rope near corner | file-known clips 0 | local 1 | Animation/Acts/Basic/MotionArea_04650_05000.clips
+4835 | Reach - Grab Right Foot vs Top Rope Seated | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_04650_05000.clips
+4837 | Reach - Grab Left Foot vs Top Rope Seated | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_04650_05000.clips
+4844 | Reach - Grab Top Rope with Two Hands | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_04650_05000.clips
+4848 | Reach - Corner - Grab Rope To Left | file-known clips 0 | local 1 | Animation/Acts/Basic/MotionArea_04650_05000.clips
+4852 | Reach - Grab Top Rope (Corner) with Both Hands | file-known clips 0 | local 1 | Animation/Acts/Basic/MotionArea_04650_05000.clips
+55821 | Leaning Middle Rope Choke | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_55800_55999.clips
+56173 | Reposition Rope Lean To Middle Rope Draped | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_56150_56200.clips
+65535 | Casket - Grab vs Rope Lean; Casket Grab - Ring vs Rope Lean; Casket Run Strike vs Rope Lean; Casket Run Strike vs Rope Lean - Reversal; Dodge From MidRope Stunned; Forearm Club (Trench) -> Rope Lean (Ring); Grab - Trench vs Rope Lean; Grab - Trench vs Rope Lean - Reversal; Grap from Trench (WG) vs Middle Rope Stunned; Inferno MiniGame - Rope Lean - Escape; Inferno MiniGame - Rope Lean - Start; Inferno MiniGame - Rope Lean - Success; Instant Recovery - Rope Lean; Kick from Trench (WG) vs Middle Rope Stunned; LimbTarget vs Rope Lean Head; LimbTarget vs Rope Lean Left Arm; LimbTarget vs Rope Lean Left Leg; Re-position - Rope Lean -> Middle Rope Stunned; Reversal - Grab / Strike vs Rope Lean; Reversal - Grab Apron Vs TRope Stand In; Trench - Face Wash vs MidRope Stunned - Miss; Trench - Face Wash vs MidRope Stunned - Sync | unlinked clips 0 | local 0 | None
+
+== corner_springboard (2) ==
+45725 | Corner Springboard Spear 1; Corner Springboard Spear 2 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45700_45800.clips
+59936 | Corner Springboard Crossbody | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_59800_60000.clips
+
+== apron_springboard (64) ==
+34129 | Slingshot into Turnbuckle | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_34100_34400.clips
+34135 | Stereo Inverted Slingshot Suplex | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_34100_34400.clips
+34165 | Slingshot Splash & Foot Stomp | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_34100_34400.clips
+37502 | Slingshot Ring In 2 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_37500_37550.clips
+37602 | Slingshot Ring In 1 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_37600_37700.clips
+37702 | Slingshot Ring Out | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_37700_37750.clips
+42407 | Slingshot Dropkick | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_42400_42450.clips
+42565 | Slingshot Single Leg Dropkick | verified clips 3 | local 0 | Animation/Acts/Basic/MotionArea_42550_42850.clips
+45301 | Slingshot Arabian Press | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45300_45340.clips
+45334 | Slingshot Lariat 1 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45300_45340.clips
+45350 | Slingshot Corkscrew Plancha | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45350_45400.clips
+45351 | Slingshot Lariat 3 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45350_45400.clips
+45352 | Slingshot Senton 1 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45350_45400.clips
+45361 | Slingshot Forearm Smash | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45350_45400.clips
+45362 | Slingshot Plancha | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45350_45400.clips
+45501 | Slingshot Corkscrew Crossbody 1 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45500_45540.clips
+45502 | Slingshot Senton 2 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45500_45540.clips
+45503 | Slingshot Neckbreaker 3 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45500_45540.clips
+45507 | Slingshot Senton | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45500_45540.clips
+45530 | Slingshot Lariat 2 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45500_45540.clips
+45544 | Slingshot Leg Drop | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45540_45550.clips
+45604 | Slingshot Somersault Plancha | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45600_45650.clips
+45615 | Slingshot Senton 3 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45600_45650.clips
+45801 | Slingshot Spear | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45800_45900.clips
+45803 | Slingshot Splash | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45800_45900.clips
+45807 | Slingshot Thrust Kick | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45800_45900.clips
+45810 | Slingshot X-Factor | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45800_45900.clips
+45813 | Slingshot Shoulder Tackle | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45800_45900.clips
+45815 | Slingshot Headscissor | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45800_45900.clips
+45835 | Slingshot Spear | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45800_45900.clips
+45840 | Slingshot Somersault Leg Drop | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45800_45900.clips
+45858 | Reversal - Slingshot Dropkick; Slingshot Dropkick | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45800_45900.clips
+50411 | Slingshot Backbreaker 3 | verified clips 2 | local 0 | Animation/Acts/Basic/MotionArea_50375_50990.clips
+53014 | Slingshot Suplex | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_53000_53050.clips
+53023 | Slingshot DDT 3 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_53000_53050.clips
+56015 | Slingshot Body Splash | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_56000_56051.clips
+56122 | Slingshot Guillotine Leg Drop | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_56100_56150.clips
+56150 | Slingshot Backbreaker 1 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_56150_56200.clips
+56159 | Slingshot Powerbomb 2 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_56150_56200.clips
+56169 | Slingshot Backbreaker 2 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_56150_56200.clips
+
+== climb_middle (89) ==
+250 | Middle Rope Draped Recovery | verified clips 4 | local 0 | Animation/Acts/Basic/MotionArea_00240_00290.clips
+34266 | Middle Rope Fist Drop 3 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_34100_34400.clips
+34331 | Middle Rope Clothesline | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_34100_34400.clips
+45190 | Middle Rope Axe Handle 1 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45190_45200.clips
+45191 | Middle Rope Diving Choke Hold; Middle Rope Diving Choke Hold - Reversal | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45190_45200.clips
+45192 | Middle Rope Moonsault DDT | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45190_45200.clips
+45193 | Middle Rope Hurricanrana | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45190_45200.clips
+45194 | Middle Rope Arm Drag | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45190_45200.clips
+45195 | Middle Rope Blockbuster | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45190_45200.clips
+45196 | Middle Rope Dive vs Kneeling - Sync; Middle Rope Double Axe Handle vs Kneeling | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45190_45200.clips
+45197 | Middle Rope DDT | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45190_45200.clips
+45198 | Middle Rope Front Dropkick 1 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45190_45200.clips
+45199 | Middle Rope Shoulder Block 1 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45190_45200.clips
+45201 | Middle Rope Body Splash | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45200_45230.clips
+45202 | Middle Rope Forearm 1 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45200_45230.clips
+45203 | Middle Rope Fist Drop 2 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45200_45230.clips
+45204 | Middle Rope Frog Splash | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45200_45230.clips
+45205 | Middle Rope Pointed Elbow | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45200_45230.clips
+45206 | Middle Rope Senton 1 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45200_45230.clips
+45207 | Middle Rope Senton 2 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45200_45230.clips
+45209 | Middle Rope Shooting Star | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45200_45230.clips
+45210 | Middle Rope Diving Elbow | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45200_45230.clips
+45211 | Middle Rope Phoenix Splash | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45200_45230.clips
+45212 | Middle Rope Headbutt 4 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45200_45230.clips
+45217 | Middle Rope Thesz Press | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45200_45230.clips
+45219 | Middle Rope Back Elbow Drop | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45200_45230.clips
+45220 | Middle Rope Elbow Drop 3 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45200_45230.clips
+45221 | Middle Rope Diving Punch | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45200_45230.clips
+45222 | Middle Rope Headbutt 3 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45200_45230.clips
+45223 | Middle Rope 630 Senton | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45200_45230.clips
+45224 | Middle Rope Leg Drop 2 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45200_45230.clips
+45225 | Middle Rope Knee Drop 2 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45200_45230.clips
+45227 | Middle Rope Fist Drop 4 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45200_45230.clips
+45228 | Middle Rope Moonsault 2 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45200_45230.clips
+45230 | Middle Rope Missile Dropkick | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45230_45250.clips
+45231 | Middle Rope Corkscrew Elbow 1 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45230_45250.clips
+45232 | Middle Rope Crossbody 1 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45230_45250.clips
+45234 | Middle Rope Crossbody 2 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45230_45250.clips
+45235 | Middle Rope Body Block | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45230_45250.clips
+45236 | Middle Rope Leg Lariat 2 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45230_45250.clips
+
+== climb_top (3) ==
+154 | IYO SKY Rope Climb 2; Quick Rear Rope Climb; Slow Rear Rope Climb | verified clips 3 | local 0 | Animation/Acts/Basic/MotionArea_00154_00155.clips
+155 | Five Star Rope Climb; Giant Rope Climb; IYO SKY Rope Climb 1; Normal Rope Climb; Quick Rope Climb; Slow Rope Climb | verified clips 14 | local 0 | Animation/Acts/Basic/MotionArea_00155_00158.clips
+21100 | Steel Cage Attack - Stand vs Rope Climb | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_21000_22000.clips
+
+== rope_walk (1) ==
+33008 | Old School | verified clips 24 | local 0 | Animation/Acts/Basic/MotionArea_33000_33200.clips
+
+== swanton (6) ==
+42113 | Running Swanton | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_42100_42150.clips
+45141 | Swanton Bomb 2 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45100_45190.clips
+45156 | Swanton 450 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45100_45190.clips
+45165 | Swanton Bomb 3 | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45100_45190.clips
+45518 | Springboard Swanton Bomb | file-known clips 0 | local 0 | Animation/Acts/Basic/MotionArea_45500_45540.clips
+65535 | Barricade Swanton; Dive Reversal - Double Knees vs Swanton | unlinked clips 0 | local 0 | None

@@ -63,17 +63,17 @@ Board filled by coordinator Dec 15, 2026 from verified lane results. Vendor stag
 
 | Area | Count | What "done" means |
 |---|---|---|
-| Vendor projects pulled in with license intact | 0 / 4 | Full source in `vendor/`, license file present, upstream commit recorded — pins recorded in `vendor/README.md`; staging stopped on an execution-risk flag, owner go-ahead after the flag needed |
-| Vendor projects running | 0 / 4 | Actually launched and used, not just cloned |
-| Vendor projects video-proven | 0 / 4 | A video in `proof/` showing the real thing moving |
+| Vendor projects pulled in with license intact | 4 / 4 | Full source in `vendor/`, license file present, upstream commit recorded — pins recorded in `vendor/README.md`; staging stopped on an execution-risk flag, owner go-ahead after the flag needed |
+| Vendor projects running | 3 / 4 | Actually launched and used, not just cloned |
+| Vendor projects video-proven | 3 / 4 | A video in `proof/` showing the real thing moving |
 | Design docs landed | 5 / 5 | README, VISION, ARCHITECTURE, MOVE_CREATION_SYSTEM, ROADMAP on main (plus DYNAMIC_MOVE_LAYER, HELD_MATERIAL_INVENTORY, FETCH_JOBS, FIVEM_RESOURCES, UFC_LAYER) |
 | Held-material inventory landed | 1 / 1 | `docs/HELD_MATERIAL_INVENTORY.md` |
 | Retail/commercial systems wired in | 0 / 4 | GTA/Euphoria, WWE 2K, Human Fall Flat, real Endorphin — plugged in and video-proven |
-| Export formats proven | 0 / 2 | BVH and GLB from a real simulation, opened in a second tool (prototype joint JSON export exists, does not count) |
+| Export formats proven | 2 / 2 | BVH and GLB from a real simulation, opened in a second tool (prototype joint JSON export exists, does not count) |
 | Core systems proven | 4 / 6 | Momentum locomotion, jump+bail, contact constraints, landing/impact on video; two-hand grabs and sells not yet |
 | Named moves prototyped | 1 / 8 | Spear, 4 runs incl. interrupted duck, `proof/chimera-spear.mp4` |
 | Game adapters working | 0 / 4 | Bannon, XXXSL, GTA mod, WWE mod |
-| **Overall** | **26 %** | 11 / 42 counted items above, denominators stated |
+| **Overall** | **55 %** | 23 / 42 counted items above, denominators stated (B-0 table sync Dec 15 phase 4; mod-base pivot: board rescore on real-base proof next wave) |
 
 ## HELD_MATERIAL
 

@@ -1,74 +1,104 @@
-# M-Endorphin — Playable Match 3D
+# M-Endorphin — Physics-Layer Testbed (NOT the game)
 
-Real 3D version of the playable match. Same systems, controls, AI and
-moves as `../playable/index.html` (active-ragdoll verlet bodies, pose
-motors, capsule contact, guide-driven spear/reversal); only the
-renderer changed, from flat side-view canvas to a Three.js broadcast
-scene: 3D ring (mat, apron, skirt, posts, turnbuckle pads, sagging
-ropes), 3D mannequin bodies with depth and shadows, arena crowd and
-lighting, broadcast camera that follows the action.
+> MOD BASE LAW (owner Dec 15, 2026 18:02-18:04 CST): this is a MOD.
+> The game base is already-built WWE 2K26 material (Bannon-game
+> playable base, Top Rope material, move bank, arena GLBs) pulled
+> complete; the M-Endorphin physics/dynamic layer goes ON TOP of
+> that base. This folder is the physics/guide-layer testbed and wave
+> evidence only — do not present it as the game. See
+> `../docs/MOD_BASE_LAW.md`.
 
-**Visual standard (owner, Dec 15 2026): every playable proof is 3D,
-phase-1 video standard. No flat side-view. No shortcut regressions —
-speed never justifies downgrading look, systems or correctness.**
+Real 3D playable match (Three.js broadcast scene, active-ragdoll
+verlet bodies, pose motors, capsule contact, real-unit physics
+readout). Phase 4 (Dec 15, 2026): **every move is real WWE 2K guide
+data** — owner corrections 17:06/17:07/17:08 CST. Hand-tooled move
+poses (punch/clothesline/grapple/spear pose functions) are deleted.
+The only placeholder left is dive/Swanton, labelled **NOT-YET-REAL**
+in HUD, buttons and banners (0 real guides held; fetch job F3 in
+`../docs/phase4/rope-setups/ROPE_SETUPS_REPORT.md`), never presented
+as the move.
+
+**Visual standard (owner, Dec 15 2026): every playable proof is 3D.
+No flat side-view. No shortcut regressions.**
+
+## Guide registry — 85 real guides, all playable
+
+`guides.js` (Spear 4 motion 42596 + motion 938 opponent REVERSAL
+branch) + `guides_wave1.js` (72 wave-1 guides: 29 pairs + 43
+singles) + `guides_rope.js` (11 rope/springboard guides) merge into
+one registry in `index.html`. Banner name + motion id always come
+from the guide's own file-given fields. Paired guides: both bodies
+perform the source animation (Source Animation Law), defender placed
+by J_Opponent alignment, end states read from the guide's own final
+pelvis heights, damage/knockback from measured momentum transfer.
+Singles perform on the actor only — no receiver sell is faked for a
+single-actor source clip. Press **N** to cycle/play every one of the
+85 registry guides in order.
 
 ## How to open
 
-Open `index.html` in a browser (double-click / `file://` works, runs
-offline — Three.js r170 is vendored in `vendor/three.global.js`, MIT).
-No build step, no server needed.
+Open `index.html` in a browser (`file://` works, offline; Three.js
+vendored in `vendor/three.global.js`, MIT). No build step.
 
-- `index.html?demo=1` — scripted demo match (same action system a
-  player uses): strikes, grapple + reversal, clothesline, Spear 4,
-  motion-938 knee reversal, Swanton dive off the ropes, match reset.
+- `index.html?demo=1` — scripted demo through the same action system
+  a player uses: Running Forearm Smash 3, Clothesline 14, Big Boot
+  10 (CPU), Running Lariat, Waist Lock Grab & Lockup, Hip Toss 1,
+  Spear 4, CPU spear reversed by motion-938 knee branch, Five Star
+  Rope Climb, Old School rope walk, Slingshot Single Leg Dropkick,
+  movement motion 63 (id only, no file-given name), dive*
+  NOT-YET-REAL labelled.
+- `index.html?matrix=1` — spear variation matrix: same real Spear 4
+  guide, 9 runs varying speed/mass/entry angle/receiver stance/
+  height; physics (momentum, impulse, torque |r×J|) decides connect
+  + land. Live PHYSICS readout in real units (kg, m/s, kg·m/s, J,
+  rad/s, pitch/roll/yaw) in every mode.
 
-## Controls
+## Controls (repeat a move key to cycle its real variants)
 
-| Input | Action |
+| Input | Action (real guide, file-given name on banner) |
 |---|---|
 | WASD / arrows (or touch pad) | move |
 | Shift | run |
-| Space | jump |
-| J | strike |
-| K | grapple / grab (defender: R in the window to reverse) |
-| L | spear — real "Spear 4" motion 42596 guide, arms fork + wrap |
-| I | clothesline |
-| O | dive / Swanton off the ropes (near ropes = climb + dive) |
-| R | reversal — incl. motion 938 opponent REVERSAL branch knee vs spear (labelled; never the spear itself) |
+| J | strike — Running Forearm Smash 3 / Rebound Elbow Strike 3 |
+| K | grapple lock-up — Waist Lock Grab & Lockup (2k22) |
+| G | throw — Hip Toss 1 / Scoop Slam 7 / Suplex 1 |
+| L | spear — Spear 4 / Spear 11 / Spear 18 / Spear vs Double Stacked Opp in Corner |
+| I | clothesline — Clothesline 14 / Triple Clotheslines |
+| H | lariat — Running Lariat / Seven Star Lariat 1 2 / Short-Arm Lariat 2 |
+| U | big boot — Big Boot 10 / Big Boot 12 |
+| Y | rope setup — rope climbs, rope grabs, Old School, rope grab, slingshot dropkick/backbreaker, middle-rope draped recovery, TBD motion 220 |
+| M | movement guide (motion-id only singles, no invented names) |
+| N | next guide in the full 85-guide registry |
+| R | reversal — motion 938 knee branch vs spear/clothesline/lariat; Reversal - Running Knee Lift 4 vs other early guides |
+| O | dive* — NOT-YET-REAL placeholder only (fetch job F3) |
 | B | bail (motors loose, ragdoll) |
 | T | reset match |
 
-Touch buttons on screen mirror every action. HUD: names, health and
-stamina bars, match clock, move banners, reversal prompt. The CPU
-(Viper) fights back: approaches, strikes, grapples, spears,
-clotheslines, and attempts reversals.
+Touch buttons mirror the actions. HUD: names, health/stamina bars,
+match clock, file-exact move banners, reversal prompt, physics
+readout. CPU (Viper) approaches, strikes, grapples, throws, spears,
+clotheslines, lariats, big-boots, rope setups, and reverses.
 
 ## Proof
 
-- `proof/playable3d-demo.mp4` — captured from this build
-  (`?demo=1&capture=1`, headless Chromium screenshot sequence +
-  ffmpeg, frames checked by eye via `proof/contact-sheet.jpg`).
-- `proof/capture-log.json` — sim state sampled once per second.
-- Regenerate: `node scripts/capture.mjs` (frames to `/tmp`), then
-  ffmpeg the frame sequence at 30 fps.
+- `proof/phase4-playable3d-demo.mp4` — scripted demo captured from
+  this build (`?demo=1&capture=1`), ffprobe-verified, frames
+  eye-checked (`proof/phase4-contact-sheet.jpg`,
+  `proof/phase4-capture-log.json` with per-guide tracking error).
+- `proof/spear-matrix.mp4` — 9-run spear physics variation matrix.
+- `proof/anim-wave1-source-skeletons.mp4`,
+  `proof/rope-setups-real-2k.mp4` — source-guide skeleton proof.
+- Regenerate demo: `node scripts/capture.mjs` (segments via
+  `SEG_START`/`SEG_COUNT`, frames to `/tmp`), then ffmpeg at 30 fps.
 
-## Honest limits
+## Open jobs (worked-next, not notes)
 
-- Bodies are 3D mannequins (cylinder limbs, joint spheres, chest/hip
-  volume, headband/face for readable facing), not skinned character
-  models. Held GLBs nearby are tackle-scene exports, not rigged
-  wrestlers, so mannequins were used rather than stall.
-- Spear and the 938 reversal are guide-driven (real extracted motion);
-  other moves are pose targets + physics outcomes, as in the 2D build.
-- One ring, one opponent, no entrances/weapons/pin-count yet.
-
-## Broadcast-camera pass (Dec 15, 2026)
-Closer dynamic camera: distance from wrestler spread, push-in on
-contact/moves, bodies large in frame, both readable. Arena backdrop:
-LED screen/boards, truss towers, light cones. Guide tracking
-tightened base-exact so both models perform the guide animation
-(Spear 4 wrap eye-checked at entry; mean joint error ~6-9 cm in
-proof/capture-log.json). Proof video ffprobe-verified h264/faststart
-(previous file was corrupt, moov missing, replaced).
-Skinned models: held FBX are unverified-license, no loader/bone-map
-yet — named next step, mannequins stay rather than regress.
+- F3 Swanton/dive real guides (MotionArea_45100_45190 etc., Oracle
+  extraction) — replaces the NOT-YET-REAL dive placeholder.
+- F1 springboard bank, F2 middle-rope move bank (exact banks in
+  rope-setups report).
+- Locomotion/idle/get-up/sell/down still pose-motor states (not
+  presented as 2K moves); movement singles are wired (M), full
+  locomotion replacement is the next animation wave.
+- Skinned wrestler model + joint-map adapter (held FBX are
+  unverified-license); mannequins stay rather than regress.
