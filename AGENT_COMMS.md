@@ -285,3 +285,17 @@ proof, denominators stated.
   are LOCAL in ~/workspace/bannon/work/Bannon-game, push pending a
   session with egress. In-browser eye-check of the brick still owed.
 - Board unchanged 23/42 until in-game proof + push verified.
+
+## Wave 2 coordination correction — Dec 15, 2026 evening
+- Re-checked after runtime restart: other lane's interim ship is the
+  newest on origin/main in both repos (Bannon-game 96d53f6 verified
+  origin; M-Endorphin interim entry + facing gate cc6a807). No
+  duplication/conflict: proof commits sit cleanly one ahead,
+  fast-forward only (Bannon-game e24d1cc, M-Endorphin b8d72f8+this).
+- Correction to entry above: 96d53f6 IS on origin (other lane
+  verified it); only e24d1cc and the M-Endorphin entries after
+  origin/main still need push from a session with egress (this
+  background session's fetch/push are denied).
+- What this lane added beyond interim: real-models/real-arena video
+  (Spear 4, Clothesline 14, sell variant, source skeleton) in
+  your_files + Bannon-game proof/, extending interim skeleton reels.
