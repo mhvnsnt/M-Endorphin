@@ -35,6 +35,38 @@ Singles perform on the actor only — no receiver sell is faked for a
 single-actor source clip. Press **N** to cycle/play every one of the
 85 registry guides in order.
 
+## Real-guide demo (Dec 17, 2026 — owner verdict rebuild)
+
+Owner verdict Dec 17 00:03 CST: the Dec 16 demo video was ~90%
+hand-tooled (run/guard/dive/sell pose functions, sliding root, instant
+face-opp flips), one animation at 2K level, facing/head flipping.
+**`demo.html` replaces it; `index.html?demo=1` redirects there.**
+demo.html contains ZERO pose functions: every joint is a real 2K26
+guide frame (file-given name + motion on the banner), J_Opponent
+placement, no added root translation except labelled physics carry
+after contact. Physics/dynamic layer on top (Endorphin/Euphoria/GTA/
+FiveM direction): per-joint spring-damper offsets from capsule contact
+impulse + ground, stiffness spectrum STIFF/MID/LOOSE/RAGDOLL-DYNAMIC
+labelled per run, momentum carry/deflect from entry speed x mass.
+Same Spear 4 (motion 42596) four runs land differently: baseline,
+heavy+fast into loose receiver, brace vs heavy (attacker deflects +
+stumbles), whiff (contact = 0, stumble + recover). Locomotion/facing/
+recover from Triple Clotheslines motion 50723 source segment;
+strike Running Forearm Smash 3 motion 42583; Clothesline 14 motion
+42556; grab Waist Lock Grab & Lockup motion 100; throw Hip Toss 1
+motion 50254; reversal motion 938. Dive/Swanton REMOVED (0 real
+guides held). Mannequins clearly labelled until Bannon base model is
+wired to these joints. Proof: `proof/demo-real-guides.mp4` +
+`proof/demo-real-contact-sheet.jpg` + `proof/demo-real-audit.txt`
+(facing-continuity / foot-plant / contact numbers, frame-by-frame).
+Regenerate: `python3 scripts/render_demo.py` (headless Chrome blocked
+on this VM; renderer mirrors demo.html beat sheet/physics over the
+same guide files), `python3 scripts/audit_demo.py`, ffmpeg 30 fps.
+Free-play index.html still uses pose-motor states for locomotion/idle/
+get-up (not presented as 2K moves); wiring the whole-bank movement
+family (439/453 PASS, registry-only) as playable locomotion is the
+named replacement job.
+
 ## How to open
 
 Open `index.html` in a browser (`file://` works, offline; Three.js

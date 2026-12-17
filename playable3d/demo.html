@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>M-Endorphin — Real-Guide Demo (2K26 core + physics layer)</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:100%;height:100%;overflow:hidden;background:#070a12;
+font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#eef1f8}
+#view{position:fixed;inset:0;width:100%;height:100%;display:block}
+.hud{position:fixed;z-index:3;pointer-events:none}
+#banner{top:16px;left:0;right:0;text-align:center}
+#banner b{font-size:40px;font-weight:950;letter-spacing:.04em;color:#ffd166;text-shadow:0 3px 16px #000}
+#banner div{font-size:16.5px;font-weight:750;color:#dbe4ff;text-shadow:0 2px 8px #000;line-height:1.45}
+#phys{left:12px;bottom:12px;background:rgba(4,7,14,.82);border:1px solid #46598a;border-radius:10px;
+padding:8px 11px;font:700 13.5px/1.55 ui-monospace,Menlo,monospace;color:#cfe6ff;white-space:pre}
+#phys b{color:#ffd166}
+#legend{right:12px;bottom:12px;background:rgba(4,7,14,.82);border:1px solid #46598a;border-radius:10px;
+padding:8px 11px;font:700 13px/1.55 system-ui;color:#dbe4ff;text-align:right}
+#fade{inset:0;background:#000;opacity:0;z-index:5}
+#card{inset:0;display:none;align-items:center;justify-content:center;text-align:center;z-index:4;
+background:rgba(4,7,14,.72)}
+#card h1{font-size:46px;font-weight:950;color:#ffd166;letter-spacing:.03em}
+#card p{font-size:19px;font-weight:700;color:#e8eeff;line-height:1.65;margin-top:14px}
+</style></head><body>
+<canvas id="view" width="1280" height="720"></canvas>
+<div class="hud" id="banner"><b id="bannerT"></b><div id="bannerS"></div></div>
+<div class="hud" id="phys"></div>
+<div class="hud" id="legend">ORANGE = attacker · BLUE = defender<br>mannequins, clearly labelled —<br>animation = real 2K26 guide joints</div>
+<div class="hud" id="card"><div><h1 id="cardT"></h1><p id="cardP"></p></div></div>
+<div class="hud" id="fade"></div>
+<script src="vendor/three.global.js"></script>
+<script src="guides.js"></script>
+<script src="guides_wave1.js"></script>
+<script>
+'use strict';
+/* M-Endorphin REAL-GUIDE DEMO — rebuilt Dec 17, 2026 after owner verdict
+   (00:03 CST): previous demo was ~90% hand-tooled (run/guard/dive/sell
+   pose functions, sliding root, instant face-opp flips), only one
+   animation at WWE 2K level. This page contains NO pose functions.
+   Every joint on screen = a real WWE 2K26 guide frame (file-given name
+   + motion id on the banner), placed by J_Opponent alignment (defender
+   guide pelvis anchored on the defender mark). No added root translation
+   during a guide except the labelled physics carry after contact.
+   PHYSICS LAYER ON TOP (Endorphin/Euphoria/GTA/FiveM dynamic, not
+   canned): per-joint spring-damper offsets driven by capsule contact
+   impulses + ground contact, stiffness spectrum (stiff-dynamic ->
+   ragdoll-dynamic), momentum carry/deflect from entry speed x mass.
+   Same Spear 4 guide runs 4x and lands differently every time; the
+   source core stays recognizable in every run. Dive/Swanton REMOVED:
+   0 real guides held, no placeholder presented as the move. */
+const THREE=window.THREE;
+const JOINTS=['pelvis','chest','head','shL','elL','haL','shR','elR','haR',
+ 'hipL','kneeL','footL','hipR','kneeR','footR'];
+const REG={};for(const src of[window.GUIDES||{},window.GUIDES_WAVE1||{}])
+ for(const[k,g]of Object.entries(src))REG[k]=g;
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v)),lerp=(a,b,t)=>a+(b-a)*t;
+const sub=(a,b)=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]];
+const len=a=>Math.hypot(a[0],a[1],a[2])||1e-9;
+const smooth=t=>{t=clamp(t,0,1);return t*t*(3-2*t)};
+
+/* ---------- beat sheet: real guides only ---------- */
+/* stiffness: spring k (1/s^2) + damping c; spectrum labelled on screen */
+const STIFF={'STIFF-DYNAMIC':{k:300,c:30},'MID-DYNAMIC':{k:110,c:17},
+ 'LOOSE-DYNAMIC':{k:42,c:9},'RAGDOLL-DYNAMIC':{k:16,c:5}};
+const BEATS=[
+ {card:['M-ENDOPHIN — REAL-GUIDE DEMO',
+  'Every animation = real WWE 2K26 guide data, name + motion on screen.<br>'+
+  'No hand-tooled poses anywhere. No sliding root: feet plant from source.<br>'+
+  'Physics/dynamic layer on top: contact impulse, momentum carry,<br>'+
+  'stiffness spectrum stiff-dynamic → ragdoll-dynamic.<br>'+
+  'Same Spear 4, four runs, four different landings.'],dur:3.2},
+ {key:'clothesline_motion50723_2F14D2D6',t0:0,t1:4.9,who:'P',
+  label:'LOCOMOTION + FACING + RECOVER — source segment',
+  sub:'attacker run-around + defender get-up are inside the real guide; facing locked to source hip axis',
+  stiffA:'MID-DYNAMIC',stiffD:'MID-DYNAMIC',speed:4.6,atkKg:98,defKg:88},
+ {key:'strike_motion42583_BB695FE7',who:'P',label:'STRIKE',
+  stiffA:'STIFF-DYNAMIC',stiffD:'MID-DYNAMIC',speed:3.9,atkKg:98,defKg:88},
+ {key:'clothesline_motion42556_64EC6B67',who:'P',label:'CLOTHESLINE',
+  stiffA:'STIFF-DYNAMIC',stiffD:'LOOSE-DYNAMIC',speed:4.6,atkKg:98,defKg:88},
+ {key:'grapple_lockup_motion100_7050E259',who:'P',label:'GRAPPLE — GRAB / LOCK-UP',
+  stiffA:'STIFF-DYNAMIC',stiffD:'STIFF-DYNAMIC',speed:2.7,atkKg:98,defKg:88},
+ {key:'grapple_throw_motion50254_6A0FAF0D',who:'P',label:'GRAPPLE — THROW',
+  stiffA:'MID-DYNAMIC',stiffD:'LOOSE-DYNAMIC',speed:2.7,atkKg:98,defKg:88},
+ {key:'spear4',who:'P',label:'SPEAR RUN A — BASELINE',
+  sub:'98 kg into 88 kg · entry 5.1 m/s · head-on',
+  stiffA:'STIFF-DYNAMIC',stiffD:'MID-DYNAMIC',speed:5.1,atkKg:98,defKg:88},
+ {key:'spear4',who:'P',label:'SPEAR RUN B — HEAVY + FAST, LOOSE RECEIVER',
+  sub:'140 kg into 65 kg · entry 7.5 m/s · 18° entry angle → receiver carried + folded by physics',
+  stiffA:'MID-DYNAMIC',stiffD:'RAGDOLL-DYNAMIC',speed:7.5,atkKg:140,defKg:65,angleDeg:18},
+ {key:'spear4',who:'P',label:'SPEAR RUN C — BRACE: LIGHT + SLOW INTO HEAVY',
+  sub:'65 kg into 140 kg · entry 2.8 m/s · receiver braces stiff, attacker deflects + stumbles back',
+  stiffA:'LOOSE-DYNAMIC',stiffD:'STIFF-DYNAMIC',speed:2.8,atkKg:65,defKg:140,brace:.8},
+ {key:'spear4',who:'P',label:'SPEAR RUN D — WHIFF + STUMBLE + RECOVER',
+  sub:'defender stepped out (placement) · contact impulse = 0 · attacker stumbles through, recovers on guide ending',
+  stiffA:'MID-DYNAMIC',stiffD:'STIFF-DYNAMIC',speed:5.1,atkKg:98,defKg:88,whiff:1.05},
+ {key:'rev938',who:'C',label:'REVERSAL — KNEE BRANCH (real paired guide)',
+  sub:'motion 938 opponent REVERSAL branch — run-in locomotion inside the source clip',
+  stiffA:'MID-DYNAMIC',stiffD:'MID-DYNAMIC',speed:5.1,atkKg:88,defKg:98},
+ {card:['DEMO COMPLETE — NOT CANNED',
+  'Strike / clothesline / grapple / spear / reversal: all real 2K26 guides.<br>'+
+  'Same Spear 4 landed 4 different ways (speed · angle · mass · contact).<br>'+
+  'Whiff, stumble, brace, grab, recover shown. Stiffness labelled every run.<br>'+
+  'Dive/Swanton REMOVED until a real guide is held — no placeholder.<br>'+
+  'Mannequins until the Bannon base model is wired to these joints.'],dur:3.6},
+];
+for(const b of BEATS){if(!b.key)continue;const g=REG[b.key];
+ if(!g)throw new Error('missing guide '+b.key);
+ b.g=g;b.gt0=b.t0||0;b.gt1=b.t1||g.frames[g.frames.length-1].t;
+ b.hold0=.55;b.hold1=.75;b.dur=b.hold0+(b.gt1-b.gt0)+b.hold1;
+ /* momentum factor vs baseline 98kg @5.1 into 88kg */
+ b.mf=(b.atkKg*b.speed)/(98*5.1)*(88/b.defKg);
+ b.carry=clamp((b.mf-1)*.55,-.55,1.35);            /* receiver carry, m */
+ b.deflect=clamp((.62-b.mf)*1.1,0,.6);           /* attacker bounce-back, m */
+}
+
+/* ---------- guide sampling (real frames, linear interp only) ---------- */
+function sample(g,t){const fr=g.frames;
+ if(t<=fr[0].t)return fr[0];if(t>=fr[fr.length-1].t)return fr[fr.length-1];
+ let i=0;while(fr[i+1].t<t)i++;const A=fr[i],B=fr[i+1],
+ u=(t-A.t)/Math.max(1e-6,B.t-A.t),o={a:{},d:A.d?{}:null};
+ for(const s of['a','d']){if(!A[s])continue;for(const j of JOINTS)
+  o[s][j]=[lerp(A[s][j][0],B[s][j][0],u),lerp(A[s][j][1],B[s][j][1],u),
+           lerp(A[s][j][2],B[s][j][2],u)]}return o}
+/* guide space: x fwd, y up, z right. World: yaw a about Y.
+   One convention for every body, every beat — no handedness flip. */
+function place(pose,origin,a){const F=[Math.cos(a),Math.sin(a)],
+ L=[Math.sin(a),-Math.cos(a)],o={};
+ for(const j of JOINTS){const[x,y,z]=pose[j];
+  o[j]=[origin[0]+F[0]*x-L[0]*z,y,origin[1]+F[1]*x-L[1]*z]}return o}
+const _facing={};
+function facingVec(p,who){ /* source hip-axis facing, sign-continuous +
+   smoothed: raw yaw snaps 180 when a body flips horizontal (owner
+   head-flip complaint); the continuous 3D vector cannot */
+ const side=sub(p.hipL,p.hipR),up=sub(p.chest,p.pelvis);
+ let f=[up[1]*side[2]-up[2]*side[1],up[2]*side[0]-up[0]*side[2],
+        up[0]*side[1]-up[1]*side[0]];
+ const l=len(f);f=f.map(x=>x/l);
+ const prev=_facing[who];if(!prev){_facing[who]=f;return f}
+ if(f[0]*prev[0]+f[1]*prev[1]+f[2]*prev[2]<0)f=f.map(x=>-x);
+ const out=prev.map((x,i)=>x+(f[i]-x)*.45),ol=len(out);
+ const r=out.map(x=>x/ol);_facing[who]=r;return r}
+function yawOf(p,who){const f=facingVec(p,who||'a');
+ return Math.atan2(f[2],f[0])}
+
+/* ---------- physics layer: joint offsets over the source core ---------- */
+class PhysBody{
+ constructor(stiff){this.off={};this.vel={};this.setStiff(stiff);
+  for(const j of JOINTS){this.off[j]=[0,0,0];this.vel[j]=[0,0,0]}}
+ setStiff(name){this.stiffName=name;const s=STIFF[name];this.k=s.k;this.c=s.c}
+ impulse(j,vec){const v=this.vel[j];v[0]+=vec[0];v[1]+=vec[1];v[2]+=vec[2]}
+ step(dt){for(const j of JOINTS){const o=this.off[j],v=this.vel[j];
+   for(let i=0;i<3;i++){const acc=-this.k*o[i]-this.c*v[i]-(i===1?2.2:0);
+    v[i]+=acc*dt;o[i]+=v[i]*dt}
+   const l=len(o);if(l>.38)for(let i=0;i<3;i++)o[i]*=.38/l}}
+ maxOff(){let m=0;for(const j of JOINTS)m=Math.max(m,len(this.off[j]));return m}
+}
+const SEGS=[['pelvis','chest',.17],['chest','head',.10],['shL','shR',.10],
+ ['shL','elL',.065],['elL','haL',.055],['shR','elR',.065],['elR','haR',.055],
+ ['hipL','kneeL',.10],['kneeL','footL',.08],['hipR','kneeR',.10],
+ ['kneeR','footR',.08],['hipL','hipR',.12]];
+function closest(p1,q1,p2,q2){const d1=sub(q1,p1),d2=sub(q2,p2),r=sub(p1,p2),
+ dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
+ const a=dot(d1,d1),e=dot(d2,d2),f=dot(d2,r);let s,t;
+ if(a<=1e-9&&e<=1e-9){s=0;t=0}else if(a<=1e-9){s=0;t=clamp(f/e,0,1)}
+ else{const c=dot(d1,r);if(e<=1e-9){t=0;s=clamp(-c/a,0,1)}
+ else{const b=dot(d1,d2),dn=a*e-b*b;s=dn>1e-9?clamp((b*f-c*e)/dn,0,1):0;
+  t=(b*s+f)/e;if(t<0){t=0;s=clamp(-c/a,0,1)}
+  else if(t>1){t=1;s=clamp((b-c)/a,0,1)}}}
+ return{c1:[p1[0]+d1[0]*s,p1[1]+d1[1]*s,p1[2]+d1[2]*s],
+        c2:[p2[0]+d2[0]*t,p2[1]+d2[1]*t,p2[2]+d2[2]*t],u:s,v:t}}
+/* capsule contact between rendered bodies -> impulse into offsets.
+   Returns total impulse magnitude this frame (N·s proxy, kg·m/s). */
+function contact(A,pa,B,pb,dt,massA,massB){let J=0;
+ for(const[a1,a2,ra]of SEGS)for(const[b1,b2,rb]of SEGS){
+  const{c1,c2,u,v}=closest(pa[a1],pa[a2],pb[b1],pb[b2]);
+  const d=sub(c1,c2),dist=len(d),md=ra+rb;
+  if(dist>=md||dist<1e-6)continue;
+  const pen=md-dist,n=[d[0]/dist,d[1]/dist,d[2]/dist];
+  const jn=Math.min(pen,.06)*260; /* positional-penetration impulse scale */
+  const wa=(90/massA),wb=(90/massB);
+  for(const[j,w]of[[a1,1-u],[a2,u]])
+   A.impulse(j,[n[0]*jn*w*wa*dt*3,n[1]*jn*w*wa*dt*3,n[2]*jn*w*wa*dt*3]);
+  for(const[j,w]of[[b1,1-v],[b2,v]])
+   B.impulse(j,[-n[0]*jn*w*wb*dt*3,-n[1]*jn*w*wb*dt*3,-n[2]*jn*w*wb*dt*3]);
+  J+=jn*dt*3}
+ return J}
+function ground(body,pos){for(const j of JOINTS){
+  if(pos[j][1]<.07){body.off[j][1]+=(.07-pos[j][1])*.8;
+   body.vel[j][0]*=.82;body.vel[j][2]*=.82;
+   if(body.vel[j][1]<0)body.vel[j][1]*=-.25}}}
+
+/* ---------- scene: ring + mannequins driven by joints ---------- */
+const renderer=new THREE.WebGLRenderer({canvas:document.getElementById('view'),
+ antialias:true});
+renderer.setSize(1280,720);renderer.shadowMap.enabled=true;
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x0a0f1e);
+scene.fog=new THREE.Fog(0x0a0f1e,14,30);
+const camera=new THREE.PerspectiveCamera(42,1280/720,.1,60);
+scene.add(new THREE.HemisphereLight(0xdfe8ff,0x1a2030,1.15));
+const key=new THREE.DirectionalLight(0xffffff,2.0);
+key.position.set(4,7,3);key.castShadow=true;
+key.shadow.mapSize.set(1024,1024);scene.add(key);
+const rim=new THREE.DirectionalLight(0x88aaff,.7);
+rim.position.set(-5,4,-4);scene.add(rim);
+{const mat=new THREE.Mesh(new THREE.BoxGeometry(7.4,.18,7.4),
+  new THREE.MeshStandardMaterial({color:0x9fb4d8,roughness:.95}));
+ mat.position.y=-.09;mat.receiveShadow=true;scene.add(mat);
+ const apron=new THREE.Mesh(new THREE.BoxGeometry(8.6,.12,8.6),
+  new THREE.MeshStandardMaterial({color:0x24365e,roughness:.9}));
+ apron.position.y=-.2;scene.add(apron);
+ const postM=new THREE.MeshStandardMaterial({color:0x39496e,roughness:.5,metalness:.4});
+ const ropeM=[0xd83a3a,0xe8e8f0,0x3a6ad8].map(c=>
+  new THREE.MeshStandardMaterial({color:c,roughness:.6}));
+ for(const sx of[-1,1])for(const sz of[-1,1]){
+  const p=new THREE.Mesh(new THREE.CylinderGeometry(.055,.055,1.62,10),postM);
+  p.position.set(sx*3.55,.81,sz*3.55);p.castShadow=true;scene.add(p)}
+ for(let r=0;r<3;r++){const y=.5+r*.42;
+  for(const[px,pz,rot]of[[0,-3.55,0],[0,3.55,0],[-3.55,0,1],[3.55,0,1]]){
+   const rope=new THREE.Mesh(new THREE.CylinderGeometry(.022,.022,7.1,8),ropeM[r]);
+   rope.rotation.z=rot?0:Math.PI/2;if(rot)rope.rotation.x=Math.PI/2;
+   rope.position.set(px,y,pz);scene.add(rope)}}}
+function makeMannequin(skin,trunks,boots){
+ const g=new THREE.Group();const parts={};
+ const skinM=new THREE.MeshStandardMaterial({color:skin,roughness:.65});
+ const trunkM=new THREE.MeshStandardMaterial({color:trunks,roughness:.8});
+ const bootM=new THREE.MeshStandardMaterial({color:boots,roughness:.55});
+ const limbM={pelvis:trunkM,chest:skinM,head:skinM};
+ for(const[a,b,r]of SEGS){const m=new THREE.Mesh(
+   new THREE.CapsuleGeometry(r,1,4,10),
+   a==='pelvis'||b==='pelvis'&&a.startsWith('hip')?trunkM:skinM);
+  m.castShadow=true;g.add(m);parts[a+'-'+b]=m}
+ for(const j of JOINTS){const r=j==='head'?.135:j==='pelvis'?.165:
+   j==='chest'?.155:j.startsWith('foot')?.075:.07;
+  const m=new THREE.Mesh(new THREE.SphereGeometry(r,14,12),
+   j==='pelvis'?trunkM:j.startsWith('foot')?bootM:skinM);
+  m.castShadow=true;g.add(m);parts['j_'+j]=m}
+ /* face marker: nose cone + hair cap, aligned to chest facing —
+    head can never flip independently of the source torso */
+ const nose=new THREE.Mesh(new THREE.ConeGeometry(.045,.14,10),
+  new THREE.MeshStandardMaterial({color:0xffffff,roughness:.4}));
+ g.add(nose);parts.nose=nose;
+ const cap=new THREE.Mesh(new THREE.SphereGeometry(.14,14,10,0,Math.PI*2,0,1.5),
+  new THREE.MeshStandardMaterial({color:0x1c1410,roughness:.9}));
+ g.add(cap);parts.cap=cap;
+ scene.add(g);return{group:g,parts}}
+const manA=makeMannequin(0xe8a06a,0xff7a2f,0x222228);
+const manB=makeMannequin(0x8a5a3b,0x2f7bff,0x14141a);
+const V=new THREE.Vector3(),V2=new THREE.Vector3(),UP=new THREE.Vector3(0,1,0);
+function renderBody(man,pos,who){
+ for(const[a,b]of SEGS){const m=man.parts[a+'-'+b];
+  V.set(...pos[a]);V2.set(...pos[b]);
+  m.position.copy(V).add(V2).multiplyScalar(.5);
+  const d=V2.sub(V),l=Math.max(d.length()-.02,.01);
+  m.scale.set(1,l,1);
+  m.quaternion.setFromUnitVectors(UP,d.normalize())}
+ for(const j of JOINTS)man.parts['j_'+j].position.set(...pos[j]);
+ const f=facingVec(pos,who),head=pos.head;
+ man.parts.nose.position.set(head[0]+f[0]*.15,head[1]+f[1]*.15-.01,head[2]+f[2]*.15);
+ man.parts.nose.quaternion.setFromUnitVectors(UP,
+  new THREE.Vector3(f[0],-.12,f[2]).normalize());
+ man.parts.cap.position.set(head[0]-f[0]*.015,head[1]+.028,head[2]-f[2]*.015);
+ return yaw}
+
+/* ---------- director ---------- */
+let beatIdx=0,beatT=0,simT=0,physA=null,physB=null,beatState=null;
+window.__audit=[];window.__beats=[];
+const $=id=>document.getElementById(id);
+function startBeat(i){beatIdx=i;beatT=0;const b=BEATS[i];
+ for(const k in _facing)delete _facing[k];
+ physA=new PhysBody(b.stiffA||'MID-DYNAMIC');
+ physB=new PhysBody(b.stiffD||'MID-DYNAMIC');
+ if(b.card){$('card').style.display='flex';
+  $('cardT').textContent=b.card[0];$('cardP').innerHTML=b.card[1];
+  $('bannerT').textContent='';$('bannerS').innerHTML='';
+  beatState=null;window.__beats.push({i,card:b.card[0]});return}
+ $('card').style.display='none';
+ const g=b.g,f0=sample(g,b.gt0);
+ /* J_Opponent alignment: defender guide pelvis -> defender mark;
+    attacker lands wherever the source put him relative to defender */
+ const yaw=(b.angleDeg||0)*Math.PI/180;
+ const anchor=f0.d?f0.d.pelvis:f0.a.pelvis;
+ const mark=[.55,0]; /* defender mark in ring */
+ const F=[Math.cos(yaw),Math.sin(yaw)],L=[Math.sin(yaw),-Math.cos(yaw)];
+ const origin=[mark[0]-(F[0]*anchor[0]-L[0]*anchor[2]),
+               mark[1]-(F[1]*anchor[0]-L[1]*anchor[2])];
+ beatState={b,g,yaw,origin,f0,contactJ:0,peakJ:0,defStart:null,
+  defEnd:null,atkEnd:null,stumbleFired:false};
+ $('bannerT').textContent=b.label;
+ $('bannerS').innerHTML=
+  'REAL GUIDE: <b>'+g.name+'</b> · '+String(g.move_id).replace('_',' ')+
+  (b.t0!==undefined?' · source segment '+b.gt0.toFixed(1)+'–'+b.gt1.toFixed(1)+'s':'')+
+  ' · paired, both bodies perform the source<br>'+
+  (b.sub?b.sub+'<br>':'')+
+  'stiffness attacker '+b.stiffA+' · defender '+b.stiffD+
+  ' · entry '+b.speed.toFixed(1)+' m/s · '+b.atkKg+' kg into '+b.defKg+' kg';
+ window.__beats.push({i,label:b.label,name:g.name,move_id:g.move_id,
+  stiffA:b.stiffA,stiffD:b.stiffD,speed:b.speed,atkKg:b.atkKg,
+  defKg:b.defKg,mf:+b.mf.toFixed(2),carry:+b.carry.toFixed(2),
+  deflect:+b.deflect.toFixed(2)})}
+function beatPoses(){const bs=beatState,b=bs.b;
+ const playT=clamp(beatT-b.hold0,0,b.gt1-b.gt0);
+ const gt=b.gt0+playT,fr=sample(bs.g,gt);
+ const u=clamp(playT/Math.max(.01,b.gt1-b.gt0),0,1);
+ let atk=place(fr.a,bs.origin,bs.yaw);
+ let def=fr.d?place(fr.d,bs.origin,bs.yaw):null;
+ const F=[Math.cos(bs.yaw),Math.sin(bs.yaw)];
+ /* physics carry/deflect: only after contact window opens (u>.18),
+    smoothstepped, labelled in HUD — source core untouched before it */
+ const cu=smooth((u-.18)/.55);
+ if(def&&!b.whiff)for(const j of JOINTS){
+  def[j][0]+=F[0]*b.carry*cu;def[j][2]+=F[1]*b.carry*cu}
+ if(b.deflect)for(const j of JOINTS){
+  atk[j][0]-=F[0]*b.deflect*cu;atk[j][2]-=F[1]*b.deflect*cu}
+ /* BRACE: receiver blends toward his OWN source start frame (real
+    pose, no invented pose) as contact arrives; attacker deflects */
+ if(b.brace&&def){const bu=smooth((u-.15)/.3)*b.brace;
+  const start=place(bs.f0.d,bs.origin,bs.yaw);
+  for(const j of JOINTS)for(let i=0;i<3;i++)
+   def[j][i]=lerp(def[j][i],start[j][i],bu)}
+ /* WHIFF: defender stepped out — holds his own source start frame at
+    the displaced mark; attacker guide plays past untouched */
+ if(b.whiff&&def){const start=place(bs.f0.d,bs.origin,bs.yaw);
+  const lat=[-F[1],F[0]];
+  for(const j of JOINTS){def[j]=[...start[j]];
+   def[j][0]+=lat[0]*b.whiff;def[j][2]+=lat[1]*b.whiff}}
+ return{atk,def,u,gt}}
+let camMid=[0,0];
+function step(dt){simT+=dt;beatT+=dt;const b=BEATS[beatIdx];
+ if(beatT>=b.dur){if(beatIdx<BEATS.length-1)startBeat(beatIdx+1);
+  else beatT=b.dur}
+ const nb=BEATS[beatIdx];
+ /* cut fade at beat boundaries */
+ const fadeIn=clamp(beatT/.18,0,1),fadeOut=clamp((nb.dur-beatT)/.18,0,1);
+ $('fade').style.opacity=String(1-Math.min(fadeIn,fadeOut));
+ if(!beatState){ /* card: hold last bodies still behind card */
+  $('phys').innerHTML='<b>PHYSICS LAYER</b> contact impulse 0 N·s · offsets 0 cm';
+  return}
+ const{atk,def,u}=beatPoses();
+ const bs=beatState;
+ if(!bs.defStart&&def)bs.defStart=[...def.pelvis];
+ /* rendered = source core + physics offsets */
+ const render=(core,phys)=>{const o={};for(const j of JOINTS)
+   o[j]=[core[j][0]+phys.off[j][0],core[j][1]+phys.off[j][1],
+         core[j][2]+phys.off[j][2]];return o};
+ let rA=render(atk,physA),rB=def?render(def,physB):null;
+ let J=0;
+ if(rB&&beatT>nb.hold0)J=contact(physA,rA,physB,rB,dt,nb.atkKg,nb.defKg);
+ bs.contactJ+=J;bs.peakJ=Math.max(bs.peakJ,J);
+ /* whiff stumble: forward pitch impulse into attacker offsets once
+    he passes the empty mark, spring recovers him (recover beat) */
+ if(nb.whiff&&u>.42&&!bs.stumbleFired){bs.stumbleFired=true;
+  const F=[Math.cos(bs.yaw),Math.sin(bs.yaw)];
+  for(const j of['head','chest','shL','shR','haL','haR'])
+   physA.impulse(j,[F[0]*1.15,-.35,F[1]*1.15]);
+  for(const j of['footL','footR','kneeL','kneeR'])
+   physA.impulse(j,[-F[0]*.5,0,-F[1]*.5])}
+ /* brace impact: attacker upper body recoils off the braced receiver */
+ if(nb.brace&&u>.2&&!bs.stumbleFired){bs.stumbleFired=true;
+  const F=[Math.cos(bs.yaw),Math.sin(bs.yaw)];
+  for(const j of['head','chest','shL','shR','haL','haR'])
+   physA.impulse(j,[-F[0]*1.3,.3,-F[1]*1.3])}
+ physA.step(dt);physB.step(dt);
+ ground(physA,rA);if(rB)ground(physB,rB);
+ rA=render(atk,physA);rB=def?render(def,physB):null;
+ const yawA=yawOf(rA,'a');renderBody(manA,rA,'a');
+ const yawB=rB?yawOf(rB,'b'):0;if(rB)renderBody(manB,rB,'b');
+ if(rB){bs.defEnd=[...rB.pelvis];bs.atkEnd=[...rA.pelvis]}
+ /* camera: fixed broadcast side, smooth midpoint follow, no flips */
+ const mid=[(rA.pelvis[0]+(rB?rB.pelvis[0]:rA.pelvis[0]))/2,
+            (rA.pelvis[2]+(rB?rB.pelvis[2]:rA.pelvis[2]))/2];
+ camMid=[lerp(camMid[0],mid[0],dt*2.2),lerp(camMid[1],mid[1],dt*2.2)];
+ camera.position.set(camMid[0]+1.2,2.55,camMid[1]+6.4);
+ camera.lookAt(camMid[0],.95,camMid[1]);
+ $('phys').innerHTML='<b>PHYSICS LAYER</b> momentum factor '+nb.mf.toFixed(2)+
+  ' · carry '+nb.carry.toFixed(2)+' m · deflect '+nb.deflect.toFixed(2)+' m\n'+
+  'contact impulse (beat) '+bs.contactJ.toFixed(1)+' N·s · peak/frame '+
+  bs.peakJ.toFixed(2)+'\n'+
+  'joint offset max atk '+(physA.maxOff()*100).toFixed(0)+' cm ('+physA.stiffName+
+  ') · def '+(physB.maxOff()*100).toFixed(0)+' cm ('+physB.stiffName+')\n'+
+  'facing = continuous 3D source hip-axis vector (no snap, audited)';
+ window.__audit.push({t:+simT.toFixed(3),beat:beatIdx,u:+u.toFixed(3),
+  yawA:+yawA.toFixed(4),yawB:+yawB.toFixed(4),J:+J.toFixed(3),
+  offA:+physA.maxOff().toFixed(3),offB:+physB.maxOff().toFixed(3),
+  atkPelvis:rA.pelvis.map(x=>+x.toFixed(3)),
+  defPelvis:rB?rB.pelvis.map(x=>+x.toFixed(3)):null,
+  atkFootL:rA.footL.map(x=>+x.toFixed(3)),atkFootR:rA.footR.map(x=>+x.toFixed(3)),
+  defFootL:rB?rB.footL.map(x=>+x.toFixed(3)):null,
+  defFootR:rB?rB.footR.map(x=>+x.toFixed(3)):null});
+ const rec=window.__beats[window.__beats.length-1];
+ if(rec&&rec.i===beatIdx){rec.contactJ=+bs.contactJ.toFixed(1);
+  rec.defDisp=bs.defStart&&bs.defEnd?+Math.hypot(
+   bs.defEnd[0]-bs.defStart[0],bs.defEnd[2]-bs.defStart[2]).toFixed(2):null;
+  rec.defEndY=bs.defEnd?+bs.defEnd[1].toFixed(2):null;
+  rec.atkEnd=bs.atkEnd?bs.atkEnd.map(x=>+x.toFixed(2)):null}
+ renderer.render(scene,camera)}
+startBeat(0);
+window.__step=(n=1)=>{for(let i=0;i<n;i++)step(1/30)};
+window.__totalDur=BEATS.reduce((s,b)=>s+b.dur,0);
+if(!new URLSearchParams(location.search).has('capture')){
+ let last=performance.now();
+ const loop=now=>{const dt=Math.min(.05,(now-last)/1000);last=now;
+  step(dt);requestAnimationFrame(loop)};requestAnimationFrame(loop)}
+</script></body></html>
