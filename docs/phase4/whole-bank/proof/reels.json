@@ -1,0 +1,248 @@
+[
+ {
+  "family": "boots_strikes",
+  "moves": [
+   {
+    "motion_id": 50365,
+    "name": "Spinning High Kick",
+    "kind": "pair",
+    "key": "motion_50365_717D56F5_BC534AEC"
+   },
+   {
+    "motion_id": 50726,
+    "name": "Crouching Uppercut 2",
+    "kind": "pair",
+    "key": "motion_50726_9DCBB35A_A81A7775"
+   },
+   {
+    "motion_id": 50865,
+    "name": "24 Karat Uppercut",
+    "kind": "pair",
+    "key": "motion_50865_53CD58FF_1F673D17"
+   },
+   {
+    "motion_id": 50310,
+    "name": "Fireman's Carry Leg Drop",
+    "kind": "pair",
+    "key": "motion_50310_AC53D0EE_4BE742E7"
+   }
+  ],
+  "mp4": "docs/phase4/whole-bank/proof/boots_strikes.mp4",
+  "duration_s": 23.333333,
+  "size": 1098723
+ },
+ {
+  "family": "clotheslines_lariats",
+  "moves": [
+   {
+    "motion_id": 50451,
+    "name": "Seven Star Lariat 1 2",
+    "kind": "pair",
+    "key": "motion_50451_7276F19E_A6DC8D85"
+   },
+   {
+    "motion_id": 4759,
+    "name": "Reach - Left Arm Clothesline 2",
+    "kind": "single",
+    "key": "motion_4759_9DEF7659_single"
+   },
+   {
+    "motion_id": 4660,
+    "name": "Reach - Leg Lariat",
+    "kind": "single",
+    "key": "motion_4660_290EC203_single"
+   }
+  ],
+  "mp4": "docs/phase4/whole-bank/proof/clotheslines_lariats.mp4",
+  "duration_s": 11.266667,
+  "size": 499363
+ },
+ {
+  "family": "grapples_throws",
+  "moves": [
+   {
+    "motion_id": 100,
+    "name": "Waist Lock Grab & Lockup (2k22)",
+    "kind": "pair",
+    "key": "motion_100_80BCB859_E2087251"
+   },
+   {
+    "motion_id": 50039,
+    "name": "Double Underhook Brainbuster",
+    "kind": "pair",
+    "key": "motion_50039_6C000C22_B5902019"
+   },
+   {
+    "motion_id": 50465,
+    "name": "Ganso Bomb",
+    "kind": "pair",
+    "key": "motion_50465_B1A4D2FD_7BC23715"
+   },
+   {
+    "motion_id": 50935,
+    "name": "Good Brother Slam",
+    "kind": "pair",
+    "key": "motion_50935_5F5BEB2A_FE103733"
+   }
+  ],
+  "mp4": "docs/phase4/whole-bank/proof/grapples_throws.mp4",
+  "duration_s": 20.466667,
+  "size": 962841
+ },
+ {
+  "family": "movement",
+  "moves": [
+   {
+    "motion_id": 910,
+    "name": "non-move motion 910",
+    "kind": "single",
+    "key": "motion_910_999AF0B4_single"
+   },
+   {
+    "motion_id": 91,
+    "name": "non-move motion 91",
+    "kind": "single",
+    "key": "motion_91_8EDE9706_single"
+   },
+   {
+    "motion_id": 170,
+    "name": "motion 170",
+    "kind": "single",
+    "key": "motion_170_19A4E6BD_single"
+   },
+   {
+    "motion_id": 177,
+    "name": "motion 177",
+    "kind": "single",
+    "key": "motion_177_997145A2_single"
+   }
+  ],
+  "mp4": "docs/phase4/whole-bank/proof/movement.mp4",
+  "duration_s": 13.866667,
+  "size": 376439
+ },
+ {
+  "family": "other",
+  "moves": [
+   {
+    "motion_id": 810,
+    "name": "motion 810",
+    "kind": "pair",
+    "key": "motion_810_4E8B5692_82F17279"
+   },
+   {
+    "motion_id": 102,
+    "name": "motion 102",
+    "kind": "pair",
+    "key": "motion_102_1EB6DB4C_D4481F64"
+   },
+   {
+    "motion_id": 103,
+    "name": "motion 103",
+    "kind": "pair",
+    "key": "motion_103_696D29C1_9DE747A9"
+   },
+   {
+    "motion_id": 50185,
+    "name": "Never Wake Up",
+    "kind": "pair",
+    "key": "motion_50185_A22BDCEC_571FC8F5"
+   }
+  ],
+  "mp4": "docs/phase4/whole-bank/proof/other.mp4",
+  "duration_s": 14.4,
+  "size": 767343
+ },
+ {
+  "family": "reversals",
+  "moves": [
+   {
+    "motion_id": 938,
+    "name": "Spear opp on Apron",
+    "kind": "pair",
+    "key": "motion_938_4F392BDE_AF7623E5"
+   },
+   {
+    "motion_id": 40,
+    "name": "Reversal - punch - trent seven",
+    "kind": "pair",
+    "key": "motion_40_5D95DB46_A86BD53D"
+   },
+   {
+    "motion_id": 41,
+    "name": "Reversal - Venom Strike - Left",
+    "kind": "pair",
+    "key": "motion_41_8FF43541_451E414A"
+   },
+   {
+    "motion_id": 135,
+    "name": "Grab Reversal - Rope Stunned",
+    "kind": "pair",
+    "key": "motion_135_5CE51589_CF0A6B90"
+   }
+  ],
+  "mp4": "docs/phase4/whole-bank/proof/reversals.mp4",
+  "duration_s": 20.066667,
+  "size": 983943
+ },
+ {
+  "family": "spears",
+  "moves": [
+   {
+    "motion_id": 1284,
+    "name": "Spear vs Double Stacked Opp in Corner",
+    "kind": "pair",
+    "key": "motion_1284_A455A245_BB329E55"
+   }
+  ],
+  "mp4": "docs/phase4/whole-bank/proof/spears.mp4",
+  "duration_s": 3.8,
+  "size": 166856
+ },
+ {
+  "family": "springboard_rope",
+  "moves": [
+   {
+    "motion_id": 842,
+    "name": "Drag Lean on Ropes",
+    "kind": "pair",
+    "key": "motion_842_2195B6A2_2BE478BC"
+   },
+   {
+    "motion_id": 4763,
+    "name": "Reach - Grab top rope near corner",
+    "kind": "single",
+    "key": "motion_4763_68011C7C_single"
+   },
+   {
+    "motion_id": 4848,
+    "name": "Reach - Corner - Grab Rope To Left",
+    "kind": "single",
+    "key": "motion_4848_2809AE4E_single"
+   },
+   {
+    "motion_id": 4852,
+    "name": "Reach - Grab Top Rope (Corner) with Both Hands",
+    "kind": "single",
+    "key": "motion_4852_DC9580F1_single"
+   }
+  ],
+  "mp4": "docs/phase4/whole-bank/proof/springboard_rope.mp4",
+  "duration_s": 14.666667,
+  "size": 514690
+ },
+ {
+  "family": "submissions",
+  "moves": [
+   {
+    "motion_id": 50854,
+    "name": "Powerbomb / Boston Crab",
+    "kind": "pair",
+    "key": "motion_50854_C8E36611_7E74A929"
+   }
+  ],
+  "mp4": "docs/phase4/whole-bank/proof/submissions.mp4",
+  "duration_s": 4.0,
+  "size": 187741
+ }
+]

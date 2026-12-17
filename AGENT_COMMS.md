@@ -299,3 +299,11 @@ proof, denominators stated.
 - What this lane added beyond interim: real-models/real-arena video
   (Spear 4, Clothesline 14, sell variant, source skeleton) in
   your_files + Bannon-game proof/, extending interim skeleton reels.
+
+## Whole-bank batch pipeline RUN + LANDED — Dec 16, 2026 (owner YES 21:52 CST)
+- Owner verbatim: "go ahead anyway run batch pipeline over whole animation bank and land it" — covers the flagged execution step from Dec 15 batch lane.
+- Ran docs/phase4/whole-bank/scripts/batch_pipeline.py over ALL held converted clips on this machine: 1,990 clips / 515 motions (anim26 20_roles+22/23/24/25), parallel by motion, FK verified vs guide_lib (max diff 4.97e-05 m), auto-pair/segment/facing (J_Opponent placement+yaw + facing_gate corrections), strict gate.
+- Counts: 1,464 entries checked (526 pairs + 938 singles), 1,109 PASS / 355 FLAGGED; pairs 393/526, singles 716/938. By family pass/checked: boots_strikes 73/80, clotheslines_lariats 5/5, grapples_throws 342/381, movement 439/453, other 160/435, reversals 39/48 (motion 938 = opponent REVERSAL segment), spears 4/5, springboard_rope 39/49, submissions 8/8. Denominators: 8,459 motions / 8,321 library / 11,372 clips / 31,521 raw / 9,837 converted.
+- Landed: docs/phase4/whole-bank/{REPORT.md,registry_wholebank.json,counts.json,flagged.json,held_clips_inventory.json,scripts/,proof/<family>.mp4+contact sheets ffprobe-verified eye-checked}; 513 PASS named guides playable3d/guides_wholebank_*.js (15Hz full span, chunked; unnamed/movement registry-only). Not wired into playable3d/index.html yet (sibling owns playable) — integrator step.
+- Built on bulk-wave1 (550 clips/378 entries/150 PASS, not duplicated) + 85-guide set (69/16). Bannon-game batch7 bound 599 records/351 motions unchanged; Bannon guide sync owed.
+- Remaining exact: 7,847 converted clips not on this machine (anim26_01-19); 3,282 verified-linkage clips fetchable via Bannon clips-animit + k26conv (next wave); 6,981 file-known motions need MotionArea extraction first. Flagged 355 file-exact for human review only. Board unchanged (in-game proof gate).

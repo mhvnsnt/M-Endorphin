@@ -1,0 +1,205 @@
+{
+ "date": "2026-12-16",
+ "fk_equivalence_max_diff_m": 4.9663984775544234e-05,
+ "denominators": {
+  "motions_enumerated": 8459,
+  "library_moves": 8321,
+  "clips_parsed_enumerated": 11372,
+  "raw_clips_old_bannon": 31521,
+  "converted_unique_anim26_01_25": 9837,
+  "cam_records": 14999
+ },
+ "held_converted_on_this_machine": {
+  "clips": 1990,
+  "motions": 515,
+  "bundles": {
+   "anim26_22_base.zip": 480,
+   "anim26_23_base.zip": 480,
+   "anim26_24_base.zip": 480,
+   "anim26_25_base.zip": 99,
+   "anim26_20_roles.zip": 451
+  },
+  "with_j_opponent": 682
+ },
+ "already_landed_not_duplicated": {
+  "bulk_wave1_entries": 378,
+  "bulk_wave1_pass": 150,
+  "bulk_wave1_clips": 550,
+  "bulk_wave1_clips_also_held_locally": 67,
+  "guides_85_set": "guides.js 2 + guides_wave1.js 72 claimed/33 keys in file + guides_rope.js 11 claimed/8 keys in file (85-guide batch check 69 pass/16 flagged in Bannon-game)"
+ },
+ "remaining_not_extracted": {
+  "motions_file_known_bank_unextracted": 6981,
+  "motions_verified_linkage": 1224,
+  "converted_clips_not_on_this_machine": 7847,
+  "note": "verified-linkage clips fetchable from mhvnsnt/Bannon clips-animit + k26conv; file-known motions need MotionArea bank extraction (Oracle) first"
+ },
+ "totals": {
+  "checked_entries": 1464,
+  "pass": 1109,
+  "flagged": 355,
+  "pairs": 526,
+  "pairs_pass": 393,
+  "singles": 938,
+  "singles_pass": 716,
+  "motions_checked": 515,
+  "clips_checked": 1990
+ },
+ "by_family": {
+  "boots_strikes": {
+   "checked": 80,
+   "pass": 73,
+   "flagged": 7,
+   "pairs": 36,
+   "pairs_pass": 29,
+   "singles": 44,
+   "singles_pass": 44,
+   "motions": 60,
+   "clips": 116
+  },
+  "clotheslines_lariats": {
+   "checked": 5,
+   "pass": 5,
+   "flagged": 0,
+   "pairs": 3,
+   "pairs_pass": 3,
+   "singles": 2,
+   "singles_pass": 2,
+   "motions": 4,
+   "clips": 8
+  },
+  "grapples_throws": {
+   "checked": 381,
+   "pass": 342,
+   "flagged": 39,
+   "pairs": 237,
+   "pairs_pass": 198,
+   "singles": 144,
+   "singles_pass": 144,
+   "motions": 171,
+   "clips": 618
+  },
+  "movement": {
+   "checked": 453,
+   "pass": 439,
+   "flagged": 14,
+   "pairs": 0,
+   "pairs_pass": 0,
+   "singles": 453,
+   "singles_pass": 439,
+   "motions": 90,
+   "clips": 453
+  },
+  "other": {
+   "checked": 435,
+   "pass": 160,
+   "flagged": 275,
+   "pairs": 185,
+   "pairs_pass": 117,
+   "singles": 250,
+   "singles_pass": 43,
+   "motions": 174,
+   "clips": 620
+  },
+  "reversals": {
+   "checked": 48,
+   "pass": 39,
+   "flagged": 9,
+   "pairs": 32,
+   "pairs_pass": 24,
+   "singles": 16,
+   "singles_pass": 15,
+   "motions": 11,
+   "clips": 80
+  },
+  "spears": {
+   "checked": 5,
+   "pass": 4,
+   "flagged": 1,
+   "pairs": 4,
+   "pairs_pass": 3,
+   "singles": 1,
+   "singles_pass": 1,
+   "motions": 1,
+   "clips": 9
+  },
+  "springboard_rope": {
+   "checked": 49,
+   "pass": 39,
+   "flagged": 10,
+   "pairs": 25,
+   "pairs_pass": 15,
+   "singles": 24,
+   "singles_pass": 24,
+   "motions": 4,
+   "clips": 74
+  },
+  "submissions": {
+   "checked": 8,
+   "pass": 8,
+   "flagged": 0,
+   "pairs": 4,
+   "pairs_pass": 4,
+   "singles": 4,
+   "singles_pass": 4,
+   "motions": 2,
+   "clips": 12
+  }
+ },
+ "by_segment": {
+  "unknown": 1340,
+  "miss_reach": 74,
+  "sync": 2,
+  "reversal": 48
+ },
+ "flag_reasons_top": [
+  [
+   "unnamed/TBD motion, no file-given name or role",
+   207
+  ],
+  [
+   "bodies clipping",
+   18
+  ],
+  [
+   "initial pelvis separation 0.0m < 0.30m",
+   11
+  ],
+  [
+   "facing not face-to-face frame0 (None, None) contact (None, None) (>65deg)",
+   8
+  ],
+  [
+   "no contact",
+   7
+  ],
+  [
+   "facing not face-to-face frame0 (92.7, 63.2) contact (30.1, 33.4) (>65deg)",
+   2
+  ],
+  [
+   "pelvis below floor -0.479m",
+   2
+  ],
+  [
+   "d_pelvis_y below floor -0.999m",
+   2
+  ],
+  [
+   "facing not face-to-face frame0 (4.2, 154.6) contact (18.2, 153.2) (>65deg)",
+   1
+  ],
+  [
+   "facing not face-to-face frame0 (None, None) contact (81.4, 65.9) (>65deg)",
+   1
+  ],
+  [
+   "facing not face-to-face frame0 (158.5, 21.5) contact (165.8, 39.5) (>65deg)",
+   1
+  ],
+  [
+   "facing not face-to-face frame0 (147.1, 147.1) contact (39.7, 46.9) (>65deg)",
+   1
+  ]
+ ]
+}
