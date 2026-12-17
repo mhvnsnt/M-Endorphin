@@ -75,6 +75,7 @@ if(new URLSearchParams(location.search).has('demo'))location.replace('demo.html'
 <script src="guides.js"></script>
 <script src="guides_wave1.js"></script>
 <script src="guides_rope.js"></script>
+<script src="guides_bulk_wave1.js"></script>
 <script src="guides_wholebank_boots_strikes_part1.js"></script>
 <script src="guides_wholebank_boots_strikes_part2.js"></script>
 <script src="guides_wholebank_clotheslines_lariats.js"></script>
@@ -293,7 +294,7 @@ function guideFrame(g,t){const fr=g.frames;
    from the guide's own file-given fields, so a placeholder can
    never wear a real move's name. N cycles the whole registry. */
 const GUIDE_REGISTRY={};
-for(const src of[window.GUIDES||{},window.GUIDES_WAVE1||{},window.ROPE_GUIDES||{},window.GUIDES_WHOLEBANK_BOOTS_STRIKES_PART1||{},window.GUIDES_WHOLEBANK_BOOTS_STRIKES_PART2||{},window.GUIDES_WHOLEBANK_CLOTHESLINES_LARIATS||{},window.GUIDES_WHOLEBANK_GRAPPLES_THROWS_PART1||{},window.GUIDES_WHOLEBANK_GRAPPLES_THROWS_PART2||{},window.GUIDES_WHOLEBANK_GRAPPLES_THROWS_PART3||{},window.GUIDES_WHOLEBANK_GRAPPLES_THROWS_PART4||{},window.GUIDES_WHOLEBANK_GRAPPLES_THROWS_PART5||{},window.GUIDES_WHOLEBANK_OTHER||{},window.GUIDES_WHOLEBANK_REVERSALS||{},window.GUIDES_WHOLEBANK_SPEARS||{},window.GUIDES_WHOLEBANK_SPRINGBOARD_ROPE||{},window.GUIDES_WHOLEBANK_SUBMISSIONS||{}])
+for(const src of[window.GUIDES||{},window.GUIDES_WAVE1||{},window.ROPE_GUIDES||{},window.GUIDES_BULK_WAVE1||{},window.GUIDES_WHOLEBANK_BOOTS_STRIKES_PART1||{},window.GUIDES_WHOLEBANK_BOOTS_STRIKES_PART2||{},window.GUIDES_WHOLEBANK_CLOTHESLINES_LARIATS||{},window.GUIDES_WHOLEBANK_GRAPPLES_THROWS_PART1||{},window.GUIDES_WHOLEBANK_GRAPPLES_THROWS_PART2||{},window.GUIDES_WHOLEBANK_GRAPPLES_THROWS_PART3||{},window.GUIDES_WHOLEBANK_GRAPPLES_THROWS_PART4||{},window.GUIDES_WHOLEBANK_GRAPPLES_THROWS_PART5||{},window.GUIDES_WHOLEBANK_OTHER||{},window.GUIDES_WHOLEBANK_REVERSALS||{},window.GUIDES_WHOLEBANK_SPEARS||{},window.GUIDES_WHOLEBANK_SPRINGBOARD_ROPE||{},window.GUIDES_WHOLEBANK_SUBMISSIONS||{}])
  for(const[k,g]of Object.entries(src)){const fr=g.frames,f0=fr[0],fN=fr[fr.length-1];
   g.key=k;g.paired=!!f0.d;g.dur=fN.t;
   g.sep0=g.paired?Math.hypot(f0.d.pelvis[0]-f0.a.pelvis[0],f0.d.pelvis[2]-f0.a.pelvis[2]):0;
