@@ -6,7 +6,7 @@
 // parallel; frame numbering is global.
 import { chromium } from '/home/hatch/workspace/m-endorphin-lanes/prototype/node_modules/playwright-core/index.mjs';
 import fs from 'node:fs';
-const ROOT = '/home/hatch/workspace/m-endorphin/playable3d';
+const ROOT = process.env.ROOT || '/home/hatch/workspace/m-endorphin-batch/playable3d';
 const FRAMES = process.env.FRAMES_DIR || '/tmp/playable3d-frames';
 const FPS = 30, SECONDS = Number(process.env.SECONDS || 100);
 const START = Number(process.env.SEG_START || 0);

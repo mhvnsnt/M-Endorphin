@@ -63,7 +63,7 @@ color:#fff;text-shadow:0 2px 12px #000,0 0 22px #2f7bff}
 <div class="hud" id="controls">
  <b>WASD / ←↑↓→</b> move &nbsp;<b>Shift</b> run &nbsp;<b>J</b> strike &nbsp;<b>K</b> grapple lock-up &nbsp;<b>G</b> throw
  &nbsp;<b>L</b> spear &nbsp;<b>I</b> clothesline &nbsp;<b>H</b> lariat &nbsp;<b>U</b> big boot &nbsp;<b>Y</b> rope setup
- &nbsp;<b>M</b> movement guide &nbsp;<b>N</b> next guide in registry (all 85) &nbsp;<b>R</b> reversal &nbsp;<b>O</b> dive*
+ &nbsp;<b>M</b> movement guide &nbsp;<b>N</b> next guide in registry (85 + whole-bank batch) &nbsp;<b>R</b> reversal &nbsp;<b>O</b> dive*
  &nbsp;<b>B</b> bail &nbsp;<b>T</b> reset &nbsp;(repeat a move key to cycle its real variants)<br>
  <span style="color:#9fe8b0">Every move above = REAL WWE 2K guide data, file-given name + motion id on the banner, both bodies.</span>
  <span style="color:#ffb84d">* DIVE/Swanton only = NOT-YET-REAL placeholder (0 real guides held, fetch job F3) — never presented as the move.</span>
@@ -72,6 +72,19 @@ color:#fff;text-shadow:0 2px 12px #000,0 0 22px #2f7bff}
 <script src="guides.js"></script>
 <script src="guides_wave1.js"></script>
 <script src="guides_rope.js"></script>
+<script src="guides_wholebank_boots_strikes_part1.js"></script>
+<script src="guides_wholebank_boots_strikes_part2.js"></script>
+<script src="guides_wholebank_clotheslines_lariats.js"></script>
+<script src="guides_wholebank_grapples_throws_part1.js"></script>
+<script src="guides_wholebank_grapples_throws_part2.js"></script>
+<script src="guides_wholebank_grapples_throws_part3.js"></script>
+<script src="guides_wholebank_grapples_throws_part4.js"></script>
+<script src="guides_wholebank_grapples_throws_part5.js"></script>
+<script src="guides_wholebank_other.js"></script>
+<script src="guides_wholebank_reversals.js"></script>
+<script src="guides_wholebank_spears.js"></script>
+<script src="guides_wholebank_springboard_rope.js"></script>
+<script src="guides_wholebank_submissions.js"></script>
 <script>
 const THREE=window.THREE;
 'use strict';
@@ -277,7 +290,7 @@ function guideFrame(g,t){const fr=g.frames;
    from the guide's own file-given fields, so a placeholder can
    never wear a real move's name. N cycles the whole registry. */
 const GUIDE_REGISTRY={};
-for(const src of[window.GUIDES||{},window.GUIDES_WAVE1||{},window.ROPE_GUIDES||{}])
+for(const src of[window.GUIDES||{},window.GUIDES_WAVE1||{},window.ROPE_GUIDES||{},window.GUIDES_WHOLEBANK_BOOTS_STRIKES_PART1||{},window.GUIDES_WHOLEBANK_BOOTS_STRIKES_PART2||{},window.GUIDES_WHOLEBANK_CLOTHESLINES_LARIATS||{},window.GUIDES_WHOLEBANK_GRAPPLES_THROWS_PART1||{},window.GUIDES_WHOLEBANK_GRAPPLES_THROWS_PART2||{},window.GUIDES_WHOLEBANK_GRAPPLES_THROWS_PART3||{},window.GUIDES_WHOLEBANK_GRAPPLES_THROWS_PART4||{},window.GUIDES_WHOLEBANK_GRAPPLES_THROWS_PART5||{},window.GUIDES_WHOLEBANK_OTHER||{},window.GUIDES_WHOLEBANK_REVERSALS||{},window.GUIDES_WHOLEBANK_SPEARS||{},window.GUIDES_WHOLEBANK_SPRINGBOARD_ROPE||{},window.GUIDES_WHOLEBANK_SUBMISSIONS||{}])
  for(const[k,g]of Object.entries(src)){const fr=g.frames,f0=fr[0],fN=fr[fr.length-1];
   g.key=k;g.paired=!!f0.d;g.dur=fN.t;
   g.sep0=g.paired?Math.hypot(f0.d.pelvis[0]-f0.a.pelvis[0],f0.d.pelvis[2]-f0.a.pelvis[2]):0;
