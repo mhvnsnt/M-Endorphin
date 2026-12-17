@@ -1,0 +1,789 @@
+{
+ "date": "2026-12-17",
+ "fk_equivalence_max_diff_m": 4.959855079650355e-05,
+ "denominators": {
+  "verified_hashes": 4829,
+  "verified_motions": 932,
+  "bank_records": 14999,
+  "index_motions": 8168,
+  "existing_wired_guides_unique_keys": 696,
+  "existing_wired_guide_clips": 961
+ },
+ "overlap_excluded_clips_in_existing_696": 634,
+ "overlap_excluded_motions": 165,
+ "unavailable_clips": [
+  "CA48895F11203DEB",
+  "CA29F55F110644E0"
+ ],
+ "unconvertible_clips": [
+  {
+   "cid": "786C9D5858DAF16B",
+   "motion_id": 100,
+   "name": "TBD",
+   "error": "KeyError: 'J_Root' (raw tracks=2)"
+  },
+  {
+   "cid": "4EE92E785975F54E",
+   "motion_id": 541,
+   "name": "TBD",
+   "error": "KeyError: 'J_Root' (raw tracks=3)"
+  },
+  {
+   "cid": "E531BA18001D3D7E",
+   "motion_id": 560,
+   "name": "TBD",
+   "error": "KeyError: 'J_Root' (raw tracks=3)"
+  },
+  {
+   "cid": "08BCA5437557AEA1",
+   "motion_id": 706,
+   "name": "Impact - Strong Whip to Ropes - Fall to Ringside v1",
+   "error": "KeyError: 'J_Root' (raw tracks=6)"
+  },
+  {
+   "cid": "08BCA4437557ACEE",
+   "motion_id": 706,
+   "name": "Impact - Strong Whip to Ropes - Fall to Ringside v1",
+   "error": "KeyError: 'J_Root' (raw tracks=6)"
+  },
+  {
+   "cid": "3EA676198867CBD7",
+   "motion_id": 843,
+   "name": "Drag to Table Lean",
+   "error": "KeyError: 'J_Root' (raw tracks=12)"
+  },
+  {
+   "cid": "940DA7B320C4CDEE",
+   "motion_id": 938,
+   "name": "Reversal - Running Spear to Opp on Apron",
+   "error": "KeyError: 'J_Root' (raw tracks=3)"
+  }
+ ],
+ "clips_in": 4186,
+ "clips_in_by_source": {
+  "fetched:Bannon-game": 2436,
+  "local-manifest": 1215,
+  "fetched:Bannon": 535
+ },
+ "clips_in_motions": 866,
+ "clips_with_j_opponent": 1391,
+ "totals": {
+  "checked": 2565,
+  "pass": 1784,
+  "flagged": 781,
+  "pairs": 1621,
+  "pairs_pass": 1139,
+  "singles": 944,
+  "singles_pass": 645,
+  "motions": 866,
+  "clips": 4186
+ },
+ "by_family": {
+  "boots_strikes": {
+   "checked": 471,
+   "pass": 371,
+   "flagged": 100,
+   "pairs": 282,
+   "pairs_pass": 182,
+   "singles": 189,
+   "singles_pass": 189,
+   "motions": 178,
+   "clips": 753
+  },
+  "clotheslines_lariats": {
+   "checked": 49,
+   "pass": 40,
+   "flagged": 9,
+   "pairs": 27,
+   "pairs_pass": 18,
+   "singles": 22,
+   "singles_pass": 22,
+   "motions": 24,
+   "clips": 76
+  },
+  "grapples_throws": {
+   "checked": 1161,
+   "pass": 953,
+   "flagged": 208,
+   "pairs": 835,
+   "pairs_pass": 628,
+   "singles": 326,
+   "singles_pass": 325,
+   "motions": 443,
+   "clips": 1996
+  },
+  "movement": {
+   "checked": 33,
+   "pass": 32,
+   "flagged": 1,
+   "pairs": 0,
+   "pairs_pass": 0,
+   "singles": 33,
+   "singles_pass": 32,
+   "motions": 8,
+   "clips": 33
+  },
+  "other": {
+   "checked": 742,
+   "pass": 307,
+   "flagged": 435,
+   "pairs": 431,
+   "pairs_pass": 287,
+   "singles": 311,
+   "singles_pass": 20,
+   "motions": 182,
+   "clips": 1173
+  },
+  "reversals": {
+   "checked": 49,
+   "pass": 33,
+   "flagged": 16,
+   "pairs": 26,
+   "pairs_pass": 11,
+   "singles": 23,
+   "singles_pass": 22,
+   "motions": 12,
+   "clips": 75
+  },
+  "spears": {
+   "checked": 14,
+   "pass": 11,
+   "flagged": 3,
+   "pairs": 5,
+   "pairs_pass": 2,
+   "singles": 9,
+   "singles_pass": 9,
+   "motions": 6,
+   "clips": 19
+  },
+  "springboard_rope": {
+   "checked": 40,
+   "pass": 32,
+   "flagged": 8,
+   "pairs": 9,
+   "pairs_pass": 6,
+   "singles": 31,
+   "singles_pass": 26,
+   "motions": 12,
+   "clips": 49
+  },
+  "submissions": {
+   "checked": 6,
+   "pass": 5,
+   "flagged": 1,
+   "pairs": 6,
+   "pairs_pass": 5,
+   "singles": 0,
+   "singles_pass": 0,
+   "motions": 2,
+   "clips": 12
+  }
+ },
+ "by_segment": {
+  "unknown": 2506,
+  "miss_reach": 3,
+  "sync": 7,
+  "reversal": 49
+ },
+ "flag_reasons_top": [
+  [
+   "unnamed/TBD motion, no file-given name or role",
+   291
+  ],
+  [
+   "initial pelvis separation 0.0m < 0.30m",
+   54
+  ],
+  [
+   "bodies clipping",
+   41
+  ],
+  [
+   "facing not face-to-face frame0 (None, None) contact (None, None) (>65deg)",
+   31
+  ],
+  [
+   "no contact",
+   20
+  ],
+  [
+   "initial pelvis separation 0.002m < 0.30m",
+   3
+  ],
+  [
+   "initial pelvis separation 0.01m < 0.30m",
+   3
+  ],
+  [
+   "facing not face-to-face frame0 (111.4, 118.6) contact (147.2, 98.1) (>65deg)",
+   2
+  ],
+  [
+   "facing not face-to-face frame0 (None, None) contact (8.2, 8.2) (>65deg)",
+   2
+  ],
+  [
+   "facing not face-to-face frame0 (63.2, 92.7) contact (20.3, 0.5) (>65deg)",
+   2
+  ],
+  [
+   "d_pelvis_y below floor -0.999m",
+   2
+  ],
+  [
+   "facing not face-to-face frame0 (179.9, 19.2) contact (159.0, 21.2) (>65deg)",
+   2
+  ]
+ ],
+ "guides_exported_pass": 1784,
+ "guides_pass_named": 1532,
+ "dup_keys_vs_existing_696": [],
+ "batch8_pairs": {
+  "total": 36,
+  "both_clips_converted": 36,
+  "paired_in_registry": 34,
+  "paired_pass": 30,
+  "detail": [
+   {
+    "motion_id": 50526,
+    "names": [
+     "Mat Return 2"
+    ],
+    "pair": "animit_mat_return_2",
+    "clips": [
+     "3C8F0FD4DB6AC012",
+     "87D1A3CBE8915CE1"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": false,
+    "verdict": null,
+    "key": null
+   },
+   {
+    "motion_id": 50630,
+    "names": [
+     "Suplex 6"
+    ],
+    "pair": "animit_suplex_6",
+    "clips": [
+     "6862B15C166928F8",
+     "1DF3F573DF0AB3EB"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50630_6862B15C_1DF3F573"
+   },
+   {
+    "motion_id": 50880,
+    "names": [
+     "Gorilla Press Slam 2"
+    ],
+    "pair": "animit_gorilla_press_slam_2",
+    "clips": [
+     "425D2887F815C381",
+     "F8CD1490EC5FE1B2"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50880_F8CD1490_425D2887"
+   },
+   {
+    "motion_id": 50922,
+    "names": [
+     "Backbreaker 4"
+    ],
+    "pair": "animit_backbreaker_4",
+    "clips": [
+     "EEB108757440648A",
+     "3986FC6C810AD299"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50922_EEB10875_3986FC6C"
+   },
+   {
+    "motion_id": 50945,
+    "names": [
+     "Fireman's Carry Sidewalk Slam"
+    ],
+    "pair": "animit_fireman_s_carry_sidewalk_slam",
+    "clips": [
+     "B777115C2E777259",
+     "6CA11D6521AD044A"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": false,
+    "verdict": null,
+    "key": null
+   },
+   {
+    "motion_id": 50651,
+    "names": [
+     "Swinging Gutbuster 1"
+    ],
+    "pair": "animit_swinging_gutbuster_1",
+    "clips": [
+     "DCFD2D6E145557AD",
+     "92271977078AB33E"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "FLAGGED",
+    "key": "motion_50651_DCFD2D6E_92271977"
+   },
+   {
+    "motion_id": 50763,
+    "names": [
+     "Arm Trapped Hatch Suplex"
+    ],
+    "pair": "animit_arm_trapped_hatch_suplex",
+    "clips": [
+     "63C82D9BEA39D61F",
+     "4523498111517DCC"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "FLAGGED",
+    "key": "motion_50763_63C82D9B_45234981"
+   },
+   {
+    "motion_id": 50499,
+    "names": [
+     "Double Arm Lock Sault"
+    ],
+    "pair": "animit_double_arm_lock_sault",
+    "clips": [
+     "40D9330FAC006833",
+     "76854EF746BB6D00"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50499_76854EF7_40D9330F"
+   },
+   {
+    "motion_id": 50648,
+    "names": [
+     "Inverted Atomic Drop Combo"
+    ],
+    "pair": "animit_inverted_atomic_drop_combo",
+    "clips": [
+     "5B69F9D4E077C22F",
+     "918315BC7B8F98DC"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50648_5B69F9D4_918315BC"
+   },
+   {
+    "motion_id": 50397,
+    "names": [
+     "Butterfly Powerbomb 2"
+    ],
+    "pair": "animit_butterfly_powerbomb_2",
+    "clips": [
+     "BD2B927A2673B734",
+     "73295691EF713A87"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50397_BD2B927A_73295691"
+   },
+   {
+    "motion_id": 50919,
+    "names": [
+     "Gutwrench Powerbomb 2"
+    ],
+    "pair": "animit_gutwrench_powerbomb_2",
+    "clips": [
+     "23E8000E0CDC3F94",
+     "2EA3C42849D9F1E7"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50919_2EA3C428_23E8000E"
+   },
+   {
+    "motion_id": 50802,
+    "names": [
+     "Gorilla Press/Moonsault Combo"
+    ],
+    "pair": "animit_gorilla_press_moonsault_combo",
+    "clips": [
+     "04ACFC38452BF9EF",
+     "3AC6181FE043D09C"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50802_04ACFC38_3AC6181F"
+   },
+   {
+    "motion_id": 50807,
+    "names": [
+     "Falling Powerbomb"
+    ],
+    "pair": "animit_falling_powerbomb",
+    "clips": [
+     "1A2B33FCA906A11C",
+     "E41218150DEECA6F"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50807_1A2B33FC_E4121815"
+   },
+   {
+    "motion_id": 50381,
+    "names": [
+     "Pumphandle Drop 1"
+    ],
+    "pair": "animit_pumphandle_drop_1",
+    "clips": [
+     "C9391CCD36B1F0D7",
+     "14EE58B56F260204"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50381_C9391CCD_14EE58B5"
+   },
+   {
+    "motion_id": 50399,
+    "names": [
+     "Canadian Neckbreaker"
+    ],
+    "pair": "animit_canadian_neckbreaker",
+    "clips": [
+     "C0717AE411DDD33A",
+     "0B476EDB1EA84149"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50399_C0717AE4_0B476EDB"
+   },
+   {
+    "motion_id": 50623,
+    "names": [
+     "Rib Breaker Combo"
+    ],
+    "pair": "animit_rib_breaker_combo",
+    "clips": [
+     "3198D15993D4C668",
+     "E72A15715C76515B"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50623_3198D159_E72A1571"
+   },
+   {
+    "motion_id": 50639,
+    "names": [
+     "Suplex Toss 1"
+    ],
+    "pair": "animit_suplex_toss_1",
+    "clips": [
+     "FFCB21ABBD6F78AF",
+     "35E43D9358874F5C"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50639_35E43D93_FFCB21AB"
+   },
+   {
+    "motion_id": 50643,
+    "names": [
+     "Uranage 1"
+    ],
+    "pair": "animit_uranage_1",
+    "clips": [
+     "C26E211B4F781172",
+     "0BFE35125B2DF341"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50643_0BFE3512_C26E211B"
+   },
+   {
+    "motion_id": 50674,
+    "names": [
+     "Single Arm Back Body Drop 1"
+    ],
+    "pair": "animit_single_arm_back_body_drop_1",
+    "clips": [
+     "917C7792C9621D90",
+     "5D835BAB3018AD43"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50674_5D835BAB_917C7792"
+   },
+   {
+    "motion_id": 50846,
+    "names": [
+     "Brainbuster 4"
+    ],
+    "pair": "animit_brainbuster_4",
+    "clips": [
+     "C4E47B0AFBDD8E67",
+     "BA28B6F0BEDFDC14"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50846_BA28B6F0_C4E47B0A"
+   },
+   {
+    "motion_id": 50850,
+    "names": [
+     "Pumphandle Gutbuster 2"
+    ],
+    "pair": "animit_pumphandle_gutbuster_2",
+    "clips": [
+     "CF02B4E597A63364",
+     "D9BE78FFD4A3E5B7"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50850_D9BE78FF_CF02B4E5"
+   },
+   {
+    "motion_id": 50876,
+    "names": [
+     "Suplex 10"
+    ],
+    "pair": "animit_suplex_10",
+    "clips": [
+     "85BDE82DE18E2570",
+     "5011CC4646D320A3"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50876_85BDE82D_5011CC46"
+   },
+   {
+    "motion_id": 50453,
+    "names": [
+     "Swinging Side Slam 2"
+    ],
+    "pair": "animit_swinging_side_slam_2",
+    "clips": [
+     "69DC918AAA134E89",
+     "1F069D939D48E07A"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50453_69DC918A_1F069D93"
+   },
+   {
+    "motion_id": 50646,
+    "names": [
+     "Fallaway Slam 1"
+    ],
+    "pair": "animit_fallaway_slam_1",
+    "clips": [
+     "FDA4E2AA3976269D",
+     "B2CECEB32CAB822E"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50646_B2CECEB3_FDA4E2AA"
+   },
+   {
+    "motion_id": 50772,
+    "names": [
+     "Sit-Out Pendulum Facebuster"
+    ],
+    "pair": "animit_sit_out_pendulum_facebuster",
+    "clips": [
+     "CEDAB45931C245BD",
+     "2F47A05FB0F9254E"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50772_CEDAB459_2F47A05F"
+   },
+   {
+    "motion_id": 50776,
+    "names": [
+     "Vertical Suplex Powerbomb"
+    ],
+    "pair": "animit_vertical_suplex_powerbomb",
+    "clips": [
+     "705CEBD91E78D611",
+     "251A57E211523942"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50776_705CEBD9_251A57E2"
+   },
+   {
+    "motion_id": 50848,
+    "names": [
+     "Torture Rack Neckbreaker 1"
+    ],
+    "pair": "animit_torture_rack_neckbreaker_1",
+    "clips": [
+     "2E1CDAB3439AD8A5",
+     "CE84A6BB9A2D9D76"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50848_2E1CDAB3_CE84A6BB"
+   },
+   {
+    "motion_id": 50912,
+    "names": [
+     "Spinning Scoop Slam 1"
+    ],
+    "pair": "animit_spinning_scoop_slam_1",
+    "clips": [
+     "B87707F3C8D46BA5",
+     "58DED3FC1F673076"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "FLAGGED",
+    "key": "motion_50912_58DED3FC_B87707F3"
+   },
+   {
+    "motion_id": 50934,
+    "names": [
+     "Emerald Flowsion"
+    ],
+    "pair": "animit_emerald_flowsion",
+    "clips": [
+     "F5C7C5D6C0CB9845",
+     "962F11DF175D8396"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50934_F5C7C5D6_962F11DF"
+   },
+   {
+    "motion_id": 33017,
+    "names": [
+     "Corkscrew Elbow Drop"
+    ],
+    "pair": "animit_corkscrew_elbow_drop",
+    "clips": [
+     "C33AEB31E68C3B3C",
+     "8ED54F4A4CE6D28F"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_33017_8ED54F4A_C33AEB31"
+   },
+   {
+    "motion_id": 50401,
+    "names": [
+     "Stalling Suplex 1"
+    ],
+    "pair": "animit_stalling_suplex_1",
+    "clips": [
+     "1E1E9D5C109533FE",
+     "68F4B1531D5FD86D"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50401_1E1E9D5C_68F4B153"
+   },
+   {
+    "motion_id": 50439,
+    "names": [
+     "Multiple Powerbombs"
+    ],
+    "pair": "animit_multiple_powerbombs",
+    "clips": [
+     "F6841AF80818AA0D",
+     "ABAE0700FB4E059E"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50439_F6841AF8_ABAE0700"
+   },
+   {
+    "motion_id": 50548,
+    "names": [
+     "Lifting Underhook Gutbuster 1"
+    ],
+    "pair": "animit_lifting_underhook_gutbuster_1",
+    "clips": [
+     "877804A310631A6A",
+     "D24DF89A1D2D8879"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50548_877804A3_D24DF89A"
+   },
+   {
+    "motion_id": 50698,
+    "names": [
+     "Pumphandle Drop 2"
+    ],
+    "pair": "animit_pumphandle_drop_2",
+    "clips": [
+     "831792985C9FB5AA",
+     "CDED868F696A23B9"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50698_83179298_CDED868F"
+   },
+   {
+    "motion_id": 50737,
+    "names": [
+     "Running Senton 3"
+    ],
+    "pair": "animit_running_senton_3",
+    "clips": [
+     "68953BC2499D188E",
+     "08284FBBCA6638FD"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "PASS",
+    "key": "motion_50737_08284FBB_68953BC2"
+   },
+   {
+    "motion_id": 50790,
+    "names": [
+     "Exploder Suplex 3"
+    ],
+    "pair": "animit_exploder_suplex_3",
+    "clips": [
+     "861864AB77D2D8BD",
+     "E68550B1F709B84E"
+    ],
+    "clips_converted": 2,
+    "paired_in_registry": true,
+    "verdict": "FLAGGED",
+    "key": "motion_50790_861864AB_E68550B1"
+   }
+  ]
+ }
+}
