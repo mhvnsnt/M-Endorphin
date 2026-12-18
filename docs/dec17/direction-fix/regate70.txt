@@ -1,0 +1,73 @@
+Spear 4 keep   {'contactMed': 0.092, 'endRelDot': -0.74, 'endSep': 0.23, 'liftY': 0.92, 'liftSep': 1.11} -> 
+TBD keep   {'contactMed': 0.266, 'endRelDot': 1.0, 'endSep': 1.92, 'liftY': 0.95, 'liftSep': 1.52} -> 
+2K26 Elbow Smash keep   {'contactMed': 0.177, 'endRelDot': 0.77, 'endSep': 0.89, 'liftY': 0.99, 'liftSep': 1.21} -> 
+Swinging Knee Lift 2 keep   {'contactMed': 0.163, 'endRelDot': -1.0, 'endSep': 1.48, 'liftY': 1.02, 'liftSep': 0.89} -> 
+Bionic Elbow 2 keep   {'contactMed': 0.355, 'endRelDot': 0.8, 'endSep': 0.88, 'liftY': 1.04, 'liftSep': 0.95} -> 
+Overhand Chop 1 keep   {'contactMed': 0.167, 'endRelDot': 0.9, 'endSep': 0.69, 'liftY': 0.95, 'liftSep': 0.94} -> 
+Front Thrust Kick 1 keep   {'contactMed': 0.774, 'endRelDot': -0.92, 'endSep': 0.41, 'liftY': 1.02, 'liftSep': 1.69} -> 
+Hair Whip 2 keep   {'contactMed': 0.369, 'endRelDot': 0.76, 'endSep': 5.41, 'liftY': 1.44, 'liftSep': 3.83} -> 
+Spinebuster 15 keep   {'contactMed': 0.153, 'endRelDot': 0.85, 'endSep': 0.71, 'liftY': 1.71, 'liftSep': 0.65} -> 
+Iron Knuckle Punch keep   {'contactMed': 0.273, 'endRelDot': 0.96, 'endSep': 1.74, 'liftY': 1.0, 'liftSep': 1.01} -> 
+Leg Drop 5 keep   {'contactMed': 0.135, 'endRelDot': 0.62, 'endSep': 0.62, 'liftY': 1.61, 'liftSep': 0.74} -> 
+Hogan Leg Drop - reversal TOGGLE {'contactMed': 0.218, 'endRelDot': 0.83, 'endSep': 0.93, 'liftY': 1.59, 'liftSep': 0.79} -> {'contactMed': 0.147, 'endRelDot': 0.92, 'endSep': 0.81, 'liftY': 1.59, 'liftSep': 0.23}
+Snapmare & Big Boot keep   {'contactMed': 0.2, 'endRelDot': 0.93, 'endSep': 1.93, 'liftY': 1.04, 'liftSep': 0.49} -> 
+Low-Angle Crossbody keep   {'contactMed': 0.28, 'endRelDot': 0.94, 'endSep': 0.68, 'liftY': 1.02, 'liftSep': 0.91} -> 
+Rocket Kick 1 TOGGLE {'contactMed': 0.628, 'endRelDot': 0.14, 'endSep': 0.85, 'liftY': 0.86, 'liftSep': 1.86} -> {'contactMed': 0.484, 'endRelDot': 0.88, 'endSep': 2.22, 'liftY': 0.86, 'liftSep': 1.77}
+Snapmare & Sliding Knee Strike 2 keep   {'contactMed': 0.179, 'endRelDot': 0.46, 'endSep': 1.6, 'liftY': 1.07, 'liftSep': 0.52} -> 
+619 keep   {'contactMed': 0.126, 'endRelDot': -0.34, 'endSep': 1.86, 'liftY': 1.64, 'liftSep': 0.08} -> 
+Snapmare & Penalty Kick 1 keep   {'contactMed': 0.183, 'endRelDot': 0.99, 'endSep': 2.29, 'liftY': 1.02, 'liftSep': 1.12} -> 
+RVD Comeback keep   {'contactMed': 0.124, 'endRelDot': -0.92, 'endSep': 2.12, 'liftY': 0.96, 'liftSep': 0.83} -> 
+Running European Uppercut 2 keep   {'contactMed': 0.094, 'endRelDot': 0.02, 'endSep': 1.17, 'liftY': 0.99, 'liftSep': 1.38} -> 
+Running Knee Lift 3 TOGGLE {'contactMed': 0.955, 'endRelDot': -0.66, 'endSep': 2.77, 'liftY': 1.11, 'liftSep': 0.38} -> {'contactMed': 0.534, 'endRelDot': 0.92, 'endSep': 2.12, 'liftY': 1.11, 'liftSep': 0.47}
+Clothesline 18 keep   {'contactMed': 0.117, 'endRelDot': -0.33, 'endSep': 1.39, 'liftY': 0.94, 'liftSep': 0.76} -> 
+Clothesline 22 keep   {'contactMed': 0.127, 'endRelDot': -0.61, 'endSep': 1.29, 'liftY': 0.9, 'liftSep': 0.88} -> 
+Left Arm Clothesline 4 TOGGLE {'contactMed': 0.386, 'endRelDot': -0.98, 'endSep': 0.98, 'liftY': 0.94, 'liftSep': 1.94} -> {'contactMed': 0.325, 'endRelDot': -0.93, 'endSep': 2.19, 'liftY': 0.94, 'liftSep': 1.94}
+W.M.D keep   {'contactMed': 0.227, 'endRelDot': -0.86, 'endSep': 0.69, 'liftY': 1.03, 'liftSep': 1.2} -> 
+Knuckle Part keep   {'contactMed': 0.365, 'endRelDot': 1.0, 'endSep': 0.56, 'liftY': 1.02, 'liftSep': 1.05} -> 
+Snapmare Driver keep   {'contactMed': 0.114, 'endRelDot': 0.34, 'endSep': 0.82, 'liftY': 1.14, 'liftSep': 0.43} -> 
+Snapmare & Penalty Kick 3 keep   {'contactMed': 0.404, 'endRelDot': 0.83, 'endSep': 1.88, 'liftY': 1.05, 'liftSep': 0.64} -> 
+Body Blow & Uppercut keep   {'contactMed': 0.306, 'endRelDot': -0.05, 'endSep': 0.49, 'liftY': 1.02, 'liftSep': 0.86} -> 
+2K26 Oklahoma Stampede keep   {'contactMed': 0.135, 'endRelDot': -0.99, 'endSep': 0.77, 'liftY': 1.73, 'liftSep': 0.17} -> 
+Dance Appealing Punch 1 keep   {'contactMed': 0.303, 'endRelDot': 0.85, 'endSep': 0.9, 'liftY': 0.99, 'liftSep': 0.81} -> 
+Nattie by Nature keep   {'contactMed': 0.483, 'endRelDot': -0.91, 'endSep': 0.68, 'liftY': 1.02, 'liftSep': 1.14} -> 
+Short-Arm Chops keep   {'contactMed': 0.412, 'endRelDot': 0.98, 'endSep': 0.83, 'liftY': 1.02, 'liftSep': 1.24} -> 
+Facelock Knee Smash TOGGLE {'contactMed': 0.847, 'endRelDot': 0.98, 'endSep': 1.61, 'liftY': 1.03, 'liftSep': 2.22} -> {'contactMed': 0.523, 'endRelDot': 0.99, 'endSep': 2.56, 'liftY': 1.03, 'liftSep': 0.69}
+Headbutt 15 keep   {'contactMed': 0.369, 'endRelDot': 0.85, 'endSep': 1.59, 'liftY': 0.99, 'liftSep': 1.1} -> 
+Fury Punch keep   {'contactMed': 0.461, 'endRelDot': 1.0, 'endSep': 0.97, 'liftY': 0.98, 'liftSep': 1.17} -> 
+Facebuster 2 keep   {'contactMed': 0.38, 'endRelDot': 0.96, 'endSep': 2.08, 'liftY': 1.03, 'liftSep': 0.8} -> 
+Standing Shiranui 1 keep   {'contactMed': 0.173, 'endRelDot': -0.98, 'endSep': 1.51, 'liftY': 1.01, 'liftSep': 0.31} -> 
+Headbutt 14 keep   {'contactMed': 0.174, 'endRelDot': 0.99, 'endSep': 0.54, 'liftY': 0.99, 'liftSep': 0.58} -> 
+Knee Lift 6 keep   {'contactMed': 0.158, 'endRelDot': -0.22, 'endSep': 1.73, 'liftY': 0.97, 'liftSep': 1.02} -> 
+Headlock Driver 1 keep   {'contactMed': 0.218, 'endRelDot': 0.99, 'endSep': 2.43, 'liftY': 0.99, 'liftSep': 1.09} -> 
+KO 1 TOGGLE {'contactMed': 0.712, 'endRelDot': -0.66, 'endSep': 1.58, 'liftY': 1.0, 'liftSep': 0.73} -> {'contactMed': 0.566, 'endRelDot': 0.22, 'endSep': 1.67, 'liftY': 1.0, 'liftSep': 0.48}
+Wind-Up Punch keep   {'contactMed': 0.401, 'endRelDot': 1.0, 'endSep': 1.31, 'liftY': 0.99, 'liftSep': 1.13} -> 
+Enzu Lariat 1 keep   {'contactMed': 0.23, 'endRelDot': -0.9, 'endSep': 0.58, 'liftY': 1.0, 'liftSep': 0.94} -> 
+Cravate Suplex keep   {'contactMed': 0.145, 'endRelDot': 0.94, 'endSep': 4.78, 'liftY': 1.45, 'liftSep': 2.6} -> 
+Hangman's Neckbreaker 4 keep   {'contactMed': 0.265, 'endRelDot': 0.97, 'endSep': 1.38, 'liftY': 0.9, 'liftSep': 1.12} -> 
+Short-Arm Clothesline 2 keep   {'contactMed': 0.328, 'endRelDot': 0.99, 'endSep': 1.96, 'liftY': 1.02, 'liftSep': 1.14} -> 
+European Uppercut 3 keep   {'contactMed': 0.116, 'endRelDot': 0.95, 'endSep': 1.29, 'liftY': 1.0, 'liftSep': 0.94} -> 
+Forearm Smash 6 keep   {'contactMed': 0.158, 'endRelDot': -0.77, 'endSep': 0.24, 'liftY': 1.0, 'liftSep': 0.75} -> 
+Face-Plant keep   {'contactMed': 0.117, 'endRelDot': 0.98, 'endSep': 1.37, 'liftY': 1.01, 'liftSep': 0.55} -> 
+Terminating Knee Smash keep   {'contactMed': 0.104, 'endRelDot': -0.45, 'endSep': 0.25, 'liftY': 1.01, 'liftSep': 0.8} -> 
+Whippersnapper keep   {'contactMed': 0.156, 'endRelDot': 0.96, 'endSep': 1.38, 'liftY': 1.1, 'liftSep': 0.92} -> 
+Gut Kick & Forearm Smash 1 keep   {'contactMed': 0.224, 'endRelDot': 0.19, 'endSep': 0.75, 'liftY': 1.07, 'liftSep': 0.79} -> 
+Clothesline 14 keep   {'contactMed': 0.251, 'endRelDot': -0.81, 'endSep': 2.02, 'liftY': 0.92, 'liftSep': 0.9} -> 
+Running Lariat keep   {'contactMed': 0.12, 'endRelDot': -0.05, 'endSep': 1.03, 'liftY': 0.96, 'liftSep': 0.81} -> 
+Short-Arm Lariat 2 keep   {'contactMed': 0.401, 'endRelDot': 0.97, 'endSep': 1.6, 'liftY': 1.02, 'liftSep': 1.05} -> 
+Rebound Elbow Strike 3 TOGGLE {'contactMed': 0.333, 'endRelDot': -0.66, 'endSep': 1.72, 'liftY': 0.88, 'liftSep': 0.81} -> {'contactMed': 0.229, 'endRelDot': 0.21, 'endSep': 0.57, 'liftY': 0.88, 'liftSep': 0.81}
+Reversal - Running Knee Lift 4 / Running Knee Lift 4 keep   {'contactMed': 1.231, 'endRelDot': 0.91, 'endSep': 1.19, 'liftY': 0.99, 'liftSep': 3.02} -> 
+Hip Toss 1 keep   {'contactMed': 0.281, 'endRelDot': 1.0, 'endSep': 3.26, 'liftY': 0.99, 'liftSep': 2.57} -> 
+Scoop Slam 7 TOGGLE {'contactMed': 0.263, 'endRelDot': -0.99, 'endSep': 0.99, 'liftY': 1.6, 'liftSep': 0.95} -> {'contactMed': 0.16, 'endRelDot': 0.82, 'endSep': 1.07, 'liftY': 1.6, 'liftSep': 0.21}
+Spear vs Double Stacked Opp in Corner keep   {'contactMed': 1.205, 'endRelDot': 0.98, 'endSep': 5.02, 'liftY': 1.01, 'liftSep': 1.39} -> 
+Crouching Uppercut 2 keep   {'contactMed': 0.105, 'endRelDot': 0.52, 'endSep': 0.94, 'liftY': 1.09, 'liftSep': 0.89} -> 
+Samoan Spike 1 keep   {'contactMed': 0.362, 'endRelDot': 0.88, 'endSep': 0.73, 'liftY': 1.0, 'liftSep': 1.06} -> 
+One-Handed Backbreaker TOGGLE {'contactMed': 0.139, 'endRelDot': 0.98, 'endSep': 1.52, 'liftY': 1.6, 'liftSep': 1.08} -> {'contactMed': 0.099, 'endRelDot': 0.98, 'endSep': 1.51, 'liftY': 1.6, 'liftSep': 0.37}
+Back Wheel Trip keep   {'contactMed': 0.191, 'endRelDot': 0.99, 'endSep': 1.47, 'liftY': 1.17, 'liftSep': 1.09} -> 
+Monster Plex 1 keep   {'contactMed': 0.131, 'endRelDot': 0.99, 'endSep': 1.64, 'liftY': 1.93, 'liftSep': 0.74} -> 
+Eye Rake 2 keep   {'contactMed': 0.359, 'endRelDot': 0.79, 'endSep': 0.88, 'liftY': 0.98, 'liftSep': 1.42} -> 
+Two-Hand Shove keep   {'contactMed': 0.254, 'endRelDot': -0.99, 'endSep': 1.61, 'liftY': 1.01, 'liftSep': 0.93} -> 
+Scoop Slam 2 TOGGLE {'contactMed': 0.38, 'endRelDot': 0.85, 'endSep': 1.01, 'liftY': 1.66, 'liftSep': 1.16} -> {'contactMed': 0.122, 'endRelDot': 0.84, 'endSep': 1.61, 'liftY': 1.66, 'liftSep': 0.25}
+Drag Lean on Ropes TOGGLE {'contactMed': 0.672, 'endRelDot': 0.2, 'endSep': 0.8, 'liftY': 1.05, 'liftSep': 1.66} -> {'contactMed': 0.422, 'endRelDot': 0.85, 'endSep': 1.68, 'liftY': 1.05, 'liftSep': 1.01}
+BEFORE {'front': 42, 'side': 6, 'behind': 22, 'contactMedAvg': 0.31}
+AFTER {'front': 48, 'side': 4, 'behind': 18, 'contactMedAvg': 0.283}
+toggles 11 ['Hogan Leg Drop - reversal', 'Rocket Kick 1', 'Running Knee Lift 3', 'Left Arm Clothesline 4', 'Facelock Knee Smash', 'KO 1', 'Rebound Elbow Strike 3', 'Scoop Slam 7', 'One-Handed Backbreaker', 'Scoop Slam 2', 'Drag Lean on Ropes']

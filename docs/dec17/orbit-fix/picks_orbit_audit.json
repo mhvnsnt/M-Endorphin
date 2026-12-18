@@ -1,0 +1,110 @@
+[
+ {
+  "name": "2K26 Oklahoma Stampede",
+  "key": "motion_50476_EB8323AD_F63EE7C8",
+  "frames": 326,
+  "orbit_origin_deg": 381,
+  "orbit_axis_deg": 212,
+  "orbit_raw_deg": 212,
+  "atk_path_origin_m": 2.58,
+  "atk_path_axis_m": 2.48,
+  "contact_origin_m": 0.142,
+  "contact_axis_m": 0.283
+ },
+ {
+  "name": "Body Blow & Uppercut",
+  "key": "motion_50467_6FFB9A91_0F8F0E8A",
+  "frames": 199,
+  "orbit_origin_deg": 227,
+  "orbit_axis_deg": 53,
+  "orbit_raw_deg": 53,
+  "atk_path_origin_m": 1.1,
+  "atk_path_axis_m": 1.05,
+  "contact_origin_m": 0.152,
+  "contact_axis_m": 0.877
+ },
+ {
+  "name": "Leg Drop 5",
+  "key": "motion_33000_EE8284CC_B8D668E4",
+  "frames": 191,
+  "orbit_origin_deg": 143,
+  "orbit_axis_deg": 150,
+  "orbit_raw_deg": 150,
+  "atk_path_origin_m": 1.18,
+  "atk_path_axis_m": 1.18,
+  "contact_origin_m": 0.162,
+  "contact_axis_m": 0.218
+ },
+ {
+  "name": "Low-Angle Crossbody",
+  "key": "motion_33012_AF702E6D_E3D5CC55",
+  "frames": 217,
+  "orbit_origin_deg": 403,
+  "orbit_axis_deg": 231,
+  "orbit_raw_deg": 231,
+  "atk_path_origin_m": 6.61,
+  "atk_path_axis_m": 3.84,
+  "contact_origin_m": 0.459,
+  "contact_axis_m": 0.408
+ },
+ {
+  "name": "Facebuster 2",
+  "key": "motion_50544_2C9AB3CC_7770C7C3",
+  "frames": 228,
+  "orbit_origin_deg": 143,
+  "orbit_axis_deg": 160,
+  "orbit_raw_deg": 160,
+  "atk_path_origin_m": 4.68,
+  "atk_path_axis_m": 2.7,
+  "contact_origin_m": 0.282,
+  "contact_axis_m": 0.327
+ },
+ {
+  "name": "Running Knee Strike 6",
+  "key": "motion_33039_DF26DC0E_E9DB9428",
+  "frames": 239,
+  "orbit_origin_deg": 426,
+  "orbit_axis_deg": 147,
+  "orbit_raw_deg": 147,
+  "atk_path_origin_m": 8.08,
+  "atk_path_axis_m": 4.38,
+  "contact_origin_m": 0.457,
+  "contact_axis_m": 0.509
+ },
+ {
+  "name": "Hangman's Neckbreaker 4",
+  "key": "motion_50672_9A1657A6_F9AF0B9E",
+  "frames": 265,
+  "orbit_origin_deg": 385,
+  "orbit_axis_deg": 98,
+  "orbit_raw_deg": 98,
+  "atk_path_origin_m": 7.34,
+  "atk_path_axis_m": 2.23,
+  "contact_origin_m": 0.349,
+  "contact_axis_m": 0.396
+ },
+ {
+  "name": "Kick Reversal - Holding Foot",
+  "key": "motion_825_FFD2E47A_07367460",
+  "frames": 161,
+  "orbit_origin_deg": 87,
+  "orbit_axis_deg": 77,
+  "orbit_raw_deg": 77,
+  "atk_path_origin_m": 1.71,
+  "atk_path_axis_m": 1.71,
+  "contact_origin_m": 0.169,
+  "contact_axis_m": 0.27
+ },
+ {
+  "name": "Drag Lean on Ropes",
+  "key": "motion_842_2187BBA2_2BF1EFBC",
+  "frames": 308,
+  "orbit_origin_deg": 284,
+  "orbit_axis_deg": 181,
+  "orbit_raw_deg": 181,
+  "atk_path_origin_m": 5.14,
+  "atk_path_axis_m": 1.87,
+  "contact_origin_m": 0.645,
+  "contact_axis_m": 0.776
+ }
+]

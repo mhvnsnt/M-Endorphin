@@ -1,0 +1,23 @@
+{
+ "shas": {
+  "Bannon-game": "a0604779cb69a295483f9b3c1e8f8701719781e7",
+  "Bannon": "bb9b2f830dec05c4a50540605e280d264e4f46a1"
+ },
+ "entries": 2,
+ "unique_ids": 2,
+ "results": [
+  {
+   "clip_id": "36555B7637AC9A18",
+   "repo": "Bannon",
+   "status": "fetched",
+   "size": 1110183
+  },
+  {
+   "clip_id": "3FB073F6F681B8A1",
+   "repo": "Bannon",
+   "status": "fetched",
+   "size": 849953
+  }
+ ],
+ "still_missing": []
+}

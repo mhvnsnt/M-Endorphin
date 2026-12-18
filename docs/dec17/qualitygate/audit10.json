@@ -1,0 +1,594 @@
+{
+ "2K26 Oklahoma Stampede": {
+  "key": "motion_50476_EB8323AD_F63EE7C8",
+  "guide_frames": 83,
+  "dt": 0.0667,
+  "dur": 5.4167,
+  "defects": [
+   {
+    "cls": "root-jump",
+    "sev": "major",
+    "t": 3.33,
+    "detail": "d pelvis 6.9 m/s",
+    "count": 1,
+    "t_end": 3.33
+   },
+   {
+    "cls": "foot-slide",
+    "sev": "minor",
+    "t": 0.27,
+    "detail": "a footL 1.8 m/s on floor",
+    "count": 2,
+    "t_end": 0.33
+   },
+   {
+    "cls": "body-penetration",
+    "sev": "minor",
+    "t": 1.0,
+    "detail": "capsule overlap 0.17m ('elR', 'haR', 'hipR', 'kneeR')",
+    "count": 32,
+    "t_end": 3.33
+   },
+   {
+    "cls": "foot-float",
+    "sev": "minor",
+    "t": 1.53,
+    "detail": "d pelvis 1.37 lowest foot 0.40",
+    "count": 26,
+    "t_end": 3.2
+   },
+   {
+    "cls": "foot-float",
+    "sev": "minor",
+    "t": 3.07,
+    "detail": "a pelvis 1.10 lowest foot 0.26",
+    "count": 3,
+    "t_end": 3.2
+   },
+   {
+    "cls": "below-floor",
+    "sev": "minor",
+    "t": 3.33,
+    "detail": "a haR y=-0.02",
+    "count": 1,
+    "t_end": 3.33
+   },
+   {
+    "cls": "below-floor",
+    "sev": "minor",
+    "t": 4.0,
+    "detail": "d footL y=-0.02",
+    "count": 2,
+    "t_end": 4.07
+   },
+   {
+    "cls": "foot-slide",
+    "sev": "minor",
+    "t": 4.0,
+    "detail": "d footL 2.7 m/s on floor",
+    "count": 2,
+    "t_end": 4.07
+   },
+   {
+    "cls": "below-floor",
+    "sev": "minor",
+    "t": 4.2,
+    "detail": "d footR y=-0.02",
+    "count": 1,
+    "t_end": 4.2
+   }
+  ]
+ },
+ "Body Blow & Uppercut": {
+  "key": "motion_50467_6FFB9A91_0F8F0E8A",
+  "guide_frames": 51,
+  "dt": 0.0667,
+  "dur": 3.3,
+  "defects": [
+   {
+    "cls": "foot-slide",
+    "sev": "minor",
+    "t": 0.53,
+    "detail": "a footL 1.8 m/s on floor",
+    "count": 4,
+    "t_end": 1.93
+   },
+   {
+    "cls": "foot-slide",
+    "sev": "minor",
+    "t": 1.67,
+    "detail": "d footL 2.5 m/s on floor",
+    "count": 9,
+    "t_end": 2.2
+   },
+   {
+    "cls": "foot-slide",
+    "sev": "minor",
+    "t": 1.67,
+    "detail": "d footR 3.0 m/s on floor",
+    "count": 6,
+    "t_end": 2.13
+   },
+   {
+    "cls": "body-penetration",
+    "sev": "minor",
+    "t": 1.8,
+    "detail": "capsule overlap 0.17m ('hipR', 'kneeR', 'hipR', 'kneeR')",
+    "count": 24,
+    "t_end": 3.3
+   }
+  ]
+ },
+ "School Boy 1": {
+  "key": "motion_50480_6EDB81E1_0D8FCDE9",
+  "guide_frames": 38,
+  "dt": 0.0667,
+  "dur": 2.4667,
+  "defects": [
+   {
+    "cls": "body-penetration",
+    "sev": "minor",
+    "t": 0.53,
+    "detail": "capsule overlap 0.23m ('hipL', 'kneeL', 'hipL', 'kneeL')",
+    "count": 16,
+    "t_end": 1.67
+   },
+   {
+    "cls": "foot-slide",
+    "sev": "minor",
+    "t": 0.53,
+    "detail": "d footL 1.9 m/s on floor",
+    "count": 4,
+    "t_end": 0.73
+   },
+   {
+    "cls": "foot-slide",
+    "sev": "minor",
+    "t": 0.53,
+    "detail": "d footR 1.8 m/s on floor",
+    "count": 4,
+    "t_end": 0.73
+   },
+   {
+    "cls": "end-unsettled",
+    "sev": "minor",
+    "t": 2.47,
+    "detail": "end joint vel 2.4 m/s",
+    "count": 1,
+    "t_end": 2.47
+   }
+  ]
+ },
+ "Leg Drop 5": {
+  "key": "motion_33000_EE8284CC_B8D668E4",
+  "guide_frames": 49,
+  "dt": 0.0667,
+  "dur": 3.1667,
+  "defects": [
+   {
+    "cls": "root-jump",
+    "sev": "major",
+    "t": 2.27,
+    "detail": "d pelvis 6.1 m/s",
+    "count": 1,
+    "t_end": 2.27
+   },
+   {
+    "cls": "body-penetration",
+    "sev": "minor",
+    "t": 0.73,
+    "detail": "capsule overlap 0.18m ('chest', 'head', 'elL', 'haL')",
+    "count": 10,
+    "t_end": 2.13
+   },
+   {
+    "cls": "foot-float",
+    "sev": "minor",
+    "t": 1.27,
+    "detail": "d pelvis 1.21 lowest foot 0.22",
+    "count": 14,
+    "t_end": 2.13
+   },
+   {
+    "cls": "foot-slide",
+    "sev": "minor",
+    "t": 2.33,
+    "detail": "d footR 2.3 m/s on floor",
+    "count": 1,
+    "t_end": 2.33
+   },
+   {
+    "cls": "foot-slide",
+    "sev": "minor",
+    "t": 2.4,
+    "detail": "d footL 2.7 m/s on floor",
+    "count": 1,
+    "t_end": 2.4
+   },
+   {
+    "cls": "below-floor",
+    "sev": "minor",
+    "t": 3.0,
+    "detail": "d footL y=-0.03",
+    "count": 2,
+    "t_end": 3.07
+   },
+   {
+    "cls": "below-floor",
+    "sev": "minor",
+    "t": 3.0,
+    "detail": "d footR y=-0.04",
+    "count": 2,
+    "t_end": 3.07
+   }
+  ]
+ },
+ "Low-Angle Crossbody": {
+  "key": "motion_33012_AF702E6D_E3D5CC55",
+  "guide_frames": 55,
+  "dt": 0.0667,
+  "dur": 3.6,
+  "defects": [
+   {
+    "cls": "root-jump",
+    "sev": "major",
+    "t": 0.13,
+    "detail": "a pelvis 6.2 m/s",
+    "count": 2,
+    "t_end": 0.2
+   },
+   {
+    "cls": "body-penetration",
+    "sev": "major",
+    "t": 0.47,
+    "detail": "capsule overlap 0.25m ('hipR', 'kneeR', 'hipR', 'kneeR')",
+    "count": 9,
+    "t_end": 1.0
+   },
+   {
+    "cls": "start-not-standing",
+    "sev": "minor",
+    "t": 0,
+    "detail": "d pelvis 0.36",
+    "count": 1,
+    "t_end": 0
+   },
+   {
+    "cls": "foot-slide",
+    "sev": "minor",
+    "t": 0.07,
+    "detail": "a footL 1.9 m/s on floor",
+    "count": 4,
+    "t_end": 1.53
+   },
+   {
+    "cls": "foot-slide",
+    "sev": "minor",
+    "t": 0.2,
+    "detail": "a footR 7.2 m/s on floor",
+    "count": 12,
+    "t_end": 2.8
+   },
+   {
+    "cls": "foot-slide",
+    "sev": "minor",
+    "t": 0.2,
+    "detail": "d footL 1.7 m/s on floor",
+    "count": 5,
+    "t_end": 1.73
+   },
+   {
+    "cls": "foot-float",
+    "sev": "minor",
+    "t": 0.33,
+    "detail": "a pelvis 0.99 lowest foot 0.19",
+    "count": 2,
+    "t_end": 0.4
+   }
+  ]
+ },
+ "Facebuster 2": {
+  "key": "motion_50544_2C9AB3CC_7770C7C3",
+  "guide_frames": 58,
+  "dt": 0.0667,
+  "dur": 3.7833,
+  "defects": [
+   {
+    "cls": "root-jump",
+    "sev": "major",
+    "t": 3.2,
+    "detail": "a pelvis 6.6 m/s",
+    "count": 1,
+    "t_end": 3.2
+   },
+   {
+    "cls": "foot-float",
+    "sev": "minor",
+    "t": 2.2,
+    "detail": "a pelvis 0.91 lowest foot 0.19",
+    "count": 2,
+    "t_end": 2.27
+   },
+   {
+    "cls": "foot-float",
+    "sev": "minor",
+    "t": 2.27,
+    "detail": "d pelvis 0.78 lowest foot 0.20",
+    "count": 1,
+    "t_end": 2.27
+   },
+   {
+    "cls": "foot-slide",
+    "sev": "minor",
+    "t": 3.0,
+    "detail": "a footL 1.9 m/s on floor",
+    "count": 6,
+    "t_end": 3.33
+   }
+  ]
+ },
+ "Running Knee Strike 6": {
+  "key": "motion_33039_DF26DC0E_E9DB9428",
+  "guide_frames": 61,
+  "dt": 0.0667,
+  "dur": 3.9667,
+  "defects": [
+   {
+    "cls": "start-not-standing",
+    "sev": "minor",
+    "t": 0,
+    "detail": "d pelvis 0.51",
+    "count": 1,
+    "t_end": 0
+   },
+   {
+    "cls": "foot-slide",
+    "sev": "minor",
+    "t": 0.13,
+    "detail": "a footR 3.5 m/s on floor",
+    "count": 22,
+    "t_end": 2.93
+   },
+   {
+    "cls": "foot-float",
+    "sev": "minor",
+    "t": 0.33,
+    "detail": "a pelvis 0.95 lowest foot 0.18",
+    "count": 4,
+    "t_end": 0.53
+   },
+   {
+    "cls": "body-penetration",
+    "sev": "minor",
+    "t": 0.4,
+    "detail": "capsule overlap 0.16m ('pelvis', 'chest', 'elR', 'haR')",
+    "count": 17,
+    "t_end": 3.97
+   },
+   {
+    "cls": "foot-slide",
+    "sev": "minor",
+    "t": 0.4,
+    "detail": "d footR 1.8 m/s on floor",
+    "count": 2,
+    "t_end": 0.47
+   },
+   {
+    "cls": "below-floor",
+    "sev": "minor",
+    "t": 0.73,
+    "detail": "a kneeL y=-0.03",
+    "count": 1,
+    "t_end": 0.73
+   },
+   {
+    "cls": "foot-slide",
+    "sev": "minor",
+    "t": 0.87,
+    "detail": "a footL 3.6 m/s on floor",
+    "count": 14,
+    "t_end": 2.93
+   },
+   {
+    "cls": "below-floor",
+    "sev": "minor",
+    "t": 1.2,
+    "detail": "d footL y=-0.03",
+    "count": 2,
+    "t_end": 1.27
+   },
+   {
+    "cls": "below-floor",
+    "sev": "minor",
+    "t": 1.2,
+    "detail": "d footR y=-0.03",
+    "count": 2,
+    "t_end": 1.27
+   }
+  ]
+ },
+ "Hangman's Neckbreaker 4": {
+  "key": "motion_50672_9A1657A6_F9AF0B9E",
+  "guide_frames": 67,
+  "dt": 0.0667,
+  "dur": 4.4,
+  "defects": [
+   {
+    "cls": "root-jump",
+    "sev": "major",
+    "t": 2.93,
+    "detail": "a pelvis 6.5 m/s",
+    "count": 5,
+    "t_end": 3.2
+   },
+   {
+    "cls": "foot-slide",
+    "sev": "minor",
+    "t": 0.73,
+    "detail": "a footL 2.1 m/s on floor",
+    "count": 15,
+    "t_end": 2.93
+   },
+   {
+    "cls": "foot-slide",
+    "sev": "minor",
+    "t": 0.93,
+    "detail": "d footR 1.7 m/s on floor",
+    "count": 1,
+    "t_end": 0.93
+   },
+   {
+    "cls": "foot-slide",
+    "sev": "minor",
+    "t": 1.13,
+    "detail": "a footR 2.9 m/s on floor",
+    "count": 8,
+    "t_end": 1.6
+   },
+   {
+    "cls": "foot-float",
+    "sev": "minor",
+    "t": 1.93,
+    "detail": "a pelvis 0.80 lowest foot 0.27",
+    "count": 1,
+    "t_end": 1.93
+   },
+   {
+    "cls": "body-penetration",
+    "sev": "minor",
+    "t": 2.07,
+    "detail": "capsule overlap 0.20m ('kneeL', 'footL', 'kneeL', 'footL')",
+    "count": 8,
+    "t_end": 2.87
+   },
+   {
+    "cls": "below-floor",
+    "sev": "minor",
+    "t": 3.13,
+    "detail": "a haR y=-0.05",
+    "count": 4,
+    "t_end": 3.33
+   },
+   {
+    "cls": "below-floor",
+    "sev": "minor",
+    "t": 3.6,
+    "detail": "a kneeR y=-0.03",
+    "count": 1,
+    "t_end": 3.6
+   }
+  ]
+ },
+ "Kick Reversal - Holding Foot": {
+  "key": "motion_825_FFD2E47A_07367460",
+  "guide_frames": 41,
+  "dt": 0.0667,
+  "dur": 2.6667,
+  "defects": [
+   {
+    "cls": "root-jump",
+    "sev": "major",
+    "t": 2.2,
+    "detail": "d pelvis 8.7 m/s",
+    "count": 1,
+    "t_end": 2.2
+   },
+   {
+    "cls": "foot-slide",
+    "sev": "minor",
+    "t": 0.2,
+    "detail": "a footL 2.5 m/s on floor",
+    "count": 1,
+    "t_end": 0.2
+   },
+   {
+    "cls": "foot-float",
+    "sev": "minor",
+    "t": 0.47,
+    "detail": "d pelvis 1.12 lowest foot 0.18",
+    "count": 1,
+    "t_end": 0.47
+   },
+   {
+    "cls": "body-penetration",
+    "sev": "minor",
+    "t": 0.8,
+    "detail": "capsule overlap 0.18m ('hipL', 'kneeL', 'kneeR', 'footR')",
+    "count": 5,
+    "t_end": 1.07
+   },
+   {
+    "cls": "below-floor",
+    "sev": "minor",
+    "t": 2.27,
+    "detail": "d elL y=-0.03",
+    "count": 7,
+    "t_end": 2.67
+   },
+   {
+    "cls": "below-floor",
+    "sev": "minor",
+    "t": 2.47,
+    "detail": "d elR y=-0.03",
+    "count": 4,
+    "t_end": 2.67
+   }
+  ]
+ },
+ "Drag Lean on Ropes": {
+  "key": "motion_842_2187BBA2_2BF1EFBC",
+  "guide_frames": 78,
+  "dt": 0.0667,
+  "dur": 5.1167,
+  "defects": [
+   {
+    "cls": "foot-slide",
+    "sev": "minor",
+    "t": 0.87,
+    "detail": "d footR 1.6 m/s on floor",
+    "count": 23,
+    "t_end": 3.6
+   },
+   {
+    "cls": "foot-slide",
+    "sev": "minor",
+    "t": 1.13,
+    "detail": "d footL 1.9 m/s on floor",
+    "count": 14,
+    "t_end": 2.87
+   },
+   {
+    "cls": "foot-slide",
+    "sev": "minor",
+    "t": 1.53,
+    "detail": "a footL 2.2 m/s on floor",
+    "count": 14,
+    "t_end": 3.6
+   },
+   {
+    "cls": "foot-slide",
+    "sev": "minor",
+    "t": 1.6,
+    "detail": "a footR 2.4 m/s on floor",
+    "count": 12,
+    "t_end": 3.53
+   },
+   {
+    "cls": "below-floor",
+    "sev": "minor",
+    "t": 2.93,
+    "detail": "d footR y=-0.02",
+    "count": 8,
+    "t_end": 4.0
+   },
+   {
+    "cls": "below-floor",
+    "sev": "minor",
+    "t": 3.27,
+    "detail": "d footL y=-0.02",
+    "count": 8,
+    "t_end": 4.07
+   }
+  ]
+ }
+}

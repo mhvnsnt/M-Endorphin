@@ -1,0 +1,1892 @@
+[
+ {
+  "name": "Spear 4",
+  "key": "spear4",
+  "align": null,
+  "before": {
+   "contactMed": 0.092,
+   "endRelDot": -0.74,
+   "endSep": 0.23,
+   "liftY": 0.92,
+   "liftSep": 1.11
+  },
+  "after": {
+   "contactMed": 0.092,
+   "endRelDot": -0.74,
+   "endSep": 0.23,
+   "liftY": 0.92,
+   "liftSep": 1.11
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.242,
+   "endRelDot": 0.92,
+   "endSep": 1.7,
+   "liftY": 0.92,
+   "liftSep": 1.11
+  }
+ },
+ {
+  "name": "TBD",
+  "key": "motion_165_DC2961B9_91BAA5D1",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.266,
+   "endRelDot": 1.0,
+   "endSep": 1.92,
+   "liftY": 0.95,
+   "liftSep": 1.52
+  },
+  "after": {
+   "contactMed": 0.266,
+   "endRelDot": 1.0,
+   "endSep": 1.92,
+   "liftY": 0.95,
+   "liftSep": 1.52
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.479,
+   "endRelDot": 0.99,
+   "endSep": 1.52,
+   "liftY": 0.95,
+   "liftSep": 1.01
+  }
+ },
+ {
+  "name": "2K26 Elbow Smash",
+  "key": "motion_50757_31CBFF29_3C87C343",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.177,
+   "endRelDot": 0.77,
+   "endSep": 0.89,
+   "liftY": 0.99,
+   "liftSep": 1.21
+  },
+  "after": {
+   "contactMed": 0.177,
+   "endRelDot": 0.77,
+   "endSep": 0.89,
+   "liftY": 0.99,
+   "liftSep": 1.21
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.889,
+   "endRelDot": 0.97,
+   "endSep": 1.45,
+   "liftY": 0.99,
+   "liftSep": 1.17
+  }
+ },
+ {
+  "name": "Swinging Knee Lift 2",
+  "key": "motion_50767_5A87D403_A4F68FEB",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.163,
+   "endRelDot": -1.0,
+   "endSep": 1.48,
+   "liftY": 1.02,
+   "liftSep": 0.89
+  },
+  "after": {
+   "contactMed": 0.163,
+   "endRelDot": -1.0,
+   "endSep": 1.48,
+   "liftY": 1.02,
+   "liftSep": 0.89
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.657,
+   "endRelDot": -0.44,
+   "endSep": 1.3,
+   "liftY": 1.02,
+   "liftSep": 1.2
+  }
+ },
+ {
+  "name": "Bionic Elbow 2",
+  "key": "motion_50769_A726CBDB_5BE437E4",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.355,
+   "endRelDot": 0.8,
+   "endSep": 0.88,
+   "liftY": 1.04,
+   "liftSep": 0.95
+  },
+  "after": {
+   "contactMed": 0.355,
+   "endRelDot": 0.8,
+   "endSep": 0.88,
+   "liftY": 1.04,
+   "liftSep": 0.95
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.494,
+   "endRelDot": 1.0,
+   "endSep": 1.24,
+   "liftY": 1.04,
+   "liftSep": 0.71
+  }
+ },
+ {
+  "name": "Overhand Chop 1",
+  "key": "motion_50784_839D6D9E_392EB1B6",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.167,
+   "endRelDot": 0.9,
+   "endSep": 0.69,
+   "liftY": 0.95,
+   "liftSep": 0.94
+  },
+  "after": {
+   "contactMed": 0.167,
+   "endRelDot": 0.9,
+   "endSep": 0.69,
+   "liftY": 0.95,
+   "liftSep": 0.94
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.227,
+   "endRelDot": 0.71,
+   "endSep": 1.4,
+   "liftY": 0.95,
+   "liftSep": 0.94
+  }
+ },
+ {
+  "name": "Front Thrust Kick 1",
+  "key": "motion_50815_2A8C77D1_203DB3B7",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.774,
+   "endRelDot": -0.92,
+   "endSep": 0.41,
+   "liftY": 1.02,
+   "liftSep": 1.69
+  },
+  "after": {
+   "contactMed": 0.774,
+   "endRelDot": -0.92,
+   "endSep": 0.41,
+   "liftY": 1.02,
+   "liftSep": 1.69
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 1.074,
+   "endRelDot": 0.74,
+   "endSep": 2.85,
+   "liftY": 1.02,
+   "liftSep": 1.64
+  }
+ },
+ {
+  "name": "Hair Whip 2",
+  "key": "motion_50841_955F6C79_E0358070",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.369,
+   "endRelDot": 0.76,
+   "endSep": 5.41,
+   "liftY": 1.44,
+   "liftSep": 3.83
+  },
+  "after": {
+   "contactMed": 0.369,
+   "endRelDot": 0.76,
+   "endSep": 5.41,
+   "liftY": 1.44,
+   "liftSep": 3.83
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.645,
+   "endRelDot": -0.39,
+   "endSep": 3.0,
+   "liftY": 1.44,
+   "liftSep": 1.82
+  }
+ },
+ {
+  "name": "Spinebuster 15",
+  "key": "motion_50897_D802D320_386FBF26",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.153,
+   "endRelDot": 0.85,
+   "endSep": 0.71,
+   "liftY": 1.71,
+   "liftSep": 0.65
+  },
+  "after": {
+   "contactMed": 0.153,
+   "endRelDot": 0.85,
+   "endSep": 0.71,
+   "liftY": 1.71,
+   "liftSep": 0.65
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.132,
+   "endRelDot": -0.76,
+   "endSep": 1.29,
+   "liftY": 1.71,
+   "liftSep": 0.2
+  }
+ },
+ {
+  "name": "Iron Knuckle Punch",
+  "key": "motion_50917_272E6877_C6C1DC71",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.273,
+   "endRelDot": 0.96,
+   "endSep": 1.74,
+   "liftY": 1.0,
+   "liftSep": 1.01
+  },
+  "after": {
+   "contactMed": 0.273,
+   "endRelDot": 0.96,
+   "endSep": 1.74,
+   "liftY": 1.0,
+   "liftSep": 1.01
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.561,
+   "endRelDot": 1.0,
+   "endSep": 2.18,
+   "liftY": 1.0,
+   "liftSep": 1.01
+  }
+ },
+ {
+  "name": "Leg Drop 5",
+  "key": "motion_33000_EE8284CC_B8D668E4",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.135,
+   "endRelDot": 0.62,
+   "endSep": 0.62,
+   "liftY": 1.61,
+   "liftSep": 0.74
+  },
+  "after": {
+   "contactMed": 0.135,
+   "endRelDot": 0.62,
+   "endSep": 0.62,
+   "liftY": 1.61,
+   "liftSep": 0.74
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.188,
+   "endRelDot": 0.96,
+   "endSep": 1.12,
+   "liftY": 1.61,
+   "liftSep": 0.26
+  }
+ },
+ {
+  "name": "Hogan Leg Drop - reversal",
+  "key": "motion_33002_ACF4DC60_4C88505A",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.218,
+   "endRelDot": 0.83,
+   "endSep": 0.93,
+   "liftY": 1.59,
+   "liftSep": 0.79
+  },
+  "after": {
+   "contactMed": 0.147,
+   "endRelDot": 0.92,
+   "endSep": 0.81,
+   "liftY": 1.59,
+   "liftSep": 0.23
+  },
+  "toggle": true,
+  "toggleMetrics": {
+   "contactMed": 0.147,
+   "endRelDot": 0.92,
+   "endSep": 0.81,
+   "liftY": 1.59,
+   "liftSep": 0.23
+  }
+ },
+ {
+  "name": "Snapmare & Big Boot",
+  "key": "motion_33005_2B0E4445_757D002D",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.2,
+   "endRelDot": 0.93,
+   "endSep": 1.93,
+   "liftY": 1.04,
+   "liftSep": 0.49
+  },
+  "after": {
+   "contactMed": 0.2,
+   "endRelDot": 0.93,
+   "endSep": 1.93,
+   "liftY": 1.04,
+   "liftSep": 0.49
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.354,
+   "endRelDot": -0.96,
+   "endSep": 1.23,
+   "liftY": 1.04,
+   "liftSep": 0.69
+  }
+ },
+ {
+  "name": "Low-Angle Crossbody",
+  "key": "motion_33012_AF6CAD6D_E3D95555",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.28,
+   "endRelDot": 0.94,
+   "endSep": 0.68,
+   "liftY": 1.02,
+   "liftSep": 0.91
+  },
+  "after": {
+   "contactMed": 0.28,
+   "endRelDot": 0.94,
+   "endSep": 0.68,
+   "liftY": 1.02,
+   "liftSep": 0.91
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.282,
+   "endRelDot": 0.97,
+   "endSep": 0.97,
+   "liftY": 1.02,
+   "liftSep": 0.91
+  }
+ },
+ {
+  "name": "Rocket Kick 1",
+  "key": "motion_33029_EDA3F8A7_4E1770AD",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.628,
+   "endRelDot": 0.14,
+   "endSep": 0.85,
+   "liftY": 0.86,
+   "liftSep": 1.86
+  },
+  "after": {
+   "contactMed": 0.484,
+   "endRelDot": 0.88,
+   "endSep": 2.22,
+   "liftY": 0.86,
+   "liftSep": 1.77
+  },
+  "toggle": true,
+  "toggleMetrics": {
+   "contactMed": 0.484,
+   "endRelDot": 0.88,
+   "endSep": 2.22,
+   "liftY": 0.86,
+   "liftSep": 1.77
+  }
+ },
+ {
+  "name": "Snapmare & Sliding Knee Strike 2",
+  "key": "motion_33043_FAFFFCC4_5B6CE8CB",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.179,
+   "endRelDot": 0.46,
+   "endSep": 1.6,
+   "liftY": 1.07,
+   "liftSep": 0.52
+  },
+  "after": {
+   "contactMed": 0.179,
+   "endRelDot": 0.46,
+   "endSep": 1.6,
+   "liftY": 1.07,
+   "liftSep": 0.52
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.481,
+   "endRelDot": -0.65,
+   "endSep": 0.57,
+   "liftY": 1.07,
+   "liftSep": 0.67
+  }
+ },
+ {
+  "name": "619",
+  "key": "motion_33044_78A0DEB7_6E521C9D",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.126,
+   "endRelDot": -0.34,
+   "endSep": 1.86,
+   "liftY": 1.64,
+   "liftSep": 0.08
+  },
+  "after": {
+   "contactMed": 0.126,
+   "endRelDot": -0.34,
+   "endSep": 1.86,
+   "liftY": 1.64,
+   "liftSep": 0.08
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 1.428,
+   "endRelDot": 0.92,
+   "endSep": 3.18,
+   "liftY": 1.64,
+   "liftSep": 2.12
+  }
+ },
+ {
+  "name": "Snapmare & Penalty Kick 1",
+  "key": "motion_33046_6B0C3B33_B64ECF2A",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.183,
+   "endRelDot": 0.99,
+   "endSep": 2.29,
+   "liftY": 1.02,
+   "liftSep": 1.12
+  },
+  "after": {
+   "contactMed": 0.183,
+   "endRelDot": 0.99,
+   "endSep": 2.29,
+   "liftY": 1.02,
+   "liftSep": 1.12
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.426,
+   "endRelDot": 0.05,
+   "endSep": 0.61,
+   "liftY": 1.02,
+   "liftSep": 1.12
+  }
+ },
+ {
+  "name": "RVD Comeback",
+  "key": "motion_42551_9FDE3677_9FE52777",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.124,
+   "endRelDot": -0.92,
+   "endSep": 2.12,
+   "liftY": 0.96,
+   "liftSep": 0.83
+  },
+  "after": {
+   "contactMed": 0.124,
+   "endRelDot": -0.92,
+   "endSep": 2.12,
+   "liftY": 0.96,
+   "liftSep": 0.83
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.796,
+   "endRelDot": -0.2,
+   "endSep": 1.08,
+   "liftY": 0.96,
+   "liftSep": 1.47
+  }
+ },
+ {
+  "name": "Running European Uppercut 2",
+  "key": "motion_42557_97B0D663_8CFC1E49",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.094,
+   "endRelDot": 0.02,
+   "endSep": 1.17,
+   "liftY": 0.99,
+   "liftSep": 1.38
+  },
+  "after": {
+   "contactMed": 0.094,
+   "endRelDot": 0.02,
+   "endSep": 1.17,
+   "liftY": 0.99,
+   "liftSep": 1.38
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.145,
+   "endRelDot": 0.11,
+   "endSep": 1.23,
+   "liftY": 0.99,
+   "liftSep": 1.38
+  }
+ },
+ {
+  "name": "Running Knee Lift 3",
+  "key": "motion_42572_00385FC7_5FCA87BE",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.955,
+   "endRelDot": -0.66,
+   "endSep": 2.77,
+   "liftY": 1.11,
+   "liftSep": 0.38
+  },
+  "after": {
+   "contactMed": 0.534,
+   "endRelDot": 0.92,
+   "endSep": 2.12,
+   "liftY": 1.11,
+   "liftSep": 0.47
+  },
+  "toggle": true,
+  "toggleMetrics": {
+   "contactMed": 0.534,
+   "endRelDot": 0.92,
+   "endSep": 2.12,
+   "liftY": 1.11,
+   "liftSep": 0.47
+  }
+ },
+ {
+  "name": "Clothesline 18",
+  "key": "motion_42602_C2BDE237_8E513A50",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.117,
+   "endRelDot": -0.33,
+   "endSep": 1.39,
+   "liftY": 0.94,
+   "liftSep": 0.76
+  },
+  "after": {
+   "contactMed": 0.117,
+   "endRelDot": -0.33,
+   "endSep": 1.39,
+   "liftY": 0.94,
+   "liftSep": 0.76
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.163,
+   "endRelDot": -0.67,
+   "endSep": 1.56,
+   "liftY": 0.94,
+   "liftSep": 0.76
+  }
+ },
+ {
+  "name": "Clothesline 22",
+  "key": "motion_42620_07295E1B_11DE1635",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.127,
+   "endRelDot": -0.61,
+   "endSep": 1.29,
+   "liftY": 0.9,
+   "liftSep": 0.88
+  },
+  "after": {
+   "contactMed": 0.127,
+   "endRelDot": -0.61,
+   "endSep": 1.29,
+   "liftY": 0.9,
+   "liftSep": 0.88
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.179,
+   "endRelDot": -0.85,
+   "endSep": 1.9,
+   "liftY": 0.9,
+   "liftSep": 0.88
+  }
+ },
+ {
+  "name": "Left Arm Clothesline 4",
+  "key": "motion_42621_39EDC917_6DED50FE",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.386,
+   "endRelDot": -0.98,
+   "endSep": 0.98,
+   "liftY": 0.94,
+   "liftSep": 1.94
+  },
+  "after": {
+   "contactMed": 0.325,
+   "endRelDot": -0.93,
+   "endSep": 2.19,
+   "liftY": 0.94,
+   "liftSep": 1.94
+  },
+  "toggle": true,
+  "toggleMetrics": {
+   "contactMed": 0.325,
+   "endRelDot": -0.93,
+   "endSep": 2.19,
+   "liftY": 0.94,
+   "liftSep": 1.94
+  }
+ },
+ {
+  "name": "W.M.D",
+  "key": "motion_50379_F166E404_FBB5A61E",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.227,
+   "endRelDot": -0.86,
+   "endSep": 0.69,
+   "liftY": 1.03,
+   "liftSep": 1.2
+  },
+  "after": {
+   "contactMed": 0.227,
+   "endRelDot": -0.86,
+   "endSep": 0.69,
+   "liftY": 1.03,
+   "liftSep": 1.2
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.697,
+   "endRelDot": 0.99,
+   "endSep": 2.06,
+   "liftY": 1.03,
+   "liftSep": 1.2
+  }
+ },
+ {
+  "name": "Knuckle Part",
+  "key": "motion_50409_6FBB7499_CF542891",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.365,
+   "endRelDot": 1.0,
+   "endSep": 0.56,
+   "liftY": 1.02,
+   "liftSep": 1.05
+  },
+  "after": {
+   "contactMed": 0.365,
+   "endRelDot": 1.0,
+   "endSep": 0.56,
+   "liftY": 1.02,
+   "liftSep": 1.05
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.805,
+   "endRelDot": 0.98,
+   "endSep": 1.6,
+   "liftY": 1.02,
+   "liftSep": 1.04
+  }
+ },
+ {
+  "name": "Snapmare Driver",
+  "key": "motion_50427_DAF9A178_3A91D56F",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.114,
+   "endRelDot": 0.34,
+   "endSep": 0.82,
+   "liftY": 1.14,
+   "liftSep": 0.43
+  },
+  "after": {
+   "contactMed": 0.114,
+   "endRelDot": 0.34,
+   "endSep": 0.82,
+   "liftY": 1.14,
+   "liftSep": 0.43
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.349,
+   "endRelDot": 0.84,
+   "endSep": 1.42,
+   "liftY": 1.14,
+   "liftSep": 0.53
+  }
+ },
+ {
+  "name": "Snapmare & Penalty Kick 3",
+  "key": "motion_50433_49B3D99F_94229887",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.404,
+   "endRelDot": 0.83,
+   "endSep": 1.88,
+   "liftY": 1.05,
+   "liftSep": 0.64
+  },
+  "after": {
+   "contactMed": 0.404,
+   "endRelDot": 0.83,
+   "endSep": 1.88,
+   "liftY": 1.05,
+   "liftSep": 0.64
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 2.214,
+   "endRelDot": 0.99,
+   "endSep": 4.34,
+   "liftY": 1.05,
+   "liftSep": 3.9
+  }
+ },
+ {
+  "name": "Body Blow & Uppercut",
+  "key": "motion_50467_6FFB9A91_0F8F0E8A",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.306,
+   "endRelDot": -0.05,
+   "endSep": 0.49,
+   "liftY": 1.02,
+   "liftSep": 0.86
+  },
+  "after": {
+   "contactMed": 0.306,
+   "endRelDot": -0.05,
+   "endSep": 0.49,
+   "liftY": 1.02,
+   "liftSep": 0.86
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.552,
+   "endRelDot": 0.93,
+   "endSep": 2.36,
+   "liftY": 1.02,
+   "liftSep": 0.91
+  }
+ },
+ {
+  "name": "2K26 Oklahoma Stampede",
+  "key": "motion_50476_EB8323AD_F63EE7C8",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.135,
+   "endRelDot": -0.99,
+   "endSep": 0.77,
+   "liftY": 1.73,
+   "liftSep": 0.17
+  },
+  "after": {
+   "contactMed": 0.135,
+   "endRelDot": -0.99,
+   "endSep": 0.77,
+   "liftY": 1.73,
+   "liftSep": 0.17
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.119,
+   "endRelDot": 0.98,
+   "endSep": 1.85,
+   "liftY": 1.73,
+   "liftSep": 0.13
+  }
+ },
+ {
+  "name": "Dance Appealing Punch 1",
+  "key": "motion_50493_A5A561E4_460D2DEC",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.303,
+   "endRelDot": 0.85,
+   "endSep": 0.9,
+   "liftY": 0.99,
+   "liftSep": 0.81
+  },
+  "after": {
+   "contactMed": 0.303,
+   "endRelDot": 0.85,
+   "endSep": 0.9,
+   "liftY": 0.99,
+   "liftSep": 0.81
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.789,
+   "endRelDot": 0.71,
+   "endSep": 1.4,
+   "liftY": 0.99,
+   "liftSep": 0.91
+  }
+ },
+ {
+  "name": "Nattie by Nature",
+  "key": "motion_50507_983A2AAB_CE534693",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.483,
+   "endRelDot": -0.91,
+   "endSep": 0.68,
+   "liftY": 1.02,
+   "liftSep": 1.14
+  },
+  "after": {
+   "contactMed": 0.483,
+   "endRelDot": -0.91,
+   "endSep": 0.68,
+   "liftY": 1.02,
+   "liftSep": 1.14
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.937,
+   "endRelDot": -0.6,
+   "endSep": 0.97,
+   "liftY": 1.02,
+   "liftSep": 1.14
+  }
+ },
+ {
+  "name": "Short-Arm Chops",
+  "key": "motion_50513_DA16892B_79A9FD24",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.412,
+   "endRelDot": 0.98,
+   "endSep": 0.83,
+   "liftY": 1.02,
+   "liftSep": 1.24
+  },
+  "after": {
+   "contactMed": 0.412,
+   "endRelDot": 0.98,
+   "endSep": 0.83,
+   "liftY": 1.02,
+   "liftSep": 1.24
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.446,
+   "endRelDot": 0.91,
+   "endSep": 1.46,
+   "liftY": 1.02,
+   "liftSep": 1.24
+  }
+ },
+ {
+  "name": "Facelock Knee Smash",
+  "key": "motion_50518_FCD2D155_F2170D3A",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.847,
+   "endRelDot": 0.98,
+   "endSep": 1.61,
+   "liftY": 1.03,
+   "liftSep": 2.22
+  },
+  "after": {
+   "contactMed": 0.523,
+   "endRelDot": 0.99,
+   "endSep": 2.56,
+   "liftY": 1.03,
+   "liftSep": 0.69
+  },
+  "toggle": true,
+  "toggleMetrics": {
+   "contactMed": 0.523,
+   "endRelDot": 0.99,
+   "endSep": 2.56,
+   "liftY": 1.03,
+   "liftSep": 0.69
+  }
+ },
+ {
+  "name": "Headbutt 15",
+  "key": "motion_50529_2166110D_6BD4CCF6",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.369,
+   "endRelDot": 0.85,
+   "endSep": 1.59,
+   "liftY": 0.99,
+   "liftSep": 1.1
+  },
+  "after": {
+   "contactMed": 0.369,
+   "endRelDot": 0.85,
+   "endSep": 1.59,
+   "liftY": 0.99,
+   "liftSep": 1.1
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.57,
+   "endRelDot": 0.28,
+   "endSep": 1.63,
+   "liftY": 0.99,
+   "liftSep": 0.94
+  }
+ },
+ {
+  "name": "Fury Punch",
+  "key": "motion_50530_3CFC77A1_F22663AA",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.461,
+   "endRelDot": 1.0,
+   "endSep": 0.97,
+   "liftY": 0.98,
+   "liftSep": 1.17
+  },
+  "after": {
+   "contactMed": 0.461,
+   "endRelDot": 1.0,
+   "endSep": 0.97,
+   "liftY": 0.98,
+   "liftSep": 1.17
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.685,
+   "endRelDot": 0.96,
+   "endSep": 1.8,
+   "liftY": 0.98,
+   "liftSep": 1.15
+  }
+ },
+ {
+  "name": "Facebuster 2",
+  "key": "motion_50544_2C9AB3CC_7770C7C3",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.38,
+   "endRelDot": 0.96,
+   "endSep": 2.08,
+   "liftY": 1.03,
+   "liftSep": 0.8
+  },
+  "after": {
+   "contactMed": 0.38,
+   "endRelDot": 0.96,
+   "endSep": 2.08,
+   "liftY": 1.03,
+   "liftSep": 0.8
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.294,
+   "endRelDot": -0.11,
+   "endSep": 1.03,
+   "liftY": 1.03,
+   "liftSep": 0.63
+  }
+ },
+ {
+  "name": "Standing Shiranui 1",
+  "key": "motion_50568_6E690230_23FA4647",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.173,
+   "endRelDot": -0.98,
+   "endSep": 1.51,
+   "liftY": 1.01,
+   "liftSep": 0.31
+  },
+  "after": {
+   "contactMed": 0.173,
+   "endRelDot": -0.98,
+   "endSep": 1.51,
+   "liftY": 1.01,
+   "liftSep": 0.31
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.258,
+   "endRelDot": -1.0,
+   "endSep": 1.43,
+   "liftY": 1.01,
+   "liftSep": 0.47
+  }
+ },
+ {
+  "name": "Headbutt 14",
+  "key": "motion_50571_45FA50FF_90D044F6",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.174,
+   "endRelDot": 0.99,
+   "endSep": 0.54,
+   "liftY": 0.99,
+   "liftSep": 0.58
+  },
+  "after": {
+   "contactMed": 0.174,
+   "endRelDot": 0.99,
+   "endSep": 0.54,
+   "liftY": 0.99,
+   "liftSep": 0.58
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.526,
+   "endRelDot": 0.85,
+   "endSep": 0.94,
+   "liftY": 0.99,
+   "liftSep": 0.84
+  }
+ },
+ {
+  "name": "Knee Lift 6",
+  "key": "motion_50576_C5C738E4_1035F4CC",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.158,
+   "endRelDot": -0.22,
+   "endSep": 1.73,
+   "liftY": 0.97,
+   "liftSep": 1.02
+  },
+  "after": {
+   "contactMed": 0.158,
+   "endRelDot": -0.22,
+   "endSep": 1.73,
+   "liftY": 0.97,
+   "liftSep": 1.02
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.466,
+   "endRelDot": 0.42,
+   "endSep": 1.51,
+   "liftY": 0.97,
+   "liftSep": 1.01
+  }
+ },
+ {
+  "name": "Headlock Driver 1",
+  "key": "motion_50597_D0FBDBA3_1BD1EF9A",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.218,
+   "endRelDot": 0.99,
+   "endSep": 2.43,
+   "liftY": 0.99,
+   "liftSep": 1.09
+  },
+  "after": {
+   "contactMed": 0.218,
+   "endRelDot": 0.99,
+   "endSep": 2.43,
+   "liftY": 0.99,
+   "liftSep": 1.09
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.354,
+   "endRelDot": 0.44,
+   "endSep": 1.51,
+   "liftY": 0.99,
+   "liftSep": 0.59
+  }
+ },
+ {
+  "name": "KO 1",
+  "key": "motion_50601_A7EC44A0_5DEA08B7",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.712,
+   "endRelDot": -0.66,
+   "endSep": 1.58,
+   "liftY": 1.0,
+   "liftSep": 0.73
+  },
+  "after": {
+   "contactMed": 0.566,
+   "endRelDot": 0.22,
+   "endSep": 1.67,
+   "liftY": 1.0,
+   "liftSep": 0.48
+  },
+  "toggle": true,
+  "toggleMetrics": {
+   "contactMed": 0.566,
+   "endRelDot": 0.22,
+   "endSep": 1.67,
+   "liftY": 1.0,
+   "liftSep": 0.48
+  }
+ },
+ {
+  "name": "Wind-Up Punch",
+  "key": "motion_50610_E0A70F22_2B7D0319",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.401,
+   "endRelDot": 1.0,
+   "endSep": 1.31,
+   "liftY": 0.99,
+   "liftSep": 1.13
+  },
+  "after": {
+   "contactMed": 0.401,
+   "endRelDot": 1.0,
+   "endSep": 1.31,
+   "liftY": 0.99,
+   "liftSep": 1.13
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.773,
+   "endRelDot": 0.99,
+   "endSep": 0.96,
+   "liftY": 0.99,
+   "liftSep": 1.14
+  }
+ },
+ {
+  "name": "Enzu Lariat 1",
+  "key": "motion_50622_6463C855_59A8043B",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.23,
+   "endRelDot": -0.9,
+   "endSep": 0.58,
+   "liftY": 1.0,
+   "liftSep": 0.94
+  },
+  "after": {
+   "contactMed": 0.23,
+   "endRelDot": -0.9,
+   "endSep": 0.58,
+   "liftY": 1.0,
+   "liftSep": 0.94
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.435,
+   "endRelDot": -0.19,
+   "endSep": 0.87,
+   "liftY": 1.0,
+   "liftSep": 0.93
+  }
+ },
+ {
+  "name": "Cravate Suplex",
+  "key": "motion_50633_96924203_F6922E09",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.145,
+   "endRelDot": 0.94,
+   "endSep": 4.78,
+   "liftY": 1.45,
+   "liftSep": 2.6
+  },
+  "after": {
+   "contactMed": 0.145,
+   "endRelDot": 0.94,
+   "endSep": 4.78,
+   "liftY": 1.45,
+   "liftSep": 2.6
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.374,
+   "endRelDot": -0.79,
+   "endSep": 3.33,
+   "liftY": 1.45,
+   "liftSep": 0.47
+  }
+ },
+ {
+  "name": "Hangman's Neckbreaker 4",
+  "key": "motion_50672_9A1657A6_F9AF0B9E",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.265,
+   "endRelDot": 0.97,
+   "endSep": 1.38,
+   "liftY": 0.9,
+   "liftSep": 1.12
+  },
+  "after": {
+   "contactMed": 0.265,
+   "endRelDot": 0.97,
+   "endSep": 1.38,
+   "liftY": 0.9,
+   "liftSep": 1.12
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.505,
+   "endRelDot": 0.99,
+   "endSep": 1.6,
+   "liftY": 0.9,
+   "liftSep": 1.12
+  }
+ },
+ {
+  "name": "Short-Arm Clothesline 2",
+  "key": "motion_50677_DB091FE4_3B75ABEB",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.328,
+   "endRelDot": 0.99,
+   "endSep": 1.96,
+   "liftY": 1.02,
+   "liftSep": 1.14
+  },
+  "after": {
+   "contactMed": 0.328,
+   "endRelDot": 0.99,
+   "endSep": 1.96,
+   "liftY": 1.02,
+   "liftSep": 1.14
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.564,
+   "endRelDot": -0.5,
+   "endSep": 1.44,
+   "liftY": 1.02,
+   "liftSep": 1.4
+  }
+ },
+ {
+  "name": "European Uppercut 3",
+  "key": "motion_50692_1FA061AE_D531A5C6",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.116,
+   "endRelDot": 0.95,
+   "endSep": 1.29,
+   "liftY": 1.0,
+   "liftSep": 0.94
+  },
+  "after": {
+   "contactMed": 0.116,
+   "endRelDot": 0.95,
+   "endSep": 1.29,
+   "liftY": 1.0,
+   "liftSep": 0.94
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.527,
+   "endRelDot": 0.8,
+   "endSep": 2.03,
+   "liftY": 1.0,
+   "liftSep": 1.2
+  }
+ },
+ {
+  "name": "Forearm Smash 6",
+  "key": "motion_50694_22E64A18_6DBC5E0F",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.158,
+   "endRelDot": -0.77,
+   "endSep": 0.24,
+   "liftY": 1.0,
+   "liftSep": 0.75
+  },
+  "after": {
+   "contactMed": 0.158,
+   "endRelDot": -0.77,
+   "endSep": 0.24,
+   "liftY": 1.0,
+   "liftSep": 0.75
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.354,
+   "endRelDot": 0.47,
+   "endSep": 1.16,
+   "liftY": 1.0,
+   "liftSep": 0.78
+  }
+ },
+ {
+  "name": "Face-Plant",
+  "key": "motion_50713_B0104562_79F7297B",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.117,
+   "endRelDot": 0.98,
+   "endSep": 1.37,
+   "liftY": 1.01,
+   "liftSep": 0.55
+  },
+  "after": {
+   "contactMed": 0.117,
+   "endRelDot": 0.98,
+   "endSep": 1.37,
+   "liftY": 1.01,
+   "liftSep": 0.55
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.34,
+   "endRelDot": 0.99,
+   "endSep": 1.5,
+   "liftY": 1.01,
+   "liftSep": 0.83
+  }
+ },
+ {
+  "name": "Terminating Knee Smash",
+  "key": "motion_50732_94D3E1EA_4B43CDF3",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.104,
+   "endRelDot": -0.45,
+   "endSep": 0.25,
+   "liftY": 1.01,
+   "liftSep": 0.8
+  },
+  "after": {
+   "contactMed": 0.104,
+   "endRelDot": -0.45,
+   "endSep": 0.25,
+   "liftY": 1.01,
+   "liftSep": 0.8
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.469,
+   "endRelDot": 0.38,
+   "endSep": 1.71,
+   "liftY": 1.01,
+   "liftSep": 0.92
+  }
+ },
+ {
+  "name": "Whippersnapper",
+  "key": "motion_50736_9AF332BE_501D1EC6",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.156,
+   "endRelDot": 0.96,
+   "endSep": 1.38,
+   "liftY": 1.1,
+   "liftSep": 0.92
+  },
+  "after": {
+   "contactMed": 0.156,
+   "endRelDot": 0.96,
+   "endSep": 1.38,
+   "liftY": 1.1,
+   "liftSep": 0.92
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.204,
+   "endRelDot": 0.97,
+   "endSep": 1.56,
+   "liftY": 1.1,
+   "liftSep": 0.5
+  }
+ },
+ {
+  "name": "Gut Kick & Forearm Smash 1",
+  "key": "motion_50744_65E249EF_1BE00E07",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.224,
+   "endRelDot": 0.19,
+   "endSep": 0.75,
+   "liftY": 1.07,
+   "liftSep": 0.79
+  },
+  "after": {
+   "contactMed": 0.224,
+   "endRelDot": 0.19,
+   "endSep": 0.75,
+   "liftY": 1.07,
+   "liftSep": 0.79
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.593,
+   "endRelDot": 0.59,
+   "endSep": 1.92,
+   "liftY": 1.07,
+   "liftSep": 1.03
+  }
+ },
+ {
+  "name": "Clothesline 14",
+  "key": "clothesline_motion42556_64EC6B67",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw_rotated",
+  "before": {
+   "contactMed": 0.251,
+   "endRelDot": -0.81,
+   "endSep": 2.02,
+   "liftY": 0.92,
+   "liftSep": 0.9
+  },
+  "after": {
+   "contactMed": 0.251,
+   "endRelDot": -0.81,
+   "endSep": 2.02,
+   "liftY": 0.92,
+   "liftSep": 0.9
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.404,
+   "endRelDot": -0.74,
+   "endSep": 1.32,
+   "liftY": 0.92,
+   "liftSep": 0.9
+  }
+ },
+ {
+  "name": "Running Lariat",
+  "key": "lariat_motion42670_3B39B104",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw_rotated",
+  "before": {
+   "contactMed": 0.12,
+   "endRelDot": -0.05,
+   "endSep": 1.03,
+   "liftY": 0.96,
+   "liftSep": 0.81
+  },
+  "after": {
+   "contactMed": 0.12,
+   "endRelDot": -0.05,
+   "endSep": 1.03,
+   "liftY": 0.96,
+   "liftSep": 0.81
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.258,
+   "endRelDot": 0.1,
+   "endSep": 1.41,
+   "liftY": 0.96,
+   "liftSep": 0.81
+  }
+ },
+ {
+  "name": "Short-Arm Lariat 2",
+  "key": "lariat_motion50577_8F69C829",
+  "align": "attacker_at_defender_j_opponent_frame0_yaw_rotated",
+  "before": {
+   "contactMed": 0.401,
+   "endRelDot": 0.97,
+   "endSep": 1.6,
+   "liftY": 1.02,
+   "liftSep": 1.05
+  },
+  "after": {
+   "contactMed": 0.401,
+   "endRelDot": 0.97,
+   "endSep": 1.6,
+   "liftY": 1.02,
+   "liftSep": 1.05
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.639,
+   "endRelDot": 0.52,
+   "endSep": 2.46,
+   "liftY": 1.02,
+   "liftSep": 1.05
+  }
+ },
+ {
+  "name": "Rebound Elbow Strike 3",
+  "key": "strike_motion42590_3312F90C",
+  "align": "as_is_shared_space_no_j_opponent",
+  "before": {
+   "contactMed": 0.333,
+   "endRelDot": -0.66,
+   "endSep": 1.72,
+   "liftY": 0.88,
+   "liftSep": 0.81
+  },
+  "after": {
+   "contactMed": 0.229,
+   "endRelDot": 0.21,
+   "endSep": 0.57,
+   "liftY": 0.88,
+   "liftSep": 0.81
+  },
+  "toggle": true,
+  "toggleMetrics": {
+   "contactMed": 0.229,
+   "endRelDot": 0.21,
+   "endSep": 0.57,
+   "liftY": 0.88,
+   "liftSep": 0.81
+  }
+ },
+ {
+  "name": "Reversal - Running Knee Lift 4 / Running Knee Lift 4",
+  "key": "reversal_motion42555_3FACEDF6",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw_rotated",
+  "before": {
+   "contactMed": 1.231,
+   "endRelDot": 0.91,
+   "endSep": 1.19,
+   "liftY": 0.99,
+   "liftSep": 3.02
+  },
+  "after": {
+   "contactMed": 1.231,
+   "endRelDot": 0.91,
+   "endSep": 1.19,
+   "liftY": 0.99,
+   "liftSep": 3.02
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.986,
+   "endRelDot": -1.0,
+   "endSep": 1.78,
+   "liftY": 0.99,
+   "liftSep": 2.99
+  }
+ },
+ {
+  "name": "Hip Toss 1",
+  "key": "grapple_throw_motion50254_6A0FAF0D",
+  "align": "as_is_shared_space_no_j_opponent",
+  "before": {
+   "contactMed": 0.281,
+   "endRelDot": 1.0,
+   "endSep": 3.26,
+   "liftY": 0.99,
+   "liftSep": 2.57
+  },
+  "after": {
+   "contactMed": 0.281,
+   "endRelDot": 1.0,
+   "endSep": 3.26,
+   "liftY": 0.99,
+   "liftSep": 2.57
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.191,
+   "endRelDot": -0.87,
+   "endSep": 2.0,
+   "liftY": 0.99,
+   "liftSep": 0.21
+  }
+ },
+ {
+  "name": "Scoop Slam 7",
+  "key": "grapple_throw_motion50024_D97DBDBF",
+  "align": "as_is_shared_space_no_j_opponent",
+  "before": {
+   "contactMed": 0.263,
+   "endRelDot": -0.99,
+   "endSep": 0.99,
+   "liftY": 1.6,
+   "liftSep": 0.95
+  },
+  "after": {
+   "contactMed": 0.16,
+   "endRelDot": 0.82,
+   "endSep": 1.07,
+   "liftY": 1.6,
+   "liftSep": 0.21
+  },
+  "toggle": true,
+  "toggleMetrics": {
+   "contactMed": 0.16,
+   "endRelDot": 0.82,
+   "endSep": 1.07,
+   "liftY": 1.6,
+   "liftSep": 0.21
+  }
+ },
+ {
+  "name": "Spear vs Double Stacked Opp in Corner",
+  "key": "spear_motion1284_A455A245",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw_rotated",
+  "before": {
+   "contactMed": 1.205,
+   "endRelDot": 0.98,
+   "endSep": 5.02,
+   "liftY": 1.01,
+   "liftSep": 1.39
+  },
+  "after": {
+   "contactMed": 1.205,
+   "endRelDot": 0.98,
+   "endSep": 5.02,
+   "liftY": 1.01,
+   "liftSep": 1.39
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 1.005,
+   "endRelDot": 0.01,
+   "endSep": 1.6,
+   "liftY": 1.01,
+   "liftSep": 1.34
+  }
+ },
+ {
+  "name": "Crouching Uppercut 2",
+  "key": "motion_50726_9DCBB35A_A81A7775",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.105,
+   "endRelDot": 0.52,
+   "endSep": 0.94,
+   "liftY": 1.09,
+   "liftSep": 0.89
+  },
+  "after": {
+   "contactMed": 0.105,
+   "endRelDot": 0.52,
+   "endSep": 0.94,
+   "liftY": 1.09,
+   "liftSep": 0.89
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.65,
+   "endRelDot": 0.93,
+   "endSep": 1.44,
+   "liftY": 1.09,
+   "liftSep": 1.3
+  }
+ },
+ {
+  "name": "Samoan Spike 1",
+  "key": "motion_50023_AB4DAD18_F623C10F",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.362,
+   "endRelDot": 0.88,
+   "endSep": 0.73,
+   "liftY": 1.0,
+   "liftSep": 1.06
+  },
+  "after": {
+   "contactMed": 0.362,
+   "endRelDot": 0.88,
+   "endSep": 0.73,
+   "liftY": 1.0,
+   "liftSep": 1.06
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.443,
+   "endRelDot": 0.78,
+   "endSep": 1.2,
+   "liftY": 1.0,
+   "liftSep": 1.06
+  }
+ },
+ {
+  "name": "One-Handed Backbreaker",
+  "key": "motion_50047_64E248CA_2F362CE3",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.139,
+   "endRelDot": 0.98,
+   "endSep": 1.52,
+   "liftY": 1.6,
+   "liftSep": 1.08
+  },
+  "after": {
+   "contactMed": 0.099,
+   "endRelDot": 0.98,
+   "endSep": 1.51,
+   "liftY": 1.6,
+   "liftSep": 0.37
+  },
+  "toggle": true,
+  "toggleMetrics": {
+   "contactMed": 0.099,
+   "endRelDot": 0.98,
+   "endSep": 1.51,
+   "liftY": 1.6,
+   "liftSep": 0.37
+  }
+ },
+ {
+  "name": "Back Wheel Trip",
+  "key": "motion_50102_6E0A6791_385E4BAA",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.191,
+   "endRelDot": 0.99,
+   "endSep": 1.47,
+   "liftY": 1.17,
+   "liftSep": 1.09
+  },
+  "after": {
+   "contactMed": 0.191,
+   "endRelDot": 0.99,
+   "endSep": 1.47,
+   "liftY": 1.17,
+   "liftSep": 1.09
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.184,
+   "endRelDot": 0.89,
+   "endSep": 1.06,
+   "liftY": 1.17,
+   "liftSep": 0.35
+  }
+ },
+ {
+  "name": "Monster Plex 1",
+  "key": "motion_50226_E35F3FB7_19785B9F",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.131,
+   "endRelDot": 0.99,
+   "endSep": 1.64,
+   "liftY": 1.93,
+   "liftSep": 0.74
+  },
+  "after": {
+   "contactMed": 0.131,
+   "endRelDot": 0.99,
+   "endSep": 1.64,
+   "liftY": 1.93,
+   "liftSep": 0.74
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.297,
+   "endRelDot": -0.69,
+   "endSep": 1.91,
+   "liftY": 1.93,
+   "liftSep": 0.53
+  }
+ },
+ {
+  "name": "Eye Rake 2",
+  "key": "motion_50271_85482444_CF4A602C",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.359,
+   "endRelDot": 0.79,
+   "endSep": 0.88,
+   "liftY": 0.98,
+   "liftSep": 1.42
+  },
+  "after": {
+   "contactMed": 0.359,
+   "endRelDot": 0.79,
+   "endSep": 0.88,
+   "liftY": 0.98,
+   "liftSep": 1.42
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 1.026,
+   "endRelDot": 1.0,
+   "endSep": 2.18,
+   "liftY": 0.98,
+   "liftSep": 1.42
+  }
+ },
+ {
+  "name": "Two-Hand Shove",
+  "key": "motion_50471_BED5E37F_73934F87",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.254,
+   "endRelDot": -0.99,
+   "endSep": 1.61,
+   "liftY": 1.01,
+   "liftSep": 0.93
+  },
+  "after": {
+   "contactMed": 0.254,
+   "endRelDot": -0.99,
+   "endSep": 1.61,
+   "liftY": 1.01,
+   "liftSep": 0.93
+  },
+  "toggle": false,
+  "toggleMetrics": {
+   "contactMed": 0.887,
+   "endRelDot": 0.99,
+   "endSep": 3.18,
+   "liftY": 1.01,
+   "liftSep": 0.83
+  }
+ },
+ {
+  "name": "Scoop Slam 2",
+  "key": "motion_50549_BF2A5348_1F96DF4F",
+  "align": "defender_at_attacker_j_opponent_frame0_yaw",
+  "before": {
+   "contactMed": 0.38,
+   "endRelDot": 0.85,
+   "endSep": 1.01,
+   "liftY": 1.66,
+   "liftSep": 1.16
+  },
+  "after": {
+   "contactMed": 0.122,
+   "endRelDot": 0.84,
+   "endSep": 1.61,
+   "liftY": 1.66,
+   "liftSep": 0.25
+  },
+  "toggle": true,
+  "toggleMetrics": {
+   "contactMed": 0.122,
+   "endRelDot": 0.84,
+   "endSep": 1.61,
+   "liftY": 1.66,
+   "liftSep": 0.25
+  }
+ },
+ {
+  "name": "Drag Lean on Ropes",
+  "key": "motion_842_2187BBA2_2BF1EFBC",
+  "align": "as_is_own_root",
+  "before": {
+   "contactMed": 0.672,
+   "endRelDot": 0.2,
+   "endSep": 0.8,
+   "liftY": 1.05,
+   "liftSep": 1.66
+  },
+  "after": {
+   "contactMed": 0.422,
+   "endRelDot": 0.85,
+   "endSep": 1.68,
+   "liftY": 1.05,
+   "liftSep": 1.01
+  },
+  "toggle": true,
+  "toggleMetrics": {
+   "contactMed": 0.422,
+   "endRelDot": 0.85,
+   "endSep": 1.68,
+   "liftY": 1.05,
+   "liftSep": 1.01
+  }
+ }
+]

@@ -1,0 +1,15 @@
+{
+ "registry": 2480,
+ "exact_before": 582,
+ "heuristic_before": 869,
+ "singles": 1029,
+ "rebuilt_exact": 868,
+ "modes": {
+  "exact_per_frame_root_yaw": 843,
+  "exact_j_opponent_frame0": 25
+ },
+ "clean_gate_pass": 335,
+ "not_exact": 1,
+ "exact_after": 1450,
+ "heuristic_after": 1
+}

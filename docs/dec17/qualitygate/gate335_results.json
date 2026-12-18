@@ -1,0 +1,6830 @@
+{
+ "motion_1007_8DEC9398_ED854790": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.17m",
+   "floor dip -0.09m"
+  ],
+  "metrics": {
+   "bone": 1.13,
+   "floor": -0.086,
+   "snap": 31.6,
+   "speed": 10.1,
+   "root": 4.4,
+   "pen": 0.174,
+   "end_vel": 0.27,
+   "contact_min": 0.003,
+   "dt": 0.0667
+  }
+ },
+ "motion_100_80B62F59_E20F5B51": {
+  "name": "Waist Lock Grab & Lockup (2k22)",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.22m"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": 0,
+   "snap": 14.6,
+   "speed": 6.2,
+   "root": 2.1,
+   "pen": 0.217,
+   "end_vel": 0.93,
+   "contact_min": 0.004,
+   "dt": 0.0667
+  }
+ },
+ "motion_100_80B93559_E215E651": {
+  "name": "Waist Lock Grab & Lockup (2k22)",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.24m"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": 0,
+   "snap": 21.8,
+   "speed": 5.2,
+   "root": 2.5,
+   "pen": 0.239,
+   "end_vel": 2.47,
+   "contact_min": 0.006,
+   "dt": 0.0667
+  }
+ },
+ "motion_100_80C3C859_E21CF251": {
+  "name": "Waist Lock Grab & Lockup (2k22)",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": 0,
+   "snap": 32.5,
+   "speed": 9.0,
+   "root": 7.6,
+   "pen": 0.1,
+   "end_vel": 0.67,
+   "contact_min": 0.004,
+   "dt": 0.0667
+  }
+ },
+ "motion_100_80C6CC59_80BCBA59": {
+  "name": "Waist Lock Grab & Lockup (2k22)",
+  "pass_": false,
+  "fails": [
+   "body-penetration 0.27m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.27m"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": 0,
+   "snap": 33.0,
+   "speed": 9.7,
+   "root": 7.0,
+   "pen": 0.267,
+   "end_vel": 0.13,
+   "contact_min": 0.009,
+   "dt": 0.0667
+  }
+ },
+ "motion_100_80C6CD59_80CA3859": {
+  "name": "Waist Lock Grab & Lockup (2k22)",
+  "pass_": false,
+  "fails": [
+   "root-jump 12.1m/s",
+   "body-penetration 0.26m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.26m"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": 0,
+   "snap": 35.6,
+   "speed": 13.3,
+   "root": 12.1,
+   "pen": 0.26,
+   "end_vel": 0.98,
+   "contact_min": 0.007,
+   "dt": 0.0667
+  }
+ },
+ "motion_100_80CDB959_80C03959": {
+  "name": "Waist Lock Grab & Lockup (2k22)",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.20m"
+  ],
+  "metrics": {
+   "bone": 1.01,
+   "floor": 0,
+   "snap": 17.2,
+   "speed": 1.9,
+   "root": 1.0,
+   "pen": 0.202,
+   "end_vel": 0.8,
+   "contact_min": 0.003,
+   "dt": 0.0667
+  }
+ },
+ "motion_100_CFD89351_7061FB59": {
+  "name": "Waist Lock Grab & Lockup (2k22)",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.20m"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": 0,
+   "snap": 8.9,
+   "speed": 5.0,
+   "root": 0.9,
+   "pen": 0.2,
+   "end_vel": 0.36,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_100_CFD89451_7061FA59": {
+  "name": "Waist Lock Grab & Lockup (2k22)",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": 0,
+   "snap": 8.9,
+   "speed": 5.0,
+   "root": 0.9,
+   "pen": 0.207,
+   "end_vel": 0.36,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_100_CFE60C51_70546259": {
+  "name": "Waist Lock Grab & Lockup (2k22)",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": 0,
+   "snap": 22.0,
+   "speed": 7.0,
+   "root": 4.0,
+   "pen": 0.138,
+   "end_vel": 0.3,
+   "contact_min": 0.022,
+   "dt": 0.0667
+  }
+ },
+ "motion_100_CFE98E51_CFE99051": {
+  "name": "Waist Lock Grab & Lockup (2k22)",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.17m"
+  ],
+  "metrics": {
+   "bone": 1.07,
+   "floor": 0,
+   "snap": 22.2,
+   "speed": 6.4,
+   "root": 2.9,
+   "pen": 0.172,
+   "end_vel": 0.03,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_100_E204E251_80C03859": {
+  "name": "Waist Lock Grab & Lockup (2k22)",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": 0,
+   "snap": 2.9,
+   "speed": 1.3,
+   "root": 0.7,
+   "pen": 0.041,
+   "end_vel": 0.48,
+   "contact_min": 0.086,
+   "dt": 0.0667
+  }
+ },
+ "motion_100_E2087351_80BCB759": {
+  "name": "Waist Lock Grab & Lockup (2k22)",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.16m",
+   "floor dip -0.09m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": -0.092,
+   "snap": 34.3,
+   "speed": 8.9,
+   "root": 5.8,
+   "pen": 0.161,
+   "end_vel": 0.26,
+   "contact_min": 0.007,
+   "dt": 0.0667
+  }
+ },
+ "motion_100_E215E451_E2196D51": {
+  "name": "Waist Lock Grab & Lockup (2k22)",
+  "pass_": false,
+  "fails": [
+   "body-penetration 0.28m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.28m"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": 0,
+   "snap": 24.5,
+   "speed": 9.0,
+   "root": 3.4,
+   "pen": 0.284,
+   "end_vel": 0.64,
+   "contact_min": 0.005,
+   "dt": 0.0667
+  }
+ },
+ "motion_100_E215E551_E215E751": {
+  "name": "Waist Lock Grab & Lockup (2k22)",
+  "pass_": false,
+  "fails": [
+   "body-penetration 0.31m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.31m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": 0,
+   "snap": 7.7,
+   "speed": 4.6,
+   "root": 1.1,
+   "pen": 0.31,
+   "end_vel": 0.34,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_100_E21CF351_80C3C759": {
+  "name": "Waist Lock Grab & Lockup (2k22)",
+  "pass_": false,
+  "fails": [
+   "root-jump 10.4m/s"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": 0,
+   "snap": 31.3,
+   "speed": 13.9,
+   "root": 10.4,
+   "pen": 0.096,
+   "end_vel": 0.16,
+   "contact_min": 0.021,
+   "dt": 0.0667
+  }
+ },
+ "motion_101_9C3C533F_FBD50D37": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.19m",
+   "floor dip -0.03m"
+  ],
+  "metrics": {
+   "bone": 1.09,
+   "floor": -0.025,
+   "snap": 38.2,
+   "speed": 11.1,
+   "root": 5.7,
+   "pen": 0.194,
+   "end_vel": 0.08,
+   "contact_min": 0.006,
+   "dt": 0.0667
+  }
+ },
+ "motion_101_9C3C563F_FBD50A37": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": 0,
+   "snap": 29.0,
+   "speed": 9.4,
+   "root": 7.5,
+   "pen": 0.054,
+   "end_vel": 0.59,
+   "contact_min": 0.065,
+   "dt": 0.0667
+  }
+ },
+ "motion_101_9C4D543F_FBDF7C37": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": 0,
+   "snap": 22.7,
+   "speed": 6.5,
+   "root": 1.5,
+   "pen": 0.089,
+   "end_vel": 0.02,
+   "contact_min": 0.024,
+   "dt": 0.0667
+  }
+ },
+ "motion_101_E9A52E37_8A2E953F": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": 0,
+   "snap": 16.7,
+   "speed": 4.5,
+   "root": 1.3,
+   "pen": 0.075,
+   "end_vel": 1.89,
+   "contact_min": 0.029,
+   "dt": 0.0667
+  }
+ },
+ "motion_101_E9A52F37_8A2E963F": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": 0,
+   "snap": 16.7,
+   "speed": 4.5,
+   "root": 1.3,
+   "pen": 0.075,
+   "end_vel": 1.89,
+   "contact_min": 0.029,
+   "dt": 0.0667
+  }
+ },
+ "motion_101_FBDBF637_9C35CA3F": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": 0,
+   "snap": 17.4,
+   "speed": 7.1,
+   "root": 1.5,
+   "pen": 0.109,
+   "end_vel": 2.15,
+   "contact_min": 0.008,
+   "dt": 0.0667
+  }
+ },
+ "motion_101_FBE28037_9C4A4C3F": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.20m"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": 0,
+   "snap": 29.5,
+   "speed": 8.0,
+   "root": 6.6,
+   "pen": 0.203,
+   "end_vel": 0.48,
+   "contact_min": 0.004,
+   "dt": 0.0667
+  }
+ },
+ "motion_101_FBE28237_9C4A4E3F": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.16m"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": 0,
+   "snap": 29.4,
+   "speed": 8.3,
+   "root": 6.9,
+   "pen": 0.164,
+   "end_vel": 0.46,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_101_FBE98E37_9C43623F": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": 0,
+   "snap": 12.4,
+   "speed": 4.0,
+   "root": 2.3,
+   "pen": 0.07,
+   "end_vel": 0.02,
+   "contact_min": 0.047,
+   "dt": 0.0667
+  }
+ },
+ "motion_101_FBE99037_9C43643F": {
+  "name": "motion 101",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.20m"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": 0,
+   "snap": 15.7,
+   "speed": 5.4,
+   "root": 2.5,
+   "pen": 0.2,
+   "end_vel": 1.32,
+   "contact_min": 0.01,
+   "dt": 0.0667
+  }
+ },
+ "motion_102_1EAC694C_D4372164": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": 0,
+   "snap": 27.1,
+   "speed": 8.7,
+   "root": 2.2,
+   "pen": 0.036,
+   "end_vel": 0.03,
+   "contact_min": 0.138,
+   "dt": 0.0667
+  }
+ },
+ "motion_102_D4301764_1EB3574C": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.17m"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": 0,
+   "snap": 15.2,
+   "speed": 6.7,
+   "root": 3.4,
+   "pen": 0.169,
+   "end_vel": 0.66,
+   "contact_min": 0.008,
+   "dt": 0.0667
+  }
+ },
+ "motion_102_D4339B64_1EAFEF4C": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.20m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": 0,
+   "snap": 19.2,
+   "speed": 6.7,
+   "root": 6.0,
+   "pen": 0.199,
+   "end_vel": 0.05,
+   "contact_min": 0.004,
+   "dt": 0.0667
+  }
+ },
+ "motion_102_D43AA764_1EA9634C": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": 0,
+   "snap": 25.3,
+   "speed": 6.8,
+   "root": 5.6,
+   "pen": 0.117,
+   "end_vel": 0.81,
+   "contact_min": 0.004,
+   "dt": 0.0667
+  }
+ },
+ "motion_102_D43AA964_1EA9654C": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": 0,
+   "snap": 25.3,
+   "speed": 6.8,
+   "root": 5.6,
+   "pen": 0.118,
+   "end_vel": 0.89,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_102_D4413364_1EBD674C": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": 0,
+   "snap": 25.5,
+   "speed": 9.6,
+   "root": 7.6,
+   "pen": 0.098,
+   "end_vel": 1.35,
+   "contact_min": 0.029,
+   "dt": 0.0667
+  }
+ },
+ "motion_102_D4449E64_1EBA5C4C": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": 0,
+   "snap": 39.3,
+   "speed": 13.4,
+   "root": 6.4,
+   "pen": 0.139,
+   "end_vel": 0.03,
+   "contact_min": 0.018,
+   "dt": 0.0667
+  }
+ },
+ "motion_102_D4481D64_1EB6D94C": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.06m"
+  ],
+  "metrics": {
+   "bone": 1.08,
+   "floor": -0.063,
+   "snap": 40.7,
+   "speed": 10.2,
+   "root": 3.2,
+   "pen": 0.143,
+   "end_vel": 0.17,
+   "contact_min": 0.003,
+   "dt": 0.0667
+  }
+ },
+ "motion_102_D4481E64_1EB6DC4C": {
+  "name": "TBD",
+  "pass_": false,
+  "fails": [
+   "root-jump 10.6m/s"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.19m"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": 0,
+   "snap": 37.2,
+   "speed": 11.7,
+   "root": 10.6,
+   "pen": 0.19,
+   "end_vel": 0.55,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_102_D4481F64_1EB6DB4C": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.04m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": -0.042,
+   "snap": 35.7,
+   "speed": 9.9,
+   "root": 6.8,
+   "pen": 0.11,
+   "end_vel": 0.43,
+   "contact_min": 0.089,
+   "dt": 0.0667
+  }
+ },
+ "motion_102_D4559764_1E8DD34C": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.19m"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": 0,
+   "snap": 15.6,
+   "speed": 8.2,
+   "root": 5.0,
+   "pen": 0.194,
+   "end_vel": 0.56,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_102_E670EF64_30CBA74C": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": 0,
+   "snap": 18.7,
+   "speed": 2.8,
+   "root": 1.0,
+   "pen": 0.131,
+   "end_vel": 2.02,
+   "contact_min": 0.029,
+   "dt": 0.0667
+  }
+ },
+ "motion_102_E670F064_30CBA64C": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": 0,
+   "snap": 18.7,
+   "speed": 2.8,
+   "root": 1.0,
+   "pen": 0.131,
+   "end_vel": 2.02,
+   "contact_min": 0.029,
+   "dt": 0.0667
+  }
+ },
+ "motion_103_696316C1_9DD347A9": {
+  "name": "TBD",
+  "pass_": false,
+  "fails": [
+   "end-unsettled 3.6m/s"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": 0,
+   "snap": 16.7,
+   "speed": 7.4,
+   "root": 2.3,
+   "pen": 0.21,
+   "end_vel": 3.61,
+   "contact_min": 0.007,
+   "dt": 0.0667
+  }
+ },
+ "motion_103_6970ACC1_9DE440A9": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": 0,
+   "snap": 23.1,
+   "speed": 8.2,
+   "root": 2.5,
+   "pen": 0.207,
+   "end_vel": 1.36,
+   "contact_min": 0.003,
+   "dt": 0.0667
+  }
+ },
+ "motion_103_6970AEC1_9DE442A9": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": 0,
+   "snap": 35.8,
+   "speed": 7.0,
+   "root": 1.7,
+   "pen": 0.103,
+   "end_vel": 0.47,
+   "contact_min": 0.104,
+   "dt": 0.0667
+  }
+ },
+ "motion_103_697414C1_9DE0BCA9": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": 0,
+   "snap": 18.6,
+   "speed": 3.6,
+   "root": 1.2,
+   "pen": 0.118,
+   "end_vel": 0.03,
+   "contact_min": 0.067,
+   "dt": 0.0667
+  }
+ },
+ "motion_103_697799C1_9DDD37A9": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": 0,
+   "snap": 29.0,
+   "speed": 9.5,
+   "root": 5.2,
+   "pen": 0.133,
+   "end_vel": 1.17,
+   "contact_min": 0.027,
+   "dt": 0.0667
+  }
+ },
+ "motion_103_9DCFBEA9_6969A2C1": {
+  "name": "TBD",
+  "pass_": false,
+  "fails": [
+   "root-jump 13.7m/s"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.17m"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": 0,
+   "snap": 19.6,
+   "speed": 15.5,
+   "root": 13.7,
+   "pen": 0.169,
+   "end_vel": 1.17,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_103_9DCFC2A9_6969A6C1": {
+  "name": "TBD",
+  "pass_": false,
+  "fails": [
+   "body-penetration 0.28m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.28m",
+   "floor dip -0.04m"
+  ],
+  "metrics": {
+   "bone": 1.1,
+   "floor": -0.042,
+   "snap": 24.5,
+   "speed": 8.5,
+   "root": 4.3,
+   "pen": 0.283,
+   "end_vel": 0.38,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_103_9DCFC4A9_6969A8C1": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.22m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": -0.011,
+   "snap": 37.0,
+   "speed": 12.3,
+   "root": 5.6,
+   "pen": 0.223,
+   "end_vel": 0.25,
+   "contact_min": 0.005,
+   "dt": 0.0667
+  }
+ },
+ "motion_103_9DDD38A9_69779AC1": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": 0,
+   "snap": 21.1,
+   "speed": 7.9,
+   "root": 5.8,
+   "pen": 0.112,
+   "end_vel": 0.55,
+   "contact_min": 0.085,
+   "dt": 0.0667
+  }
+ },
+ "motion_103_9DE74AA9_6970ADC1": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.20m"
+  ],
+  "metrics": {
+   "bone": 1.16,
+   "floor": 0,
+   "snap": 28.2,
+   "speed": 8.1,
+   "root": 5.0,
+   "pen": 0.203,
+   "end_vel": 1.5,
+   "contact_min": 0.009,
+   "dt": 0.0667
+  }
+ },
+ "motion_103_AFAE09A9_79DFF3C1": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": 0,
+   "snap": 8.2,
+   "speed": 1.7,
+   "root": 0.9,
+   "pen": 0.095,
+   "end_vel": 0.26,
+   "contact_min": 0.084,
+   "dt": 0.0667
+  }
+ },
+ "motion_103_AFAE0AA9_79DFF2C1": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": 0,
+   "snap": 8.2,
+   "speed": 1.7,
+   "root": 0.9,
+   "pen": 0.095,
+   "end_vel": 0.26,
+   "contact_min": 0.084,
+   "dt": 0.0667
+  }
+ },
+ "motion_1056_51BCBEA9_9BC58692": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.16m",
+   "floor dip -0.08m"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": -0.083,
+   "snap": 16.5,
+   "speed": 8.2,
+   "root": 3.6,
+   "pen": 0.164,
+   "end_vel": 0.51,
+   "contact_min": 0.011,
+   "dt": 0.0667
+  }
+ },
+ "motion_1056_A4CE2992_48B41BA9": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.22m",
+   "floor dip -0.10m"
+  ],
+  "metrics": {
+   "bone": 1.09,
+   "floor": -0.098,
+   "snap": 18.8,
+   "speed": 6.3,
+   "root": 4.7,
+   "pen": 0.224,
+   "end_vel": 0.02,
+   "contact_min": 0.019,
+   "dt": 0.0667
+  }
+ },
+ "motion_1103_A6BC855C_6BF9B365": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.19m"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": -0.012,
+   "snap": 19.0,
+   "speed": 7.7,
+   "root": 4.1,
+   "pen": 0.189,
+   "end_vel": 0.03,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_1103_AE1FA05C_64969865": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": -0.006,
+   "snap": 22.0,
+   "speed": 6.4,
+   "root": 4.4,
+   "pen": 0.058,
+   "end_vel": 0.06,
+   "contact_min": 0.102,
+   "dt": 0.0667
+  }
+ },
+ "motion_1154_0DE9BBCF_6E5D33D6": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": 0,
+   "snap": 12.1,
+   "speed": 3.0,
+   "root": 1.3,
+   "pen": 0.145,
+   "end_vel": 1.95,
+   "contact_min": 0.01,
+   "dt": 0.0667
+  }
+ },
+ "motion_1154_0DED41CF_6E59CDD6": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.20m",
+   "floor dip -0.08m"
+  ],
+  "metrics": {
+   "bone": 1.11,
+   "floor": -0.084,
+   "snap": 15.7,
+   "speed": 9.2,
+   "root": 2.2,
+   "pen": 0.2,
+   "end_vel": 0.0,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_1154_6E59CBD6_0DED3FCF": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.10m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": -0.098,
+   "snap": 18.7,
+   "speed": 6.0,
+   "root": 4.8,
+   "pen": 0.107,
+   "end_vel": 0.75,
+   "contact_min": 0.01,
+   "dt": 0.0667
+  }
+ },
+ "motion_1281_144677B4_5F8909AB": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.01,
+   "floor": 0,
+   "snap": 1.6,
+   "speed": 0.4,
+   "root": 0.2,
+   "pen": 0,
+   "end_vel": 0.26,
+   "contact_min": 0.16,
+   "dt": 0.0667
+  }
+ },
+ "motion_1284_048B9D4C_BB329755": {
+  "name": "Spear vs Double Stacked Opp in Corner",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.07,
+   "floor": 0,
+   "snap": 5.8,
+   "speed": 2.0,
+   "root": 0.6,
+   "pen": 0.09,
+   "end_vel": 0.04,
+   "contact_min": 0.048,
+   "dt": 0.0667
+  }
+ },
+ "motion_134_384414CE_730DB2C5": {
+  "name": "Apron \"Breaker\"",
+  "pass_": false,
+  "fails": [
+   "body-penetration 0.25m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.25m",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.12,
+   "floor": -0.046,
+   "snap": 28.6,
+   "speed": 12.0,
+   "root": 4.1,
+   "pen": 0.252,
+   "end_vel": 0.01,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_1901_271BA153_64A1EE3A": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.20m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": 0,
+   "snap": 16.8,
+   "speed": 6.5,
+   "root": 2.0,
+   "pen": 0.205,
+   "end_vel": 0.86,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_1901_40AF1C53_76542C3A": {
+  "name": "TBD",
+  "pass_": false,
+  "fails": [
+   "root-jump 10.2m/s",
+   "body-penetration 0.28m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.28m"
+  ],
+  "metrics": {
+   "bone": 1.1,
+   "floor": -0.006,
+   "snap": 38.2,
+   "speed": 10.9,
+   "root": 10.2,
+   "pen": 0.281,
+   "end_vel": 0.12,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_1901_40AF1D53_76542B3A": {
+  "name": "TBD",
+  "pass_": false,
+  "fails": [
+   "root-jump 13.1m/s",
+   "body-penetration 0.27m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.27m"
+  ],
+  "metrics": {
+   "bone": 1.1,
+   "floor": -0.002,
+   "snap": 35.1,
+   "speed": 13.8,
+   "root": 13.1,
+   "pen": 0.271,
+   "end_vel": 0.24,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_1901_6497DC3A_30324053": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.16m"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": 0,
+   "snap": 29.7,
+   "speed": 8.3,
+   "root": 6.9,
+   "pen": 0.163,
+   "end_vel": 0.47,
+   "contact_min": 0.004,
+   "dt": 0.0667
+  }
+ },
+ "motion_1901_649B5D3A_302EBF53": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": 0,
+   "snap": 16.3,
+   "speed": 6.4,
+   "root": 1.3,
+   "pen": 0.117,
+   "end_vel": 1.35,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_1901_649B603A_302EBA53": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": 0,
+   "snap": 16.9,
+   "speed": 4.5,
+   "root": 1.3,
+   "pen": 0.072,
+   "end_vel": 1.89,
+   "contact_min": 0.036,
+   "dt": 0.0667
+  }
+ },
+ "motion_1901_649B613A_302EBB53": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": 0,
+   "snap": 16.9,
+   "speed": 4.5,
+   "root": 1.3,
+   "pen": 0.069,
+   "end_vel": 1.89,
+   "contact_min": 0.044,
+   "dt": 0.0667
+  }
+ },
+ "motion_1901_649B623A_302EB853": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": 0,
+   "snap": 16.7,
+   "speed": 4.5,
+   "root": 1.3,
+   "pen": 0.072,
+   "end_vel": 1.89,
+   "contact_min": 0.036,
+   "dt": 0.0667
+  }
+ },
+ "motion_1901_6DAE123A_271BA253": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.23m"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": 0,
+   "snap": 19.7,
+   "speed": 6.8,
+   "root": 1.4,
+   "pen": 0.226,
+   "end_vel": 0.47,
+   "contact_min": 0.003,
+   "dt": 0.0667
+  }
+ },
+ "motion_1902_3003293A_E4C03543": {
+  "name": "TBD",
+  "pass_": false,
+  "fails": [
+   "body-penetration 0.26m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.26m"
+  ],
+  "metrics": {
+   "bone": 1.13,
+   "floor": 0,
+   "snap": 18.6,
+   "speed": 7.3,
+   "root": 5.0,
+   "pen": 0.264,
+   "end_vel": 0.19,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_1902_400C783A_F53CF143": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.19m"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": 0,
+   "snap": 4.8,
+   "speed": 3.4,
+   "root": 0.3,
+   "pen": 0.193,
+   "end_vel": 0.6,
+   "contact_min": 0.014,
+   "dt": 0.0667
+  }
+ },
+ "motion_1902_400C793A_F53CEE43": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.19m"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": 0,
+   "snap": 4.8,
+   "speed": 3.4,
+   "root": 0.3,
+   "pen": 0.193,
+   "end_vel": 0.6,
+   "contact_min": 0.014,
+   "dt": 0.0667
+  }
+ },
+ "motion_1902_400C7C3A_F53CF243": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.17m"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": 0,
+   "snap": 10.0,
+   "speed": 2.6,
+   "root": 0.9,
+   "pen": 0.169,
+   "end_vel": 0.55,
+   "contact_min": 0.038,
+   "dt": 0.0667
+  }
+ },
+ "motion_1902_4016883A_F532FE43": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": 0,
+   "snap": 20.5,
+   "speed": 4.7,
+   "root": 3.5,
+   "pen": 0.098,
+   "end_vel": 0.17,
+   "contact_min": 0.007,
+   "dt": 0.0667
+  }
+ },
+ "motion_1902_401A0F3A_F54A8743": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": 0,
+   "snap": 54.4,
+   "speed": 7.0,
+   "root": 1.5,
+   "pen": 0.083,
+   "end_vel": 0.37,
+   "contact_min": 0.077,
+   "dt": 0.0667
+  }
+ },
+ "motion_1902_F532FD43_4016893A": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": 0,
+   "snap": 22.1,
+   "speed": 8.7,
+   "root": 6.6,
+   "pen": 0.211,
+   "end_vel": 0.42,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_1902_F5330143_40168D3A": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m"
+  ],
+  "metrics": {
+   "bone": 1.12,
+   "floor": 0,
+   "snap": 20.8,
+   "speed": 4.7,
+   "root": 4.4,
+   "pen": 0.214,
+   "end_vel": 0.41,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_1902_F5368343_4013033A": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.16m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": 0,
+   "snap": 20.7,
+   "speed": 6.2,
+   "root": 1.4,
+   "pen": 0.165,
+   "end_vel": 0.81,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_1902_F53CEF43_400C773A": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": 0,
+   "snap": 4.4,
+   "speed": 1.4,
+   "root": 0.4,
+   "pen": 0.09,
+   "end_vel": 0.39,
+   "contact_min": 0.117,
+   "dt": 0.0667
+  }
+ },
+ "motion_1911_0AA1A722_BFBE1B2B": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": 0,
+   "snap": 29.1,
+   "speed": 9.4,
+   "root": 5.3,
+   "pen": 0.134,
+   "end_vel": 0.0,
+   "contact_min": 0.026,
+   "dt": 0.0667
+  }
+ },
+ "motion_1911_AF4ED62B_F8D76022": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.16m"
+  ],
+  "metrics": {
+   "bone": 1.12,
+   "floor": 0,
+   "snap": 32.9,
+   "speed": 8.1,
+   "root": 4.1,
+   "pen": 0.165,
+   "end_vel": 0.92,
+   "contact_min": 0.015,
+   "dt": 0.0667
+  }
+ },
+ "motion_1911_BFC1212B_0A9E2122": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.19m"
+  ],
+  "metrics": {
+   "bone": 1.09,
+   "floor": 0,
+   "snap": 30.2,
+   "speed": 7.7,
+   "root": 1.3,
+   "pen": 0.195,
+   "end_vel": 0.33,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_1911_BFC4A82B_0A9A9A22": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": 0,
+   "snap": 12.1,
+   "speed": 4.4,
+   "root": 2.5,
+   "pen": 0.063,
+   "end_vel": 0.07,
+   "contact_min": 0.144,
+   "dt": 0.0667
+  }
+ },
+ "motion_1911_BFC80C2B_0A971622": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": 0,
+   "snap": 8.2,
+   "speed": 1.7,
+   "root": 0.9,
+   "pen": 0.095,
+   "end_vel": 0.26,
+   "contact_min": 0.084,
+   "dt": 0.0667
+  }
+ },
+ "motion_1911_BFC80D2B_0A971722": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": 0,
+   "snap": 8.2,
+   "speed": 1.7,
+   "root": 0.9,
+   "pen": 0.091,
+   "end_vel": 0.26,
+   "contact_min": 0.091,
+   "dt": 0.0667
+  }
+ },
+ "motion_1911_BFC80F2B_0A971522": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": 0,
+   "snap": 8.2,
+   "speed": 1.7,
+   "root": 0.9,
+   "pen": 0.098,
+   "end_vel": 0.26,
+   "contact_min": 0.078,
+   "dt": 0.0667
+  }
+ },
+ "motion_1911_BFC8102B_0A971A22": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.19m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": 0,
+   "snap": 14.4,
+   "speed": 6.1,
+   "root": 1.5,
+   "pen": 0.193,
+   "end_vel": 0.75,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_1911_F8D75E22_AF4ED42B": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.19m",
+   "floor dip -0.04m"
+  ],
+  "metrics": {
+   "bone": 1.11,
+   "floor": -0.045,
+   "snap": 38.7,
+   "speed": 10.2,
+   "root": 3.8,
+   "pen": 0.188,
+   "end_vel": 0.45,
+   "contact_min": 0.003,
+   "dt": 0.0667
+  }
+ },
+ "motion_1912_09DE3150_3F90D738": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.20m",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.11,
+   "floor": -0.051,
+   "snap": 32.2,
+   "speed": 7.7,
+   "root": 4.6,
+   "pen": 0.196,
+   "end_vel": 0.41,
+   "contact_min": 0.004,
+   "dt": 0.0667
+  }
+ },
+ "motion_1912_2DD80E38_F95DEE50": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.23m",
+   "floor dip -0.06m"
+  ],
+  "metrics": {
+   "bone": 1.07,
+   "floor": -0.064,
+   "snap": 30.5,
+   "speed": 10.3,
+   "root": 0.9,
+   "pen": 0.23,
+   "end_vel": 0.79,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_1912_F9617050_2DD48C38": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.08m"
+  ],
+  "metrics": {
+   "bone": 1.13,
+   "floor": -0.083,
+   "snap": 42.2,
+   "speed": 9.7,
+   "root": 7.9,
+   "pen": 0.153,
+   "end_vel": 0.11,
+   "contact_min": 0.008,
+   "dt": 0.0667
+  }
+ },
+ "motion_1912_F964DA50_2DD18238": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.19m",
+   "floor dip -0.06m"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": -0.055,
+   "snap": 3.9,
+   "speed": 1.0,
+   "root": 0.3,
+   "pen": 0.193,
+   "end_vel": 0.43,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_1912_F964DF50_2DD17D38": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.23m",
+   "floor dip -0.06m"
+  ],
+  "metrics": {
+   "bone": 1.07,
+   "floor": -0.058,
+   "snap": 14.7,
+   "speed": 4.7,
+   "root": 1.0,
+   "pen": 0.23,
+   "end_vel": 0.23,
+   "contact_min": 0.003,
+   "dt": 0.0667
+  }
+ },
+ "motion_1913_AE4BD594_CD564DAF": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.18m",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": -0.05,
+   "snap": 4.1,
+   "speed": 1.5,
+   "root": 0.3,
+   "pen": 0.184,
+   "end_vel": 0.3,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_1913_AE4BD894_CD564AAF": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.18m",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.08,
+   "floor": -0.053,
+   "snap": 10.8,
+   "speed": 4.2,
+   "root": 0.9,
+   "pen": 0.183,
+   "end_vel": 0.32,
+   "contact_min": 0.006,
+   "dt": 0.0667
+  }
+ },
+ "motion_1913_BEC1AA95_DF198CAF": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": -0.049,
+   "snap": 25.3,
+   "speed": 7.2,
+   "root": 3.1,
+   "pen": 0.211,
+   "end_vel": 2.39,
+   "contact_min": 0.005,
+   "dt": 0.0667
+  }
+ },
+ "motion_1913_CD4F41AF_AE526194": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.18m",
+   "floor dip -0.07m"
+  ],
+  "metrics": {
+   "bone": 1.08,
+   "floor": -0.073,
+   "snap": 11.9,
+   "speed": 10.0,
+   "root": 0.8,
+   "pen": 0.184,
+   "end_vel": 0.37,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_1913_CD564BAF_AE4BD494": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.20m",
+   "floor dip -0.06m"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": -0.061,
+   "snap": 2.8,
+   "speed": 1.5,
+   "root": 0.3,
+   "pen": 0.204,
+   "end_vel": 0.83,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_1913_CD564EAF_AE4BD394": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.20m",
+   "floor dip -0.06m"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": -0.061,
+   "snap": 2.8,
+   "speed": 1.5,
+   "root": 0.3,
+   "pen": 0.204,
+   "end_vel": 0.83,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_1921_737AFC33_3A64D43C": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.18m"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": 0,
+   "snap": 12.4,
+   "speed": 5.4,
+   "root": 4.3,
+   "pen": 0.178,
+   "end_vel": 1.78,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_1921_7C8DAC33_3152243C": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": 0,
+   "snap": 18.7,
+   "speed": 2.8,
+   "root": 1.0,
+   "pen": 0.131,
+   "end_vel": 2.02,
+   "contact_min": 0.029,
+   "dt": 0.0667
+  }
+ },
+ "motion_1921_7C8DAD33_3152233C": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": 0,
+   "snap": 18.4,
+   "speed": 2.8,
+   "root": 1.0,
+   "pen": 0.097,
+   "end_vel": 2.02,
+   "contact_min": 0.063,
+   "dt": 0.0667
+  }
+ },
+ "motion_1921_7C8DAE33_3152263C": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": 0,
+   "snap": 18.4,
+   "speed": 2.8,
+   "root": 1.0,
+   "pen": 0.097,
+   "end_vel": 2.02,
+   "contact_min": 0.063,
+   "dt": 0.0667
+  }
+ },
+ "motion_1921_7C8DB133_3152273C": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.19m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": 0,
+   "snap": 12.5,
+   "speed": 4.5,
+   "root": 1.1,
+   "pen": 0.194,
+   "end_vel": 0.57,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_1921_7C913233_314E9E3C": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": 0,
+   "snap": 25.3,
+   "speed": 6.8,
+   "root": 5.6,
+   "pen": 0.122,
+   "end_vel": 0.81,
+   "contact_min": 0.005,
+   "dt": 0.0667
+  }
+ },
+ "motion_1921_7C94B833_314B183C": {
+  "name": "TBD",
+  "pass_": false,
+  "fails": [
+   "body-penetration 0.24m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.24m"
+  ],
+  "metrics": {
+   "bone": 1.1,
+   "floor": 0,
+   "snap": 12.3,
+   "speed": 8.2,
+   "root": 1.9,
+   "pen": 0.242,
+   "end_vel": 1.46,
+   "contact_min": 0.006,
+   "dt": 0.0667
+  }
+ },
+ "motion_1921_7C982233_3147963C": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.04m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": -0.041,
+   "snap": 35.5,
+   "speed": 9.8,
+   "root": 3.7,
+   "pen": 0.081,
+   "end_vel": 0.48,
+   "contact_min": 0.104,
+   "dt": 0.0667
+  }
+ },
+ "motion_1921_7CA5B633_31552A3C": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.19m"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": 0,
+   "snap": 15.3,
+   "speed": 8.2,
+   "root": 5.0,
+   "pen": 0.194,
+   "end_vel": 0.56,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_1922_A1CD27A4_5757DFBC": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.22m",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": -0.051,
+   "snap": 2.9,
+   "speed": 2.2,
+   "root": 0.2,
+   "pen": 0.219,
+   "end_vel": 0.65,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_1922_A1CD28A4_698EAABC": {
+  "name": "TBD",
+  "pass_": false,
+  "fails": [
+   "body-penetration 0.30m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.30m",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.1,
+   "floor": -0.049,
+   "snap": 13.4,
+   "speed": 6.1,
+   "root": 1.2,
+   "pen": 0.301,
+   "end_vel": 0.65,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_1923_D48A88A0_C9E3C885": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m",
+   "floor dip -0.08m"
+  ],
+  "metrics": {
+   "bone": 1.12,
+   "floor": -0.078,
+   "snap": 7.3,
+   "speed": 8.6,
+   "root": 0.9,
+   "pen": 0.208,
+   "end_vel": 0.11,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_1923_D49192A0_C9DCDA85": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.16m",
+   "floor dip -0.04m"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": -0.038,
+   "snap": 4.5,
+   "speed": 0.9,
+   "root": 0.2,
+   "pen": 0.162,
+   "end_vel": 0.1,
+   "contact_min": 0.073,
+   "dt": 0.0667
+  }
+ },
+ "motion_1923_D49194A0_C9DCDC85": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.16m",
+   "floor dip -0.04m"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": -0.041,
+   "snap": 6.9,
+   "speed": 1.6,
+   "root": 0.2,
+   "pen": 0.161,
+   "end_vel": 0.19,
+   "contact_min": 0.06,
+   "dt": 0.0667
+  }
+ },
+ "motion_1923_D49195A0_C9DCDB85": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.16m",
+   "floor dip -0.04m"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": -0.038,
+   "snap": 4.5,
+   "speed": 0.9,
+   "root": 0.2,
+   "pen": 0.162,
+   "end_vel": 0.1,
+   "contact_min": 0.073,
+   "dt": 0.0667
+  }
+ },
+ "motion_1923_D49199A0_C9DCD785": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.22m",
+   "floor dip -0.09m"
+  ],
+  "metrics": {
+   "bone": 1.13,
+   "floor": -0.089,
+   "snap": 23.3,
+   "speed": 7.0,
+   "root": 1.0,
+   "pen": 0.216,
+   "end_vel": 0.52,
+   "contact_min": 0.005,
+   "dt": 0.0667
+  }
+ },
+ "motion_1930_ABD0502B_F63F0E13": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": 0,
+   "snap": 13.2,
+   "speed": 3.6,
+   "root": 2.1,
+   "pen": 0,
+   "end_vel": 0.16,
+   "contact_min": 0.299,
+   "dt": 0.0667
+  }
+ },
+ "motion_1930_ABD0512B_F63F0D13": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": 0,
+   "snap": 10.0,
+   "speed": 3.6,
+   "root": 2.2,
+   "pen": 0,
+   "end_vel": 0.09,
+   "contact_min": 0.316,
+   "dt": 0.0667
+  }
+ },
+ "motion_1931_7B24DA2F_99C9BE4A": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": 0,
+   "snap": 10.0,
+   "speed": 3.6,
+   "root": 2.2,
+   "pen": 0.1,
+   "end_vel": 0.09,
+   "contact_min": 0.015,
+   "dt": 0.0667
+  }
+ },
+ "motion_1931_7B24DB2F_99C9BD4A": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": 0,
+   "snap": 13.2,
+   "speed": 3.6,
+   "root": 2.2,
+   "pen": 0.107,
+   "end_vel": 0.16,
+   "contact_min": 0.003,
+   "dt": 0.0667
+  }
+ },
+ "motion_1931_99C6364A_7B24DC2F": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.08,
+   "floor": 0,
+   "snap": 6.8,
+   "speed": 4.0,
+   "root": 1.6,
+   "pen": 0.104,
+   "end_vel": 0.0,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_1931_99C9C04A_7B285E2F": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.08,
+   "floor": 0,
+   "snap": 6.8,
+   "speed": 4.0,
+   "root": 1.6,
+   "pen": 0.104,
+   "end_vel": 0.0,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_226_02ACB852_CD009A6A": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.24m"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": 0,
+   "snap": 40.6,
+   "speed": 9.0,
+   "root": 3.2,
+   "pen": 0.239,
+   "end_vel": 0.04,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_33000_EE8284CC_B8D668E4": {
+  "name": "Leg Drop 5",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.04m"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": -0.041,
+   "snap": 29.1,
+   "speed": 13.3,
+   "root": 6.1,
+   "pen": 0.155,
+   "end_vel": 0.48,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_33000_EE8285CC_B8D667E4": {
+  "name": "Leg Drop 5",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.08,
+   "floor": -0.009,
+   "snap": 33.9,
+   "speed": 12.4,
+   "root": 8.4,
+   "pen": 0.149,
+   "end_vel": 2.05,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_33002_4CA3605A_ACD94C60": {
+  "name": "Hogan Leg Drop - reversal",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m",
+   "floor dip -0.06m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": -0.058,
+   "snap": 17.3,
+   "speed": 6.4,
+   "root": 2.8,
+   "pen": 0.213,
+   "end_vel": 0.09,
+   "contact_min": 0.004,
+   "dt": 0.0667
+  }
+ },
+ "motion_33002_ACF4D960_4C88535A": {
+  "name": "Hogan Leg Drop - reversal",
+  "pass_": false,
+  "fails": [
+   "end-unsettled 4.0m/s"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": -0.016,
+   "snap": 15.9,
+   "speed": 7.9,
+   "root": 5.8,
+   "pen": 0.087,
+   "end_vel": 3.96,
+   "contact_min": 0.045,
+   "dt": 0.0667
+  }
+ },
+ "motion_33003_E19EAD1B_96C8B924": {
+  "name": "The Stomp 2",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": 0,
+   "snap": 16.0,
+   "speed": 6.0,
+   "root": 1.9,
+   "pen": 0.002,
+   "end_vel": 0.95,
+   "contact_min": 0.126,
+   "dt": 0.0667
+  }
+ },
+ "motion_33006_F71CE4E0_56B598D7": {
+  "name": "Leg Drop Bulldog",
+  "pass_": false,
+  "fails": [
+   "end-unsettled 7.7m/s"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.07,
+   "floor": 0,
+   "snap": 16.9,
+   "speed": 8.5,
+   "root": 4.9,
+   "pen": 0.159,
+   "end_vel": 7.65,
+   "contact_min": 0.021,
+   "dt": 0.0667
+  }
+ },
+ "motion_33008_57CB6150_A23A2B38": {
+  "name": "Old School",
+  "pass_": false,
+  "fails": [
+   "end-unsettled 4.0m/s"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": 0,
+   "snap": 26.2,
+   "speed": 7.7,
+   "root": 6.6,
+   "pen": 0.123,
+   "end_vel": 4.01,
+   "contact_min": 0.005,
+   "dt": 0.0667
+  }
+ },
+ "motion_33008_57CB6850_A23A2638": {
+  "name": "Old School",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": 0,
+   "snap": 24.8,
+   "speed": 7.2,
+   "root": 6.0,
+   "pen": 0.081,
+   "end_vel": 1.15,
+   "contact_min": 0.036,
+   "dt": 0.0667
+  }
+ },
+ "motion_33008_57CB6950_A23A2538": {
+  "name": "Old School",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": 0,
+   "snap": 23.6,
+   "speed": 7.2,
+   "root": 5.2,
+   "pen": 0.103,
+   "end_vel": 1.77,
+   "contact_min": 0.014,
+   "dt": 0.0667
+  }
+ },
+ "motion_33008_57CB6A50_A23A2838": {
+  "name": "Old School",
+  "pass_": false,
+  "fails": [
+   "end-unsettled 3.3m/s"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": 0,
+   "snap": 27.8,
+   "speed": 7.9,
+   "root": 6.9,
+   "pen": 0.128,
+   "end_vel": 3.25,
+   "contact_min": 0.014,
+   "dt": 0.0667
+  }
+ },
+ "motion_33008_57CB6B50_A23A2738": {
+  "name": "Old School",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": 0,
+   "snap": 26.0,
+   "speed": 11.0,
+   "root": 6.8,
+   "pen": 0.113,
+   "end_vel": 1.87,
+   "contact_min": 0.004,
+   "dt": 0.0667
+  }
+ },
+ "motion_33008_57CB6D50_A23A2938": {
+  "name": "Old School",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.17m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": 0,
+   "snap": 29.8,
+   "speed": 9.9,
+   "root": 8.0,
+   "pen": 0.167,
+   "end_vel": 1.62,
+   "contact_min": 0.012,
+   "dt": 0.0667
+  }
+ },
+ "motion_33008_57CB6F50_A23A1D38": {
+  "name": "Old School",
+  "pass_": false,
+  "fails": [
+   "end-unsettled 4.2m/s"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": 0,
+   "snap": 24.7,
+   "speed": 8.3,
+   "root": 6.3,
+   "pen": 0.142,
+   "end_vel": 4.2,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_33008_A23A2A38_57CB6C50": {
+  "name": "Old School",
+  "pass_": false,
+  "fails": [
+   "body-penetration 0.25m",
+   "end-unsettled 3.1m/s"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.25m"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": 0,
+   "snap": 27.8,
+   "speed": 10.6,
+   "root": 9.0,
+   "pen": 0.247,
+   "end_vel": 3.1,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_33008_A23A2C38_57CB6E50": {
+  "name": "Old School",
+  "pass_": false,
+  "fails": [
+   "body-penetration 0.25m",
+   "end-unsettled 3.2m/s"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.25m"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": 0,
+   "snap": 28.6,
+   "speed": 9.6,
+   "root": 8.4,
+   "pen": 0.248,
+   "end_vel": 3.16,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_33012_AF6CAD6D_E3D95555": {
+  "name": "Low-Angle Crossbody",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.18m",
+   "floor dip -0.03m"
+  ],
+  "metrics": {
+   "bone": 1.07,
+   "floor": -0.027,
+   "snap": 31.7,
+   "speed": 5.8,
+   "root": 2.0,
+   "pen": 0.18,
+   "end_vel": 1.47,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_33025_469F3CEF_91754EE6": {
+  "name": "Kinshasa 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.03m"
+  ],
+  "metrics": {
+   "bone": 1.0,
+   "floor": -0.029,
+   "snap": 0.9,
+   "speed": 0.2,
+   "root": 0.0,
+   "pen": 0.084,
+   "end_vel": 0.09,
+   "contact_min": 0.056,
+   "dt": 0.0667
+  }
+ },
+ "motion_33027_9610983A_CA09BA22": {
+  "name": "Wristlock Arm Drag 5",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": 0,
+   "snap": 17.0,
+   "speed": 6.2,
+   "root": 3.0,
+   "pen": 0.154,
+   "end_vel": 1.94,
+   "contact_min": 0.008,
+   "dt": 0.0667
+  }
+ },
+ "motion_33027_9610993A_CA09B622": {
+  "name": "Wristlock Arm Drag 5",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": 0,
+   "snap": 17.7,
+   "speed": 5.8,
+   "root": 4.6,
+   "pen": 0.083,
+   "end_vel": 2.34,
+   "contact_min": 0.044,
+   "dt": 0.0667
+  }
+ },
+ "motion_33027_96109A3A_CA09B722": {
+  "name": "Wristlock Arm Drag 5",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": 0,
+   "snap": 17.2,
+   "speed": 5.8,
+   "root": 5.0,
+   "pen": 0.082,
+   "end_vel": 2.07,
+   "contact_min": 0.045,
+   "dt": 0.0667
+  }
+ },
+ "motion_33027_96109C3A_CA09B822": {
+  "name": "Wristlock Arm Drag 5",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": 0,
+   "snap": 16.9,
+   "speed": 6.2,
+   "root": 5.0,
+   "pen": 0.029,
+   "end_vel": 2.07,
+   "contact_min": 0.113,
+   "dt": 0.0667
+  }
+ },
+ "motion_33027_96109E3A_CA09B422": {
+  "name": "Wristlock Arm Drag 5",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.17m"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": 0,
+   "snap": 20.0,
+   "speed": 5.7,
+   "root": 2.9,
+   "pen": 0.173,
+   "end_vel": 1.95,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_33027_CA09B322_9610953A": {
+  "name": "Wristlock Arm Drag 5",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.20m"
+  ],
+  "metrics": {
+   "bone": 1.08,
+   "floor": 0,
+   "snap": 17.5,
+   "speed": 5.8,
+   "root": 2.0,
+   "pen": 0.202,
+   "end_vel": 2.28,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_33028_061B96A2_BB4C8CAB": {
+  "name": "Hyperdrive 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.23m",
+   "floor dip -0.08m"
+  ],
+  "metrics": {
+   "bone": 1.07,
+   "floor": -0.081,
+   "snap": 41.8,
+   "speed": 10.2,
+   "root": 6.7,
+   "pen": 0.227,
+   "end_vel": 2.7,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_33028_061F18A2_BB4926AB": {
+  "name": "Hyperdrive 1",
+  "pass_": false,
+  "fails": [
+   "root-jump 12.8m/s",
+   "end-unsettled 4.8m/s"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.19m",
+   "floor dip -0.08m"
+  ],
+  "metrics": {
+   "bone": 1.07,
+   "floor": -0.077,
+   "snap": 29.4,
+   "speed": 14.8,
+   "root": 12.8,
+   "pen": 0.186,
+   "end_vel": 4.84,
+   "contact_min": 0.009,
+   "dt": 0.0667
+  }
+ },
+ "motion_33028_0625A7A2_BB421BAB": {
+  "name": "Hyperdrive 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.19m",
+   "floor dip -0.08m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": -0.076,
+   "snap": 22.6,
+   "speed": 8.5,
+   "root": 5.6,
+   "pen": 0.193,
+   "end_vel": 0.32,
+   "contact_min": 0.003,
+   "dt": 0.0667
+  }
+ },
+ "motion_33028_063A2BA2_BB2E17AB": {
+  "name": "Hyperdrive 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.23m",
+   "floor dip -0.07m"
+  ],
+  "metrics": {
+   "bone": 1.09,
+   "floor": -0.074,
+   "snap": 24.3,
+   "speed": 8.2,
+   "root": 6.2,
+   "pen": 0.231,
+   "end_vel": 0.58,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_33031_4FD19167_85EAB04E": {
+  "name": "Axe Kick 3",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.1,
+   "floor": 0,
+   "snap": 17.5,
+   "speed": 7.3,
+   "root": 1.6,
+   "pen": 0.142,
+   "end_vel": 2.63,
+   "contact_min": 0.017,
+   "dt": 0.0667
+  }
+ },
+ "motion_33031_85EAAD4E_4FD19267": {
+  "name": "Axe Kick 3",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.18m"
+  ],
+  "metrics": {
+   "bone": 1.09,
+   "floor": 0,
+   "snap": 21.6,
+   "speed": 6.5,
+   "root": 1.6,
+   "pen": 0.182,
+   "end_vel": 1.29,
+   "contact_min": 0.004,
+   "dt": 0.0667
+  }
+ },
+ "motion_33032_73B2D9F4_141A2DFC": {
+  "name": "Knee Smash/Basement Punch",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.08m"
+  ],
+  "metrics": {
+   "bone": 1.07,
+   "floor": -0.079,
+   "snap": 34.4,
+   "speed": 9.2,
+   "root": 8.5,
+   "pen": 0.055,
+   "end_vel": 2.15,
+   "contact_min": 0.097,
+   "dt": 0.0667
+  }
+ },
+ "motion_33032_73B2DAF4_141A28FC": {
+  "name": "Knee Smash/Basement Punch",
+  "pass_": false,
+  "fails": [
+   "root-jump 9.4m/s"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.08m"
+  ],
+  "metrics": {
+   "bone": 1.07,
+   "floor": -0.079,
+   "snap": 34.5,
+   "speed": 10.2,
+   "root": 9.4,
+   "pen": 0.071,
+   "end_vel": 2.12,
+   "contact_min": 0.071,
+   "dt": 0.0667
+  }
+ },
+ "motion_33032_73B2DDF4_141A29FC": {
+  "name": "Knee Smash/Basement Punch",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.08,
+   "floor": 0,
+   "snap": 14.3,
+   "speed": 6.2,
+   "root": 1.5,
+   "pen": 0.069,
+   "end_vel": 1.43,
+   "contact_min": 0.048,
+   "dt": 0.0667
+  }
+ },
+ "motion_33035_254CE4CE_F153C8E7": {
+  "name": "Hurricanrana Driver",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": 0,
+   "snap": 16.8,
+   "speed": 5.8,
+   "root": 1.9,
+   "pen": 0.114,
+   "end_vel": 0.21,
+   "contact_min": 0.043,
+   "dt": 0.0667
+  }
+ },
+ "motion_33037_37273F7B_37273E7B": {
+  "name": "Snapmare & Single Leg Dropkick 2",
+  "pass_": false,
+  "fails": [
+   "body-penetration 0.24m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.24m"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": 0,
+   "snap": 18.1,
+   "speed": 7.5,
+   "root": 4.6,
+   "pen": 0.245,
+   "end_vel": 2.95,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_33038_11EEAD0A_45E7C8F2": {
+  "name": "The Premier Combo 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.20m"
+  ],
+  "metrics": {
+   "bone": 1.09,
+   "floor": 0,
+   "snap": 17.8,
+   "speed": 8.5,
+   "root": 6.5,
+   "pen": 0.199,
+   "end_vel": 0.12,
+   "contact_min": 0.008,
+   "dt": 0.0667
+  }
+ },
+ "motion_33039_DF23560E_E9DF1A28": {
+  "name": "Running Knee Strike 6",
+  "pass_": false,
+  "fails": [
+   "root-jump 11.4m/s",
+   "end-unsettled 3.9m/s"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": -0.052,
+   "snap": 19.4,
+   "speed": 13.6,
+   "root": 11.4,
+   "pen": 0.122,
+   "end_vel": 3.9,
+   "contact_min": 0.043,
+   "dt": 0.0667
+  }
+ },
+ "motion_33040_CE836C1D_82CE3035": {
+  "name": "201 Facebreaker",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.18m"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": 0,
+   "snap": 23.0,
+   "speed": 8.2,
+   "root": 5.1,
+   "pen": 0.185,
+   "end_vel": 0.51,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_33040_CE836D1D_82CE2F35": {
+  "name": "201 Facebreaker",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": 0,
+   "snap": 23.0,
+   "speed": 8.2,
+   "root": 5.1,
+   "pen": 0.21,
+   "end_vel": 0.52,
+   "contact_min": 0.008,
+   "dt": 0.0667
+  }
+ },
+ "motion_33043_FAFFFCC4_5B6CE8CB": {
+  "name": "Snapmare & Sliding Knee Strike 2",
+  "pass_": false,
+  "fails": [
+   "root-jump 9.8m/s"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.11,
+   "floor": -0.049,
+   "snap": 31.1,
+   "speed": 10.4,
+   "root": 9.8,
+   "pen": 0.209,
+   "end_vel": 0.04,
+   "contact_min": 0.003,
+   "dt": 0.0667
+  }
+ },
+ "motion_33046_6B0C3B33_B64ECF2A": {
+  "name": "Snapmare & Penalty Kick 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.16m",
+   "floor dip -0.06m"
+  ],
+  "metrics": {
+   "bone": 1.09,
+   "floor": -0.055,
+   "snap": 42.1,
+   "speed": 11.9,
+   "root": 4.7,
+   "pen": 0.161,
+   "end_vel": 1.52,
+   "contact_min": 0.013,
+   "dt": 0.0667
+  }
+ },
+ "motion_33046_6B0FC733_6B0C3533": {
+  "name": "Snapmare & Penalty Kick 1",
+  "pass_": false,
+  "fails": [
+   "body-penetration 0.30m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.30m"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": 0,
+   "snap": 8.7,
+   "speed": 7.1,
+   "root": 4.5,
+   "pen": 0.296,
+   "end_vel": 2.35,
+   "contact_min": 0.003,
+   "dt": 0.0667
+  }
+ },
+ "motion_33070_95416DB1_769C8996": {
+  "name": "Big Boot/Senton Combo",
+  "pass_": false,
+  "fails": [
+   "body-penetration 0.29m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.29m"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": -0.02,
+   "snap": 11.7,
+   "speed": 5.2,
+   "root": 3.5,
+   "pen": 0.288,
+   "end_vel": 1.67,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_40_5D95DB46_A86BD53D": {
+  "name": "Reversal - punch - trent seven",
+  "pass_": false,
+  "fails": [
+   "body-penetration 0.28m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.28m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": 0,
+   "snap": 26.6,
+   "speed": 9.7,
+   "root": 3.6,
+   "pen": 0.282,
+   "end_vel": 0.0,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_40_A872D53D_5D8F4B46": {
+  "name": "Reversal - punch - trent seven",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": 0,
+   "snap": 25.8,
+   "speed": 6.7,
+   "root": 1.3,
+   "pen": 0.088,
+   "end_vel": 0.12,
+   "contact_min": 0.016,
+   "dt": 0.0667
+  }
+ },
+ "motion_41_8FF43541_451E414A": {
+  "name": "Reversal - Venom Strike - Left",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.23m"
+  ],
+  "metrics": {
+   "bone": 1.07,
+   "floor": 0,
+   "snap": 20.1,
+   "speed": 8.6,
+   "root": 1.8,
+   "pen": 0.229,
+   "end_vel": 0.11,
+   "contact_min": 0.003,
+   "dt": 0.0667
+  }
+ },
+ "motion_42593_65FD4487_B1E8806F": {
+  "name": "Fallaway Moonsault Slam",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m",
+   "floor dip -0.10m"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": -0.096,
+   "snap": 12.4,
+   "speed": 6.3,
+   "root": 1.3,
+   "pen": 0.206,
+   "end_vel": 0.18,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_42593_B1CD916F_66185387": {
+  "name": "Fallaway Moonsault Slam",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.01,
+   "floor": -0.014,
+   "snap": 1.8,
+   "speed": 0.7,
+   "root": 0.2,
+   "pen": 0.152,
+   "end_vel": 0.08,
+   "contact_min": 0.008,
+   "dt": 0.0667
+  }
+ },
+ "motion_42635_0CC9CB28_6CFFD72F": {
+  "name": "Spear 18",
+  "pass_": false,
+  "fails": [
+   "body-penetration 0.25m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.25m",
+   "floor dip -0.08m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": -0.076,
+   "snap": 23.8,
+   "speed": 7.1,
+   "root": 1.7,
+   "pen": 0.254,
+   "end_vel": 1.01,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_50000_15200338_CA138F41": {
+  "name": "Fireman's Carry Powerslam",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.20m",
+   "floor dip -0.04m"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": -0.039,
+   "snap": 9.1,
+   "speed": 6.2,
+   "root": 4.6,
+   "pen": 0.198,
+   "end_vel": 0.13,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_50010_712254AC_26EA18C3": {
+  "name": "Spirit Bomb",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.19m",
+   "floor dip -0.08m"
+  ],
+  "metrics": {
+   "bone": 1.1,
+   "floor": -0.083,
+   "snap": 15.3,
+   "speed": 5.7,
+   "root": 3.7,
+   "pen": 0.187,
+   "end_vel": 0.97,
+   "contact_min": 0.02,
+   "dt": 0.0667
+  }
+ },
+ "motion_50010_713DE5AC_26CF27C3": {
+  "name": "Spirit Bomb",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.16m",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": -0.046,
+   "snap": 1.1,
+   "speed": 0.5,
+   "root": 0.1,
+   "pen": 0.162,
+   "end_vel": 0.05,
+   "contact_min": 0.045,
+   "dt": 0.0667
+  }
+ },
+ "motion_50020_E0D6FC7E_15069865": {
+  "name": "Sit-Out Package Powerbomb",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.09m"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": -0.085,
+   "snap": 4.4,
+   "speed": 3.1,
+   "root": 0.5,
+   "pen": 0.154,
+   "end_vel": 0.05,
+   "contact_min": 0.007,
+   "dt": 0.0667
+  }
+ },
+ "motion_50020_E0F26B7E_14EB8965": {
+  "name": "Sit-Out Package Powerbomb",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.08m"
+  ],
+  "metrics": {
+   "bone": 1.01,
+   "floor": -0.083,
+   "snap": 0.7,
+   "speed": 0.4,
+   "root": 0.0,
+   "pen": 0.157,
+   "end_vel": 0.11,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_50023_AB4DAD18_F623C10F": {
+  "name": "Samoan Spike 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.03m"
+  ],
+  "metrics": {
+   "bone": 1.09,
+   "floor": -0.027,
+   "snap": 26.7,
+   "speed": 11.5,
+   "root": 3.2,
+   "pen": 0.068,
+   "end_vel": 0.22,
+   "contact_min": 0.062,
+   "dt": 0.0667
+  }
+ },
+ "motion_50039_6C000C22_B5902019": {
+  "name": "Double Underhook Brainbuster",
+  "pass_": false,
+  "fails": [
+   "root-jump 9.0m/s"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.23m",
+   "floor dip -0.09m"
+  ],
+  "metrics": {
+   "bone": 1.09,
+   "floor": -0.093,
+   "snap": 32.6,
+   "speed": 11.9,
+   "root": 9.0,
+   "pen": 0.229,
+   "end_vel": 0.32,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_50039_B5749019_6C1B9C22": {
+  "name": "Double Underhook Brainbuster",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.17m",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.08,
+   "floor": -0.052,
+   "snap": 29.4,
+   "speed": 13.1,
+   "root": 8.8,
+   "pen": 0.168,
+   "end_vel": 0.13,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_50047_64E248CA_2F362CE3": {
+  "name": "One-Handed Backbreaker",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.18m",
+   "floor dip -0.03m"
+  ],
+  "metrics": {
+   "bone": 1.08,
+   "floor": -0.027,
+   "snap": 16.3,
+   "speed": 9.7,
+   "root": 5.7,
+   "pen": 0.178,
+   "end_vel": 0.66,
+   "contact_min": 0.003,
+   "dt": 0.0667
+  }
+ },
+ "motion_50095_46269E6B_FBB7E282": {
+  "name": "Spinning Chokeslam ",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.03m"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": -0.027,
+   "snap": 31.6,
+   "speed": 11.8,
+   "root": 6.4,
+   "pen": 0.16,
+   "end_vel": 0.16,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_50126_B475CBDF_FF4BDFD6": {
+  "name": "Sunset Split",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": -0.016,
+   "snap": 27.1,
+   "speed": 10.3,
+   "root": 5.8,
+   "pen": 0.151,
+   "end_vel": 0.08,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_50155_22FDC836_1842041C": {
+  "name": "Facebuster 1",
+  "pass_": false,
+  "fails": [
+   "body-penetration 0.26m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.26m",
+   "floor dip -0.07m"
+  ],
+  "metrics": {
+   "bone": 1.09,
+   "floor": -0.074,
+   "snap": 19.0,
+   "speed": 13.4,
+   "root": 6.5,
+   "pen": 0.255,
+   "end_vel": 0.02,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_50189_5EAFA7B4_FE431BAD": {
+  "name": "Scoop Slam/Punch Combo",
+  "pass_": false,
+  "fails": [
+   "body-penetration 0.25m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.25m",
+   "floor dip -0.02m"
+  ],
+  "metrics": {
+   "bone": 1.07,
+   "floor": -0.022,
+   "snap": 29.0,
+   "speed": 10.0,
+   "root": 5.8,
+   "pen": 0.254,
+   "end_vel": 0.27,
+   "contact_min": 0.003,
+   "dt": 0.0667
+  }
+ },
+ "motion_50357_9077FA40_DAE6B628": {
+  "name": "Half Nelson Bulldog",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m",
+   "floor dip -0.07m"
+  ],
+  "metrics": {
+   "bone": 1.09,
+   "floor": -0.066,
+   "snap": 19.2,
+   "speed": 8.7,
+   "root": 5.0,
+   "pen": 0.206,
+   "end_vel": 0.4,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_50397_BD2B937A_73295591": {
+  "name": "Butterfly Powerbomb 2",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.17m",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": -0.053,
+   "snap": 3.3,
+   "speed": 1.8,
+   "root": 0.3,
+   "pen": 0.169,
+   "end_vel": 0.33,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_50397_BD2B957A_73295791": {
+  "name": "Butterfly Powerbomb 2",
+  "pass_": false,
+  "fails": [
+   "below-floor -0.11m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.22m",
+   "floor dip -0.11m"
+  ],
+  "metrics": {
+   "bone": 1.07,
+   "floor": -0.108,
+   "snap": 27.0,
+   "speed": 8.5,
+   "root": 7.3,
+   "pen": 0.216,
+   "end_vel": 0.17,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_50397_BD46827A_730E4691": {
+  "name": "Butterfly Powerbomb 2",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.16m",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": -0.053,
+   "snap": 5.6,
+   "speed": 2.3,
+   "root": 1.0,
+   "pen": 0.162,
+   "end_vel": 0.17,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_50400_09A5FA20_547C0E17": {
+  "name": "Double Axe Handle Combo",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.23m",
+   "floor dip -0.09m"
+  ],
+  "metrics": {
+   "bone": 1.08,
+   "floor": -0.094,
+   "snap": 24.5,
+   "speed": 11.1,
+   "root": 4.2,
+   "pen": 0.232,
+   "end_vel": 0.02,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_50431_5CE31236_FD4ADE3E": {
+  "name": "G-Grip",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.18m"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": -0.019,
+   "snap": 18.8,
+   "speed": 9.9,
+   "root": 4.8,
+   "pen": 0.181,
+   "end_vel": 0.0,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_50437_58482BE2_39A347C7": {
+  "name": "Shoulder Breaker 2",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.22m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": 0,
+   "snap": 26.5,
+   "speed": 9.8,
+   "root": 8.8,
+   "pen": 0.219,
+   "end_vel": 0.0,
+   "contact_min": 0.004,
+   "dt": 0.0667
+  }
+ },
+ "motion_50447_4F77C960_1B11AD78": {
+  "name": "Love Handle",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.24m",
+   "floor dip -0.03m"
+  ],
+  "metrics": {
+   "bone": 1.08,
+   "floor": -0.027,
+   "snap": 21.3,
+   "speed": 8.6,
+   "root": 4.2,
+   "pen": 0.235,
+   "end_vel": 0.23,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_50450_466843FD_7C1461E5": {
+  "name": "Perfect-Plex",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.01,
+   "floor": -0.015,
+   "snap": 0.6,
+   "speed": 0.1,
+   "root": 0.0,
+   "pen": 0.135,
+   "end_vel": 0.04,
+   "contact_min": 0.02,
+   "dt": 0.0667
+  }
+ },
+ "motion_50466_59CF7755_A4A56B4C": {
+  "name": "Ireland's Call",
+  "pass_": false,
+  "fails": [
+   "root-jump 9.8m/s"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.19m",
+   "floor dip -0.09m"
+  ],
+  "metrics": {
+   "bone": 1.14,
+   "floor": -0.089,
+   "snap": 33.6,
+   "speed": 10.7,
+   "root": 9.8,
+   "pen": 0.186,
+   "end_vel": 0.08,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_50467_6FFB9A91_0F8F0E8A": {
+  "name": "Body Blow & Uppercut",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.23m"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": -0.018,
+   "snap": 25.5,
+   "speed": 10.8,
+   "root": 3.8,
+   "pen": 0.234,
+   "end_vel": 0.19,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_50476_EB8323AD_F63EE7C8": {
+  "name": "2K26 Oklahoma Stampede",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m",
+   "floor dip -0.03m"
+  ],
+  "metrics": {
+   "bone": 1.12,
+   "floor": -0.033,
+   "snap": 23.2,
+   "speed": 10.0,
+   "root": 6.9,
+   "pen": 0.206,
+   "end_vel": 0.0,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_50480_6EDB81E1_0D8FCDE9": {
+  "name": "School Boy 1",
+  "pass_": false,
+  "fails": [
+   "body-penetration 0.25m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.25m"
+  ],
+  "metrics": {
+   "bone": 1.1,
+   "floor": -0.018,
+   "snap": 29.1,
+   "speed": 9.7,
+   "root": 3.0,
+   "pen": 0.245,
+   "end_vel": 2.44,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_50486_16D81975_4B3DB55C": {
+  "name": "Belly to Back Inverted Slam",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.18m"
+  ],
+  "metrics": {
+   "bone": 1.18,
+   "floor": -0.01,
+   "snap": 24.8,
+   "speed": 11.9,
+   "root": 5.9,
+   "pen": 0.177,
+   "end_vel": 0.02,
+   "contact_min": 0.015,
+   "dt": 0.0667
+  }
+ },
+ "motion_50487_EAC96CD4_207588BB": {
+  "name": "Discus Clothesline Combo",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m"
+  ],
+  "metrics": {
+   "bone": 1.12,
+   "floor": -0.01,
+   "snap": 27.9,
+   "speed": 11.9,
+   "root": 4.7,
+   "pen": 0.212,
+   "end_vel": 0.04,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_50488_06C909A3_6735F7A9": {
+  "name": "Sit-Out Powerbomb 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": -0.051,
+   "snap": 2.9,
+   "speed": 1.0,
+   "root": 0.3,
+   "pen": 0.109,
+   "end_vel": 0.17,
+   "contact_min": 0.059,
+   "dt": 0.0667
+  }
+ },
+ "motion_50488_06E47AA3_671A66A9": {
+  "name": "Sit-Out Powerbomb 1",
+  "pass_": false,
+  "fails": [
+   "body-penetration 0.28m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.28m",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": -0.051,
+   "snap": 16.6,
+   "speed": 12.5,
+   "root": 6.7,
+   "pen": 0.283,
+   "end_vel": 0.23,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_50495_824AA774_A1258B8F": {
+  "name": "World's Strongest Slam",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.22m",
+   "floor dip -0.07m"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": -0.07,
+   "snap": 17.6,
+   "speed": 5.1,
+   "root": 1.7,
+   "pen": 0.217,
+   "end_vel": 0.14,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_50501_413BD4C7_A0D488BF": {
+  "name": "Suplex 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.04m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": -0.044,
+   "snap": 27.4,
+   "speed": 9.2,
+   "root": 5.2,
+   "pen": 0.148,
+   "end_vel": 0.11,
+   "contact_min": 0.012,
+   "dt": 0.0667
+  }
+ },
+ "motion_50501_413BD5C7_A0D487BF": {
+  "name": "Suplex 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.04m"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": -0.037,
+   "snap": 19.3,
+   "speed": 6.9,
+   "root": 5.6,
+   "pen": 0.15,
+   "end_vel": 0.24,
+   "contact_min": 0.035,
+   "dt": 0.0667
+  }
+ },
+ "motion_50501_A0B91ABF_4156E6C7": {
+  "name": "Suplex 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.16m",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": -0.046,
+   "snap": 22.4,
+   "speed": 7.5,
+   "root": 5.2,
+   "pen": 0.163,
+   "end_vel": 0.35,
+   "contact_min": 0.022,
+   "dt": 0.0667
+  }
+ },
+ "motion_50501_A0D489BF_413BD7C7": {
+  "name": "Suplex 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.04m"
+  ],
+  "metrics": {
+   "bone": 1.0,
+   "floor": -0.036,
+   "snap": 0.4,
+   "speed": 0.2,
+   "root": 0.0,
+   "pen": 0.054,
+   "end_vel": 0.03,
+   "contact_min": 0.131,
+   "dt": 0.0667
+  }
+ },
+ "motion_50539_B113E7E6_12291BDE": {
+  "name": "Body Slam & Splash - Reversal",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.20m",
+   "floor dip -0.09m"
+  ],
+  "metrics": {
+   "bone": 1.11,
+   "floor": -0.09,
+   "snap": 12.7,
+   "speed": 4.8,
+   "root": 1.6,
+   "pen": 0.196,
+   "end_vel": 0.14,
+   "contact_min": 0.007,
+   "dt": 0.0667
+  }
+ },
+ "motion_50544_2C9AB3CC_7770C7C3": {
+  "name": "Facebuster 2",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.17,
+   "floor": -0.016,
+   "snap": 22.2,
+   "speed": 10.1,
+   "root": 6.6,
+   "pen": 0.07,
+   "end_vel": 0.78,
+   "contact_min": 0.072,
+   "dt": 0.0667
+  }
+ },
+ "motion_50547_62240332_96539F1A": {
+  "name": "Juggernaut Driver",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.04m"
+  ],
+  "metrics": {
+   "bone": 1.09,
+   "floor": -0.042,
+   "snap": 12.9,
+   "speed": 7.4,
+   "root": 1.2,
+   "pen": 0.105,
+   "end_vel": 0.12,
+   "contact_min": 0.112,
+   "dt": 0.0667
+  }
+ },
+ "motion_50556_3B086918_9B74F71E": {
+  "name": "motion 50556",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": 0,
+   "snap": 2.5,
+   "speed": 1.2,
+   "root": 0.2,
+   "pen": 0.14,
+   "end_vel": 0.07,
+   "contact_min": 0.017,
+   "dt": 0.0667
+  }
+ },
+ "motion_50556_3B237A18_9B59661E": {
+  "name": "motion 50556",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.23m",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": -0.047,
+   "snap": 19.3,
+   "speed": 6.6,
+   "root": 2.4,
+   "pen": 0.228,
+   "end_vel": 1.28,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_50559_BB61EECA_B0A62AB0": {
+  "name": "Sole Kick 1",
+  "pass_": false,
+  "fails": [
+   "body-penetration 0.27m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.27m"
+  ],
+  "metrics": {
+   "bone": 1.07,
+   "floor": 0,
+   "snap": 26.7,
+   "speed": 9.0,
+   "root": 2.3,
+   "pen": 0.274,
+   "end_vel": 0.03,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_50573_54E45A6E_8A907855": {
+  "name": "motion 50573",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.02m"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": -0.023,
+   "snap": 22.4,
+   "speed": 7.9,
+   "root": 5.3,
+   "pen": 0,
+   "end_vel": 0.14,
+   "contact_min": 0.128,
+   "dt": 0.0667
+  }
+ },
+ "motion_50596_020551B4_B72F3FBD": {
+  "name": "The Last Ride 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.18m",
+   "floor dip -0.03m"
+  ],
+  "metrics": {
+   "bone": 1.07,
+   "floor": -0.029,
+   "snap": 10.8,
+   "speed": 5.3,
+   "root": 1.4,
+   "pen": 0.18,
+   "end_vel": 0.07,
+   "contact_min": 0.005,
+   "dt": 0.0667
+  }
+ },
+ "motion_50596_020552B4_B72F3EBD": {
+  "name": "The Last Ride 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m",
+   "floor dip -0.04m"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": -0.037,
+   "snap": 21.1,
+   "speed": 6.7,
+   "root": 3.2,
+   "pen": 0.205,
+   "end_vel": 0.22,
+   "contact_min": 0.004,
+   "dt": 0.0667
+  }
+ },
+ "motion_50596_020553B4_B72F41BD": {
+  "name": "The Last Ride 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.03m"
+  ],
+  "metrics": {
+   "bone": 1.0,
+   "floor": -0.033,
+   "snap": 0.5,
+   "speed": 0.1,
+   "root": 0.1,
+   "pen": 0.102,
+   "end_vel": 0.12,
+   "contact_min": 0.015,
+   "dt": 0.0667
+  }
+ },
+ "motion_50596_022044B4_B71430BD": {
+  "name": "The Last Ride 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.06m"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": -0.057,
+   "snap": 13.6,
+   "speed": 5.9,
+   "root": 3.3,
+   "pen": 0.127,
+   "end_vel": 0.16,
+   "contact_min": 0.023,
+   "dt": 0.0667
+  }
+ },
+ "motion_50602_3688424D_815E5444": {
+  "name": "Snap Suplex 6",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.04m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": -0.036,
+   "snap": 1.1,
+   "speed": 0.7,
+   "root": 0.1,
+   "pen": 0.154,
+   "end_vel": 0.22,
+   "contact_min": 0.003,
+   "dt": 0.0667
+  }
+ },
+ "motion_50614_28839BE2_881BCFD9": {
+  "name": "Leaping Tombstone Piledriver",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.18m",
+   "floor dip -0.04m"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": -0.036,
+   "snap": 26.4,
+   "speed": 9.3,
+   "root": 7.1,
+   "pen": 0.183,
+   "end_vel": 0.04,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_50614_28839EE2_881BD0D9": {
+  "name": "Leaping Tombstone Piledriver",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.18m",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.01,
+   "floor": -0.046,
+   "snap": 0.5,
+   "speed": 0.1,
+   "root": 0.0,
+   "pen": 0.185,
+   "end_vel": 0.12,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_50614_289EADE2_8800E1D9": {
+  "name": "Leaping Tombstone Piledriver",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.18m",
+   "floor dip -0.09m"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": -0.091,
+   "snap": 12.9,
+   "speed": 6.4,
+   "root": 4.5,
+   "pen": 0.185,
+   "end_vel": 0.05,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_50614_881BCED9_28839CE2": {
+  "name": "Leaping Tombstone Piledriver",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.18m",
+   "floor dip -0.03m"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": -0.032,
+   "snap": 9.9,
+   "speed": 2.1,
+   "root": 1.4,
+   "pen": 0.181,
+   "end_vel": 0.03,
+   "contact_min": 0.004,
+   "dt": 0.0667
+  }
+ },
+ "motion_50630_1DF3F673_6862B45C": {
+  "name": "Suplex 6",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": -0.018,
+   "snap": 7.6,
+   "speed": 8.6,
+   "root": 5.9,
+   "pen": 0.097,
+   "end_vel": 0.0,
+   "contact_min": 0.063,
+   "dt": 0.0667
+  }
+ },
+ "motion_50630_6862B35C_1DF3F773": {
+  "name": "Suplex 6",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.18m",
+   "floor dip -0.03m"
+  ],
+  "metrics": {
+   "bone": 1.12,
+   "floor": -0.027,
+   "snap": 18.4,
+   "speed": 7.9,
+   "root": 3.6,
+   "pen": 0.183,
+   "end_vel": 0.0,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_50636_6BA898C6_B67EAABD": {
+  "name": "Jumping DDT 3",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": -0.02,
+   "snap": 12.9,
+   "speed": 4.3,
+   "root": 3.2,
+   "pen": 0.207,
+   "end_vel": 0.32,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_50636_B67EABBD_6BA897C6": {
+  "name": "Jumping DDT 3",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.17m",
+   "floor dip -0.07m"
+  ],
+  "metrics": {
+   "bone": 1.14,
+   "floor": -0.069,
+   "snap": 15.8,
+   "speed": 6.7,
+   "root": 5.7,
+   "pen": 0.17,
+   "end_vel": 0.18,
+   "contact_min": 0.015,
+   "dt": 0.0667
+  }
+ },
+ "motion_50636_B67EACBD_6BA89AC6": {
+  "name": "Jumping DDT 3",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.18m"
+  ],
+  "metrics": {
+   "bone": 1.0,
+   "floor": -0.009,
+   "snap": 0.5,
+   "speed": 0.7,
+   "root": 0.1,
+   "pen": 0.176,
+   "end_vel": 0.02,
+   "contact_min": 0.009,
+   "dt": 0.0667
+  }
+ },
+ "motion_50637_572FF68A_A2060A81": {
+  "name": "Hair Pull Mat Slam 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.18m",
+   "floor dip -0.02m"
+  ],
+  "metrics": {
+   "bone": 1.19,
+   "floor": -0.022,
+   "snap": 39.8,
+   "speed": 10.8,
+   "root": 4.8,
+   "pen": 0.185,
+   "end_vel": 0.0,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_50642_F2311A2C_52310633": {
+  "name": "Attitude Adjustment Piledriver",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.04m"
+  ],
+  "metrics": {
+   "bone": 1.19,
+   "floor": -0.042,
+   "snap": 17.2,
+   "speed": 9.0,
+   "root": 7.8,
+   "pen": 0.156,
+   "end_vel": 0.35,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_50643_0BFE3512_C26E211B": {
+  "name": "Uranage 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.22m",
+   "floor dip -0.03m"
+  ],
+  "metrics": {
+   "bone": 1.08,
+   "floor": -0.03,
+   "snap": 29.0,
+   "speed": 11.2,
+   "root": 6.3,
+   "pen": 0.216,
+   "end_vel": 0.16,
+   "contact_min": 0.004,
+   "dt": 0.0667
+  }
+ },
+ "motion_50654_A071EBF4_EBB47FEB": {
+  "name": "Dudebuster",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.20m",
+   "floor dip -0.09m"
+  ],
+  "metrics": {
+   "bone": 1.17,
+   "floor": -0.086,
+   "snap": 17.5,
+   "speed": 11.3,
+   "root": 4.8,
+   "pen": 0.201,
+   "end_vel": 0.28,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_50654_A071ECF4_EBB47EEB": {
+  "name": "Dudebuster",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.11,
+   "floor": -0.049,
+   "snap": 14.1,
+   "speed": 7.9,
+   "root": 6.5,
+   "pen": 0.206,
+   "end_vel": 0.97,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_50654_A071EEF4_EBB480EB": {
+  "name": "Dudebuster",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.17m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": -0.019,
+   "snap": 3.0,
+   "speed": 1.4,
+   "root": 0.4,
+   "pen": 0.174,
+   "end_vel": 0.29,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_50654_A08CFDF4_EB9971EB": {
+  "name": "Dudebuster",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.18m",
+   "floor dip -0.03m"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": -0.032,
+   "snap": 5.2,
+   "speed": 2.8,
+   "root": 1.3,
+   "pen": 0.179,
+   "end_vel": 0.53,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_50655_D189E4F0_87F9D0F9": {
+  "name": "Kudo Driver",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.20m",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.27,
+   "floor": -0.054,
+   "snap": 23.1,
+   "speed": 7.2,
+   "root": 5.6,
+   "pen": 0.205,
+   "end_vel": 0.65,
+   "contact_min": 0.008,
+   "dt": 0.0667
+  }
+ },
+ "motion_50660_4AD4DBA8_AA6D0DA0": {
+  "name": "End of Days 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": -0.01,
+   "snap": 2.0,
+   "speed": 0.3,
+   "root": 0.2,
+   "pen": 0.075,
+   "end_vel": 0.19,
+   "contact_min": 0.085,
+   "dt": 0.0667
+  }
+ },
+ "motion_50661_634C78A3_C2E52A9B": {
+  "name": "2K26 Backslide Driver",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.17m"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": 0,
+   "snap": 2.8,
+   "speed": 0.8,
+   "root": 0.2,
+   "pen": 0.17,
+   "end_vel": 0.18,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_50661_636787A3_C2C9BB9B": {
+  "name": "2K26 Backslide Driver",
+  "pass_": false,
+  "fails": [
+   "body-penetration 0.26m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.26m"
+  ],
+  "metrics": {
+   "bone": 1.14,
+   "floor": -0.005,
+   "snap": 20.4,
+   "speed": 11.4,
+   "root": 3.8,
+   "pen": 0.263,
+   "end_vel": 0.22,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_50663_6692600D_85374428": {
+  "name": "GTK",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.23m",
+   "floor dip -0.08m"
+  ],
+  "metrics": {
+   "bone": 1.08,
+   "floor": -0.076,
+   "snap": 31.0,
+   "speed": 10.5,
+   "root": 6.7,
+   "pen": 0.233,
+   "end_vel": 0.28,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_50664_02F84BE8_4DCE3FDF": {
+  "name": "Fireman's Carry Neckbreaker",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.13,
+   "floor": -0.017,
+   "snap": 22.6,
+   "speed": 10.4,
+   "root": 6.0,
+   "pen": 0.155,
+   "end_vel": 0.14,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_50668_F91FF96A_44258161": {
+  "name": "Swinging Leghook Slam",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.19,
+   "floor": -0.02,
+   "snap": 34.3,
+   "speed": 10.4,
+   "root": 7.5,
+   "pen": 0.13,
+   "end_vel": 0.04,
+   "contact_min": 0.004,
+   "dt": 0.0667
+  }
+ },
+ "motion_50670_BC01232B_F21A4112": {
+  "name": "RKO 2",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.07m"
+  ],
+  "metrics": {
+   "bone": 1.01,
+   "floor": -0.067,
+   "snap": 0.6,
+   "speed": 0.2,
+   "root": 0.0,
+   "pen": 0.126,
+   "end_vel": 0.12,
+   "contact_min": 0.044,
+   "dt": 0.0667
+  }
+ },
+ "motion_50670_BC01252B_F21A4312": {
+  "name": "RKO 2",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.20m",
+   "floor dip -0.07m"
+  ],
+  "metrics": {
+   "bone": 1.08,
+   "floor": -0.073,
+   "snap": 22.0,
+   "speed": 7.8,
+   "root": 5.5,
+   "pen": 0.196,
+   "end_vel": 0.26,
+   "contact_min": 0.003,
+   "dt": 0.0667
+  }
+ },
+ "motion_50672_9A1655A6_F9AF099E": {
+  "name": "Hangman's Neckbreaker 4",
+  "pass_": false,
+  "fails": [
+   "below-floor -0.10m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m",
+   "floor dip -0.10m"
+  ],
+  "metrics": {
+   "bone": 1.14,
+   "floor": -0.102,
+   "snap": 23.3,
+   "speed": 7.1,
+   "root": 4.8,
+   "pen": 0.207,
+   "end_vel": 0.21,
+   "contact_min": 0.003,
+   "dt": 0.0667
+  }
+ },
+ "motion_50672_9A1656A6_F9AF089E": {
+  "name": "Hangman's Neckbreaker 4",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.23m",
+   "floor dip -0.03m"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": -0.032,
+   "snap": 14.6,
+   "speed": 6.0,
+   "root": 4.6,
+   "pen": 0.225,
+   "end_vel": 0.37,
+   "contact_min": 0.01,
+   "dt": 0.0667
+  }
+ },
+ "motion_50672_9A1657A6_F9AF0B9E": {
+  "name": "Hangman's Neckbreaker 4",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.17m",
+   "floor dip -0.07m"
+  ],
+  "metrics": {
+   "bone": 1.12,
+   "floor": -0.071,
+   "snap": 25.0,
+   "speed": 8.9,
+   "root": 8.6,
+   "pen": 0.168,
+   "end_vel": 0.45,
+   "contact_min": 0.003,
+   "dt": 0.0667
+  }
+ },
+ "motion_50672_9A3167A6_F9939B9E": {
+  "name": "Hangman's Neckbreaker 4",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m",
+   "floor dip -0.06m"
+  ],
+  "metrics": {
+   "bone": 1.12,
+   "floor": -0.058,
+   "snap": 20.8,
+   "speed": 10.0,
+   "root": 7.2,
+   "pen": 0.207,
+   "end_vel": 0.48,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_50672_F9AF0A9E_9A1658A6": {
+  "name": "Hangman's Neckbreaker 4",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": 0,
+   "snap": 1.4,
+   "speed": 0.4,
+   "root": 0.1,
+   "pen": 0.077,
+   "end_vel": 0.1,
+   "contact_min": 0.035,
+   "dt": 0.0667
+  }
+ },
+ "motion_50679_7E1E3ECE_B2175CB6": {
+  "name": "Front Slam 3",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.18m",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.0,
+   "floor": -0.05,
+   "snap": 1.9,
+   "speed": 0.4,
+   "root": 0.1,
+   "pen": 0.18,
+   "end_vel": 0.07,
+   "contact_min": 0.035,
+   "dt": 0.0667
+  }
+ },
+ "motion_50679_7E1E40CE_B2175EB6": {
+  "name": "Front Slam 3",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.23m",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.08,
+   "floor": -0.049,
+   "snap": 11.6,
+   "speed": 4.1,
+   "root": 2.5,
+   "pen": 0.229,
+   "end_vel": 0.04,
+   "contact_min": 0.006,
+   "dt": 0.0667
+  }
+ },
+ "motion_50682_3B8147E1_DBE895E9": {
+  "name": "Float-Over Snap Suplex",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m",
+   "floor dip -0.04m"
+  ],
+  "metrics": {
+   "bone": 1.0,
+   "floor": -0.036,
+   "snap": 0.6,
+   "speed": 0.1,
+   "root": 0.0,
+   "pen": 0.206,
+   "end_vel": 0.07,
+   "contact_min": 0.004,
+   "dt": 0.0667
+  }
+ },
+ "motion_50688_D9BD17F7_0DB633DF": {
+  "name": "Ricola Bomb",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.16,
+   "floor": -0.051,
+   "snap": 26.9,
+   "speed": 8.8,
+   "root": 4.6,
+   "pen": 0.212,
+   "end_vel": 0.18,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_50695_0E5296DC_595EAAD3": {
+  "name": "Rock Bottom 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.22m",
+   "floor dip -0.06m"
+  ],
+  "metrics": {
+   "bone": 1.08,
+   "floor": -0.056,
+   "snap": 29.6,
+   "speed": 7.3,
+   "root": 2.7,
+   "pen": 0.222,
+   "end_vel": 0.2,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_50698_83179298_CDED868F": {
+  "name": "Pumphandle Drop 2",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m",
+   "floor dip -0.04m"
+  ],
+  "metrics": {
+   "bone": 1.1,
+   "floor": -0.04,
+   "snap": 24.6,
+   "speed": 8.2,
+   "root": 4.5,
+   "pen": 0.209,
+   "end_vel": 0.08,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_50713_B0104562_79F7297B": {
+  "name": "Face-Plant",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.19m",
+   "floor dip -0.02m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": -0.022,
+   "snap": 23.2,
+   "speed": 9.0,
+   "root": 3.4,
+   "pen": 0.192,
+   "end_vel": 0.08,
+   "contact_min": 0.004,
+   "dt": 0.0667
+  }
+ },
+ "motion_50715_B191D22F_6685BE38": {
+  "name": "Float-Over Neckbreaker 2",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.18m",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": -0.048,
+   "snap": 25.3,
+   "speed": 9.1,
+   "root": 6.6,
+   "pen": 0.175,
+   "end_vel": 0.11,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_50731_6701D358_71509772": {
+  "name": "Military Drop Uppercut",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.06m"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": -0.056,
+   "snap": 27.9,
+   "speed": 8.3,
+   "root": 7.3,
+   "pen": 0.153,
+   "end_vel": 0.32,
+   "contact_min": 0.017,
+   "dt": 0.0667
+  }
+ },
+ "motion_50733_63BBEBEE_AEFE7DE5": {
+  "name": "Go Home Driver",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.01,
+   "floor": -0.019,
+   "snap": 1.0,
+   "speed": 0.5,
+   "root": 0.1,
+   "pen": 0.078,
+   "end_vel": 0.05,
+   "contact_min": 0.152,
+   "dt": 0.0667
+  }
+ },
+ "motion_50734_D9398EB9_F84AF2D4": {
+  "name": "Pedigree 3",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.19m",
+   "floor dip -0.03m"
+  ],
+  "metrics": {
+   "bone": 1.13,
+   "floor": -0.028,
+   "snap": 12.1,
+   "speed": 7.1,
+   "root": 4.1,
+   "pen": 0.192,
+   "end_vel": 0.04,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_50738_FE6A43A8_32D05F8F": {
+  "name": "Rude Awakening",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m"
+  ],
+  "metrics": {
+   "bone": 1.08,
+   "floor": -0.018,
+   "snap": 18.3,
+   "speed": 9.1,
+   "root": 4.9,
+   "pen": 0.209,
+   "end_vel": 0.02,
+   "contact_min": 0.003,
+   "dt": 0.0667
+  }
+ },
+ "motion_50740_15B1BF49_0B62FB2F": {
+  "name": "Kneeling Jawbreaker",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.02m"
+  ],
+  "metrics": {
+   "bone": 1.08,
+   "floor": -0.022,
+   "snap": 26.0,
+   "speed": 8.5,
+   "root": 6.1,
+   "pen": 0.123,
+   "end_vel": 0.04,
+   "contact_min": 0.007,
+   "dt": 0.0667
+  }
+ },
+ "motion_50745_9CAC19AB_7D9AB790": {
+  "name": "Gentleman's Clutch",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.01,
+   "floor": 0,
+   "snap": 0.9,
+   "speed": 0.2,
+   "root": 0.1,
+   "pen": 0.121,
+   "end_vel": 0.09,
+   "contact_min": 0.019,
+   "dt": 0.0667
+  }
+ },
+ "motion_50748_5CFFD36C_7C113587": {
+  "name": "Single Underhook Facebuster",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.19m"
+  ],
+  "metrics": {
+   "bone": 1.0,
+   "floor": -0.011,
+   "snap": 1.0,
+   "speed": 0.3,
+   "root": 0.1,
+   "pen": 0.189,
+   "end_vel": 0.03,
+   "contact_min": 0.006,
+   "dt": 0.0667
+  }
+ },
+ "motion_50750_59C12EFD_B9F73B03": {
+  "name": "Sky High 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.04m"
+  ],
+  "metrics": {
+   "bone": 1.08,
+   "floor": -0.044,
+   "snap": 9.7,
+   "speed": 6.1,
+   "root": 1.2,
+   "pen": 0.15,
+   "end_vel": 0.28,
+   "contact_min": 0.038,
+   "dt": 0.0667
+  }
+ },
+ "motion_50750_59DC3DFD_B9DC2C03": {
+  "name": "Sky High 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.01,
+   "floor": -0.047,
+   "snap": 2.5,
+   "speed": 0.9,
+   "root": 0.2,
+   "pen": 0.139,
+   "end_vel": 0.25,
+   "contact_min": 0.031,
+   "dt": 0.0667
+  }
+ },
+ "motion_50753_2BACAF55_E13DF16D": {
+  "name": "Tombstone Lungblower",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.03m"
+  ],
+  "metrics": {
+   "bone": 1.01,
+   "floor": -0.034,
+   "snap": 1.0,
+   "speed": 0.6,
+   "root": 0.2,
+   "pen": 0.15,
+   "end_vel": 0.06,
+   "contact_min": 0.035,
+   "dt": 0.0667
+  }
+ },
+ "motion_50753_2BACB055_E13DF46D": {
+  "name": "Tombstone Lungblower",
+  "pass_": false,
+  "fails": [
+   "root-jump 9.1m/s"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.18m",
+   "floor dip -0.07m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": -0.07,
+   "snap": 23.2,
+   "speed": 10.2,
+   "root": 9.1,
+   "pen": 0.178,
+   "end_vel": 0.26,
+   "contact_min": 0.007,
+   "dt": 0.0667
+  }
+ },
+ "motion_50753_2BACB155_E13DF36D": {
+  "name": "Tombstone Lungblower",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.19m",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": -0.047,
+   "snap": 19.5,
+   "speed": 7.8,
+   "root": 4.6,
+   "pen": 0.192,
+   "end_vel": 0.08,
+   "contact_min": 0.018,
+   "dt": 0.0667
+  }
+ },
+ "motion_50762_1DFC148A_E84FF8A2": {
+  "name": "Hammerlock DDT 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m",
+   "floor dip -0.07m"
+  ],
+  "metrics": {
+   "bone": 1.09,
+   "floor": -0.066,
+   "snap": 23.2,
+   "speed": 9.6,
+   "root": 4.7,
+   "pen": 0.208,
+   "end_vel": 0.11,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_50769_A726CBDB_5BE437E4": {
+  "name": "Bionic Elbow 2",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": -0.01,
+   "snap": 22.2,
+   "speed": 11.1,
+   "root": 3.2,
+   "pen": 0.098,
+   "end_vel": 0.33,
+   "contact_min": 0.029,
+   "dt": 0.0667
+  }
+ },
+ "motion_50803_B98D6C7C_85944E94": {
+  "name": "Bankrupt",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.0,
+   "floor": 0,
+   "snap": 1.4,
+   "speed": 0.5,
+   "root": 0.1,
+   "pen": 0.05,
+   "end_vel": 0.48,
+   "contact_min": 0.151,
+   "dt": 0.0667
+  }
+ },
+ "motion_50810_9E97B0FF_BDA9131A": {
+  "name": "Sit-Out Powerbomb 3",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.17m"
+  ],
+  "metrics": {
+   "bone": 1.01,
+   "floor": -0.017,
+   "snap": 1.6,
+   "speed": 0.4,
+   "root": 0.1,
+   "pen": 0.168,
+   "end_vel": 0.06,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_50810_9EB2BFFF_BD8DA41A": {
+  "name": "Sit-Out Powerbomb 3",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.19m",
+   "floor dip -0.07m"
+  ],
+  "metrics": {
+   "bone": 1.08,
+   "floor": -0.066,
+   "snap": 14.0,
+   "speed": 5.8,
+   "root": 1.5,
+   "pen": 0.195,
+   "end_vel": 0.1,
+   "contact_min": 0.015,
+   "dt": 0.0667
+  }
+ },
+ "motion_50824_1B2DA814_4F9345FB": {
+  "name": "School Boy Powerbomb 2",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.02m"
+  ],
+  "metrics": {
+   "bone": 1.0,
+   "floor": -0.021,
+   "snap": 0.6,
+   "speed": 0.1,
+   "root": 0.0,
+   "pen": 0.153,
+   "end_vel": 0.06,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_50826_17E73EAA_CD114AB3": {
+  "name": "Jackhammer",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.22m",
+   "floor dip -0.03m"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": -0.031,
+   "snap": 18.7,
+   "speed": 8.3,
+   "root": 3.9,
+   "pen": 0.223,
+   "end_vel": 0.12,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_50826_17E73FAA_CD114DB3": {
+  "name": "Jackhammer",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.0,
+   "floor": -0.014,
+   "snap": 0.6,
+   "speed": 0.1,
+   "root": 0.1,
+   "pen": 0.138,
+   "end_vel": 0.08,
+   "contact_min": 0.047,
+   "dt": 0.0667
+  }
+ },
+ "motion_50826_180250AA_CCF63CB3": {
+  "name": "Jackhammer",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.22m",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": -0.054,
+   "snap": 9.3,
+   "speed": 3.9,
+   "root": 1.4,
+   "pen": 0.217,
+   "end_vel": 0.47,
+   "contact_min": 0.003,
+   "dt": 0.0667
+  }
+ },
+ "motion_50833_378E8B06_8379C6EE": {
+  "name": "Hammerlock Northern Lights Suplex",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.01,
+   "floor": 0,
+   "snap": 10.4,
+   "speed": 2.6,
+   "root": 1.5,
+   "pen": 0.144,
+   "end_vel": 0.2,
+   "contact_min": 0.045,
+   "dt": 0.0667
+  }
+ },
+ "motion_50833_37A99A06_835ED7EE": {
+  "name": "Hammerlock Northern Lights Suplex",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.01,
+   "floor": 0,
+   "snap": 0.6,
+   "speed": 0.1,
+   "root": 0.1,
+   "pen": 0.137,
+   "end_vel": 0.05,
+   "contact_min": 0.026,
+   "dt": 0.0667
+  }
+ },
+ "motion_50848_2E1CDAB3_CE84A6BB": {
+  "name": "Torture Rack Neckbreaker 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.20m",
+   "floor dip -0.04m"
+  ],
+  "metrics": {
+   "bone": 1.07,
+   "floor": -0.04,
+   "snap": 28.4,
+   "speed": 11.3,
+   "root": 7.9,
+   "pen": 0.197,
+   "end_vel": 0.15,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_50849_4694F6AE_E6FC44B6": {
+  "name": "Sit-Out Crucifix Powerbomb 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.17m"
+  ],
+  "metrics": {
+   "bone": 1.01,
+   "floor": -0.004,
+   "snap": 1.4,
+   "speed": 0.7,
+   "root": 0.1,
+   "pen": 0.175,
+   "end_vel": 0.06,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_50849_E71753B6_467987AE": {
+  "name": "Sit-Out Crucifix Powerbomb 1",
+  "pass_": false,
+  "fails": [
+   "body-penetration 0.26m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.26m",
+   "floor dip -0.03m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": -0.031,
+   "snap": 11.7,
+   "speed": 2.8,
+   "root": 1.8,
+   "pen": 0.261,
+   "end_vel": 0.39,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_50854_7E74A729_C8E36511": {
+  "name": "Powerbomb / Boston Crab",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.0,
+   "floor": 0,
+   "snap": 1.3,
+   "speed": 0.5,
+   "root": 0.2,
+   "pen": 0.108,
+   "end_vel": 0.14,
+   "contact_min": 0.062,
+   "dt": 0.0667
+  }
+ },
+ "motion_50857_5712E1BF_F712F3B9": {
+  "name": "Styles Clash 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.17m",
+   "floor dip -0.06m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": -0.055,
+   "snap": 3.7,
+   "speed": 1.5,
+   "root": 0.3,
+   "pen": 0.169,
+   "end_vel": 0.08,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_50857_F712F2B9_5712DEBF": {
+  "name": "Styles Clash 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.24m",
+   "floor dip -0.06m"
+  ],
+  "metrics": {
+   "bone": 1.07,
+   "floor": -0.064,
+   "snap": 19.5,
+   "speed": 7.9,
+   "root": 4.7,
+   "pen": 0.239,
+   "end_vel": 0.27,
+   "contact_min": 0.003,
+   "dt": 0.0667
+  }
+ },
+ "motion_50865_53CD58FF_1F673D17": {
+  "name": "24 Karat Uppercut",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.19m",
+   "floor dip -0.02m"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": -0.023,
+   "snap": 25.1,
+   "speed": 7.4,
+   "root": 5.2,
+   "pen": 0.187,
+   "end_vel": 0.08,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_50867_5086F195_B1D2A38C": {
+  "name": "Charlotte's Web",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.16m",
+   "floor dip -0.02m"
+  ],
+  "metrics": {
+   "bone": 1.01,
+   "floor": -0.021,
+   "snap": 3.9,
+   "speed": 1.2,
+   "root": 0.3,
+   "pen": 0.163,
+   "end_vel": 0.41,
+   "contact_min": 0.022,
+   "dt": 0.0667
+  }
+ },
+ "motion_50870_89045097_E89C848F": {
+  "name": "Brainbuster 5",
+  "pass_": false,
+  "fails": [
+   "body-penetration 0.30m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.30m",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.1,
+   "floor": -0.053,
+   "snap": 27.2,
+   "speed": 8.8,
+   "root": 7.4,
+   "pen": 0.303,
+   "end_vel": 0.0,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_50877_AB321D24_76CC813D": {
+  "name": "Chokeslam 8",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.08,
+   "floor": -0.004,
+   "snap": 23.2,
+   "speed": 9.8,
+   "root": 3.6,
+   "pen": 0.103,
+   "end_vel": 0.44,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_50882_94F94483_4AF7089B": {
+  "name": "DDT 10",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.07m"
+  ],
+  "metrics": {
+   "bone": 1.13,
+   "floor": -0.071,
+   "snap": 38.2,
+   "speed": 10.4,
+   "root": 4.3,
+   "pen": 0.138,
+   "end_vel": 0.3,
+   "contact_min": 0.016,
+   "dt": 0.0667
+  }
+ },
+ "motion_50887_745E6160_2A5C2378": {
+  "name": "Sit-Out Full Nelson Facebuster",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.01,
+   "floor": -0.002,
+   "snap": 2.9,
+   "speed": 1.5,
+   "root": 0.4,
+   "pen": 0.14,
+   "end_vel": 0.14,
+   "contact_min": 0.014,
+   "dt": 0.0667
+  }
+ },
+ "motion_50887_745E6360_2A5C2578": {
+  "name": "Sit-Out Full Nelson Facebuster",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": -0.01,
+   "snap": 22.1,
+   "speed": 6.4,
+   "root": 4.7,
+   "pen": 0.206,
+   "end_vel": 0.14,
+   "contact_min": 0.004,
+   "dt": 0.0667
+  }
+ },
+ "motion_50891_806BEAB3_CC21269B": {
+  "name": "Pop-Up Cutter",
+  "pass_": false,
+  "fails": [
+   "below-floor -0.10m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.20m",
+   "floor dip -0.10m"
+  ],
+  "metrics": {
+   "bone": 1.08,
+   "floor": -0.101,
+   "snap": 25.9,
+   "speed": 9.3,
+   "root": 7.4,
+   "pen": 0.198,
+   "end_vel": 0.0,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_50897_D802D220_386FC026": {
+  "name": "Spinebuster 15",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.02m"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": -0.021,
+   "snap": 1.9,
+   "speed": 1.3,
+   "root": 0.1,
+   "pen": 0.101,
+   "end_vel": 0.43,
+   "contact_min": 0.031,
+   "dt": 0.0667
+  }
+ },
+ "motion_50897_D802D320_386FBF26": {
+  "name": "Spinebuster 15",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.23m",
+   "floor dip -0.06m"
+  ],
+  "metrics": {
+   "bone": 1.07,
+   "floor": -0.062,
+   "snap": 26.9,
+   "speed": 10.2,
+   "root": 4.4,
+   "pen": 0.233,
+   "end_vel": 0.12,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_50899_E82CF1F2_1C5C8DD9": {
+  "name": "Two-Handed Chokebomb",
+  "pass_": false,
+  "fails": [
+   "body-penetration 0.26m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.26m",
+   "floor dip -0.05m"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": -0.046,
+   "snap": 13.0,
+   "speed": 5.6,
+   "root": 2.0,
+   "pen": 0.256,
+   "end_vel": 0.17,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_50902_9B2612D6_50EDD6ED": {
+  "name": "Sit-Out Chokebomb 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.02m"
+  ],
+  "metrics": {
+   "bone": 1.07,
+   "floor": -0.023,
+   "snap": 3.7,
+   "speed": 2.4,
+   "root": 1.6,
+   "pen": 0.146,
+   "end_vel": 0.47,
+   "contact_min": 0.016,
+   "dt": 0.0667
+  }
+ },
+ "motion_50902_9B41A3D6_50D2E5ED": {
+  "name": "Sit-Out Chokebomb 1",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.02m"
+  ],
+  "metrics": {
+   "bone": 1.01,
+   "floor": -0.022,
+   "snap": 2.8,
+   "speed": 1.2,
+   "root": 0.2,
+   "pen": 0.15,
+   "end_vel": 0.1,
+   "contact_min": 0.012,
+   "dt": 0.0667
+  }
+ },
+ "motion_50906_A2B5F194_AD71B5AE": {
+  "name": "Stalling Butterfly Suplex",
+  "pass_": false,
+  "fails": [
+   "body-penetration 0.24m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.24m",
+   "floor dip -0.04m"
+  ],
+  "metrics": {
+   "bone": 1.09,
+   "floor": -0.039,
+   "snap": 39.3,
+   "speed": 10.7,
+   "root": 5.6,
+   "pen": 0.245,
+   "end_vel": 0.0,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_50911_74816961_935C4D7C": {
+  "name": "Samoan Driver 2",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.03m"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": -0.034,
+   "snap": 13.1,
+   "speed": 4.0,
+   "root": 1.6,
+   "pen": 0.034,
+   "end_vel": 1.25,
+   "contact_min": 0.156,
+   "dt": 0.0667
+  }
+ },
+ "motion_50911_749C5961_93413D7C": {
+  "name": "Samoan Driver 2",
+  "pass_": false,
+  "fails": [
+   "root-jump 13.9m/s"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.06m"
+  ],
+  "metrics": {
+   "bone": 1.11,
+   "floor": -0.055,
+   "snap": 29.9,
+   "speed": 14.2,
+   "root": 13.9,
+   "pen": 0.156,
+   "end_vel": 0.13,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_50911_749C5A61_93413C7C": {
+  "name": "Samoan Driver 2",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.03m"
+  ],
+  "metrics": {
+   "bone": 1.01,
+   "floor": -0.034,
+   "snap": 1.3,
+   "speed": 0.3,
+   "root": 0.0,
+   "pen": 0,
+   "end_vel": 0.17,
+   "contact_min": 0.21,
+   "dt": 0.0667
+  }
+ },
+ "motion_50913_715671F7_D0EF23EF": {
+  "name": "German Suplex 8",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m",
+   "floor dip -0.03m"
+  ],
+  "metrics": {
+   "bone": 1.01,
+   "floor": -0.029,
+   "snap": 3.0,
+   "speed": 1.9,
+   "root": 0.3,
+   "pen": 0.21,
+   "end_vel": 0.33,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_50913_D0EF22EF_71566EF7": {
+  "name": "German Suplex 8",
+  "pass_": false,
+  "fails": [
+   "below-floor -0.10m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m",
+   "floor dip -0.10m"
+  ],
+  "metrics": {
+   "bone": 1.16,
+   "floor": -0.104,
+   "snap": 19.8,
+   "speed": 7.0,
+   "root": 4.1,
+   "pen": 0.208,
+   "end_vel": 0.12,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_50917_272E6877_C6C1DC71": {
+  "name": "Iron Knuckle Punch",
+  "pass_": false,
+  "fails": [
+   "root-jump 12.0m/s"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.03m"
+  ],
+  "metrics": {
+   "bone": 1.09,
+   "floor": -0.027,
+   "snap": 24.8,
+   "speed": 14.4,
+   "root": 12.0,
+   "pen": 0.071,
+   "end_vel": 0.09,
+   "contact_min": 0.043,
+   "dt": 0.0667
+  }
+ },
+ "motion_50934_964A21DF_F5AC55D6": {
+  "name": "Emerald Flowsion",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.19m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": -0.016,
+   "snap": 8.3,
+   "speed": 4.0,
+   "root": 1.3,
+   "pen": 0.192,
+   "end_vel": 0.34,
+   "contact_min": 0.003,
+   "dt": 0.0667
+  }
+ },
+ "motion_50935_5F5BE92A_FE103533": {
+  "name": "Good Brother Slam",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m",
+   "floor dip -0.03m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": -0.03,
+   "snap": 16.2,
+   "speed": 6.9,
+   "root": 1.4,
+   "pen": 0.207,
+   "end_vel": 0.12,
+   "contact_min": 0.0,
+   "dt": 0.0667
+  }
+ },
+ "motion_50941_13FAF01C_B498BC25": {
+  "name": "Michinoku Driver 3",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.03m"
+  ],
+  "metrics": {
+   "bone": 1.07,
+   "floor": -0.034,
+   "snap": 11.0,
+   "speed": 3.8,
+   "root": 1.8,
+   "pen": 0,
+   "end_vel": 0.39,
+   "contact_min": 0.306,
+   "dt": 0.0667
+  }
+ },
+ "motion_50944_82B1B0A1_227BC49A": {
+  "name": "Double Attitude Adjustment 2",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.04m"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": -0.038,
+   "snap": 13.3,
+   "speed": 8.1,
+   "root": 6.7,
+   "pen": 0.153,
+   "end_vel": 0.56,
+   "contact_min": 0.007,
+   "dt": 0.0667
+  }
+ },
+ "motion_50951_5939EA0D_8EE607F4": {
+  "name": "Small Package Driver",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.18m"
+  ],
+  "metrics": {
+   "bone": 1.02,
+   "floor": -0.001,
+   "snap": 2.7,
+   "speed": 1.1,
+   "root": 0.3,
+   "pen": 0.178,
+   "end_vel": 0.65,
+   "contact_min": 0.007,
+   "dt": 0.0667
+  }
+ },
+ "motion_50956_DD4BFE1A_7C004A22": {
+  "name": "Fisherman Suplex 3",
+  "pass_": false,
+  "fails": [
+   "root-jump 10.3m/s"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.06m"
+  ],
+  "metrics": {
+   "bone": 1.09,
+   "floor": -0.064,
+   "snap": 19.3,
+   "speed": 11.7,
+   "root": 10.3,
+   "pen": 0.125,
+   "end_vel": 0.0,
+   "contact_min": 0.008,
+   "dt": 0.0667
+  }
+ },
+ "motion_50956_DD4BFF1A_7C004D22": {
+  "name": "Fisherman Suplex 3",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": 0,
+   "snap": 1.3,
+   "speed": 1.7,
+   "root": 0.1,
+   "pen": 0.112,
+   "end_vel": 0.59,
+   "contact_min": 0.028,
+   "dt": 0.0667
+  }
+ },
+ "motion_50957_922C6F5E_F1C4A356": {
+  "name": "Upside Down Frown",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.19m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": -0.02,
+   "snap": 25.1,
+   "speed": 12.1,
+   "root": 5.9,
+   "pen": 0.186,
+   "end_vel": 0.32,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_50961_430AEF2D_23F98B13": {
+  "name": "Wristlock Headbutts",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": 0,
+   "snap": 30.0,
+   "speed": 11.2,
+   "root": 8.2,
+   "pen": 0.158,
+   "end_vel": 0.04,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_50966_AE7BE748_F9BE7B3F": {
+  "name": "Neckbreaker 12",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.02m"
+  ],
+  "metrics": {
+   "bone": 1.07,
+   "floor": -0.024,
+   "snap": 23.3,
+   "speed": 10.1,
+   "root": 8.0,
+   "pen": 0.158,
+   "end_vel": 0.12,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_50970_0BAEDAFD_0BC9CBFD": {
+  "name": "Venus Fly-Trap",
+  "pass_": false,
+  "fails": [
+   "body-penetration 0.27m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.27m"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": 0,
+   "snap": 11.9,
+   "speed": 3.9,
+   "root": 2.8,
+   "pen": 0.268,
+   "end_vel": 0.05,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_50974_00200380_60560F86": {
+  "name": "Sit-Out Chokebomb 2",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.03m"
+  ],
+  "metrics": {
+   "bone": 1.01,
+   "floor": -0.034,
+   "snap": 5.6,
+   "speed": 3.3,
+   "root": 1.6,
+   "pen": 0.151,
+   "end_vel": 0.28,
+   "contact_min": 0.006,
+   "dt": 0.0667
+  }
+ },
+ "motion_50974_003B1280_603B0086": {
+  "name": "Sit-Out Chokebomb 2",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.03m"
+  ],
+  "metrics": {
+   "bone": 1.01,
+   "floor": -0.033,
+   "snap": 0.7,
+   "speed": 0.3,
+   "root": 0.0,
+   "pen": 0.132,
+   "end_vel": 0.05,
+   "contact_min": 0.025,
+   "dt": 0.0667
+  }
+ },
+ "motion_50978_71F2E33C_1290AF44": {
+  "name": "Sit-Out Powerbomb 4",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.13,
+   "floor": 0,
+   "snap": 8.3,
+   "speed": 4.2,
+   "root": 1.1,
+   "pen": 0.152,
+   "end_vel": 0.39,
+   "contact_min": 0.001,
+   "dt": 0.0667
+  }
+ },
+ "motion_50983_97408759_CBA6A340": {
+  "name": "KTFO",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "floor dip -0.03m"
+  ],
+  "metrics": {
+   "bone": 1.08,
+   "floor": -0.031,
+   "snap": 29.1,
+   "speed": 9.6,
+   "root": 4.8,
+   "pen": 0.136,
+   "end_vel": 0.06,
+   "contact_min": 0.006,
+   "dt": 0.0667
+  }
+ },
+ "motion_800_9EED3AEF_EE1304E6": {
+  "name": "Whip to Corner - From Waistlock",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.08,
+   "floor": 0,
+   "snap": 27.9,
+   "speed": 9.9,
+   "root": 5.4,
+   "pen": 0.146,
+   "end_vel": 0.3,
+   "contact_min": 0.009,
+   "dt": 0.0667
+  }
+ },
+ "motion_810_4E8B5692_82F17279": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.24m"
+  ],
+  "metrics": {
+   "bone": 1.09,
+   "floor": 0,
+   "snap": 28.8,
+   "speed": 9.7,
+   "root": 5.7,
+   "pen": 0.24,
+   "end_vel": 0.05,
+   "contact_min": 0.012,
+   "dt": 0.0667
+  }
+ },
+ "motion_810_82F17079_4E8B5492": {
+  "name": "TBD",
+  "pass_": false,
+  "fails": [
+   "root-jump 10.3m/s"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": 0,
+   "snap": 19.0,
+   "speed": 12.2,
+   "root": 10.3,
+   "pen": 0.103,
+   "end_vel": 0.88,
+   "contact_min": 0.017,
+   "dt": 0.0667
+  }
+ },
+ "motion_810_82F17379_4E8B5592": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": 0,
+   "snap": 23.4,
+   "speed": 9.8,
+   "root": 5.0,
+   "pen": 0.12,
+   "end_vel": 0.03,
+   "contact_min": 0.007,
+   "dt": 0.0667
+  }
+ },
+ "motion_825_08DB847A_FE2DB860": {
+  "name": "Kick Reversal - Holding Foot",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": 0,
+   "snap": 21.1,
+   "speed": 9.6,
+   "root": 4.7,
+   "pen": 0.122,
+   "end_vel": 0.71,
+   "contact_min": 0.018,
+   "dt": 0.0667
+  }
+ },
+ "motion_825_1A91487A_1064A060": {
+  "name": "Kick Reversal - Holding Foot",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.01,
+   "floor": 0,
+   "snap": 4.3,
+   "speed": 2.1,
+   "root": 0.9,
+   "pen": 0.062,
+   "end_vel": 0.81,
+   "contact_min": 0.07,
+   "dt": 0.0667
+  }
+ },
+ "motion_842_111BE2A2_1B6AA4BC": {
+  "name": "Drag Lean in Corner",
+  "pass_": false,
+  "fails": [
+   "body-penetration 0.27m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.27m"
+  ],
+  "metrics": {
+   "bone": 1.05,
+   "floor": 0,
+   "snap": 13.7,
+   "speed": 7.2,
+   "root": 2.8,
+   "pen": 0.269,
+   "end_vel": 0.44,
+   "contact_min": 0.003,
+   "dt": 0.0667
+  }
+ },
+ "motion_842_112CD9A2_1B6E28BC": {
+  "name": "Drag Lean in Corner",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.23m"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": 0,
+   "snap": 21.6,
+   "speed": 6.7,
+   "root": 4.4,
+   "pen": 0.231,
+   "end_vel": 0.66,
+   "contact_min": 0.004,
+   "dt": 0.0667
+  }
+ },
+ "motion_842_113064A2_1B71A6BC": {
+  "name": "Drag Lean in Corner",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": 0,
+   "snap": 15.4,
+   "speed": 3.0,
+   "root": 1.1,
+   "pen": 0.117,
+   "end_vel": 0.92,
+   "contact_min": 0.025,
+   "dt": 0.0667
+  }
+ },
+ "motion_842_1133E9A2_1B6E29BC": {
+  "name": "Drag Lean in Corner",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.03,
+   "floor": 0,
+   "snap": 19.9,
+   "speed": 4.7,
+   "root": 4.4,
+   "pen": 0.15,
+   "end_vel": 0.72,
+   "contact_min": 0.005,
+   "dt": 0.0667
+  }
+ },
+ "motion_842_2BE0F1BC_6A8D85B3": {
+  "name": "Drag Lean on Ropes",
+  "pass_": false,
+  "fails": [
+   "root-jump 10.9m/s"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m"
+  ],
+  "metrics": {
+   "bone": 1.07,
+   "floor": 0,
+   "snap": 24.2,
+   "speed": 11.3,
+   "root": 10.9,
+   "pen": 0.212,
+   "end_vel": 0.01,
+   "contact_min": 0.008,
+   "dt": 0.0667
+  }
+ },
+ "motion_900_94A19802_F50E8409": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)"
+  ],
+  "metrics": {
+   "bone": 1.04,
+   "floor": 0,
+   "snap": 34.6,
+   "speed": 5.6,
+   "root": 2.0,
+   "pen": 0.158,
+   "end_vel": 1.08,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ },
+ "motion_975_BA452A47_051B3E3E": {
+  "name": "TBD",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.21m"
+  ],
+  "metrics": {
+   "bone": 1.08,
+   "floor": 0,
+   "snap": 19.6,
+   "speed": 6.8,
+   "root": 2.7,
+   "pen": 0.207,
+   "end_vel": 0.28,
+   "contact_min": 0.003,
+   "dt": 0.0667
+  }
+ },
+ "reversal_motion41_8FF43541": {
+  "name": "Reversal - Venom Strike - Left / Reversal - Venom Strike - Right",
+  "pass_": true,
+  "fails": [],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.23m"
+  ],
+  "metrics": {
+   "bone": 1.07,
+   "floor": 0,
+   "snap": 20.1,
+   "speed": 8.6,
+   "root": 1.8,
+   "pen": 0.229,
+   "end_vel": 0.11,
+   "contact_min": 0.003,
+   "dt": 0.0667
+  }
+ },
+ "spear_motion42635_0CC9CB28": {
+  "name": "Spear 18",
+  "pass_": false,
+  "fails": [
+   "body-penetration 0.25m"
+  ],
+  "warns": [
+   "legacy 15Hz guide dt=0.067s (new guides must be >=30Hz)",
+   "penetration 0.25m",
+   "floor dip -0.08m"
+  ],
+  "metrics": {
+   "bone": 1.06,
+   "floor": -0.076,
+   "snap": 23.8,
+   "speed": 7.1,
+   "root": 1.7,
+   "pen": 0.254,
+   "end_vel": 1.01,
+   "contact_min": 0.002,
+   "dt": 0.0667
+  }
+ }
+}

@@ -1,0 +1,102 @@
+[
+ {
+  "name": "2K26 Oklahoma Stampede",
+  "key": "motion_50476_EB8323AD_F63EE7C8",
+  "mode": "already exact rebuilt",
+  "source_frames": 326,
+  "dur_s": 5.4167,
+  "guide_frames": 83,
+  "def_pelvis_y_end": 0.089,
+  "atk_pelvis_y_end": 0.931
+ },
+ {
+  "name": "Body Blow & Uppercut",
+  "key": "motion_50467_6FFB9A91_0F8F0E8A",
+  "mode": "already exact rebuilt",
+  "source_frames": 199,
+  "dur_s": 3.3,
+  "guide_frames": 51,
+  "def_pelvis_y_end": 0.089,
+  "atk_pelvis_y_end": 1.01
+ },
+ {
+  "name": "School Boy 1",
+  "key": "motion_50480_6EDB81E1_0D8FCDE9",
+  "mode": "already exact rebuilt",
+  "source_frames": 149,
+  "dur_s": 2.4667,
+  "guide_frames": 38,
+  "def_pelvis_y_end": 0.309,
+  "atk_pelvis_y_end": 0.599
+ },
+ {
+  "name": "Leg Drop 5",
+  "key": "motion_33000_EE8284CC_B8D668E4",
+  "mode": "already exact rebuilt",
+  "source_frames": 191,
+  "dur_s": 3.1667,
+  "guide_frames": 49,
+  "def_pelvis_y_end": 0.088,
+  "atk_pelvis_y_end": 1.035
+ },
+ {
+  "name": "Low-Angle Crossbody",
+  "key": "motion_33012_AF702E6D_E3D5CC55",
+  "mode": "already exact rebuilt",
+  "source_frames": 217,
+  "dur_s": 3.6,
+  "guide_frames": 55,
+  "def_pelvis_y_end": 0.072,
+  "atk_pelvis_y_end": 1.016
+ },
+ {
+  "name": "Facebuster 2",
+  "key": "motion_50544_2C9AB3CC_7770C7C3",
+  "mode": "already exact rebuilt",
+  "source_frames": 228,
+  "dur_s": 3.7833,
+  "guide_frames": 58,
+  "def_pelvis_y_end": 0.109,
+  "atk_pelvis_y_end": 0.942
+ },
+ {
+  "name": "Running Knee Strike 6",
+  "key": "motion_33039_DF26DC0E_E9DB9428",
+  "mode": "already exact rebuilt",
+  "source_frames": 239,
+  "dur_s": 3.9667,
+  "guide_frames": 61,
+  "def_pelvis_y_end": 0.084,
+  "atk_pelvis_y_end": 1.01
+ },
+ {
+  "name": "Hangman's Neckbreaker 4",
+  "key": "motion_50672_9A1657A6_F9AF0B9E",
+  "mode": "already exact rebuilt",
+  "source_frames": 265,
+  "dur_s": 4.4,
+  "guide_frames": 67,
+  "def_pelvis_y_end": 0.089,
+  "atk_pelvis_y_end": 0.935
+ },
+ {
+  "name": "Kick Reversal - Holding Foot",
+  "key": "motion_825_FFD2E47A_07367460",
+  "mode": "already exact rebuilt",
+  "source_frames": 161,
+  "dur_s": 2.6667,
+  "guide_frames": 41,
+  "def_pelvis_y_end": 0.095,
+  "atk_pelvis_y_end": 0.935
+ },
+ {
+  "name": "Drag Lean on Ropes",
+  "key": "motion_842_2187BBA2_2BF1EFBC",
+  "mode": "already exact rebuilt",
+  "source_frames": 308,
+  "dur_s": 5.1167,
+  "guide_frames": 78,
+  "def_pelvis_y_end": 0.089,
+  "atk_pelvis_y_end": 1.01
+ }
+]

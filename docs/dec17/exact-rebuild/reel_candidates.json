@@ -1,0 +1,707 @@
+[
+ {
+  "key": "motion_50476_EB8323AD_F63EE7C8",
+  "name": "2K26 Oklahoma Stampede",
+  "move_id": "motion_50476",
+  "family": "grapples_throws",
+  "old_mode": "as_is_own_root",
+  "a_clip": "EB8323ADEB9FD0D4",
+  "d_clip": "F63EE7C8289D8327",
+  "status": "exact_rebuilt",
+  "mode": "exact_per_frame_root_yaw",
+  "validation": {
+   "face0": [
+    3.0,
+    1.3
+   ],
+   "contact_median_m": 0.142,
+   "contact_min_m": 0.022,
+   "sep0_m": 1.001,
+   "lift_frame": 163,
+   "lift_sep_m": 0.731,
+   "def_pelvis_y": [
+    0.08,
+    1.726
+   ],
+   "atk_pelvis_y": [
+    0.396,
+    1.118
+   ],
+   "landing_dot": 0.988,
+   "max_joint_speed_mps": 10.83,
+   "floor_min_y": -0.039,
+   "frames": 326
+  },
+  "gate_reasons": [],
+  "clean": true,
+  "a_source": "fetch",
+  "b_source": "fetch",
+  "defender_has_j_opponent": false,
+  "startY": [
+   0.964,
+   0.985
+  ],
+  "endY": [
+   0.931,
+   0.089
+  ]
+ },
+ {
+  "key": "motion_50467_6FFB9A91_0F8F0E8A",
+  "name": "Body Blow & Uppercut",
+  "move_id": "motion_50467",
+  "family": "boots_strikes",
+  "old_mode": "as_is_own_root",
+  "a_clip": "6FFB9A917132509A",
+  "d_clip": "0F8F0E8AF1FC1429",
+  "status": "exact_rebuilt",
+  "mode": "exact_per_frame_root_yaw",
+  "validation": {
+   "face0": [
+    5.4,
+    1.7
+   ],
+   "contact_median_m": 0.152,
+   "contact_min_m": 0.02,
+   "sep0_m": 0.914,
+   "lift_frame": 54,
+   "lift_sep_m": 0.875,
+   "def_pelvis_y": [
+    0.078,
+    1.03
+   ],
+   "atk_pelvis_y": [
+    0.82,
+    1.01
+   ],
+   "landing_dot": -0.549,
+   "max_joint_speed_mps": 13.44,
+   "floor_min_y": -0.019,
+   "frames": 199
+  },
+  "gate_reasons": [],
+  "clean": true,
+  "a_source": "fetch",
+  "b_source": "fetch",
+  "defender_has_j_opponent": false,
+  "startY": [
+   1.005,
+   1.0
+  ],
+  "endY": [
+   1.01,
+   0.089
+  ]
+ },
+ {
+  "key": "motion_50480_6EDB81E1_0D8FCDE9",
+  "name": "School Boy 1",
+  "move_id": "motion_50480",
+  "family": "other",
+  "old_mode": "as_is_own_root",
+  "a_clip": "6EDB81E19C22DB15",
+  "d_clip": "0D8FCDE9F14331E6",
+  "status": "exact_rebuilt",
+  "mode": "exact_per_frame_root_yaw",
+  "validation": {
+   "face0": [
+    4.5,
+    4.5
+   ],
+   "contact_median_m": 0.154,
+   "contact_min_m": 0.032,
+   "sep0_m": 1.505,
+   "lift_frame": 20,
+   "lift_sep_m": 1.092,
+   "def_pelvis_y": [
+    0.001,
+    0.951
+   ],
+   "atk_pelvis_y": [
+    0.57,
+    0.96
+   ],
+   "landing_dot": -0.42,
+   "max_joint_speed_mps": 12.62,
+   "floor_min_y": -0.018,
+   "frames": 149
+  },
+  "gate_reasons": [],
+  "clean": true,
+  "a_source": "fetch",
+  "b_source": "fetch",
+  "defender_has_j_opponent": false,
+  "startY": [
+   0.942,
+   0.942
+  ],
+  "endY": [
+   0.599,
+   0.309
+  ]
+ },
+ {
+  "key": "motion_50047_64E248CA_2F362CE3",
+  "name": "One-Handed Backbreaker",
+  "move_id": "motion_50047",
+  "family": "grapples_throws",
+  "old_mode": "as_is_own_root",
+  "a_clip": "64E248CAC4A26D70",
+  "d_clip": "2F362CE329E768A3",
+  "status": "exact_rebuilt",
+  "mode": "exact_per_frame_root_yaw",
+  "validation": {
+   "face0": [
+    5.3,
+    4.4
+   ],
+   "contact_median_m": 0.161,
+   "contact_min_m": 0.033,
+   "sep0_m": 0.902,
+   "lift_frame": 103,
+   "lift_sep_m": 1.139,
+   "def_pelvis_y": [
+    0.071,
+    1.603
+   ],
+   "atk_pelvis_y": [
+    0.479,
+    1.057
+   ],
+   "landing_dot": 0.982,
+   "max_joint_speed_mps": 12.32,
+   "floor_min_y": -0.028,
+   "frames": 243
+  },
+  "gate_reasons": [],
+  "clean": true,
+  "a_source": "zip",
+  "b_source": "zip",
+  "defender_has_j_opponent": false,
+  "startY": [
+   0.918,
+   1.005
+  ],
+  "endY": [
+   0.939,
+   0.089
+  ]
+ },
+ {
+  "key": "motion_33000_EE8284CC_B8D668E4",
+  "name": "Leg Drop 5",
+  "move_id": "motion_33000",
+  "family": "boots_strikes",
+  "old_mode": "as_is_own_root",
+  "a_clip": "EE8284CC56E8D600",
+  "d_clip": "B8D668E4BC2DD133",
+  "status": "exact_rebuilt",
+  "mode": "exact_per_frame_root_yaw",
+  "validation": {
+   "face0": [
+    10.7,
+    15.1
+   ],
+   "contact_median_m": 0.162,
+   "contact_min_m": 0.083,
+   "sep0_m": 1.009,
+   "lift_frame": 108,
+   "lift_sep_m": 0.692,
+   "def_pelvis_y": [
+    0.045,
+    1.606
+   ],
+   "atk_pelvis_y": [
+    0.818,
+    1.035
+   ],
+   "landing_dot": 0.961,
+   "max_joint_speed_mps": 13.71,
+   "floor_min_y": -0.045,
+   "frames": 191
+  },
+  "gate_reasons": [],
+  "clean": true,
+  "a_source": "fetch",
+  "b_source": "fetch",
+  "defender_has_j_opponent": false,
+  "startY": [
+   1.001,
+   1.023
+  ],
+  "endY": [
+   1.035,
+   0.088
+  ]
+ },
+ {
+  "key": "motion_33000_EE8285CC_B8D667E4",
+  "name": "Leg Drop 5",
+  "move_id": "motion_33000",
+  "family": "boots_strikes",
+  "old_mode": "as_is_own_root",
+  "a_clip": "EE8285CC56E8D7B3",
+  "d_clip": "B8D667E4BC2DCF80",
+  "status": "exact_rebuilt",
+  "mode": "exact_per_frame_root_yaw",
+  "validation": {
+   "face0": [
+    13.4,
+    26.4
+   ],
+   "contact_median_m": 0.208,
+   "contact_min_m": 0.033,
+   "sep0_m": 1.095,
+   "lift_frame": 75,
+   "lift_sep_m": 0.912,
+   "def_pelvis_y": [
+    0.078,
+    1.806
+   ],
+   "atk_pelvis_y": [
+    0.686,
+    1.001
+   ],
+   "landing_dot": 0.374,
+   "max_joint_speed_mps": 15.68,
+   "floor_min_y": -0.009,
+   "frames": 247
+  },
+  "gate_reasons": [],
+  "clean": true,
+  "a_source": "fetch",
+  "b_source": "fetch",
+  "defender_has_j_opponent": false,
+  "startY": [
+   0.975,
+   0.992
+  ],
+  "endY": [
+   0.938,
+   0.09
+  ]
+ },
+ {
+  "key": "motion_33012_AF6CAD6D_E3D95555",
+  "name": "Low-Angle Crossbody",
+  "move_id": "motion_33012",
+  "family": "grapples_throws",
+  "old_mode": "as_is_own_root",
+  "a_clip": "AF6CAD6D8420E886",
+  "d_clip": "E3D955551DCC8445",
+  "status": "exact_rebuilt",
+  "mode": "exact_per_frame_root_yaw",
+  "validation": {
+   "face0": [
+    26.5,
+    27.0
+   ],
+   "contact_median_m": 0.261,
+   "contact_min_m": 0.035,
+   "sep0_m": 0.909,
+   "lift_frame": 0,
+   "lift_sep_m": 0.909,
+   "def_pelvis_y": [
+    0.356,
+    1.016
+   ],
+   "atk_pelvis_y": [
+    0.851,
+    1.025
+   ],
+   "landing_dot": 0.965,
+   "max_joint_speed_mps": 6.99,
+   "floor_min_y": -0.027,
+   "frames": 266
+  },
+  "gate_reasons": [],
+  "clean": true,
+  "a_source": "fetch",
+  "b_source": "fetch",
+  "defender_has_j_opponent": false,
+  "startY": [
+   1.016,
+   1.016
+  ],
+  "endY": [
+   0.942,
+   0.36
+  ]
+ },
+ {
+  "key": "motion_50544_2C9AB3CC_7770C7C3",
+  "name": "Facebuster 2",
+  "move_id": "motion_50544",
+  "family": "grapples_throws",
+  "old_mode": "as_is_own_root",
+  "a_clip": "2C9AB3CCC5EAABBE",
+  "d_clip": "7770C7C3D2B5502D",
+  "status": "exact_rebuilt",
+  "mode": "exact_per_frame_root_yaw",
+  "validation": {
+   "face0": [
+    5.0,
+    4.4
+   ],
+   "contact_median_m": 0.282,
+   "contact_min_m": 0.073,
+   "sep0_m": 1.483,
+   "lift_frame": 95,
+   "lift_sep_m": 0.801,
+   "def_pelvis_y": [
+    0.071,
+    1.032
+   ],
+   "atk_pelvis_y": [
+    0.482,
+    1.039
+   ],
+   "landing_dot": 0.397,
+   "max_joint_speed_mps": 12.93,
+   "floor_min_y": -0.025,
+   "frames": 228
+  },
+  "gate_reasons": [],
+  "clean": true,
+  "a_source": "fetch",
+  "b_source": "fetch",
+  "defender_has_j_opponent": false,
+  "startY": [
+   0.942,
+   0.942
+  ],
+  "endY": [
+   0.942,
+   0.109
+  ]
+ },
+ {
+  "key": "motion_33039_DF23560E_E9DF1A28",
+  "name": "Running Knee Strike 6",
+  "move_id": "motion_33039",
+  "family": "boots_strikes",
+  "old_mode": "as_is_own_root",
+  "a_clip": "DF23560EBA2D30E4",
+  "d_clip": "E9DF1A28F72AE337",
+  "status": "exact_rebuilt",
+  "mode": "exact_per_frame_root_yaw",
+  "validation": {
+   "face0": [
+    1.7,
+    6.7
+   ],
+   "contact_median_m": 0.294,
+   "contact_min_m": 0.051,
+   "sep0_m": 0.937,
+   "lift_frame": 0,
+   "lift_sep_m": 0.937,
+   "def_pelvis_y": [
+    0.428,
+    1.01
+   ],
+   "atk_pelvis_y": [
+    0.875,
+    1.009
+   ],
+   "landing_dot": 0.999,
+   "max_joint_speed_mps": 14.54,
+   "floor_min_y": -0.052,
+   "frames": 221
+  },
+  "gate_reasons": [],
+  "clean": true,
+  "a_source": "fetch",
+  "b_source": "fetch",
+  "defender_has_j_opponent": false,
+  "startY": [
+   0.998,
+   1.01
+  ],
+  "endY": [
+   1.007,
+   0.441
+  ]
+ },
+ {
+  "key": "motion_33043_FAFFFCC4_5B6CE8CB",
+  "name": "Snapmare & Sliding Knee Strike 2",
+  "move_id": "motion_33043",
+  "family": "boots_strikes",
+  "old_mode": "as_is_own_root",
+  "a_clip": "FAFFFCC4A874287D",
+  "d_clip": "5B6CE8CB27AB080E",
+  "status": "exact_rebuilt",
+  "mode": "exact_per_frame_root_yaw",
+  "validation": {
+   "face0": [
+    9.8,
+    5.0
+   ],
+   "contact_median_m": 0.334,
+   "contact_min_m": 0.016,
+   "sep0_m": 1.041,
+   "lift_frame": 57,
+   "lift_sep_m": 0.607,
+   "def_pelvis_y": [
+    0.106,
+    1.068
+   ],
+   "atk_pelvis_y": [
+    0.396,
+    1.013
+   ],
+   "landing_dot": 0.47,
+   "max_joint_speed_mps": 11.58,
+   "floor_min_y": -0.05,
+   "frames": 198
+  },
+  "gate_reasons": [],
+  "clean": true,
+  "a_source": "fetch",
+  "b_source": "fetch",
+  "defender_has_j_opponent": false,
+  "startY": [
+   1.013,
+   1.013
+  ],
+  "endY": [
+   0.996,
+   0.106
+  ]
+ },
+ {
+  "key": "motion_33046_6B0C3B33_B64ECF2A",
+  "name": "Snapmare & Penalty Kick 1",
+  "move_id": "motion_33046",
+  "family": "boots_strikes",
+  "old_mode": "as_is_own_root",
+  "a_clip": "6B0C3B334A779752",
+  "d_clip": "B64ECF2A579E3421",
+  "status": "exact_rebuilt",
+  "mode": "exact_per_frame_root_yaw",
+  "validation": {
+   "face0": [
+    1.6,
+    2.2
+   ],
+   "contact_median_m": 0.334,
+   "contact_min_m": 0.056,
+   "sep0_m": 1.12,
+   "lift_frame": 0,
+   "lift_sep_m": 1.12,
+   "def_pelvis_y": [
+    0.079,
+    1.025
+   ],
+   "atk_pelvis_y": [
+    0.494,
+    1.045
+   ],
+   "landing_dot": 0.081,
+   "max_joint_speed_mps": 12.8,
+   "floor_min_y": -0.055,
+   "frames": 166
+  },
+  "gate_reasons": [],
+  "clean": true,
+  "a_source": "fetch",
+  "b_source": "fetch",
+  "defender_has_j_opponent": false,
+  "startY": [
+   1.015,
+   1.025
+  ],
+  "endY": [
+   0.906,
+   0.103
+  ]
+ },
+ {
+  "key": "motion_50917_272E6877_C6C1DC71",
+  "name": "Iron Knuckle Punch",
+  "move_id": "motion_50917",
+  "family": "boots_strikes",
+  "old_mode": "as_is_own_root",
+  "a_clip": "272E6877F847351A",
+  "d_clip": "C6C1DC717910F8A9",
+  "status": "exact_rebuilt",
+  "mode": "exact_per_frame_root_yaw",
+  "validation": {
+   "face0": [
+    13.4,
+    16.5
+   ],
+   "contact_median_m": 0.347,
+   "contact_min_m": 0.037,
+   "sep0_m": 1.007,
+   "lift_frame": 0,
+   "lift_sep_m": 1.007,
+   "def_pelvis_y": [
+    0.075,
+    1.0
+   ],
+   "atk_pelvis_y": [
+    0.754,
+    1.041
+   ],
+   "landing_dot": 0.999,
+   "max_joint_speed_mps": 15.78,
+   "floor_min_y": -0.027,
+   "frames": 227
+  },
+  "gate_reasons": [],
+  "clean": true,
+  "a_source": "fetch",
+  "b_source": "fetch",
+  "defender_has_j_opponent": false,
+  "startY": [
+   0.983,
+   1.0
+  ],
+  "endY": [
+   1.01,
+   0.089
+  ]
+ },
+ {
+  "key": "motion_50672_9A1657A6_F9AF0B9E",
+  "name": "Hangman's Neckbreaker 4",
+  "move_id": "motion_50672",
+  "family": "grapples_throws",
+  "old_mode": "as_is_own_root",
+  "a_clip": "9A1657A67F0FA896",
+  "d_clip": "F9AF0B9E287DBD45",
+  "status": "exact_rebuilt",
+  "mode": "exact_per_frame_root_yaw",
+  "validation": {
+   "face0": [
+    5.3,
+    2.5
+   ],
+   "contact_median_m": 0.349,
+   "contact_min_m": 0.019,
+   "sep0_m": 1.129,
+   "lift_frame": 0,
+   "lift_sep_m": 1.129,
+   "def_pelvis_y": [
+    0.036,
+    0.903
+   ],
+   "atk_pelvis_y": [
+    0.097,
+    1.038
+   ],
+   "landing_dot": 0.993,
+   "max_joint_speed_mps": 9.92,
+   "floor_min_y": -0.074,
+   "frames": 265
+  },
+  "gate_reasons": [],
+  "clean": true,
+  "a_source": "fetch",
+  "b_source": "fetch",
+  "defender_has_j_opponent": false,
+  "startY": [
+   1.019,
+   0.903
+  ],
+  "endY": [
+   0.935,
+   0.089
+  ]
+ },
+ {
+  "key": "motion_50713_B0104562_79F7297B",
+  "name": "Face-Plant",
+  "move_id": "motion_50713",
+  "family": "grapples_throws",
+  "old_mode": "as_is_own_root",
+  "a_clip": "B0104562D0A8DFDC",
+  "d_clip": "79F7297B3591092F",
+  "status": "exact_rebuilt",
+  "mode": "exact_per_frame_root_yaw",
+  "validation": {
+   "face0": [
+    26.0,
+    7.7
+   ],
+   "contact_median_m": 0.428,
+   "contact_min_m": 0.032,
+   "sep0_m": 1.099,
+   "lift_frame": 80,
+   "lift_sep_m": 0.542,
+   "def_pelvis_y": [
+    0.096,
+    1.008
+   ],
+   "atk_pelvis_y": [
+    0.841,
+    1.073
+   ],
+   "landing_dot": 0.971,
+   "max_joint_speed_mps": 10.94,
+   "floor_min_y": -0.023,
+   "frames": 251
+  },
+  "gate_reasons": [],
+  "clean": true,
+  "a_source": "fetch",
+  "b_source": "fetch",
+  "defender_has_j_opponent": false,
+  "startY": [
+   1.009,
+   1.001
+  ],
+  "endY": [
+   0.935,
+   0.109
+  ]
+ },
+ {
+  "key": "motion_50769_A726CBDB_5BE437E4",
+  "name": "Bionic Elbow 2",
+  "move_id": "motion_50769",
+  "family": "boots_strikes",
+  "old_mode": "as_is_own_root",
+  "a_clip": "A726CBDBA10D38A1",
+  "d_clip": "5BE437E493E69BD2",
+  "status": "exact_rebuilt",
+  "mode": "exact_per_frame_root_yaw",
+  "validation": {
+   "face0": [
+    20.9,
+    12.8
+   ],
+   "contact_median_m": 0.444,
+   "contact_min_m": 0.03,
+   "sep0_m": 1.144,
+   "lift_frame": 128,
+   "lift_sep_m": 0.947,
+   "def_pelvis_y": [
+    0.073,
+    1.038
+   ],
+   "atk_pelvis_y": [
+    0.887,
+    1.031
+   ],
+   "landing_dot": 0.855,
+   "max_joint_speed_mps": 14.35,
+   "floor_min_y": -0.012,
+   "frames": 271
+  },
+  "gate_reasons": [],
+  "clean": true,
+  "a_source": "fetch",
+  "b_source": "fetch",
+  "defender_has_j_opponent": false,
+  "startY": [
+   0.977,
+   1.0
+  ],
+  "endY": [
+   0.935,
+   0.089
+  ]
+ }
+]
