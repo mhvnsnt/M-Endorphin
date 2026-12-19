@@ -1,0 +1,344 @@
+{
+ "named_bank": [
+  {
+   "source": "animit-move-map",
+   "name": "Crawling Headbutts",
+   "motion_id": 50624,
+   "cat": "grapple_front",
+   "clip_status": "verified",
+   "clip_records": 2,
+   "clip_hashes": [
+    "21bb1471f99fb1de",
+    "6c912869066a564d"
+   ],
+   "keywords": [
+    "crawl"
+   ]
+  },
+  {
+   "source": "animit-move-map",
+   "name": "Move Start - Cradle Lift - Exhausted",
+   "motion_id": 65535,
+   "cat": "grapple_front",
+   "clip_status": "unlinked",
+   "clip_records": 0,
+   "clip_hashes": [],
+   "keywords": [
+    "exhaust"
+   ]
+  },
+  {
+   "source": "animit-move-map",
+   "name": "Scoop Slam & Crawling Headbutt",
+   "motion_id": 50684,
+   "cat": "corner",
+   "clip_status": "verified",
+   "clip_records": 2,
+   "clip_hashes": [
+    "383ae0779da795ef",
+    "6e53fc5f38bf6c9c"
+   ],
+   "keywords": [
+    "crawl"
+   ]
+  },
+  {
+   "source": "animit-move-map",
+   "name": "Stay Down",
+   "motion_id": 62008,
+   "cat": "taunt",
+   "clip_status": "file-known",
+   "clip_records": 0,
+   "clip_hashes": [],
+   "keywords": [
+    "stay down"
+   ]
+  },
+  {
+   "source": "animit-move-map",
+   "name": "The Hurt Lock",
+   "motion_id": 58050,
+   "cat": "ground",
+   "clip_status": "file-known",
+   "clip_records": 0,
+   "clip_hashes": [],
+   "keywords": [
+    "hurt"
+   ]
+  }
+ ],
+ "named_registry": [
+  {
+   "source": "registry2480",
+   "name": "Scoop Slam & Crawling Headbutt",
+   "key": "motion_50684_6E53FC5F_383AE077"
+  }
+ ],
+ "registry_total": 2480,
+ "paired": 1449,
+ "singles": 1022,
+ "end_state_census": {
+  "('up', 'down')": 495,
+  "('down', 'down')": 222,
+  "('down', 'up')": 267,
+  "('up', 'up')": 376,
+  "('low', 'up')": 11,
+  "('up', 'low')": 25,
+  "('low', 'down')": 38,
+  "('low', 'low')": 3,
+  "('down', 'low')": 12
+ },
+ "end_state_by_cat": {
+  "carry": {
+   "('up', 'down')": 5,
+   "('down', 'up')": 1
+  },
+  "corner": {
+   "('up', 'down')": 35,
+   "('down', 'down')": 18,
+   "('up', 'low')": 1,
+   "('down', 'up')": 13,
+   "('up', 'up')": 6
+  },
+  "dive": {
+   "('down', 'down')": 3,
+   "('up', 'down')": 6,
+   "('up', 'up')": 2,
+   "('down', 'up')": 3
+  },
+  "grapple_front": {
+   "('down', 'down')": 154,
+   "('down', 'up')": 179,
+   "('up', 'down')": 332,
+   "('up', 'up')": 139,
+   "('up', 'low')": 8,
+   "('low', 'down')": 21,
+   "('low', 'low')": 3,
+   "('down', 'low')": 5,
+   "('low', 'up')": 2
+  },
+  "ground": {
+   "('down', 'down')": 10,
+   "('up', 'down')": 15,
+   "('down', 'up')": 12,
+   "('up', 'up')": 2,
+   "('low', 'down')": 11,
+   "('down', 'low')": 2,
+   "('up', 'low')": 1
+  },
+  "rope": {
+   "('down', 'down')": 1,
+   "('up', 'down')": 2
+  },
+  "strike_run": {
+   "('low', 'up')": 1,
+   "('up', 'up')": 1,
+   "('up', 'down')": 3,
+   "('down', 'down')": 4,
+   "('down', 'up')": 5
+  },
+  "strike_stand": {
+   "('up', 'up')": 54,
+   "('down', 'up')": 28,
+   "('up', 'down')": 58,
+   "('down', 'down')": 9,
+   "('up', 'low')": 3,
+   "('low', 'up')": 2,
+   "('down', 'low')": 1
+  },
+  "system": {
+   "('up', 'low')": 1,
+   "('up', 'down')": 6,
+   "('up', 'up')": 2
+  },
+  "taunt": {
+   "('up', 'down')": 3,
+   "('down', 'down')": 2
+  },
+  "unknown": {
+   "('up', 'down')": 30,
+   "('down', 'up')": 26,
+   "('up', 'up')": 170,
+   "('low', 'up')": 6,
+   "('up', 'low')": 11,
+   "('down', 'down')": 21,
+   "('low', 'down')": 6,
+   "('down', 'low')": 4
+  }
+ },
+ "multi_branch_groups": 246,
+ "fresh_vs_tired_groups": 6,
+ "fresh_vs_tired_by_cat": {
+  "dive": 1,
+  "grapple_front": 5
+ },
+ "fresh_vs_tired_gatepass_both": 2,
+ "fresh_vs_tired": [
+  {
+   "motion_id": 33033,
+   "name": "Corkscrew Axe Kick",
+   "cat": "dive",
+   "fresh": [
+    {
+     "key": "motion_33033_2DEA4AE2_8D6408DA",
+     "frames": 234,
+     "gate_pass": false,
+     "fails": "below_floor",
+     "a_clip": "2DEA4AE28F2EB69F",
+     "d_clip": "8D6408DA38822BBD"
+    },
+    {
+     "key": "motion_33033_8D7BF0DA_2DEA45E2",
+     "frames": 263,
+     "gate_pass": true,
+     "fails": "",
+     "a_clip": "8D7BF0DA389694D6",
+     "d_clip": "2DEA45E28F2EAE20"
+    }
+   ],
+   "tired_stay_down": [
+    {
+     "key": "motion_33033_2E01D4E2_8D7BF2DA",
+     "frames": 234,
+     "gate_pass": true,
+     "fails": "",
+     "a_clip": "2E01D4E28F427FFE",
+     "d_clip": "8D7BF2DA3896983C"
+    }
+   ]
+  },
+  {
+   "motion_id": 50488,
+   "name": "Sit-Out Powerbomb 1",
+   "cat": "grapple_front",
+   "fresh": [
+    {
+     "key": "motion_50488_06C90AA3_6735F6A9",
+     "frames": 508,
+     "gate_pass": false,
+     "fails": "pelvis_penetration",
+     "a_clip": "06C90AA33E01467D",
+     "d_clip": "6735F6A9BD38260E"
+    }
+   ],
+   "tired_stay_down": [
+    {
+     "key": "motion_50488_06E47AA3_671A66A9",
+     "frames": 109,
+     "gate_pass": true,
+     "fails": "",
+     "a_clip": "06E47AA33E18CC85",
+     "d_clip": "671A66A9BD2069A6"
+    }
+   ]
+  },
+  {
+   "motion_id": 50715,
+   "name": "Float-Over Neckbreaker 2",
+   "cat": "grapple_front",
+   "fresh": [
+    {
+     "key": "motion_50715_66A0CE38_B176C22F",
+     "frames": 416,
+     "gate_pass": true,
+     "fails": "",
+     "a_clip": "66A0CE38C5EDE2AA",
+     "d_clip": "B176C22FD2B850B9"
+    }
+   ],
+   "tired_stay_down": [
+    {
+     "key": "motion_50715_B191D22F_6685BE38",
+     "frames": 146,
+     "gate_pass": true,
+     "fails": "",
+     "a_clip": "B191D22FD2CF33A1",
+     "d_clip": "6685BE38C5D6FFC2"
+    }
+   ]
+  },
+  {
+   "motion_id": 50803,
+   "name": "Bankrupt",
+   "cat": "grapple_front",
+   "fresh": [
+    {
+     "key": "motion_50803_B98D6B7C_85944F94",
+     "frames": 443,
+     "gate_pass": false,
+     "fails": "pelvis_penetration",
+     "a_clip": "B98D6B7C93EECB10",
+     "d_clip": "85944F94FAA55AC3"
+    }
+   ],
+   "tired_stay_down": [
+    {
+     "key": "motion_50803_8578DF94_B9A87B7C",
+     "frames": 194,
+     "gate_pass": false,
+     "fails": "pelvis_penetration",
+     "a_clip": "8578DF94FA8DD4BB",
+     "d_clip": "B9A87B7C9405ADF8"
+    }
+   ]
+  },
+  {
+   "motion_id": 50929,
+   "name": "GTS 4",
+   "cat": "grapple_front",
+   "fresh": [
+    {
+     "key": "motion_50929_C203C846_0DB9042E",
+     "frames": 436,
+     "gate_pass": false,
+     "fails": "pelvis_penetration",
+     "a_clip": "C203C8468910FB57",
+     "d_clip": "0DB9042EC1850C84"
+    }
+   ],
+   "tired_stay_down": [
+    {
+     "key": "motion_50929_0DD3F42E_C1E8B846",
+     "frames": 191,
+     "gate_pass": false,
+     "fails": "below_floor;pelvis_penetration",
+     "a_clip": "0DD3F42EC19BB90C",
+     "d_clip": "C1E8B84688FA186F"
+    }
+   ]
+  },
+  {
+   "motion_id": 50930,
+   "name": "Tongan Twist 2",
+   "cat": "grapple_front",
+   "fresh": [
+    {
+     "key": "motion_50930_EA457F6E_9F6F8B77",
+     "frames": 701,
+     "gate_pass": true,
+     "fails": "",
+     "a_clip": "EA457F6EAE93D079",
+     "d_clip": "9F6F8B77A1C9626A"
+    }
+   ],
+   "tired_stay_down": [
+    {
+     "key": "motion_50930_9F547B77_EA608F6E",
+     "frames": 675,
+     "gate_pass": false,
+     "fails": "below_floor",
+     "a_clip": "9F547B77A1B27F82",
+     "d_clip": "EA608F6EAEAAB361"
+    }
+   ]
+  }
+ ],
+ "tiers": {
+  "tier1_full_fresh_vs_full_tired_groups": 6,
+  "tier2_fresh_full_plus_tired_segment_only_groups": 80,
+  "any_fresh_plus_tired_groups": 86,
+  "motion_name_groups": 715,
+  "multi_branch_groups": 246,
+  "note": "Registry a/d labels as recorded; Pedigree 3 label swap verified by eye (recorded a=D939 is defender). Tier counts inherit any other label swaps."
+ }
+}

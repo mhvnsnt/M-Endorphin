@@ -1,0 +1,106 @@
+{
+ "total": 2479,
+ "paired": 1450,
+ "singles": 1029,
+ "gate_pass": 2113,
+ "gate_fail": 366,
+ "evidence_pass": 2336,
+ "evidence_fail": 143,
+ "placement": {
+  "def_at_atk_jopp": 584,
+  "raw": 1881,
+  "atk_at_def_jopp": 7,
+  "raw_single": 7
+ },
+ "gate_fail_reasons": {
+  "below_floor": 126,
+  "joint_speed": 56,
+  "no_contact": 58,
+  "end_unsettled": 104,
+  "pelvis_penetration": 47
+ },
+ "evidence_fail_reasons": {
+  "end_unsettled": 104,
+  "pelvis_penetration": 17,
+  "no_contact": 13,
+  "below_floor": 9,
+  "joint_speed": 2
+ },
+ "sep0_mismatches": 0,
+ "sep0_bad_sample": [],
+ "parts": [
+  {
+   "part": 1,
+   "entries": 207,
+   "bytes": 16783470,
+   "sha256": "bd825053e2bca26c6aa41ae949e97b14a1bcf8eddb5a548f8096b5169edd2d21"
+  },
+  {
+   "part": 2,
+   "entries": 207,
+   "bytes": 22772902,
+   "sha256": "0dcc35705f72271334f604ee33200d13c7ac0d45d6b61f28497c3ce5a365a065"
+  },
+  {
+   "part": 3,
+   "entries": 207,
+   "bytes": 10828796,
+   "sha256": "bc5a71d7a728a0b0c21acbfb3ecce3f7aeead86cd6b1e7bdf77500343af78990"
+  },
+  {
+   "part": 4,
+   "entries": 207,
+   "bytes": 10573376,
+   "sha256": "c32eac70e8629808f90b0b0ce9071477ca09cb6a00098207aade374b2703e85e"
+  },
+  {
+   "part": 5,
+   "entries": 207,
+   "bytes": 13550068,
+   "sha256": "050c22e0affda4c176e87aec62b665794e73dc16fa0dee3ce2cef20dc935c8bc"
+  },
+  {
+   "part": 6,
+   "entries": 207,
+   "bytes": 17572438,
+   "sha256": "84aeeda7074f96ef418310530220ee8dd5d76388df1bdc95c9d108524a58dfa5"
+  },
+  {
+   "part": 7,
+   "entries": 207,
+   "bytes": 24711572,
+   "sha256": "de095b53d74f25b075d8b6c1c817983b155b1733e4a53682484b26320d5394f0"
+  },
+  {
+   "part": 8,
+   "entries": 207,
+   "bytes": 25270370,
+   "sha256": "c144f73290939467eba315266c3fc19434bd1791ee6d2f69443c494ca6fec1d3"
+  },
+  {
+   "part": 9,
+   "entries": 207,
+   "bytes": 26765221,
+   "sha256": "664091479354134c83b9b9c7545ff160c761fa8f7d91c12509643e40bb7d9cb1"
+  },
+  {
+   "part": 10,
+   "entries": 207,
+   "bytes": 25523281,
+   "sha256": "aae9f7f826ff8e1323ff56ab1b16aff025ece4087558f4795bdcfacd337e2d76"
+  },
+  {
+   "part": 11,
+   "entries": 207,
+   "bytes": 26192012,
+   "sha256": "412e40917e72cc709a7b18a9bba5406c076aac034696c00a7df6054672ab3183"
+  },
+  {
+   "part": 12,
+   "entries": 202,
+   "bytes": 15640614,
+   "sha256": "eb70bdcbf4790fd4b2eef2704916b02d436124fa3a53048f540ab8600e71bb96"
+  }
+ ],
+ "source": "lane4 rebuild_guides.py (placement applied) verified by lane1"
+}

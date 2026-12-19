@@ -1,0 +1,1553 @@
+{
+ "registry_total": 2480,
+ "source_exact": 2471,
+ "no_source_clips": 9,
+ "paired": 1449,
+ "singles": 1022,
+ "gate_pass_total": 1717,
+ "gate_pass_paired": 816,
+ "explicit_reversal_word": {
+  "count": 90,
+  "paired": 40,
+  "singles": 50,
+  "gate_pass": 75,
+  "gate_pass_paired": 29,
+  "gate_pass_singles": 46,
+  "distinct_names": 28,
+  "names": {
+   "Reversal - punch - trent seven": 26,
+   "Kick Reversal - Holding Foot": 11,
+   "Hogan Leg Drop - reversal": 8,
+   "Punch reversal - Hogan": 7,
+   "Knee Trembler - Reversal": 5,
+   "Reversal - Bro-Ton": 3,
+   "Reversal - Running Spear to Opp on Apron / Spear opp on Apron": 2,
+   "Ground Attack Reversal - Lower": 2,
+   "Reversal - Running Knee Lift 4": 2,
+   "Reversal - Shotgun Dropkick": 2,
+   "Body Slam & Splash - Reversal": 2,
+   "Reach Reversal": 2,
+   "Reversal - Venom Strike - Left": 2,
+   "Grab Reversal - Rope Stunned": 2,
+   "Reversal - Double Palm Strike (Corner)": 1,
+   "Ground Attack Reversal - Head": 1,
+   "Ground Attack Reversal - Attack from Right": 1,
+   "Ground Attack Reversal - Attack From Left": 1,
+   "Reversal - Running Knee Lift 4 / Running Knee Lift 4": 1,
+   "Reversal - Shotgun Dropkick / Shotgun Dropkick (Sync) / Shotgun Dropkick 1": 1,
+   "Reach - Double Chop / Reversal - Dbl Throat Chop": 1,
+   "Apron Grab Breaker (placeholder) / Grab Reversal - Rope Stunned / Rope Grab": 1,
+   "Reversal - Bro-Ton / SYCN - Bro-Ton / Seated PK/Senton Combo": 1,
+   "Reversal - Venom Strike - Left / Reversal - Venom Strike - Right": 1,
+   "Punch reversal - Hogan / Reversal - Venom Strike Payback - Left / Reversal - Venom Strike Payback - Right / Reversal - gutkick - humberto carillo / Reversal - punch - keith lee / Reversal - punch - trent seven": 1,
+   "Ground Attack Reversal - Upper": 1,
+   "Ground Attack Reversal - Attack from Right 2": 1,
+   "Ground Attack Reversal - Attack from Left": 1
+  },
+  "motion_ids": {
+   "40": 34,
+   "825": 11,
+   "33002": 8,
+   "33007": 5,
+   "18164": 4,
+   "42555": 3,
+   "42592": 3,
+   "135": 3,
+   "41": 3,
+   "50539": 2,
+   "4832": 2,
+   "null": 1,
+   "4793": 1,
+   "24": 1,
+   "25": 1,
+   "26": 1,
+   "27": 1,
+   "4794": 1,
+   "938": 1,
+   "28": 1,
+   "29": 1,
+   "30": 1,
+   "31": 1
+  },
+  "modes": {
+   "as_is_shared_space_no_j_opponent": 4,
+   "single_actor_world_root": 11,
+   "single_actor": 39,
+   "as_is_own_root": 29,
+   "defender_at_attacker_j_opponent_frame0_yaw": 4,
+   "defender_at_attacker_j_opponent_frame0_yaw_rotated": 1,
+   "attacker_at_defender_j_opponent_frame0_yaw_rotated": 2
+  },
+  "fails": {
+   "joint_speed": 3,
+   "end_unsettled": 5,
+   "pelvis_penetration": 6,
+   "no_contact": 1
+  },
+  "families_by_name_keyword": {
+   "running": 5,
+   "strike-punch": 34,
+   "strike-kick-catch": 11,
+   "strike": 5,
+   "grounded-opp": 8,
+   "grapple/strike": 5,
+   "ground": 8,
+   "running/aerial": 3,
+   "grapple": 2,
+   "grapple/rope": 3,
+   "aerial/grounded-opp": 4,
+   "grapple/reach": 2
+  },
+  "frames_min_max": [
+   21,
+   386
+  ],
+  "examples_paired_gate_pass": [
+   {
+    "key": "rev938",
+    "name": "Reversal - Running Spear to Opp on Apron / Spear opp on Apron",
+    "motion_id": null,
+    "frames": 265,
+    "mode": "as_is_shared_space_no_j_opponent",
+    "source_clips": {
+     "a": "4F392BDEDBD4853C",
+     "d": "AF7623E55AE2556F"
+    },
+    "sep0": 3.252,
+    "contact_min": 0.106
+   },
+   {
+    "key": "motion_825_08DB847A_FE2DB860",
+    "name": "Kick Reversal - Holding Foot",
+    "motion_id": "825",
+    "frames": 132,
+    "mode": "as_is_own_root",
+    "source_clips": {
+     "a": "08DB847A3CFCA4A5",
+     "d": "FE2DB860000B2216"
+    },
+    "sep0": 1.129,
+    "contact_min": 0.164
+   },
+   {
+    "key": "motion_825_1A91487A_1064A060",
+    "name": "Kick Reversal - Holding Foot",
+    "motion_id": "825",
+    "frames": 131,
+    "mode": "as_is_own_root",
+    "source_clips": {
+     "a": "1A91487A4720CA60",
+     "d": "1064A0600A9CFFE7"
+    },
+    "sep0": 1.178,
+    "contact_min": 0.071
+   },
+   {
+    "key": "motion_825_FFD2E47A_07367460",
+    "name": "Kick Reversal - Holding Foot",
+    "motion_id": "825",
+    "frames": 161,
+    "mode": "as_is_own_root",
+    "source_clips": {
+     "a": "FFD2E47A37C3D297",
+     "d": "07367460054423B8"
+    },
+    "sep0": 1.179,
+    "contact_min": 0.054
+   },
+   {
+    "key": "motion_33002_4CA3605A_ACD94C60",
+    "name": "Hogan Leg Drop - reversal",
+    "motion_id": "33002",
+    "frames": 206,
+    "mode": "as_is_own_root",
+    "source_clips": {
+     "a": "4CA3605A16754611",
+     "d": "ACD94C60957CE332"
+    },
+    "sep0": 0.708,
+    "contact_min": 0.04
+   },
+   {
+    "key": "motion_42555_3F91DDF6_F48C55FF",
+    "name": "Reversal - Running Knee Lift 4",
+    "motion_id": "42555",
+    "frames": 259,
+    "mode": "as_is_own_root",
+    "source_clips": {
+     "a": "3F91DDF6F667BC30",
+     "d": "F48C55FFE974E1E3"
+    },
+    "sep0": 2.997,
+    "contact_min": 0.169
+   },
+   {
+    "key": "motion_50539_B113E7E6_12291BDE",
+    "name": "Body Slam & Splash - Reversal",
+    "motion_id": "50539",
+    "frames": 132,
+    "mode": "as_is_own_root",
+    "source_clips": {
+     "a": "B113E7E6625CA2CE",
+     "d": "12291BDE0D0DE30D"
+    },
+    "sep0": 0.0,
+    "contact_min": 0.024
+   },
+   {
+    "key": "reversal_motion18164_78B1E911",
+    "name": "Reversal - Bro-Ton / SYCN - Bro-Ton / Seated PK/Senton Combo",
+    "motion_id": "18164",
+    "frames": 356,
+    "mode": "as_is_shared_space_no_j_opponent",
+    "source_clips": {
+     "a": "78B1E9116B195A0D",
+     "d": "2CF62129329FEF4E"
+    },
+    "sep0": 1.426,
+    "contact_min": 0.095
+   },
+   {
+    "key": "reversal_motion41_8FF43541",
+    "name": "Reversal - Venom Strike - Left / Reversal - Venom Strike - Right",
+    "motion_id": "41",
+    "frames": 269,
+    "mode": "as_is_shared_space_no_j_opponent",
+    "source_clips": {
+     "a": "8FF43541FDA53489",
+     "d": "451E414AF0DAC67A"
+    },
+    "sep0": 1.255,
+    "contact_min": 0.065
+   },
+   {
+    "key": "spear_motion938_4F392BDE",
+    "name": "Reversal - Running Spear to Opp on Apron / Spear opp on Apron",
+    "motion_id": "938",
+    "frames": 265,
+    "mode": "as_is_shared_space_no_j_opponent",
+    "source_clips": {
+     "a": "4F392BDEDBD4853C",
+     "d": "AF7623E55AE2556F"
+    },
+    "sep0": 3.252,
+    "contact_min": 0.106
+   },
+   {
+    "key": "reversal_motion40_5D8F5946",
+    "name": "Punch reversal - Hogan / Reversal - Venom Strike Payback - Left / Reversal - Venom Strike Payback - Right / Reversal - gutkick - humberto carillo / Reversal - punch - keith lee / Reversal - punch - trent seven",
+    "motion_id": "40",
+    "frames": 221,
+    "mode": "attacker_at_defender_j_opponent_frame0_yaw_rotated",
+    "source_clips": {
+     "a": "5D8F594640B8185D",
+     "d": "A868D23D4D859E42"
+    },
+    "sep0": 1.051,
+    "contact_min": 0.041
+   },
+   {
+    "key": "motion_40_5D8F5746_A872E13D",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "frames": 331,
+    "mode": "as_is_own_root",
+    "source_clips": {
+     "a": "5D8F574640B814F7",
+     "d": "A872E13D4D8E0C44"
+    },
+    "sep0": 1.324,
+    "contact_min": 0.118
+   },
+   {
+    "key": "motion_40_5D8F5946_A86BD13D",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "frames": 221,
+    "mode": "as_is_own_root",
+    "source_clips": {
+     "a": "5D8F594640B8185D",
+     "d": "A86BD13D4D87D266"
+    },
+    "sep0": 1.051,
+    "contact_min": 0.081
+   },
+   {
+    "key": "motion_40_5D95DB46_A86BD53D",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "frames": 262,
+    "mode": "as_is_own_root",
+    "source_clips": {
+     "a": "5D95DB4640BD60F1",
+     "d": "A86BD53D4D87D932"
+    },
+    "sep0": 0.985,
+    "contact_min": 0.042
+   },
+   {
+    "key": "motion_40_5D994846_A868D03D",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "frames": 286,
+    "mode": "as_is_own_root",
+    "source_clips": {
+     "a": "5D99484640C04FFF",
+     "d": "A868D03D4D859ADC"
+    },
+    "sep0": 1.079,
+    "contact_min": 0.045
+   }
+  ],
+  "all_entries": [
+   {
+    "key": "rev938",
+    "name": "Reversal - Running Spear to Opp on Apron / Spear opp on Apron",
+    "motion_id": null,
+    "paired": true,
+    "frames": 265,
+    "mode": "as_is_shared_space_no_j_opponent",
+    "fails": [],
+    "source_clips": {
+     "a": "4F392BDEDBD4853C",
+     "d": "AF7623E55AE2556F"
+    }
+   },
+   {
+    "key": "motion_40_A868CC3D_single",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "paired": false,
+    "frames": 168,
+    "mode": "single_actor_world_root",
+    "fails": [],
+    "source_clips": {
+     "a": "A868CC3D4D859410",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_40_A872E23D_single",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "paired": false,
+    "frames": 183,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "A872E23D4D8E0DF7",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_40_5D994346_single",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "paired": false,
+    "frames": 200,
+    "mode": "single_actor_world_root",
+    "fails": [],
+    "source_clips": {
+     "a": "5D99434640C04780",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_40_A86BD23D_single",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "paired": false,
+    "frames": 230,
+    "mode": "single_actor_world_root",
+    "fails": [],
+    "source_clips": {
+     "a": "A86BD23D4D87D419",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_40_A868CE3D_single",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "paired": false,
+    "frames": 231,
+    "mode": "single_actor",
+    "fails": [
+     "joint_speed"
+    ],
+    "source_clips": {
+     "a": "A868CE3D4D859776",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_825_08E2907A_single",
+    "name": "Kick Reversal - Holding Foot",
+    "motion_id": "825",
+    "paired": false,
+    "frames": 21,
+    "mode": "single_actor_world_root",
+    "fails": [],
+    "source_clips": {
+     "a": "08E2907A3D02D7B7",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_825_FFD2E67A_single",
+    "name": "Kick Reversal - Holding Foot",
+    "motion_id": "825",
+    "paired": false,
+    "frames": 33,
+    "mode": "single_actor_world_root",
+    "fails": [],
+    "source_clips": {
+     "a": "FFD2E67A37C3D5FD",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_825_08DF0A7A_single",
+    "name": "Kick Reversal - Holding Foot",
+    "motion_id": "825",
+    "paired": false,
+    "frames": 91,
+    "mode": "single_actor_world_root",
+    "fails": [],
+    "source_clips": {
+     "a": "08DF0A7A3CFFBE2E",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_825_FFD2E37A_single",
+    "name": "Kick Reversal - Holding Foot",
+    "motion_id": "825",
+    "paired": false,
+    "frames": 121,
+    "mode": "single_actor_world_root",
+    "fails": [],
+    "source_clips": {
+     "a": "FFD2E37A37C3D0E4",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_4793_4EEEC0BD_single",
+    "name": "Reversal - Double Palm Strike (Corner)",
+    "motion_id": "4793",
+    "paired": false,
+    "frames": 141,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "4EEEC0BD7ED29F95",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_33002_ACF4DA60_single",
+    "name": "Hogan Leg Drop - reversal",
+    "motion_id": "33002",
+    "paired": false,
+    "frames": 27,
+    "mode": "single_actor_world_root",
+    "fails": [],
+    "source_clips": {
+     "a": "ACF4DA6095949C34",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_33002_ACF4DD60_single",
+    "name": "Hogan Leg Drop - reversal",
+    "motion_id": "33002",
+    "paired": false,
+    "frames": 40,
+    "mode": "single_actor_world_root",
+    "fails": [],
+    "source_clips": {
+     "a": "ACF4DD609594A14D",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_33002_ACF4D660_single",
+    "name": "Hogan Leg Drop - reversal",
+    "motion_id": "33002",
+    "paired": false,
+    "frames": 50,
+    "mode": "single_actor_world_root",
+    "fails": [
+     "end_unsettled"
+    ],
+    "source_clips": {
+     "a": "ACF4D66095949568",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_33007_3E3D7BDC_single",
+    "name": "Knee Trembler - Reversal",
+    "motion_id": "33007",
+    "paired": false,
+    "frames": 86,
+    "mode": "single_actor_world_root",
+    "fails": [
+     "end_unsettled"
+    ],
+    "source_clips": {
+     "a": "3E3D7BDC6621D625",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_825_07367660_single",
+    "name": "Kick Reversal - Holding Foot",
+    "motion_id": "825",
+    "paired": false,
+    "frames": 33,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "073676600544271E",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_825_08DB847A_FE2DB860",
+    "name": "Kick Reversal - Holding Foot",
+    "motion_id": "825",
+    "paired": true,
+    "frames": 132,
+    "mode": "as_is_own_root",
+    "fails": [],
+    "source_clips": {
+     "a": "08DB847A3CFCA4A5",
+     "d": "FE2DB860000B2216"
+    }
+   },
+   {
+    "key": "motion_825_08E28F7A_single",
+    "name": "Kick Reversal - Holding Foot",
+    "motion_id": "825",
+    "paired": false,
+    "frames": 111,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "08E28F7A3D02D604",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_825_1A91487A_1064A060",
+    "name": "Kick Reversal - Holding Foot",
+    "motion_id": "825",
+    "paired": true,
+    "frames": 131,
+    "mode": "as_is_own_root",
+    "fails": [],
+    "source_clips": {
+     "a": "1A91487A4720CA60",
+     "d": "1064A0600A9CFFE7"
+    }
+   },
+   {
+    "key": "motion_825_FE26CC60_single",
+    "name": "Kick Reversal - Holding Foot",
+    "motion_id": "825",
+    "paired": false,
+    "frames": 21,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "FE26CC6000052564",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_825_FE2A5260_single",
+    "name": "Kick Reversal - Holding Foot",
+    "motion_id": "825",
+    "paired": false,
+    "frames": 91,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "FE2A526000083EED",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_825_FFD2E47A_07367460",
+    "name": "Kick Reversal - Holding Foot",
+    "motion_id": "825",
+    "paired": true,
+    "frames": 161,
+    "mode": "as_is_own_root",
+    "fails": [],
+    "source_clips": {
+     "a": "FFD2E47A37C3D297",
+     "d": "07367460054423B8"
+    }
+   },
+   {
+    "key": "motion_24_0E6B46B7_single",
+    "name": "Ground Attack Reversal - Head",
+    "motion_id": "24",
+    "paired": false,
+    "frames": 111,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "0E6B46B708ADA910",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_25_598AD772_single",
+    "name": "Ground Attack Reversal - Attack from Right",
+    "motion_id": "25",
+    "paired": false,
+    "frames": 96,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "598AD772B9EAD7EF",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_26_2045A063_single",
+    "name": "Ground Attack Reversal - Lower",
+    "motion_id": "26",
+    "paired": false,
+    "frames": 96,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "2045A06348C712EA",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_27_57F7EF08_single",
+    "name": "Ground Attack Reversal - Attack From Left",
+    "motion_id": "27",
+    "paired": false,
+    "frames": 96,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "57F7EF08CFF25069",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_33002_4C884E5A_single",
+    "name": "Hogan Leg Drop - reversal",
+    "motion_id": "33002",
+    "paired": false,
+    "frames": 27,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "4C884E5A165E5FC3",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_33002_4CA3605A_ACD94C60",
+    "name": "Hogan Leg Drop - reversal",
+    "motion_id": "33002",
+    "paired": true,
+    "frames": 206,
+    "mode": "as_is_own_root",
+    "fails": [],
+    "source_clips": {
+     "a": "4CA3605A16754611",
+     "d": "ACD94C60957CE332"
+    }
+   },
+   {
+    "key": "motion_33002_ACF4D860_4C88545A",
+    "name": "Hogan Leg Drop - reversal",
+    "motion_id": "33002",
+    "paired": true,
+    "frames": 86,
+    "mode": "as_is_own_root",
+    "fails": [
+     "end_unsettled"
+    ],
+    "source_clips": {
+     "a": "ACF4D860959498CE",
+     "d": "4C88545A165E69F5"
+    }
+   },
+   {
+    "key": "motion_33002_ACF4D960_4C88535A",
+    "name": "Hogan Leg Drop - reversal",
+    "motion_id": "33002",
+    "paired": true,
+    "frames": 81,
+    "mode": "as_is_own_root",
+    "fails": [
+     "end_unsettled"
+    ],
+    "source_clips": {
+     "a": "ACF4D96095949A81",
+     "d": "4C88535A165E6842"
+    }
+   },
+   {
+    "key": "motion_33002_ACF4DC60_4C88505A",
+    "name": "Hogan Leg Drop - reversal",
+    "motion_id": "33002",
+    "paired": true,
+    "frames": 131,
+    "mode": "as_is_own_root",
+    "fails": [
+     "joint_speed"
+    ],
+    "source_clips": {
+     "a": "ACF4DC6095949F9A",
+     "d": "4C88505A165E6329"
+    }
+   },
+   {
+    "key": "motion_33007_3E3D75DC_single",
+    "name": "Knee Trembler - Reversal",
+    "motion_id": "33007",
+    "paired": false,
+    "frames": 91,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "3E3D75DC6621CBF3",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_33007_3E3D76DC_single",
+    "name": "Knee Trembler - Reversal",
+    "motion_id": "33007",
+    "paired": false,
+    "frames": 100,
+    "mode": "single_actor",
+    "fails": [
+     "end_unsettled"
+    ],
+    "source_clips": {
+     "a": "3E3D76DC6621CDA6",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_33007_3E3D7ADC_DEA548E4",
+    "name": "Knee Trembler - Reversal",
+    "motion_id": "33007",
+    "paired": true,
+    "frames": 87,
+    "mode": "defender_at_attacker_j_opponent_frame0_yaw",
+    "fails": [
+     "pelvis_penetration"
+    ],
+    "source_clips": {
+     "a": "3E3D7ADC6621D472",
+     "d": "DEA548E4BCB49CA9"
+    }
+   },
+   {
+    "key": "motion_33007_DEA547E4_single",
+    "name": "Knee Trembler - Reversal",
+    "motion_id": "33007",
+    "paired": false,
+    "frames": 86,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "DEA547E4BCB49AF6",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_40_5D8F5646_single",
+    "name": "Punch reversal - Hogan",
+    "motion_id": "40",
+    "paired": false,
+    "frames": 183,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "5D8F564640B81344",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_40_5D92D846_single",
+    "name": "Punch reversal - Hogan",
+    "motion_id": "40",
+    "paired": false,
+    "frames": 281,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "5D92D84640BB2601",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_40_5D95D846_single",
+    "name": "Punch reversal - Hogan",
+    "motion_id": "40",
+    "paired": false,
+    "frames": 116,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "5D95D84640BD5BD8",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_40_5D994646_single",
+    "name": "Punch reversal - Hogan",
+    "motion_id": "40",
+    "paired": false,
+    "frames": 231,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "5D99464640C04C99",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_40_A86BD03D_single",
+    "name": "Punch reversal - Hogan",
+    "motion_id": "40",
+    "paired": false,
+    "frames": 220,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "A86BD03D4D87D0B3",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_40_A872E33D_single",
+    "name": "Punch reversal - Hogan",
+    "motion_id": "40",
+    "paired": false,
+    "frames": 221,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "A872E33D4D8E0FAA",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_40_A872E43D_single",
+    "name": "Punch reversal - Hogan",
+    "motion_id": "40",
+    "paired": false,
+    "frames": 365,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "A872E43D4D8E115D",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_42555_3F91DDF6_F48C55FF",
+    "name": "Reversal - Running Knee Lift 4",
+    "motion_id": "42555",
+    "paired": true,
+    "frames": 259,
+    "mode": "as_is_own_root",
+    "fails": [],
+    "source_clips": {
+     "a": "3F91DDF6F667BC30",
+     "d": "F48C55FFE974E1E3"
+    }
+   },
+   {
+    "key": "motion_42555_3FB073F6_single",
+    "name": "Reversal - Running Knee Lift 4",
+    "motion_id": "42555",
+    "paired": false,
+    "frames": 244,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "3FB073F6F681B8A1",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_42592_36555B76_single",
+    "name": "Reversal - Shotgun Dropkick",
+    "motion_id": "42592",
+    "paired": false,
+    "frames": 314,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "36555B7637AC9A18",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_42592_40A11990_single",
+    "name": "Reversal - Shotgun Dropkick",
+    "motion_id": "42592",
+    "paired": false,
+    "frames": 348,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "40A11990744B3A82",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_50539_B0F857E6_12440BDE",
+    "name": "Body Slam & Splash - Reversal",
+    "motion_id": "50539",
+    "paired": true,
+    "frames": 351,
+    "mode": "defender_at_attacker_j_opponent_frame0_yaw",
+    "fails": [
+     "pelvis_penetration"
+    ],
+    "source_clips": {
+     "a": "B0F857E66244E666",
+     "d": "12440BDE0D248F95"
+    }
+   },
+   {
+    "key": "motion_50539_B113E7E6_12291BDE",
+    "name": "Body Slam & Splash - Reversal",
+    "motion_id": "50539",
+    "paired": true,
+    "frames": 132,
+    "mode": "as_is_own_root",
+    "fails": [],
+    "source_clips": {
+     "a": "B113E7E6625CA2CE",
+     "d": "12291BDE0D0DE30D"
+    }
+   },
+   {
+    "key": "reversal_motion42555_3FACEDF6",
+    "name": "Reversal - Running Knee Lift 4 / Running Knee Lift 4",
+    "motion_id": "42555",
+    "paired": true,
+    "frames": 226,
+    "mode": "defender_at_attacker_j_opponent_frame0_yaw_rotated",
+    "fails": [
+     "pelvis_penetration"
+    ],
+    "source_clips": {
+     "a": "3FACEDF6F67E9F18",
+     "d": "F47165FFE95E355B"
+    }
+   },
+   {
+    "key": "reversal_motion42592_3658E176",
+    "name": "Reversal - Shotgun Dropkick / Shotgun Dropkick (Sync) / Shotgun Dropkick 1",
+    "motion_id": "42592",
+    "paired": false,
+    "frames": 348,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "3658E17637AFB3A1",
+     "d": null
+    }
+   },
+   {
+    "key": "strike_motion4794_2B43F430",
+    "name": "Reach - Double Chop / Reversal - Dbl Throat Chop",
+    "motion_id": "4794",
+    "paired": false,
+    "frames": 259,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "2B43F4305C58E37F",
+     "d": null
+    }
+   },
+   {
+    "key": "reversal_motion135_65F7CA89",
+    "name": "Apron Grab Breaker (placeholder) / Grab Reversal - Rope Stunned / Rope Grab",
+    "motion_id": "135",
+    "paired": true,
+    "frames": 386,
+    "mode": "attacker_at_defender_j_opponent_frame0_yaw_rotated",
+    "fails": [
+     "pelvis_penetration"
+    ],
+    "source_clips": {
+     "a": "65F7CA89ECF32131",
+     "d": "C5F7B6906BCD2EE2"
+    }
+   },
+   {
+    "key": "reversal_motion18164_78B1E911",
+    "name": "Reversal - Bro-Ton / SYCN - Bro-Ton / Seated PK/Senton Combo",
+    "motion_id": "18164",
+    "paired": true,
+    "frames": 356,
+    "mode": "as_is_shared_space_no_j_opponent",
+    "fails": [],
+    "source_clips": {
+     "a": "78B1E9116B195A0D",
+     "d": "2CF62129329FEF4E"
+    }
+   },
+   {
+    "key": "reversal_motion41_8FF43541",
+    "name": "Reversal - Venom Strike - Left / Reversal - Venom Strike - Right",
+    "motion_id": "41",
+    "paired": true,
+    "frames": 269,
+    "mode": "as_is_shared_space_no_j_opponent",
+    "fails": [],
+    "source_clips": {
+     "a": "8FF43541FDA53489",
+     "d": "451E414AF0DAC67A"
+    }
+   },
+   {
+    "key": "spear_motion938_4F392BDE",
+    "name": "Reversal - Running Spear to Opp on Apron / Spear opp on Apron",
+    "motion_id": "938",
+    "paired": true,
+    "frames": 265,
+    "mode": "as_is_shared_space_no_j_opponent",
+    "fails": [],
+    "source_clips": {
+     "a": "4F392BDEDBD4853C",
+     "d": "AF7623E55AE2556F"
+    }
+   },
+   {
+    "key": "reversal_motion40_5D8F5946",
+    "name": "Punch reversal - Hogan / Reversal - Venom Strike Payback - Left / Reversal - Venom Strike Payback - Right / Reversal - gutkick - humberto carillo / Reversal - punch - keith lee / Reversal - punch - trent seven",
+    "motion_id": "40",
+    "paired": true,
+    "frames": 221,
+    "mode": "attacker_at_defender_j_opponent_frame0_yaw_rotated",
+    "fails": [],
+    "source_clips": {
+     "a": "5D8F594640B8185D",
+     "d": "A868D23D4D859E42"
+    }
+   },
+   {
+    "key": "reversal_motion4832_2D036314",
+    "name": "Reach Reversal",
+    "motion_id": "4832",
+    "paired": false,
+    "frames": 245,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "2D0363147BCF4C8D",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_28_C841B7F6_single",
+    "name": "Ground Attack Reversal - Upper",
+    "motion_id": "28",
+    "paired": false,
+    "frames": 111,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "C841B7F6E95CC7E4",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_29_FB0D0EF2_single",
+    "name": "Ground Attack Reversal - Attack from Right 2",
+    "motion_id": "29",
+    "paired": false,
+    "frames": 121,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "FB0D0EF2A6A16843",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_30_275BDDC4_single",
+    "name": "Ground Attack Reversal - Lower",
+    "motion_id": "30",
+    "paired": false,
+    "frames": 96,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "275BDDC495516D25",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_31_E03B46C8_single",
+    "name": "Ground Attack Reversal - Attack from Left",
+    "motion_id": "31",
+    "paired": false,
+    "frames": 96,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "E03B46C83BC6D186",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_40_5D8F5746_A872E13D",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "paired": true,
+    "frames": 331,
+    "mode": "as_is_own_root",
+    "fails": [],
+    "source_clips": {
+     "a": "5D8F574640B814F7",
+     "d": "A872E13D4D8E0C44"
+    }
+   },
+   {
+    "key": "motion_40_5D8F5846_single",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "paired": false,
+    "frames": 365,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "5D8F584640B816AA",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_40_5D8F5946_A86BD13D",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "paired": true,
+    "frames": 221,
+    "mode": "as_is_own_root",
+    "fails": [],
+    "source_clips": {
+     "a": "5D8F594640B8185D",
+     "d": "A86BD13D4D87D266"
+    }
+   },
+   {
+    "key": "motion_40_5D95DB46_A86BD53D",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "paired": true,
+    "frames": 262,
+    "mode": "as_is_own_root",
+    "fails": [],
+    "source_clips": {
+     "a": "5D95DB4640BD60F1",
+     "d": "A86BD53D4D87D932"
+    }
+   },
+   {
+    "key": "motion_40_5D95DC46_single",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "paired": false,
+    "frames": 220,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "5D95DC4640BD62A4",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_40_5D95DF46_5D994A46",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "paired": true,
+    "frames": 221,
+    "mode": "as_is_own_root",
+    "fails": [
+     "no_contact"
+    ],
+    "source_clips": {
+     "a": "5D95DF4640BD67BD",
+     "d": "5D994A4640C05365"
+    }
+   },
+   {
+    "key": "motion_40_5D994846_A868D03D",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "paired": true,
+    "frames": 286,
+    "mode": "as_is_own_root",
+    "fails": [],
+    "source_clips": {
+     "a": "5D99484640C04FFF",
+     "d": "A868D03D4D859ADC"
+    }
+   },
+   {
+    "key": "motion_40_A868CC3D_5D994446",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "paired": true,
+    "frames": 168,
+    "mode": "as_is_own_root",
+    "fails": [],
+    "source_clips": {
+     "a": "A868CC3D4D859410",
+     "d": "5D99444640C04933"
+    }
+   },
+   {
+    "key": "motion_40_A868CD3D_5D994346",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "paired": true,
+    "frames": 200,
+    "mode": "as_is_own_root",
+    "fails": [
+     "joint_speed"
+    ],
+    "source_clips": {
+     "a": "A868CD3D4D8595C3",
+     "d": "5D99434640C04780"
+    }
+   },
+   {
+    "key": "motion_40_A868CF3D_5D994546",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "paired": true,
+    "frames": 170,
+    "mode": "as_is_own_root",
+    "fails": [],
+    "source_clips": {
+     "a": "A868CF3D4D859929",
+     "d": "5D99454640C04AE6"
+    }
+   },
+   {
+    "key": "motion_40_A868D13D_5D994746",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "paired": true,
+    "frames": 316,
+    "mode": "as_is_own_root",
+    "fails": [],
+    "source_clips": {
+     "a": "A868D13D4D859C8F",
+     "d": "5D99474640C04E4C"
+    }
+   },
+   {
+    "key": "motion_40_A86BCF3D_5D95DD46",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "paired": true,
+    "frames": 226,
+    "mode": "as_is_own_root",
+    "fails": [],
+    "source_clips": {
+     "a": "A86BCF3D4D87CF00",
+     "d": "5D95DD4640BD6457"
+    }
+   },
+   {
+    "key": "motion_40_A86BD23D_5D95DE46",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "paired": true,
+    "frames": 230,
+    "mode": "as_is_own_root",
+    "fails": [],
+    "source_clips": {
+     "a": "A86BD23D4D87D419",
+     "d": "5D95DE4640BD660A"
+    }
+   },
+   {
+    "key": "motion_40_A86BD43D_single",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "paired": false,
+    "frames": 116,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "A86BD43D4D87D77F",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_40_A86BD63D_5D95DA46",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "paired": true,
+    "frames": 218,
+    "mode": "as_is_own_root",
+    "fails": [],
+    "source_clips": {
+     "a": "A86BD63D4D87DAE5",
+     "d": "5D95DA4640BD5F3E"
+    }
+   },
+   {
+    "key": "motion_40_A86F583D_single",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "paired": false,
+    "frames": 281,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "A86F583D4D8AEDA2",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_40_A872D53D_5D8F4B46",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "paired": true,
+    "frames": 272,
+    "mode": "as_is_own_root",
+    "fails": [],
+    "source_clips": {
+     "a": "A872D53D4D8DF7E0",
+     "d": "5D8F4B4640B80093"
+    }
+   },
+   {
+    "key": "motion_40_A872D63D_5D8F4A46",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "paired": true,
+    "frames": 241,
+    "mode": "as_is_own_root",
+    "fails": [],
+    "source_clips": {
+     "a": "A872D63D4D8DF993",
+     "d": "5D8F4A4640B7FEE0"
+    }
+   },
+   {
+    "key": "motion_40_A872DD3D_5D8F5346",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "paired": true,
+    "frames": 184,
+    "mode": "as_is_own_root",
+    "fails": [],
+    "source_clips": {
+     "a": "A872DD3D4D8E0578",
+     "d": "5D8F534640B80E2B"
+    }
+   },
+   {
+    "key": "motion_40_A872DF3D_5D8F5546",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "paired": true,
+    "frames": 184,
+    "mode": "as_is_own_root",
+    "fails": [],
+    "source_clips": {
+     "a": "A872DF3D4D8E08DE",
+     "d": "5D8F554640B81191"
+    }
+   },
+   {
+    "key": "motion_40_A872E03D_5D8F5446",
+    "name": "Reversal - punch - trent seven",
+    "motion_id": "40",
+    "paired": true,
+    "frames": 159,
+    "mode": "as_is_own_root",
+    "fails": [],
+    "source_clips": {
+     "a": "A872E03D4D8E0A91",
+     "d": "5D8F544640B80FDE"
+    }
+   },
+   {
+    "key": "motion_41_451E424A_8FF43441",
+    "name": "Reversal - Venom Strike - Left",
+    "motion_id": "41",
+    "paired": true,
+    "frames": 211,
+    "mode": "as_is_own_root",
+    "fails": [],
+    "source_clips": {
+     "a": "451E424AF0DAC82D",
+     "d": "8FF43441FDA532D6"
+    }
+   },
+   {
+    "key": "motion_41_8FF43541_451E414A",
+    "name": "Reversal - Venom Strike - Left",
+    "motion_id": "41",
+    "paired": true,
+    "frames": 269,
+    "mode": "as_is_own_root",
+    "fails": [],
+    "source_clips": {
+     "a": "8FF43541FDA53489",
+     "d": "451E414AF0DAC67A"
+    }
+   },
+   {
+    "key": "motion_135_5CE51589_CF0A6B90",
+    "name": "Grab Reversal - Rope Stunned",
+    "motion_id": "135",
+    "paired": true,
+    "frames": 297,
+    "mode": "defender_at_attacker_j_opponent_frame0_yaw",
+    "fails": [
+     "pelvis_penetration"
+    ],
+    "source_clips": {
+     "a": "5CE51589E7B1D6EF",
+     "d": "CF0A6B90710E7924"
+    }
+   },
+   {
+    "key": "motion_135_65F7CA89_C5F7B690",
+    "name": "Grab Reversal - Rope Stunned",
+    "motion_id": "135",
+    "paired": true,
+    "frames": 386,
+    "mode": "defender_at_attacker_j_opponent_frame0_yaw",
+    "fails": [
+     "pelvis_penetration"
+    ],
+    "source_clips": {
+     "a": "65F7CA89ECF32131",
+     "d": "C5F7B6906BCD2EE2"
+    }
+   },
+   {
+    "key": "motion_4832_4BBFB12F_single",
+    "name": "Reach Reversal",
+    "motion_id": "4832",
+    "paired": false,
+    "frames": 222,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "4BBFB12F54CB37DF",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_18164_2CF62129_78B1E911",
+    "name": "Reversal - Bro-Ton",
+    "motion_id": "18164",
+    "paired": true,
+    "frames": 356,
+    "mode": "as_is_own_root",
+    "fails": [],
+    "source_clips": {
+     "a": "2CF62129329FEF4E",
+     "d": "78B1E9116B195A0D"
+    }
+   },
+   {
+    "key": "motion_18164_78AE6311_single",
+    "name": "Reversal - Bro-Ton",
+    "motion_id": "18164",
+    "paired": false,
+    "frames": 193,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "78AE63116B164084",
+     "d": null
+    }
+   },
+   {
+    "key": "motion_18164_78CCD911_single",
+    "name": "Reversal - Bro-Ton",
+    "motion_id": "18164",
+    "paired": false,
+    "frames": 200,
+    "mode": "single_actor",
+    "fails": [],
+    "source_clips": {
+     "a": "78CCD9116B300695",
+     "d": null
+    }
+   }
+  ],
+  "distinct_source_clip_pairs": 87,
+  "distinct_a_clips": 84,
+  "distinct_d_clips": 37
+ },
+ "reverse_in_move_name_not_branch": {
+  "count": 4,
+  "names": {
+   "Hammerlock Reverse DDT": 2,
+   "Sit-Out Reverse Gutbuster ": 1,
+   "Reach - Reverse DDT": 1
+  },
+  "note": "Reverse DDT/Gutbuster etc are move identities, excluded from reversal-branch census"
+ },
+ "other_branch_words": {
+  "counter": 0,
+  "dodge": 0,
+  "evade": 0,
+  "duck": 0,
+  "catch": 0,
+  "escape": 0,
+  "denial": 0,
+  "whiff": 0,
+  "parry": 0,
+  "miss": 1
+ },
+ "miss_entries": [
+  {
+   "key": "motion_4704_D9183E87_single",
+   "name": "miss - left jab",
+   "paired": false,
+   "fails": []
+  }
+ ],
+ "modes_all": {
+  "as_is_shared_space_no_j_opponent": 10,
+  "as_is_own_root": 849,
+  "atk_at_def_jopp_per_frame_rootfix": 2,
+  "def_at_atk_jopp_per_frame_rootfix": 2,
+  "single_actor_world_root": 130,
+  "single_actor": 892,
+  "defender_at_attacker_j_opponent_frame0_yaw": 574,
+  "defender_at_attacker_j_opponent_frame0_yaw_rotated": 7,
+  "attacker_at_defender_j_opponent_frame0_yaw_rotated": 5
+ },
+ "rev_prefix": {
+  "count": 1,
+  "name": "REV - Choking Headbutt",
+  "note": "possible reversal abbreviation, file-given name only, not counted in 90"
+ }
+}

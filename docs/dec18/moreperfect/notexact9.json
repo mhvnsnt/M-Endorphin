@@ -1,0 +1,269 @@
+[
+ {
+  "key": "reach_grab_top_rope_corner_4852",
+  "name": "Reach - Grab Top Rope (Corner) with Both Hands",
+  "frames": 121,
+  "placement": "raw_single",
+  "fails": [],
+  "metrics": {
+   "max_joint_speed": 7.75,
+   "speed_joint": "haR",
+   "speed_frame": 24,
+   "speed_second_spike": 4.36,
+   "frames_speed_gt16": 0,
+   "frames_speed_gt20": 0,
+   "min_y": 0.039,
+   "min_y_joint": "footL",
+   "min_y_frame": 30,
+   "frames_below_m010": 0,
+   "pelvis_y_min": 0.846,
+   "pelvis_y0": 0.971,
+   "pelvis_y_end": 0.971,
+   "end_speed": 0.09,
+   "end_vel": [
+    0.05,
+    0.08,
+    0.01
+   ],
+   "pelvis_travel_m": 0.975
+  }
+ },
+ {
+  "key": "reach_corner_grab_rope_left_4848",
+  "name": "Reach - Corner - Grab Rope To Left",
+  "frames": 203,
+  "placement": "raw_single",
+  "fails": [],
+  "metrics": {
+   "max_joint_speed": 13.75,
+   "speed_joint": "haR",
+   "speed_frame": 39,
+   "speed_second_spike": 8.38,
+   "frames_speed_gt16": 0,
+   "frames_speed_gt20": 0,
+   "min_y": 0.035,
+   "min_y_joint": "footR",
+   "min_y_frame": 35,
+   "frames_below_m010": 0,
+   "pelvis_y_min": 0.798,
+   "pelvis_y0": 0.971,
+   "pelvis_y_end": 0.971,
+   "end_speed": 0.01,
+   "end_vel": [
+    0.01,
+    0.01,
+    0.0
+   ],
+   "pelvis_travel_m": 0.91
+  }
+ },
+ {
+  "key": "reach_grab_top_rope_near_corner_4763",
+  "name": "Reach - Grab top rope near corner",
+  "frames": 176,
+  "placement": "raw_single",
+  "fails": [],
+  "metrics": {
+   "max_joint_speed": 8.1,
+   "speed_joint": "footR",
+   "speed_frame": 33,
+   "speed_second_spike": 5.58,
+   "frames_speed_gt16": 0,
+   "frames_speed_gt20": 0,
+   "min_y": 0.005,
+   "min_y_joint": "footL",
+   "min_y_frame": 17,
+   "frames_below_m010": 0,
+   "pelvis_y_min": 0.836,
+   "pelvis_y0": 0.971,
+   "pelvis_y_end": 0.971,
+   "end_speed": 0.01,
+   "end_vel": [
+    0.01,
+    -0.01,
+    -0.01
+   ],
+   "pelvis_travel_m": 0.244
+  }
+ },
+ {
+  "key": "rope_climb_154",
+  "name": "IYO SKY Rope Climb 2",
+  "frames": 147,
+  "placement": "raw_single",
+  "fails": [],
+  "metrics": {
+   "max_joint_speed": 11.0,
+   "speed_joint": "haR",
+   "speed_frame": 2,
+   "speed_second_spike": 5.1,
+   "frames_speed_gt16": 0,
+   "frames_speed_gt20": 0,
+   "min_y": 0.045,
+   "min_y_joint": "footL",
+   "min_y_frame": 1,
+   "frames_below_m010": 0,
+   "pelvis_y_min": 0.91,
+   "pelvis_y0": 1.016,
+   "pelvis_y_end": 1.766,
+   "end_speed": 0.1,
+   "end_vel": [
+    -0.01,
+    0.0,
+    0.1
+   ],
+   "pelvis_travel_m": 1.146
+  }
+ },
+ {
+  "key": "rope_climb_155",
+  "name": "Five Star Rope Climb",
+  "frames": 211,
+  "placement": "raw_single",
+  "fails": [],
+  "metrics": {
+   "max_joint_speed": 10.2,
+   "speed_joint": "footL",
+   "speed_frame": 56,
+   "speed_second_spike": 9.68,
+   "frames_speed_gt16": 0,
+   "frames_speed_gt20": 0,
+   "min_y": 0.026,
+   "min_y_joint": "footR",
+   "min_y_frame": 67,
+   "frames_below_m010": 0,
+   "pelvis_y_min": 0.496,
+   "pelvis_y0": 1.039,
+   "pelvis_y_end": 1.73,
+   "end_speed": 0.08,
+   "end_vel": [
+    -0.02,
+    0.02,
+    0.07
+   ],
+   "pelvis_travel_m": 1.341
+  }
+ },
+ {
+  "key": "slingshot_dropkick_42565",
+  "name": "Slingshot Single Leg Dropkick",
+  "frames": 197,
+  "placement": "raw_single",
+  "fails": [],
+  "metrics": {
+   "max_joint_speed": 15.41,
+   "speed_joint": "footR",
+   "speed_frame": 21,
+   "speed_second_spike": 13.83,
+   "frames_speed_gt16": 0,
+   "frames_speed_gt20": 0,
+   "min_y": 0.006,
+   "min_y_joint": "footL",
+   "min_y_frame": 103,
+   "frames_below_m010": 0,
+   "pelvis_y_min": 0.311,
+   "pelvis_y0": 1.005,
+   "pelvis_y_end": 1.025,
+   "end_speed": 0.05,
+   "end_vel": [
+    -0.04,
+    0.02,
+    0.01
+   ],
+   "pelvis_travel_m": 2.576
+  }
+ },
+ {
+  "key": "slingshot_backbreaker_50411",
+  "name": "Slingshot Backbreaker 3",
+  "frames": 441,
+  "placement": "def_at_atk_jopp:guideconv_cache",
+  "fails": [],
+  "metrics": {
+   "max_joint_speed": 17.2,
+   "speed_joint": "footR",
+   "speed_frame": 262,
+   "speed_second_spike": 10.66,
+   "frames_speed_gt16": 1,
+   "frames_speed_gt20": 0,
+   "min_y": -0.045,
+   "min_y_joint": "footL",
+   "min_y_frame": 379,
+   "frames_below_m010": 0,
+   "pelvis_y_min": 0.052,
+   "pelvis_y0": 0.92,
+   "pelvis_y_end": 0.07,
+   "end_speed": 0.0,
+   "end_vel": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "pelvis_travel_m": 1.763,
+   "d_max_joint_speed": 9.64,
+   "d_speed_joint": "haR",
+   "d_speed_frame": 257,
+   "d_speed_second_spike": 7.09,
+   "d_frames_speed_gt16": 0,
+   "d_frames_speed_gt20": 0,
+   "d_min_y": -0.02,
+   "d_min_y_joint": "kneeL",
+   "d_min_y_frame": 266,
+   "d_frames_below_m010": 0,
+   "d_pelvis_y_min": 0.396,
+   "d_pelvis_y0": 0.971,
+   "d_pelvis_y_end": 0.971,
+   "d_end_speed": 0.03,
+   "d_end_vel": [
+    -0.03,
+    0.0,
+    0.02
+   ],
+   "d_pelvis_travel_m": 0.792,
+   "sep0": 1.168,
+   "pelvis_sep_min": 0.743,
+   "contact_min": 0.097,
+   "contact_median": 1.297
+  }
+ },
+ {
+  "key": "middle_rope_draped_recovery_250",
+  "name": "Middle Rope Draped Recovery",
+  "frames": 208,
+  "placement": "raw_single",
+  "fails": [],
+  "metrics": {
+   "max_joint_speed": 5.63,
+   "speed_joint": "haR",
+   "speed_frame": 70,
+   "speed_second_spike": 5.6,
+   "frames_speed_gt16": 0,
+   "frames_speed_gt20": 0,
+   "min_y": -0.012,
+   "min_y_joint": "kneeR",
+   "min_y_frame": 70,
+   "frames_below_m010": 0,
+   "pelvis_y_min": 0.481,
+   "pelvis_y0": 0.932,
+   "pelvis_y_end": 0.481,
+   "end_speed": 0.02,
+   "end_vel": [
+    -0.02,
+    0.0,
+    0.0
+   ],
+   "pelvis_travel_m": 0.643
+  }
+ },
+ {
+  "key": "spear4",
+  "name": "Spear 4",
+  "status": "duplicate_no_source_fields",
+  "held_pair_key": "motion_42596_9136324C_457A6A64",
+  "held_pair_clips": {
+   "a": "9136324C8228224D",
+   "d": "457A6A6449AEB78E"
+  },
+  "action": "retire duplicate entry, map to held pair; do not rebuild as separate move"
+ }
+]

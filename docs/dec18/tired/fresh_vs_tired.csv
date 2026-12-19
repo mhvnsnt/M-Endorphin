@@ -1,0 +1,14 @@
+motion_id,name,cat,branch,key,frames,gate_pass,fails,a_clip,d_clip
+33033,Corkscrew Axe Kick,dive,fresh,motion_33033_2DEA4AE2_8D6408DA,234,False,below_floor,2DEA4AE28F2EB69F,8D6408DA38822BBD
+33033,Corkscrew Axe Kick,dive,fresh,motion_33033_8D7BF0DA_2DEA45E2,263,True,,8D7BF0DA389694D6,2DEA45E28F2EAE20
+33033,Corkscrew Axe Kick,dive,tired_stay_down,motion_33033_2E01D4E2_8D7BF2DA,234,True,,2E01D4E28F427FFE,8D7BF2DA3896983C
+50488,Sit-Out Powerbomb 1,grapple_front,fresh,motion_50488_06C90AA3_6735F6A9,508,False,pelvis_penetration,06C90AA33E01467D,6735F6A9BD38260E
+50488,Sit-Out Powerbomb 1,grapple_front,tired_stay_down,motion_50488_06E47AA3_671A66A9,109,True,,06E47AA33E18CC85,671A66A9BD2069A6
+50715,Float-Over Neckbreaker 2,grapple_front,fresh,motion_50715_66A0CE38_B176C22F,416,True,,66A0CE38C5EDE2AA,B176C22FD2B850B9
+50715,Float-Over Neckbreaker 2,grapple_front,tired_stay_down,motion_50715_B191D22F_6685BE38,146,True,,B191D22FD2CF33A1,6685BE38C5D6FFC2
+50803,Bankrupt,grapple_front,fresh,motion_50803_B98D6B7C_85944F94,443,False,pelvis_penetration,B98D6B7C93EECB10,85944F94FAA55AC3
+50803,Bankrupt,grapple_front,tired_stay_down,motion_50803_8578DF94_B9A87B7C,194,False,pelvis_penetration,8578DF94FA8DD4BB,B9A87B7C9405ADF8
+50929,GTS 4,grapple_front,fresh,motion_50929_C203C846_0DB9042E,436,False,pelvis_penetration,C203C8468910FB57,0DB9042EC1850C84
+50929,GTS 4,grapple_front,tired_stay_down,motion_50929_0DD3F42E_C1E8B846,191,False,below_floor;pelvis_penetration,0DD3F42EC19BB90C,C1E8B84688FA186F
+50930,Tongan Twist 2,grapple_front,fresh,motion_50930_EA457F6E_9F6F8B77,701,True,,EA457F6EAE93D079,9F6F8B77A1C9626A
+50930,Tongan Twist 2,grapple_front,tired_stay_down,motion_50930_9F547B77_EA608F6E,675,False,below_floor,9F547B77A1B27F82,EA608F6EAEAAB361

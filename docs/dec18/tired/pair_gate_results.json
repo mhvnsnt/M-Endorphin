@@ -1,0 +1,545 @@
+[
+ {
+  "motion_id": 50051,
+  "name": "Sweet Chin Music 2",
+  "frames": 71,
+  "a": "2151A74468935BEB",
+  "d": "D6E2E95C3134E378",
+  "metrics": {
+   "contact_median": 0.128,
+   "contact_min": 0.125,
+   "orbit_deg": 0,
+   "face0": [
+    117.9,
+    164.2
+   ],
+   "sep0": 0.373,
+   "pelvis_sep_min": 0.397,
+   "max_joint_speed": 0.11,
+   "min_y": -0.05,
+   "end_speed": 0.0,
+   "pelvis_y0": 0.068,
+   "pelvis_y_end": 0.068,
+   "head_y0": 0.089,
+   "head_y_end": 0.089,
+   "foot_max_y": -0.042,
+   "pelvis_min_y": 0.068,
+   "d_max_joint_speed": 0.28,
+   "d_min_y": -0.042,
+   "d_end_speed": 0.0,
+   "d_pelvis_y0": 0.21,
+   "d_pelvis_y_end": 0.21,
+   "d_head_y0": 0.39,
+   "d_head_y_end": 0.39,
+   "d_foot_max_y": -0.01,
+   "d_pelvis_min_y": 0.204
+  },
+  "fails": [],
+  "swapped_face0": [
+   164.2,
+   117.9
+  ]
+ },
+ {
+  "motion_id": 50051,
+  "name": "Sweet Chin Music 2",
+  "frames": 145,
+  "a": "21399C44687EB759",
+  "d": "D6FA745C3148AE8A",
+  "metrics": {
+   "contact_median": 0.14,
+   "contact_min": 0.037,
+   "orbit_deg": 44,
+   "face0": [
+    6.8,
+    106.2
+   ],
+   "sep0": 1.513,
+   "pelvis_sep_min": 1.132,
+   "max_joint_speed": 5.0,
+   "min_y": 0.026,
+   "end_speed": 0.13,
+   "pelvis_y0": 0.978,
+   "pelvis_y_end": 0.956,
+   "head_y0": 1.608,
+   "head_y_end": 1.632,
+   "foot_max_y": 0.277,
+   "pelvis_min_y": 0.882,
+   "d_max_joint_speed": 8.62,
+   "d_min_y": 0.044,
+   "d_end_speed": 0.16,
+   "d_pelvis_y0": 1.075,
+   "d_pelvis_y_end": 0.937,
+   "d_head_y0": 1.561,
+   "d_head_y_end": 1.608,
+   "d_foot_max_y": 1.39,
+   "d_pelvis_min_y": 0.911
+  },
+  "fails": [],
+  "swapped_face0": [
+   106.2,
+   6.8
+  ]
+ },
+ {
+  "motion_id": 50051,
+  "name": "Sweet Chin Music 2",
+  "frames": 182,
+  "a": "2151A64468935A38",
+  "d": "D6E2EA5C3134E52B",
+  "metrics": {
+   "contact_median": 0.244,
+   "contact_min": 0.052,
+   "orbit_deg": 401,
+   "face0": [
+    null,
+    null
+   ],
+   "sep0": 0.0,
+   "pelvis_sep_min": 0.107,
+   "max_joint_speed": 10.57,
+   "min_y": -0.032,
+   "end_speed": 0.0,
+   "pelvis_y0": 0.95,
+   "pelvis_y_end": 0.07,
+   "head_y0": 1.525,
+   "head_y_end": 0.061,
+   "foot_max_y": 0.33,
+   "pelvis_min_y": 0.052,
+   "d_max_joint_speed": 16.82,
+   "d_min_y": 0.036,
+   "d_end_speed": 0.0,
+   "d_pelvis_y0": 1.056,
+   "d_pelvis_y_end": 0.974,
+   "d_head_y0": 1.643,
+   "d_head_y_end": 1.628,
+   "d_foot_max_y": 1.55,
+   "d_pelvis_min_y": 0.879
+  },
+  "fails": [
+   "pelvis_penetration"
+  ],
+  "swapped_face0": [
+   null,
+   null
+  ]
+ },
+ {
+  "motion_id": 50051,
+  "name": "Sweet Chin Music 2",
+  "frames": 192,
+  "a": "21369644687C7750",
+  "d": "D6FDDA5C314B91B3",
+  "metrics": {
+   "contact_median": 0.17,
+   "contact_min": 0.02,
+   "orbit_deg": 248,
+   "face0": [
+    null,
+    null
+   ],
+   "sep0": 0.0,
+   "pelvis_sep_min": 0.141,
+   "max_joint_speed": 9.9,
+   "min_y": -0.054,
+   "end_speed": 0.0,
+   "pelvis_y0": 0.955,
+   "pelvis_y_end": 0.07,
+   "head_y0": 1.563,
+   "head_y_end": 0.06,
+   "foot_max_y": 0.354,
+   "pelvis_min_y": 0.068,
+   "d_max_joint_speed": 9.85,
+   "d_min_y": -0.04,
+   "d_end_speed": 0.0,
+   "d_pelvis_y0": 1.096,
+   "d_pelvis_y_end": 0.21,
+   "d_head_y0": 1.634,
+   "d_head_y_end": 0.39,
+   "d_foot_max_y": 1.556,
+   "d_pelvis_min_y": 0.123
+  },
+  "fails": [
+   "pelvis_penetration"
+  ],
+  "swapped_face0": [
+   null,
+   null
+  ]
+ },
+ {
+  "motion_id": 50051,
+  "name": "Sweet Chin Music 2",
+  "frames": 315,
+  "a": "2A645B446DD4A47A",
+  "d": "CF83355C2D652F69",
+  "metrics": {
+   "contact_median": 0.656,
+   "contact_min": 0.232,
+   "orbit_deg": 59,
+   "face0": [
+    11.9,
+    1.2
+   ],
+   "sep0": 1.375,
+   "pelvis_sep_min": 0.955,
+   "max_joint_speed": 8.37,
+   "min_y": -0.078,
+   "end_speed": 0.0,
+   "pelvis_y0": 0.935,
+   "pelvis_y_end": 0.082,
+   "head_y0": 1.528,
+   "head_y_end": 0.126,
+   "foot_max_y": 0.791,
+   "pelvis_min_y": 0.014,
+   "d_max_joint_speed": 10.66,
+   "d_min_y": -0.05,
+   "d_end_speed": 0.01,
+   "d_pelvis_y0": 0.94,
+   "d_pelvis_y_end": 0.089,
+   "d_head_y0": 1.566,
+   "d_head_y_end": 0.138,
+   "d_foot_max_y": 1.489,
+   "d_pelvis_min_y": 0.056
+  },
+  "fails": [],
+  "swapped_face0": [
+   1.2,
+   11.9
+  ]
+ },
+ {
+  "motion_id": 50051,
+  "name": "Sweet Chin Music 2",
+  "frames": 330,
+  "a": "2151A84468935D9E",
+  "d": "D6E2EC5C3134E891",
+  "metrics": {
+   "contact_median": 0.534,
+   "contact_min": 0.098,
+   "orbit_deg": 62,
+   "face0": [
+    117.9,
+    164.2
+   ],
+   "sep0": 0.373,
+   "pelvis_sep_min": 0.388,
+   "max_joint_speed": 6.98,
+   "min_y": -0.05,
+   "end_speed": 0.0,
+   "pelvis_y0": 0.068,
+   "pelvis_y_end": 0.086,
+   "head_y0": 0.089,
+   "head_y_end": 0.135,
+   "foot_max_y": 0.269,
+   "pelvis_min_y": 0.065,
+   "d_max_joint_speed": 8.4,
+   "d_min_y": -0.04,
+   "d_end_speed": 0.02,
+   "d_pelvis_y0": 0.21,
+   "d_pelvis_y_end": 1.009,
+   "d_head_y0": 0.39,
+   "d_head_y_end": 1.69,
+   "d_foot_max_y": 0.214,
+   "d_pelvis_min_y": 0.104
+  },
+  "fails": [],
+  "swapped_face0": [
+   164.2,
+   117.9
+  ]
+ },
+ {
+  "motion_id": 50051,
+  "name": "Sweet Chin Music 2",
+  "frames": 418,
+  "a": "2151A94468935F51",
+  "d": "D6E2EB5C3134E6DE",
+  "metrics": {
+   "contact_median": 0.525,
+   "contact_min": 0.124,
+   "orbit_deg": 54,
+   "face0": [
+    117.9,
+    164.2
+   ],
+   "sep0": 0.373,
+   "pelvis_sep_min": 0.397,
+   "max_joint_speed": 0.59,
+   "min_y": -0.051,
+   "end_speed": 0.0,
+   "pelvis_y0": 0.068,
+   "pelvis_y_end": 0.089,
+   "head_y0": 0.089,
+   "head_y_end": 0.14,
+   "foot_max_y": 0.001,
+   "pelvis_min_y": 0.067,
+   "d_max_joint_speed": 3.92,
+   "d_min_y": -0.082,
+   "d_end_speed": 0.0,
+   "d_pelvis_y0": 0.21,
+   "d_pelvis_y_end": 1.01,
+   "d_head_y0": 0.39,
+   "d_head_y_end": 1.69,
+   "d_foot_max_y": 0.278,
+   "d_pelvis_min_y": 0.137
+  },
+  "fails": [],
+  "swapped_face0": [
+   164.2,
+   117.9
+  ]
+ },
+ {
+  "motion_id": 50334,
+  "name": "Pedigree 2",
+  "frames": 144,
+  "a": "6415EB2DAA831E37",
+  "d": "9845871543FAF774",
+  "metrics": {
+   "contact_median": 0.165,
+   "contact_min": 0.1,
+   "orbit_deg": 97,
+   "face0": [
+    11.0,
+    86.9
+   ],
+   "sep0": 0.975,
+   "pelvis_sep_min": 0.4,
+   "max_joint_speed": 5.99,
+   "min_y": -0.009,
+   "end_speed": 0.2,
+   "pelvis_y0": 0.35,
+   "pelvis_y_end": 0.221,
+   "head_y0": 0.871,
+   "head_y_end": 0.537,
+   "foot_max_y": 0.246,
+   "pelvis_min_y": 0.221,
+   "d_max_joint_speed": 8.05,
+   "d_min_y": -0.126,
+   "d_end_speed": 0.14,
+   "d_pelvis_y0": 0.14,
+   "d_pelvis_y_end": 0.103,
+   "d_head_y0": 0.169,
+   "d_head_y_end": 0.129,
+   "d_foot_max_y": 1.023,
+   "d_pelvis_min_y": 0.077
+  },
+  "fails": [
+   "below_floor"
+  ],
+  "swapped_face0": [
+   86.9,
+   11.0
+  ]
+ },
+ {
+  "motion_id": 50334,
+  "name": "Pedigree 2",
+  "frames": 418,
+  "a": "5AE7C62DA52A4DED",
+  "d": "A1732C154952EE3E",
+  "metrics": {
+   "contact_median": 0.139,
+   "contact_min": 0.046,
+   "orbit_deg": 118,
+   "face0": [
+    16.0,
+    18.4
+   ],
+   "sep0": 1.184,
+   "pelvis_sep_min": 0.681,
+   "max_joint_speed": 6.66,
+   "min_y": -0.068,
+   "end_speed": 0.01,
+   "pelvis_y0": 1.003,
+   "pelvis_y_end": 0.089,
+   "head_y0": 1.651,
+   "head_y_end": 0.139,
+   "foot_max_y": 0.831,
+   "pelvis_min_y": 0.088,
+   "d_max_joint_speed": 7.43,
+   "d_min_y": -0.072,
+   "d_end_speed": 0.0,
+   "d_pelvis_y0": 0.989,
+   "d_pelvis_y_end": 0.089,
+   "d_head_y0": 1.658,
+   "d_head_y_end": 0.137,
+   "d_foot_max_y": 0.619,
+   "d_pelvis_min_y": 0.071
+  },
+  "fails": [],
+  "swapped_face0": [
+   18.4,
+   16.0
+  ]
+ },
+ {
+  "motion_id": 50334,
+  "name": "Pedigree 2",
+  "frames": 444,
+  "a": "63FADB2DAA6C3B4F",
+  "d": "986077154411A3FC",
+  "metrics": {
+   "contact_median": 0.245,
+   "contact_min": 0.03,
+   "orbit_deg": 99,
+   "face0": [
+    0.0,
+    0.0
+   ],
+   "sep0": 1.423,
+   "pelvis_sep_min": 0.7,
+   "max_joint_speed": 9.13,
+   "min_y": -0.014,
+   "end_speed": 0.0,
+   "pelvis_y0": 0.966,
+   "pelvis_y_end": 1.01,
+   "head_y0": 1.652,
+   "head_y_end": 1.69,
+   "foot_max_y": 0.885,
+   "pelvis_min_y": 0.349,
+   "d_max_joint_speed": 11.4,
+   "d_min_y": -0.108,
+   "d_end_speed": 0.0,
+   "d_pelvis_y0": 1.021,
+   "d_pelvis_y_end": 0.108,
+   "d_head_y0": 1.703,
+   "d_head_y_end": 0.121,
+   "d_foot_max_y": 0.832,
+   "d_pelvis_min_y": 0.094
+  },
+  "fails": [
+   "below_floor"
+  ],
+  "swapped_face0": [
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "motion_id": 50416,
+  "name": "Pedigree 4",
+  "frames": 193,
+  "a": "42709D58B0909FA9",
+  "d": "F7642961A397C8AA",
+  "metrics": {
+   "contact_median": 0.145,
+   "contact_min": 0.034,
+   "orbit_deg": 72,
+   "face0": [
+    90.9,
+    24.3
+   ],
+   "sep0": 0.764,
+   "pelvis_sep_min": 0.515,
+   "max_joint_speed": 4.35,
+   "min_y": -0.086,
+   "end_speed": 0.01,
+   "pelvis_y0": 0.182,
+   "pelvis_y_end": 0.058,
+   "head_y0": 0.16,
+   "head_y_end": 0.048,
+   "foot_max_y": 0.92,
+   "pelvis_min_y": 0.042,
+   "d_max_joint_speed": 6.15,
+   "d_min_y": -0.043,
+   "d_end_speed": 0.02,
+   "d_pelvis_y0": 0.46,
+   "d_pelvis_y_end": 0.274,
+   "d_head_y0": 0.773,
+   "d_head_y_end": 0.531,
+   "d_foot_max_y": 0.29,
+   "d_pelvis_min_y": 0.268
+  },
+  "fails": [],
+  "swapped_face0": [
+   24.3,
+   90.9
+  ]
+ },
+ {
+  "motion_id": 50416,
+  "name": "Pedigree 4",
+  "frames": 554,
+  "a": "428BAD58B0A78291",
+  "d": "F7491961A380E5C2",
+  "metrics": {
+   "contact_median": 0.159,
+   "contact_min": 0.014,
+   "orbit_deg": 150,
+   "face0": [
+    23.1,
+    27.4
+   ],
+   "sep0": 1.183,
+   "pelvis_sep_min": 0.692,
+   "max_joint_speed": 9.63,
+   "min_y": -0.179,
+   "end_speed": 0.0,
+   "pelvis_y0": 1.016,
+   "pelvis_y_end": 0.097,
+   "head_y0": 1.697,
+   "head_y_end": 0.082,
+   "foot_max_y": 0.546,
+   "pelvis_min_y": 0.089,
+   "d_max_joint_speed": 8.58,
+   "d_min_y": 0.001,
+   "d_end_speed": 0.01,
+   "d_pelvis_y0": 1.016,
+   "d_pelvis_y_end": 1.016,
+   "d_head_y0": 1.697,
+   "d_head_y_end": 1.697,
+   "d_foot_max_y": 0.987,
+   "d_pelvis_min_y": 0.46
+  },
+  "fails": [
+   "below_floor"
+  ],
+  "swapped_face0": [
+   27.4,
+   23.1
+  ]
+ },
+ {
+  "motion_id": 50734,
+  "name": "Pedigree 3",
+  "frames": 516,
+  "a": "D9398EB956ED76E0",
+  "d": "F84AF2D43031C793",
+  "metrics": {
+   "contact_median": 0.301,
+   "contact_min": 0.037,
+   "orbit_deg": 100,
+   "face0": [
+    5.3,
+    14.7
+   ],
+   "sep0": 1.303,
+   "pelvis_sep_min": 0.639,
+   "max_joint_speed": 8.0,
+   "min_y": -0.034,
+   "end_speed": 0.0,
+   "pelvis_y0": 0.97,
+   "pelvis_y_end": 0.108,
+   "head_y0": 1.657,
+   "head_y_end": 0.12,
+   "foot_max_y": 1.206,
+   "pelvis_min_y": 0.095,
+   "d_max_joint_speed": 7.67,
+   "d_min_y": -0.03,
+   "d_end_speed": 0.02,
+   "d_pelvis_y0": 0.999,
+   "d_pelvis_y_end": 0.935,
+   "d_head_y0": 1.685,
+   "d_head_y_end": 1.569,
+   "d_foot_max_y": 0.812,
+   "d_pelvis_min_y": 0.402
+  },
+  "fails": [],
+  "swapped_face0": [
+   14.7,
+   5.3
+  ]
+ }
+]

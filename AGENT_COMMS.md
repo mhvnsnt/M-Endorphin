@@ -346,3 +346,69 @@ proof, denominators stated.
 - Procedural bodies only (docs/PROCEDURAL_BODIES_RULE.md, docs/BODY_OPTIONS.md 14 variants): Bannon/Viper models OUT of M-Endorphin until owner says so. Removed: docs/phase4/realmodels-dec17/REPORT.md, overlay.py, render_realmodels.py, playable3d/proof/m-endorphin-real-models-spear-clothesline.mp4.
 - Audits/renderer scripts/contact sheets for every Dec 17 wave in docs/dec17/{procedural-proof,body-options,clean-reel,direction-fix,exact-transform,exact-rebuild,slide-fix,fullanim,qualitygate,orbit-fix,regression,source-physics}/; manifest+hashes docs/dec17/LANDING_MANIFEST.json. Superseded guides_exact_rebuilt.js (53MB) not landed, replaced by source_all parts; frame dumps/caches/logs excluded.
 - Proof videos: procedural clothesline+spear4x4, source-exact 9, physics variance 3x4. Board unchanged 23/42 until playable in-game proof. Archive extraction still 0/7,224, Oracle offline.
+
+## Dec 18 wave — tired branches / reversals / more-perfect (landed docs/dec18/)
+
+Owner order Dec 18 10:48 CST logged verbatim in docs/VERBATIM_LOG_2026-12-18.md.
+Procedural bodies only; no Bannon models/binaries in this landing.
+
+### Headline counts
+- Tired (docs/dec18/tired/AUDIT.md): Pedigree 2/3/4 + Sweet Chin Music 2 all
+  held variants paired/gated (Pedigree 3 fresh PASS; Pedigree 2 tired
+  both-down PASS; SCM2 tired both-down PASS; named below-floor /
+  pelvis-penetration fails shown labelled, not claimed pass). Tired is a
+  branch inside a motion, not a named family: bank named hits 5 only,
+  tired/stamina/fatigue/winded/gassed/dazed named hits 0. Registry paired
+  1,449 end-state census: A-up/D-down 495, A-down/D-down 222, A-down/D-up
+  267, A-up/D-up 376, low variants 89; fresh-full vs tired-full groups 6
+  (gate-pass both sides 2), any fresh+tired 86. Not held, extraction
+  targets: SCM1 33902, Pedigree5 22602, Avalanche Pedigree 56221/56520,
+  Superkick/Pedigree Combo 34151.
+- Reversals (docs/dec18/reversals/AUDIT.md + DESIGN.md): explicit
+  "Reversal" named entries 90 (paired 40 / singles 50), gate-pass 75
+  (paired 29, singles 46); no Counter/Dodge/Evade/Duck/Catch/Escape/
+  Denial/Whiff/Parry named entries held (0 each). Any-to-any design +
+  3-chain proof reel (entry-window interrupt, 0.45 s blend, full source B)
+  with measured discontinuity in blend_metrics.json.
+- More-perfect (docs/dec18/moreperfect/AUDIT.md): evidence gate
+  2,328 pass / 143 fail (of 2,471); 8 not-exact rebuilt, all pass
+  (guides_notexact9_rebuilt.js); spear4 is a duplicate entry, unique
+  source-exact 2,479/2,479. Extraction still 0/7,224 — Oracle runners
+  offline.
+
+### CORRECTION — Dec 17 guides_source_all_part1-12
+guides_source_all_part1-12 landed Dec 17 inherit defender-at-origin on
+~590 paired entries: the build dropped the recorded J_Opponent placement,
+so the defender is misplaced at origin on those entries. Do not
+proof-show them as-is. Rebuilding them with placement applied is the
+next job (transform in docs/dec18/moreperfect/triage.py; placement-
+corrected re-gate 2,105/2,471 same thresholds, evidence gate
+2,328 pass / 143 fail). The Dec 17 audit line attributing the
+pelvis-penetration fails to source grapple holds / a strict threshold is
+wrong for 496/521: it was missing placement.
+
+### Owner verdict Dec 18 17:34 + Bannon export pack (17:35)
+Tired SCM placement correct, Pedigrees correct (owner verdict). Orders:
+variant system + SCM pin orbit fix. Purpose of M-Endorphin perfection is
+export to Bannon (targeting/weighting/rig) — docs/BANNON_EXPORT_PACK.md
+landed with this stack: guide locations/format, source-exact FK method,
+placement rule, gate thresholds, Bannon consumption, known defects.
+No Bannon models/binaries in this repo.
+
+### REBUILT + LANDED Dec 18 (lane 1 landing, lane 4 rebuild)
+guides_source_all_part1-12 rebuilt WITH placement applied and replaced
+in docs/dec17/source-physics/: 2,479 entries (1,450 paired / 1,029
+singles; placement def_at_atk_jopp 584, atk_at_def_jopp 7, raw 1,881,
+raw_single 7), same-threshold gate 2,113 pass / 366 fail, evidence gate
+2,336 pass / 143 quarantined, reselect verified same-motion 89 /
+rejected cross-motion 3. Frame-0 pelvis separation verified vs triage
+metrics on all paired entries, 0 mismatches
+(docs/dec18/moreperfect/REBUILD_VERIFICATION.json with part hashes).
+
+### Corrected cross-repo rule Dec 18 17:39
+Everything that moves/fixes/corrects animations crosses M-Endorphin ->
+Bannon and stacks onto Bannon models; Bannon characters/models never
+into M-Endorphin; M-Endorphin procedural models/ring never to Bannon.
+Same animation bank both crews — exact difference with counts in
+docs/BANNON_EXPORT_PACK.md (shared clip hashes 3,009; M-Endorphin-only
+875; Bannon-only 2,791; not the same bank yet).
