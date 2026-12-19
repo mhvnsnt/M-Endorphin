@@ -1,0 +1,326 @@
+[
+ {
+  "key": "motion_50804_07F364A2_A85AB0AA",
+  "name": "Arm Wringer/Kick Combo",
+  "fix": "jopp_def_translation_only",
+  "sep0": 1.2,
+  "contact_min": 0.045,
+  "pelvis_sep_min": 0.492,
+  "gate": true
+ },
+ {
+  "key": "motion_50847_47AAC727_9219850F",
+  "name": "Scoop Slam/Leg Drop",
+  "fix": "jopp_atk_at_def",
+  "sep0": 0.933,
+  "contact_min": 0.14,
+  "pelvis_sep_min": 0.932,
+  "gate": true
+ },
+ {
+  "key": "motion_50847_47AAC827_9219840F",
+  "name": "Scoop Slam/Leg Drop",
+  "fix": "jopp_def_translation_only",
+  "sep0": 1.334,
+  "contact_min": 0.033,
+  "pelvis_sep_min": 0.49,
+  "gate": true
+ },
+ {
+  "key": "motion_50847_47AAC927_9219870F",
+  "name": "Scoop Slam/Leg Drop",
+  "fix": "jopp_atk_at_def",
+  "sep0": 0.933,
+  "contact_min": 0.031,
+  "pelvis_sep_min": 0.53,
+  "gate": true
+ },
+ {
+  "key": "motion_224_08EC83F2_BE1691FB",
+  "name": "Weight Detection Shove, roll to Prone",
+  "fix": "jopp_def_translation_only",
+  "sep0": 1.071,
+  "contact_min": 0.02,
+  "pelvis_sep_min": 0.118,
+  "gate": true
+ },
+ {
+  "key": "motion_224_08EC84F2_BE1690FB",
+  "name": "Weight Detection Shove, roll to Prone",
+  "fix": "jopp_def_translation_only",
+  "sep0": 1.189,
+  "contact_min": 0.016,
+  "pelvis_sep_min": 0.143,
+  "gate": true
+ },
+ {
+  "key": "motion_33004_FA62CD49_1907B164",
+  "name": "Triple Hip Attack",
+  "fix": "jopp_atk_at_def",
+  "sep0": 1.414,
+  "contact_min": 0.35,
+  "pelvis_sep_min": 0.977,
+  "gate": false
+ },
+ {
+  "key": "motion_33021_E601746F_86018668",
+  "name": "Running Knee Lift/Lariat Combo",
+  "fix": "jopp_def_translation_only",
+  "sep0": 1.248,
+  "contact_min": 0.04,
+  "pelvis_sep_min": 0.986,
+  "gate": true
+ },
+ {
+  "key": "motion_33060_E8FFDD03_89A4350B",
+  "name": "Reigns' Island Combo",
+  "fix": "jopp_def_at_atk",
+  "sep0": 1.412,
+  "contact_min": 0.235,
+  "pelvis_sep_min": 0.99,
+  "gate": true
+ },
+ {
+  "key": "motion_42562_02A63ED3_F86BFEB9",
+  "name": "Finn Comeback 2",
+  "fix": "jopp_def_translation_only",
+  "sep0": 2.468,
+  "contact_min": 0.077,
+  "pelvis_sep_min": 1.453,
+  "gate": true
+ },
+ {
+  "key": "motion_42562_02A9C7D3_F86C01B9",
+  "name": "Finn Comeback 2",
+  "fix": "jopp_def_translation_only",
+  "sep0": 2.066,
+  "contact_min": 0.242,
+  "pelvis_sep_min": 0.69,
+  "gate": true
+ },
+ {
+  "key": "motion_50428_666FD289_B2250E71",
+  "name": "Pumphandle Powerslam 1",
+  "fix": "jopp_def_translation_only",
+  "sep0": 1.485,
+  "contact_min": 0.025,
+  "pelvis_sep_min": 0.414,
+  "gate": true
+ },
+ {
+  "key": "motion_50436_0D281B26_D77BFF3E",
+  "name": "Cactus Driver",
+  "fix": "jopp_def_translation_only",
+  "sep0": 0.868,
+  "contact_min": 0.024,
+  "pelvis_sep_min": 0.609,
+  "gate": true
+ },
+ {
+  "key": "motion_50472_99A01807_E40ED5EF",
+  "name": "Cemetery Drive ",
+  "fix": "jopp_def_translation_only",
+  "sep0": 0.658,
+  "contact_min": 0.145,
+  "pelvis_sep_min": 0.651,
+  "gate": true
+ },
+ {
+  "key": "motion_50490_61CAB351_806F976C",
+  "name": "Back Stabber 3 ",
+  "fix": "jopp_def_translation_only",
+  "sep0": 1.411,
+  "contact_min": 0.057,
+  "pelvis_sep_min": 0.526,
+  "gate": true
+ },
+ {
+  "key": "motion_50518_FCD2D155_F2170D3A",
+  "name": "Facelock Knee Smash",
+  "fix": "jopp_def_translation_only",
+  "sep0": 1.483,
+  "contact_min": 0.06,
+  "pelvis_sep_min": 0.693,
+  "gate": true
+ },
+ {
+  "key": "motion_50529_2166110D_6BD4CCF6",
+  "name": "Headbutt 15",
+  "fix": "jopp_atk_at_def",
+  "sep0": 1.383,
+  "contact_min": 0.294,
+  "pelvis_sep_min": 1.009,
+  "gate": true
+ },
+ {
+  "key": "motion_50537_090B183C_1359DC56",
+  "name": "Elbow Breaker",
+  "fix": "jopp_def_translation_only",
+  "sep0": 1.297,
+  "contact_min": 0.04,
+  "pelvis_sep_min": 0.434,
+  "gate": true
+ },
+ {
+  "key": "motion_50550_88767B01_7E27B6E7",
+  "name": "Fallaway Slam 3",
+  "fix": "jopp_def_translation_only",
+  "sep0": 1.483,
+  "contact_min": 0.069,
+  "pelvis_sep_min": 0.406,
+  "gate": true
+ },
+ {
+  "key": "motion_50562_7E77B102_1E0B24FB",
+  "name": "Snap Suplex 5 ",
+  "fix": "jopp_atk_at_def",
+  "sep0": 1.149,
+  "contact_min": 0.297,
+  "pelvis_sep_min": 0.882,
+  "gate": true
+ },
+ {
+  "key": "motion_50610_E0A70F22_2B7D0319",
+  "name": "Wind-Up Punch",
+  "fix": "jopp_def_translation_only",
+  "sep0": 1.182,
+  "contact_min": 0.063,
+  "pelvis_sep_min": 1.077,
+  "gate": true
+ },
+ {
+  "key": "motion_50659_435CA4AC_E3C3F0B4",
+  "name": "Spinning Powerbomb 1",
+  "fix": "jopp_def_translation_only",
+  "sep0": 1.053,
+  "contact_min": 0.018,
+  "pelvis_sep_min": 0.406,
+  "gate": true
+ },
+ {
+  "key": "motion_50666_A5D2284B_872D4431",
+  "name": "Sit-Out Piledriver 6",
+  "fix": "jopp_def_translation_only",
+  "sep0": 1.288,
+  "contact_min": 0.067,
+  "pelvis_sep_min": 0.604,
+  "gate": true
+ },
+ {
+  "key": "motion_50702_8ACD29D2_EC18DDC9",
+  "name": "Tree Slam",
+  "fix": "jopp_def_translation_only",
+  "sep0": 0.948,
+  "contact_min": 0.076,
+  "pelvis_sep_min": 0.948,
+  "gate": true
+ },
+ {
+  "key": "motion_50711_B7A510EE_580C5CF6",
+  "name": "Riptide 2",
+  "fix": "jopp_def_translation_only",
+  "sep0": 1.278,
+  "contact_min": 0.032,
+  "pelvis_sep_min": 0.372,
+  "gate": true
+ },
+ {
+  "key": "lariat_motion50577_8F69C829",
+  "name": "Short-Arm Lariat 2",
+  "fix": "jopp_def_translation_only",
+  "sep0": 1.05,
+  "contact_min": 0.277,
+  "pelvis_sep_min": 1.05,
+  "gate": true
+ },
+ {
+  "key": "reversal_motion40_5D8F5946",
+  "name": "Punch reversal - Hogan / Reversal - Venom Strike Payback - Left / Reversal - Venom Strike Payback - Right / Reversal - gutkick - humberto carillo / Reversal - punch - keith lee / Reversal - punch - trent seven",
+  "fix": "raw_exact_overlay",
+  "sep0": 1.051,
+  "contact_min": 0.041,
+  "pelvis_sep_min": 0.503,
+  "gate": true
+ },
+ {
+  "key": "motion_50523_2CD7B36C_CC9ABB66",
+  "name": "Low Blow 1",
+  "fix": "jopp_def_translation_only",
+  "sep0": 1.32,
+  "contact_min": 0.028,
+  "pelvis_sep_min": 0.385,
+  "gate": true
+ },
+ {
+  "key": "motion_50617_AAE2B2EF_6073F707",
+  "name": "Shoot Kicks & Roundhouse 2",
+  "fix": "jopp_def_translation_only",
+  "sep0": 1.286,
+  "contact_min": 0.093,
+  "pelvis_sep_min": 0.704,
+  "gate": true
+ },
+ {
+  "key": "motion_100_89E06D59_D8FFCD51",
+  "name": "Waist Lock Grab & Lockup (2k22)",
+  "fix": "jopp_def_at_atk",
+  "sep0": 1.3,
+  "contact_min": 0.154,
+  "pelvis_sep_min": 0.502,
+  "gate": true
+ },
+ {
+  "key": "motion_50276_55C395B2_F556A9AC",
+  "name": "Crowning Glory 1",
+  "fix": "jopp_def_translation_only",
+  "sep0": 1.153,
+  "contact_min": 0.042,
+  "pelvis_sep_min": 0.974,
+  "gate": true
+ },
+ {
+  "key": "motion_50281_54D156F8_20D83B10",
+  "name": "Crowning Glory 2",
+  "fix": "jopp_def_translation_only",
+  "sep0": 1.268,
+  "contact_min": 0.06,
+  "pelvis_sep_min": 0.796,
+  "gate": true
+ },
+ {
+  "key": "motion_50504_6448EB45_AF1EDF3C",
+  "name": "Standing Shiranui 2",
+  "fix": "jopp_def_translation_only",
+  "sep0": 1.428,
+  "contact_min": 0.034,
+  "pelvis_sep_min": 0.611,
+  "gate": true
+ },
+ {
+  "key": "motion_50791_516E73F0_9C4487E7",
+  "name": "Tombstone Piledriver 5",
+  "fix": "jopp_atk_at_def",
+  "sep0": 1.265,
+  "contact_min": 0.201,
+  "pelvis_sep_min": 1.25,
+  "gate": true
+ },
+ {
+  "key": "motion_50803_B98D6B7C_85944F94",
+  "name": "Bankrupt",
+  "fix": "jopp_def_translation_only",
+  "sep0": 1.173,
+  "contact_min": 0.031,
+  "pelvis_sep_min": 0.597,
+  "gate": true
+ },
+ {
+  "key": "motion_40_5D95DF46_5D994A46",
+  "name": "Reversal - punch - trent seven",
+  "fix": "jopp_atk_at_def",
+  "sep0": 2.222,
+  "contact_min": 0.084,
+  "pelvis_sep_min": 1.369,
+  "gate": true
+ }
+]

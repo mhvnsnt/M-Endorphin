@@ -1,0 +1,503 @@
+[
+ {
+  "key": "dropkick_midair_yaw",
+  "title": "DROPKICK 11 \u2014 YAW BEGINS MIDAIR (glancing contact, friction impulse)",
+  "frames": 297,
+  "contact_frame": 101,
+  "landing_frame": 126,
+  "arrest_end_frame": 135,
+  "triggered": true,
+  "L_y": 18.57,
+  "L_phi": -18.57,
+  "phi_dot_impact": -1.03,
+  "phi_dot_tuck_peak": -1.69,
+  "phi_dot_landing": -0.93,
+  "predicted_air_deg": -33.9,
+  "predicted_arrest_deg": -4.0,
+  "predicted_total_deg": -37.9,
+  "measured_air_deg": -33.9,
+  "measured_total_deg": -37.9,
+  "measured_def_deg": -0.6,
+  "predicted_def_deg": -0.6,
+  "air_fraction_of_total": 0.9,
+  "pred_err_deg": 0.0,
+  "sign_ok": true,
+  "midair_begin_ok": true,
+  "tuck_order_ok": true,
+  "gate": "PASS",
+  "source_core_intact_atk": true,
+  "source_core_intact_def": true,
+  "min_y_atk": -0.116,
+  "min_y_def": -0.022,
+  "phases": [
+   {
+    "phase": "impact",
+    "frame": 101,
+    "t_from_impact_s": 0.0,
+    "measured_yaw_deg": 0.0,
+    "phi_dot_rad_s": -1.03
+   },
+   {
+    "phase": "air_early_+6f",
+    "frame": 107,
+    "t_from_impact_s": 0.1,
+    "measured_yaw_deg": -6.9,
+    "phi_dot_rad_s": -1.5
+   },
+   {
+    "phase": "air_mid",
+    "frame": 113,
+    "t_from_impact_s": 0.2,
+    "measured_yaw_deg": -16.4,
+    "phi_dot_rad_s": -1.69
+   },
+   {
+    "phase": "landing",
+    "frame": 126,
+    "t_from_impact_s": 0.417,
+    "measured_yaw_deg": -33.9,
+    "phi_dot_rad_s": -0.93
+   },
+   {
+    "phase": "friction_arrest_end",
+    "frame": 135,
+    "t_from_impact_s": 0.567,
+    "measured_yaw_deg": -37.9,
+    "phi_dot_rad_s": 0.0
+   }
+  ],
+  "source": "Dropkick 11 a=3EB55F8EF1C64013 d=1FA3FB741881EF60 exact_poses+triage.place",
+  "sep0_m": 1.373,
+  "sep0_raw_m": 0.0,
+  "opp_src": "guideconv_cache",
+  "Jn_Ns": 47.8,
+  "Jt_Ns": -21.5,
+  "mu_contact": 0.45,
+  "m_eff_kg": 16.0,
+  "transfer": 0.6,
+  "v_n_mps": 4.98,
+  "slip_z_mps": 2.73,
+  "per_foot": [
+   {
+    "label": "footL",
+    "r": [
+     0.8577040433883667,
+     -0.05919957160949707,
+     0.028375528752803802
+    ],
+    "J": [
+     -23.9,
+     0.0,
+     -10.8
+    ],
+    "L_y": 8.55,
+    "phi_dot_contrib": -0.475
+   },
+   {
+    "label": "footR",
+    "r": [
+     0.8365813493728638,
+     0.011155247688293457,
+     -0.04269878938794136
+    ],
+    "J": [
+     -23.9,
+     0.0,
+     -10.8
+    ],
+    "L_y": 10.02,
+    "phi_dot_contrib": -0.557
+   }
+  ]
+ },
+ {
+  "key": "dropkick_midair_yaw_mirror",
+  "title": "DROPKICK 11 MIRROR \u2014 SLIP OTHER WAY, MIDAIR YAW FLIPS SIGN",
+  "frames": 297,
+  "contact_frame": 101,
+  "landing_frame": 126,
+  "arrest_end_frame": 135,
+  "triggered": true,
+  "L_y": -17.88,
+  "L_phi": 17.88,
+  "phi_dot_impact": 0.99,
+  "phi_dot_tuck_peak": 1.63,
+  "phi_dot_landing": 0.89,
+  "predicted_air_deg": 32.7,
+  "predicted_arrest_deg": 3.7,
+  "predicted_total_deg": 36.3,
+  "measured_air_deg": 32.7,
+  "measured_total_deg": 36.3,
+  "measured_def_deg": 1.2,
+  "predicted_def_deg": 1.2,
+  "air_fraction_of_total": 0.9,
+  "pred_err_deg": 0.0,
+  "sign_ok": true,
+  "midair_begin_ok": true,
+  "tuck_order_ok": true,
+  "gate": "PASS",
+  "source_core_intact_atk": true,
+  "source_core_intact_def": true,
+  "min_y_atk": -0.116,
+  "min_y_def": -0.022,
+  "phases": [
+   {
+    "phase": "impact",
+    "frame": 101,
+    "t_from_impact_s": 0.0,
+    "measured_yaw_deg": 0.0,
+    "phi_dot_rad_s": 0.99
+   },
+   {
+    "phase": "air_early_+6f",
+    "frame": 107,
+    "t_from_impact_s": 0.1,
+    "measured_yaw_deg": 6.6,
+    "phi_dot_rad_s": 1.44
+   },
+   {
+    "phase": "air_mid",
+    "frame": 113,
+    "t_from_impact_s": 0.2,
+    "measured_yaw_deg": 15.8,
+    "phi_dot_rad_s": 1.63
+   },
+   {
+    "phase": "landing",
+    "frame": 126,
+    "t_from_impact_s": 0.417,
+    "measured_yaw_deg": 32.7,
+    "phi_dot_rad_s": 0.89
+   },
+   {
+    "phase": "friction_arrest_end",
+    "frame": 135,
+    "t_from_impact_s": 0.567,
+    "measured_yaw_deg": 36.3,
+    "phi_dot_rad_s": 0.0
+   }
+  ],
+  "source": "Dropkick 11 a=3EB55F8EF1C64013 d=1FA3FB741881EF60 exact_poses+triage.place",
+  "sep0_m": 1.373,
+  "sep0_raw_m": 0.0,
+  "opp_src": "guideconv_cache",
+  "Jn_Ns": 47.8,
+  "Jt_Ns": 21.5,
+  "mu_contact": 0.45,
+  "m_eff_kg": 16.0,
+  "transfer": 0.6,
+  "v_n_mps": 4.98,
+  "slip_z_mps": 2.73,
+  "per_foot": [
+   {
+    "label": "footL",
+    "r": [
+     0.8577040433883667,
+     -0.05919957160949707,
+     0.028375528752803802
+    ],
+    "J": [
+     -23.9,
+     0.0,
+     10.8
+    ],
+    "L_y": -9.9,
+    "phi_dot_contrib": 0.55
+   },
+   {
+    "label": "footR",
+    "r": [
+     0.8365813493728638,
+     0.011155247688293457,
+     -0.04269878938794136
+    ],
+    "J": [
+     -23.9,
+     0.0,
+     10.8
+    ],
+    "L_y": -7.98,
+    "phi_dot_contrib": 0.443
+   }
+  ]
+ },
+ {
+  "key": "dropkick_centred_no_trigger",
+  "title": "DROPKICK 11 CENTRED \u2014 SQUARE BOTH FEET, NO MIDAIR YAW",
+  "frames": 297,
+  "contact_frame": 101,
+  "landing_frame": 126,
+  "arrest_end_frame": 127,
+  "triggered": false,
+  "L_y": 0.34,
+  "L_phi": -0.34,
+  "phi_dot_impact": -0.02,
+  "phi_dot_tuck_peak": -0.03,
+  "phi_dot_landing": -0.02,
+  "predicted_air_deg": -0.6,
+  "predicted_arrest_deg": -0.0,
+  "predicted_total_deg": -0.6,
+  "measured_air_deg": -0.6,
+  "measured_total_deg": -0.6,
+  "measured_def_deg": 0.3,
+  "predicted_def_deg": 0.3,
+  "air_fraction_of_total": 1.0,
+  "pred_err_deg": 0.0,
+  "sign_ok": true,
+  "midair_begin_ok": true,
+  "tuck_order_ok": true,
+  "gate": "PASS",
+  "source_core_intact_atk": true,
+  "source_core_intact_def": true,
+  "min_y_atk": -0.116,
+  "min_y_def": -0.022,
+  "phases": [
+   {
+    "phase": "impact",
+    "frame": 101,
+    "t_from_impact_s": 0.0,
+    "measured_yaw_deg": 0.0,
+    "phi_dot_rad_s": -0.02
+   },
+   {
+    "phase": "air_early_+6f",
+    "frame": 107,
+    "t_from_impact_s": 0.1,
+    "measured_yaw_deg": -0.1,
+    "phi_dot_rad_s": -0.03
+   },
+   {
+    "phase": "air_mid",
+    "frame": 113,
+    "t_from_impact_s": 0.2,
+    "measured_yaw_deg": -0.3,
+    "phi_dot_rad_s": -0.03
+   },
+   {
+    "phase": "landing",
+    "frame": 126,
+    "t_from_impact_s": 0.417,
+    "measured_yaw_deg": -0.6,
+    "phi_dot_rad_s": -0.02
+   },
+   {
+    "phase": "friction_arrest_end",
+    "frame": 127,
+    "t_from_impact_s": 0.433,
+    "measured_yaw_deg": -0.6,
+    "phi_dot_rad_s": 0.0
+   }
+  ],
+  "source": "Dropkick 11 a=3EB55F8EF1C64013 d=1FA3FB741881EF60 exact_poses+triage.place",
+  "sep0_m": 1.373,
+  "sep0_raw_m": 0.0,
+  "opp_src": "guideconv_cache",
+  "Jn_Ns": 47.8,
+  "Jt_Ns": 0.0,
+  "mu_contact": 0.45,
+  "m_eff_kg": 16.0,
+  "transfer": 0.6,
+  "v_n_mps": 4.98,
+  "slip_z_mps": 2.73,
+  "per_foot": [
+   {
+    "label": "footL",
+    "r": [
+     0.8577040433883667,
+     -0.05919957160949707,
+     0.028375528752803802
+    ],
+    "J": [
+     -23.9,
+     0.0,
+     0.0
+    ],
+    "L_y": -0.68,
+    "phi_dot_contrib": 0.038
+   },
+   {
+    "label": "footR",
+    "r": [
+     0.8365813493728638,
+     0.011155247688293457,
+     -0.04269878938794136
+    ],
+    "J": [
+     -23.9,
+     0.0,
+     0.0
+    ],
+    "L_y": 1.02,
+    "phi_dot_contrib": -0.057
+   }
+  ]
+ },
+ {
+  "key": "rocket_midair_yaw",
+  "title": "ROCKET KICK \u2014 YAW BEGINS MIDAIR (foot right of COM)",
+  "frames": 304,
+  "contact_frame": 23,
+  "landing_frame": 51,
+  "arrest_end_frame": 65,
+  "triggered": true,
+  "L_y": 27.27,
+  "L_phi": -27.27,
+  "phi_dot_impact": -1.52,
+  "phi_dot_tuck_peak": -2.48,
+  "phi_dot_landing": -1.36,
+  "predicted_air_deg": -56.4,
+  "predicted_arrest_deg": -8.6,
+  "predicted_total_deg": -64.9,
+  "measured_air_deg": -56.4,
+  "measured_total_deg": -64.9,
+  "measured_def_deg": -0.4,
+  "predicted_def_deg": -0.4,
+  "air_fraction_of_total": 0.87,
+  "pred_err_deg": 0.0,
+  "sign_ok": true,
+  "midair_begin_ok": true,
+  "tuck_order_ok": true,
+  "gate": "PASS",
+  "source_core_intact_atk": true,
+  "source_core_intact_def": true,
+  "min_y_atk": -0.049,
+  "min_y_def": -0.025,
+  "phases": [
+   {
+    "phase": "impact",
+    "frame": 23,
+    "t_from_impact_s": 0.0,
+    "measured_yaw_deg": 0.0,
+    "phi_dot_rad_s": -1.52
+   },
+   {
+    "phase": "air_early_+6f",
+    "frame": 29,
+    "t_from_impact_s": 0.1,
+    "measured_yaw_deg": -9.6,
+    "phi_dot_rad_s": -1.96
+   },
+   {
+    "phase": "air_mid",
+    "frame": 37,
+    "t_from_impact_s": 0.233,
+    "measured_yaw_deg": -27.5,
+    "phi_dot_rad_s": -2.48
+   },
+   {
+    "phase": "landing",
+    "frame": 51,
+    "t_from_impact_s": 0.467,
+    "measured_yaw_deg": -56.4,
+    "phi_dot_rad_s": -1.36
+   },
+   {
+    "phase": "friction_arrest_end",
+    "frame": 65,
+    "t_from_impact_s": 0.7,
+    "measured_yaw_deg": -64.9,
+    "phi_dot_rad_s": 0.0
+   }
+  ],
+  "source": "Rocket Kick 1 created_33029 variant",
+  "com_line_offset_m": 0.319,
+  "r": [
+   0.85,
+   0.33,
+   0.2
+  ],
+  "foot_vel_xz": [
+   6.5,
+   4.5
+  ],
+  "J_atk": [
+   -70.2,
+   0.0,
+   -48.6
+  ]
+ },
+ {
+  "key": "rocket_centred_no_trigger",
+  "title": "ROCKET KICK CENTRED \u2014 LINE THROUGH COM, NO YAW",
+  "frames": 304,
+  "contact_frame": 23,
+  "landing_frame": 51,
+  "arrest_end_frame": 52,
+  "triggered": false,
+  "L_y": 0.03,
+  "L_phi": -0.03,
+  "phi_dot_impact": -0.0,
+  "phi_dot_tuck_peak": -0.0,
+  "phi_dot_landing": -0.0,
+  "predicted_air_deg": -0.1,
+  "predicted_arrest_deg": -0.0,
+  "predicted_total_deg": -0.1,
+  "measured_air_deg": -0.1,
+  "measured_total_deg": -0.1,
+  "measured_def_deg": -2.0,
+  "predicted_def_deg": -2.1,
+  "air_fraction_of_total": 1.0,
+  "pred_err_deg": 0.0,
+  "sign_ok": true,
+  "midair_begin_ok": true,
+  "tuck_order_ok": true,
+  "gate": "PASS",
+  "source_core_intact_atk": true,
+  "source_core_intact_def": true,
+  "min_y_atk": -0.049,
+  "min_y_def": -0.025,
+  "phases": [
+   {
+    "phase": "impact",
+    "frame": 23,
+    "t_from_impact_s": 0.0,
+    "measured_yaw_deg": 0.0,
+    "phi_dot_rad_s": -0.0
+   },
+   {
+    "phase": "air_early_+6f",
+    "frame": 29,
+    "t_from_impact_s": 0.1,
+    "measured_yaw_deg": -0.0,
+    "phi_dot_rad_s": -0.0
+   },
+   {
+    "phase": "air_mid",
+    "frame": 37,
+    "t_from_impact_s": 0.233,
+    "measured_yaw_deg": -0.0,
+    "phi_dot_rad_s": -0.0
+   },
+   {
+    "phase": "landing",
+    "frame": 51,
+    "t_from_impact_s": 0.467,
+    "measured_yaw_deg": -0.1,
+    "phi_dot_rad_s": -0.0
+   },
+   {
+    "phase": "friction_arrest_end",
+    "frame": 52,
+    "t_from_impact_s": 0.483,
+    "measured_yaw_deg": -0.1,
+    "phi_dot_rad_s": 0.0
+   }
+  ],
+  "source": "Rocket Kick 1 created_33029 variant",
+  "com_line_offset_m": 0.001,
+  "r": [
+   0.82,
+   0.33,
+   0.231
+  ],
+  "foot_vel_xz": [
+   5.34,
+   1.51
+  ],
+  "J_atk": [
+   -37.4,
+   0.0,
+   -10.6
+  ]
+ }
+]

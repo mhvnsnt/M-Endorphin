@@ -473,3 +473,6 @@ CORRECTION tired only when DON'T pin: 222 = TRUE-TIRED 51/NORMAL-PIN 35/TIRED-PI
 Slapjack/Running Knee 6/Rolling Pin normal pin relabelled. Slapjack standing front grapple.
 Labels: category file-given 0/2480, INFERRED/UNKNOWN gate docs/LABEL_GATE.md + TIRED_PIN_GATE.md.
 Video 136.8s eye-checked; defects climb ring-frame offset, directional-right framing, capsule renderer in motion beats.
+
+## Dec 18 22:56 midair yaw + Dropkick 11 setup audit
+Yaw begins at impact, 87-90% airborne before landing (Dropkick -33.9deg air / -37.9 total, Rocket -56.4 air / -64.9 total, centred no-trigger). Setup audit 1450 paired: CLEAN 1386, BROKEN_FIXABLE 36 fixed per-entry (guides_setup_corrected36.js, 35/36 gate pass, Triple Hip Attack contact 0.350 borderline), UNRESOLVED 28 quarantined. Dropkick 11 recorded placement clean sep0=1.373 untouched; old raw part8 guide was the defect. Gate docs/SETUP_GATE.md. Video docs/dec18/midair-setup/m-endorphin-midair-yaw-dropkick-setup.mp4 43.6s.
