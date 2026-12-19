@@ -464,3 +464,12 @@ footstep plants, synthesized surface audio in reel. Tired census 222 both-down
 /132 gate-pass/14 full lay-out; created candidates 227. Source-tired reel
 Slapjack/Corkscrew Axe Kick/Running Knee 6/Cave-In/Rolling Pin SOURCE.
 Gate docs/YAW_SURFACE_GATE.md. All 12 beats PASS sign+magnitude+no-trigger.
+
+### Dec 18 21:47-21:49: yaw direction general + arena + body + tired-vs-pin + labels (docs/dec18/extremes/)
+Yaw 10/10 gate: Rocket foot side flips -65.3/+65.3, centred no-trigger, dropkick slide yaw,
+opponent coupling kappa, directional throw L/R. Arena held rope heights/capsule/mat values,
+tension/input [EST]; 13 climb guides source-exact. Body muscle/bone/organ shell joint err 0.
+CORRECTION tired only when DON'T pin: 222 = TRUE-TIRED 51/NORMAL-PIN 35/TIRED-PIN 0/AMBIG 136;
+Slapjack/Running Knee 6/Rolling Pin normal pin relabelled. Slapjack standing front grapple.
+Labels: category file-given 0/2480, INFERRED/UNKNOWN gate docs/LABEL_GATE.md + TIRED_PIN_GATE.md.
+Video 136.8s eye-checked; defects climb ring-frame offset, directional-right framing, capsule renderer in motion beats.

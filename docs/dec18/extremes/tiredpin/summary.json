@@ -1,0 +1,117 @@
+{
+ "total": 222,
+ "counts": {
+  "AMBIGUOUS": 136,
+  "TRUE-TIRED": 51,
+  "NORMAL-PIN-COVER": 35
+ },
+ "gate_pass_counts": {
+  "AMBIGUOUS": 82,
+  "TRUE-TIRED": 19,
+  "NORMAL-PIN-COVER": 31
+ },
+ "full_branch_counts": {
+  "TRUE-TIRED": 8,
+  "NORMAL-PIN-COVER": 4,
+  "AMBIGUOUS": 10
+ },
+ "full_branch_total": 22,
+ "segment_counts": {
+  "AMBIGUOUS": 126,
+  "TRUE-TIRED": 43,
+  "NORMAL-PIN-COVER": 31
+ },
+ "start_state_counts": {
+  "down/down": 151,
+  "low/down": 11,
+  "up/up": 22,
+  "down/low": 9,
+  "low/up": 7,
+  "down/up": 2,
+  "up/low": 1,
+  "low/low": 2,
+  "up/down": 17
+ },
+ "reel_verdicts": [
+  {
+   "name": "Slapjack",
+   "key": "motion_50788_DBAB25B0_FA8609CA",
+   "classification": "NORMAL-PIN-COVER",
+   "reason": "chest cover + defender leg hooked up + attacker propped",
+   "pelvis_sep_xz": 0.35,
+   "chest_sep_xz": 0.115,
+   "hook_hand_to_def_leg": 0.175,
+   "def_knee_raise": 0.339,
+   "atk_pelvis_y": 0.323,
+   "atk_chest_y": 0.406,
+   "atk_head_y": 0.576,
+   "def_chest_y": 0.056,
+   "atk_torso_dy": 0.121,
+   "atk_end_speed_mps": 0.271
+  },
+  {
+   "name": "Corkscrew Axe Kick",
+   "key": "motion_33033_2E01D4E2_8D7BF2DA",
+   "classification": "TRUE-TIRED",
+   "reason": "attacker down separated, no chest cover; still settling at clip end",
+   "pelvis_sep_xz": 0.475,
+   "chest_sep_xz": 0.657,
+   "hook_hand_to_def_leg": 0.413,
+   "def_knee_raise": -0.021,
+   "atk_pelvis_y": 0.204,
+   "atk_chest_y": 0.338,
+   "atk_head_y": 0.538,
+   "def_chest_y": 0.141,
+   "atk_torso_dy": 0.134,
+   "atk_end_speed_mps": 0.426
+  },
+  {
+   "name": "Running Knee Strike 6",
+   "key": "motion_33039_DF3EC60E_E9C40A28",
+   "classification": "NORMAL-PIN-COVER",
+   "reason": "chest cover + defender leg hooked up + attacker propped",
+   "pelvis_sep_xz": 0.482,
+   "chest_sep_xz": 0.147,
+   "hook_hand_to_def_leg": 0.194,
+   "def_knee_raise": 0.389,
+   "atk_pelvis_y": 0.258,
+   "atk_chest_y": 0.341,
+   "atk_head_y": 0.491,
+   "def_chest_y": 0.043,
+   "atk_torso_dy": 0.09,
+   "atk_end_speed_mps": 0.062
+  },
+  {
+   "name": "Cave-In",
+   "key": "motion_42564_B4085200_68FC3E09",
+   "classification": "AMBIGUOUS",
+   "reason": "no cover but attacker seated upright, not a lay-out",
+   "pelvis_sep_xz": 0.991,
+   "chest_sep_xz": 0.887,
+   "hook_hand_to_def_leg": 0.186,
+   "def_knee_raise": -0.03,
+   "atk_pelvis_y": 0.111,
+   "atk_chest_y": 0.423,
+   "atk_head_y": 0.752,
+   "def_chest_y": 0.12,
+   "atk_torso_dy": 0.312,
+   "atk_end_speed_mps": 0.015
+  },
+  {
+   "name": "Rolling Pin",
+   "key": "motion_50522_97D8E0AB_E2AEF4A2",
+   "classification": "NORMAL-PIN-COVER",
+   "reason": "chest cover + defender leg hooked up + attacker propped",
+   "pelvis_sep_xz": 0.519,
+   "chest_sep_xz": 0.241,
+   "hook_hand_to_def_leg": 0.184,
+   "def_knee_raise": 0.467,
+   "atk_pelvis_y": 0.378,
+   "atk_chest_y": 0.356,
+   "atk_head_y": 0.455,
+   "def_chest_y": 0.063,
+   "atk_torso_dy": -0.003,
+   "atk_end_speed_mps": 0.281
+  }
+ ]
+}

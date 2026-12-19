@@ -1,0 +1,802 @@
+[
+ {
+  "key": "rocket_foot_right_of_com",
+  "title": "ROCKET KICK \u2014 FOOT RIGHT OF COM, YAW ONE WAY",
+  "lines": [
+   "foot contact r=(0.85,0.2)m from pelvis \u00b7 foot vel xz=(6.5, 4.5) m/s (fast+glancing variant; centred = measured source)",
+   "reaction J=(-70,-49) Ns \u00b7 COM-line offset +0.319m \u00b7 L_y=(r x J)_y=+27.3 \u00b7 sign(delta_phi)=-sign(L_y)",
+   "midair L conserved, tuck I 18->11: phi_dot -1.52->-2.48 tucked->-1.36 rad/s at landing (opens out coming down)",
+   "predicted attacker yaw -65 deg (air -57 + mat -9) \u00b7 TRIGGERED"
+  ],
+  "blend": 51,
+  "contact": 23,
+  "vectors": {
+   "frame": 23,
+   "contacts": [
+    {
+     "label": "footR",
+     "r": [
+      0.85,
+      0.33,
+      0.2
+     ],
+     "J": [
+      -70.2,
+      0.0,
+      -48.6
+     ],
+     "L_y": 27.27,
+     "phi_dot_contrib": -1.515
+    }
+   ]
+  },
+  "metrics": {
+   "key": "rocket_foot_right_of_com",
+   "title": "ROCKET KICK \u2014 FOOT RIGHT OF COM, YAW ONE WAY",
+   "frames": 364,
+   "blend": 51,
+   "contact": 23,
+   "predicted_yaw_atk_deg": -65.3,
+   "measured_yaw_atk_deg": -65.3,
+   "predicted_yaw_def_deg": -0.4,
+   "measured_yaw_def_deg": -0.4,
+   "triggered_atk": true,
+   "triggered_def": false,
+   "sign_ok_atk": true,
+   "sign_ok_def": true,
+   "pred_err_atk_deg": 0.0,
+   "pred_err_def_deg": 0.0,
+   "gate_atk": "PASS",
+   "gate_def": "PASS (no-trigger, yaw~0)",
+   "gate": "PASS",
+   "source_core_intact_atk": true,
+   "source_core_intact_def": true,
+   "first_modified_frame_atk": 23,
+   "first_modified_frame_def": 23,
+   "min_y_atk": -0.049,
+   "min_y_def": -0.025,
+   "r": [
+    0.85,
+    0.33,
+    0.2
+   ],
+   "J_atk": [
+    -70.2,
+    0.0,
+    -48.6
+   ],
+   "L_y": 27.3,
+   "com_line_offset_m": 0.319,
+   "phi_dot_start": -1.52,
+   "phi_dot_tuck_peak": -2.48,
+   "phi_dot_land": -1.36,
+   "theta_air_deg": -56.7,
+   "theta_contact_deg": -8.6
+  }
+ },
+ {
+  "key": "rocket_foot_left_of_com",
+  "title": "ROCKET KICK \u2014 FOOT LEFT OF COM, YAW THE OTHER WAY",
+  "lines": [
+   "foot contact r=(0.85,-0.2)m from pelvis \u00b7 foot vel xz=(6.5, -4.5) m/s (fast+glancing variant; centred = measured source)",
+   "reaction J=(-70,49) Ns \u00b7 COM-line offset -0.319m \u00b7 L_y=(r x J)_y=-27.3 \u00b7 sign(delta_phi)=-sign(L_y)",
+   "midair L conserved, tuck I 18->11: phi_dot +1.52->+2.48 tucked->+1.36 rad/s at landing (opens out coming down)",
+   "predicted attacker yaw +65 deg (air +57 + mat +9) \u00b7 TRIGGERED"
+  ],
+  "blend": 51,
+  "contact": 23,
+  "vectors": {
+   "frame": 23,
+   "contacts": [
+    {
+     "label": "footR",
+     "r": [
+      0.85,
+      0.33,
+      -0.2
+     ],
+     "J": [
+      -70.2,
+      0.0,
+      48.6
+     ],
+     "L_y": -27.27,
+     "phi_dot_contrib": 1.515
+    }
+   ]
+  },
+  "metrics": {
+   "key": "rocket_foot_left_of_com",
+   "title": "ROCKET KICK \u2014 FOOT LEFT OF COM, YAW THE OTHER WAY",
+   "frames": 364,
+   "blend": 51,
+   "contact": 23,
+   "predicted_yaw_atk_deg": 65.3,
+   "measured_yaw_atk_deg": 65.3,
+   "predicted_yaw_def_deg": 0.4,
+   "measured_yaw_def_deg": 0.4,
+   "triggered_atk": true,
+   "triggered_def": false,
+   "sign_ok_atk": true,
+   "sign_ok_def": true,
+   "pred_err_atk_deg": 0.0,
+   "pred_err_def_deg": 0.0,
+   "gate_atk": "PASS",
+   "gate_def": "PASS (no-trigger, yaw~0)",
+   "gate": "PASS",
+   "source_core_intact_atk": true,
+   "source_core_intact_def": true,
+   "first_modified_frame_atk": 23,
+   "first_modified_frame_def": 23,
+   "min_y_atk": -0.049,
+   "min_y_def": -0.025,
+   "r": [
+    0.85,
+    0.33,
+    -0.2
+   ],
+   "J_atk": [
+    -70.2,
+    0.0,
+    48.6
+   ],
+   "L_y": -27.3,
+   "com_line_offset_m": -0.319,
+   "phi_dot_start": 1.52,
+   "phi_dot_tuck_peak": 2.48,
+   "phi_dot_land": 1.36,
+   "theta_air_deg": 56.7,
+   "theta_contact_deg": 8.6
+  }
+ },
+ {
+  "key": "rocket_centred_no_trigger",
+  "title": "ROCKET KICK CENTRED \u2014 LINE THROUGH COM, NO YAW",
+  "lines": [
+   "foot contact r=(0.82,0.231)m from pelvis \u00b7 foot vel xz=(5.34, 1.51) m/s (fast+glancing variant; centred = measured source)",
+   "reaction J=(-37,-11) Ns \u00b7 COM-line offset +0.001m \u00b7 L_y=(r x J)_y=+0.0 \u00b7 sign(delta_phi)=-sign(L_y)",
+   "midair L conserved, tuck I 18->11: phi_dot -0.00->-0.00 tucked->-0.00 rad/s at landing (opens out coming down)",
+   "predicted attacker yaw -0 deg (air -0 + mat -0) \u00b7 BELOW THRESHOLD: settle only, no random spin"
+  ],
+  "blend": 51,
+  "contact": 23,
+  "vectors": {
+   "frame": 23,
+   "contacts": [
+    {
+     "label": "footR",
+     "r": [
+      0.82,
+      0.33,
+      0.231
+     ],
+     "J": [
+      -37.4,
+      0.0,
+      -10.6
+     ],
+     "L_y": 0.03,
+     "phi_dot_contrib": -0.002
+    }
+   ]
+  },
+  "metrics": {
+   "key": "rocket_centred_no_trigger",
+   "title": "ROCKET KICK CENTRED \u2014 LINE THROUGH COM, NO YAW",
+   "frames": 364,
+   "blend": 51,
+   "contact": 23,
+   "predicted_yaw_atk_deg": -0.1,
+   "measured_yaw_atk_deg": -0.1,
+   "predicted_yaw_def_deg": -2.1,
+   "measured_yaw_def_deg": -2.1,
+   "triggered_atk": false,
+   "triggered_def": false,
+   "sign_ok_atk": true,
+   "sign_ok_def": true,
+   "pred_err_atk_deg": 0.0,
+   "pred_err_def_deg": 0.0,
+   "gate_atk": "PASS (no-trigger, yaw~0)",
+   "gate_def": "PASS (no-trigger, yaw~0)",
+   "gate": "PASS",
+   "source_core_intact_atk": true,
+   "source_core_intact_def": true,
+   "first_modified_frame_atk": 23,
+   "first_modified_frame_def": 23,
+   "min_y_atk": -0.049,
+   "min_y_def": -0.025,
+   "r": [
+    0.82,
+    0.33,
+    0.231
+   ],
+   "J_atk": [
+    -37.4,
+    0.0,
+    -10.6
+   ],
+   "L_y": 0.0,
+   "com_line_offset_m": 0.001,
+   "phi_dot_start": -0.0,
+   "phi_dot_tuck_peak": -0.0,
+   "phi_dot_land": -0.0,
+   "theta_air_deg": -0.1,
+   "theta_contact_deg": -0.0
+  }
+ },
+ {
+  "key": "dropkick_both_feet_slide_catch",
+  "title": "DROPKICK 11 \u2014 BOTH FEET CANCEL, SHOULDER-CATCH SLIDE YAWS",
+  "lines": [
+   "source Dropkick 11 (motion_50583_3EB55F8E_1FA3FB74) 30Hz->60Hz \u00b7 both-feet contact f104 \u00b7 landing f126",
+   "both feet: L_y sum=-0.1 (per-foot footL -0.8, footR +0.7) \u00b7 phi_dot at landing +0.01 rad/s \u2014 symmetric contact nearly cancels",
+   "hard-slide variant v=(-3.4, 0.3) m/s \u00b7 left shoulder catches (load 0.55, mu 0.85): asymmetric patch torque yaws the slide",
+   "slide torque_y0=+118 Nm \u00b7 slide yaw -17 deg over 0.61s / 0.91m \u00b7 total predicted -17 deg \u00b7 TRIGGERED"
+  ],
+  "blend": 126,
+  "contact": 104,
+  "vectors": {
+   "frame": 104,
+   "contacts": [
+    {
+     "label": "footL",
+     "r": [
+      0.9630000000000001,
+      0.04499999999999993,
+      0.067
+     ],
+     "J": [
+      -10.1,
+      0.0,
+      0.1
+     ],
+     "L_y": -0.81,
+     "phi_dot_contrib": 0.045
+    },
+    {
+     "label": "footR",
+     "r": [
+      0.962,
+      0.123,
+      0.02600000000000001
+     ],
+     "J": [
+      -11.1,
+      0.0,
+      -1.0
+     ],
+     "L_y": 0.69,
+     "phi_dot_contrib": -0.038
+    }
+   ]
+  },
+  "metrics": {
+   "key": "dropkick_both_feet_slide_catch",
+   "title": "DROPKICK 11 \u2014 BOTH FEET CANCEL, SHOULDER-CATCH SLIDE YAWS",
+   "frames": 357,
+   "blend": 126,
+   "contact": 104,
+   "predicted_yaw_atk_deg": -16.5,
+   "measured_yaw_atk_deg": -16.5,
+   "predicted_yaw_def_deg": -1.0,
+   "measured_yaw_def_deg": -1.0,
+   "triggered_atk": true,
+   "triggered_def": false,
+   "sign_ok_atk": true,
+   "sign_ok_def": true,
+   "pred_err_atk_deg": 0.0,
+   "pred_err_def_deg": 0.0,
+   "gate_atk": "PASS",
+   "gate_def": "PASS (no-trigger, yaw~0)",
+   "gate": "PASS",
+   "source_core_intact_atk": true,
+   "source_core_intact_def": true,
+   "first_modified_frame_atk": 104,
+   "first_modified_frame_def": 104,
+   "min_y_atk": -0.116,
+   "min_y_def": -0.021,
+   "source": "Dropkick 11 motion_50583_3EB55F8E_1FA3FB74 part8",
+   "L_y_both_feet": -0.1,
+   "per_foot": [
+    {
+     "label": "footL",
+     "r": [
+      0.9630000000000001,
+      0.04499999999999993,
+      0.067
+     ],
+     "J": [
+      -10.1,
+      0.0,
+      0.1
+     ],
+     "L_y": -0.81,
+     "phi_dot_contrib": 0.045
+    },
+    {
+     "label": "footR",
+     "r": [
+      0.962,
+      0.123,
+      0.02600000000000001
+     ],
+     "J": [
+      -11.1,
+      0.0,
+      -1.0
+     ],
+     "L_y": 0.69,
+     "phi_dot_contrib": -0.038
+    }
+   ],
+   "theta_air_deg": 0.2,
+   "theta_slide_deg": -16.7,
+   "slide_m": 0.91,
+   "slide_stop_s": 0.61,
+   "tau_y_initial": 117.6,
+   "v_slide": [
+    -3.4,
+    0.3
+   ],
+   "patches": [
+    {
+     "label": "left shoulder catch",
+     "r_xz": [
+      0.55,
+      0.25
+     ],
+     "load": 0.55,
+     "mu": 0.85
+    },
+    {
+     "label": "right shoulder",
+     "r_xz": [
+      0.55,
+      -0.25
+     ],
+     "load": 0.05,
+     "mu": 0.45
+    },
+    {
+     "label": "left hip",
+     "r_xz": [
+      -0.55,
+      0.18
+     ],
+     "load": 0.2,
+     "mu": 0.45
+    },
+    {
+     "label": "right hip",
+     "r_xz": [
+      -0.55,
+      -0.18
+     ],
+     "load": 0.2,
+     "mu": 0.45
+    }
+   ]
+  }
+ },
+ {
+  "key": "dropkick_symmetric_slide",
+  "title": "DROPKICK 11 \u2014 SAME SLIDE, SYMMETRIC PATCHES, NO YAW",
+  "lines": [
+   "source Dropkick 11 (motion_50583_3EB55F8E_1FA3FB74) 30Hz->60Hz \u00b7 both-feet contact f104 \u00b7 landing f126",
+   "both feet: L_y sum=-0.1 (per-foot footL -0.8, footR +0.7) \u00b7 phi_dot at landing +0.01 rad/s \u2014 symmetric contact nearly cancels",
+   "hard-slide variant v=(-3.4, 0.3) m/s \u00b7 equal patch loads: friction torques cancel, slide stays straight",
+   "slide torque_y0=+0 Nm \u00b7 slide yaw +0 deg over 0.63s / 1.08m \u00b7 total predicted +0 deg \u00b7 BELOW THRESHOLD: no spin"
+  ],
+  "blend": 126,
+  "contact": 104,
+  "vectors": {
+   "frame": 104,
+   "contacts": [
+    {
+     "label": "footL",
+     "r": [
+      0.9630000000000001,
+      0.04499999999999993,
+      0.067
+     ],
+     "J": [
+      -10.1,
+      0.0,
+      0.1
+     ],
+     "L_y": -0.81,
+     "phi_dot_contrib": 0.045
+    },
+    {
+     "label": "footR",
+     "r": [
+      0.962,
+      0.123,
+      0.02600000000000001
+     ],
+     "J": [
+      -11.1,
+      0.0,
+      -1.0
+     ],
+     "L_y": 0.69,
+     "phi_dot_contrib": -0.038
+    }
+   ]
+  },
+  "metrics": {
+   "key": "dropkick_symmetric_slide",
+   "title": "DROPKICK 11 \u2014 SAME SLIDE, SYMMETRIC PATCHES, NO YAW",
+   "frames": 357,
+   "blend": 126,
+   "contact": 104,
+   "predicted_yaw_atk_deg": 0.3,
+   "measured_yaw_atk_deg": 0.3,
+   "predicted_yaw_def_deg": -1.0,
+   "measured_yaw_def_deg": -1.0,
+   "triggered_atk": false,
+   "triggered_def": false,
+   "sign_ok_atk": true,
+   "sign_ok_def": true,
+   "pred_err_atk_deg": 0.0,
+   "pred_err_def_deg": 0.0,
+   "gate_atk": "PASS (no-trigger, yaw~0)",
+   "gate_def": "PASS (no-trigger, yaw~0)",
+   "gate": "PASS",
+   "source_core_intact_atk": true,
+   "source_core_intact_def": true,
+   "first_modified_frame_atk": 104,
+   "first_modified_frame_def": 104,
+   "min_y_atk": -0.116,
+   "min_y_def": -0.021,
+   "source": "Dropkick 11 motion_50583_3EB55F8E_1FA3FB74 part8",
+   "L_y_both_feet": -0.1,
+   "per_foot": [
+    {
+     "label": "footL",
+     "r": [
+      0.9630000000000001,
+      0.04499999999999993,
+      0.067
+     ],
+     "J": [
+      -10.1,
+      0.0,
+      0.1
+     ],
+     "L_y": -0.81,
+     "phi_dot_contrib": 0.045
+    },
+    {
+     "label": "footR",
+     "r": [
+      0.962,
+      0.123,
+      0.02600000000000001
+     ],
+     "J": [
+      -11.1,
+      0.0,
+      -1.0
+     ],
+     "L_y": 0.69,
+     "phi_dot_contrib": -0.038
+    }
+   ],
+   "theta_air_deg": 0.2,
+   "theta_slide_deg": 0.1,
+   "slide_m": 1.08,
+   "slide_stop_s": 0.63,
+   "tau_y_initial": 0.3,
+   "v_slide": [
+    -3.4,
+    0.3
+   ],
+   "patches": [
+    {
+     "label": "left shoulder catch",
+     "r_xz": [
+      0.55,
+      0.25
+     ],
+     "load": 0.25,
+     "mu": 0.55
+    },
+    {
+     "label": "right shoulder",
+     "r_xz": [
+      0.55,
+      -0.25
+     ],
+     "load": 0.25,
+     "mu": 0.55
+    },
+    {
+     "label": "left hip",
+     "r_xz": [
+      -0.55,
+      0.18
+     ],
+     "load": 0.25,
+     "mu": 0.55
+    },
+    {
+     "label": "right hip",
+     "r_xz": [
+      -0.55,
+      -0.18
+     ],
+     "load": 0.25,
+     "mu": 0.55
+    }
+   ]
+  }
+ },
+ {
+  "key": "german_opponent_follows",
+  "title": "GERMAN \u2014 OPPONENT YAW FOLLOWS THROWER (tight grip, aligned)",
+  "lines": [
+   "grip=0.9 \u00b7 throw angle vs opponent axis=10 deg \u00b7 rel velocity=5.7 m/s -> kappa=0.829 (follows)",
+   "thrower release phi_dot=+1.40 rad/s (labelled) \u00b7 opponent phi_dot=kappa*thrower=+1.16 rad/s",
+   "predicted opponent yaw +28 deg (air +25 + mat +3) \u00b7 attacker source/locked, yaw 0 \u00b7 TRIGGERED"
+  ],
+  "blend": 151,
+  "contact": 124,
+  "vectors": {
+   "frame": 124,
+   "contacts": []
+  },
+  "metrics": {
+   "key": "german_opponent_follows",
+   "title": "GERMAN \u2014 OPPONENT YAW FOLLOWS THROWER (tight grip, aligned)",
+   "frames": 493,
+   "blend": 151,
+   "contact": 124,
+   "predicted_yaw_atk_deg": 0.0,
+   "measured_yaw_atk_deg": 0.0,
+   "predicted_yaw_def_deg": 27.9,
+   "measured_yaw_def_deg": 27.9,
+   "triggered_atk": false,
+   "triggered_def": true,
+   "sign_ok_atk": true,
+   "sign_ok_def": true,
+   "pred_err_atk_deg": 0.0,
+   "pred_err_def_deg": 0.0,
+   "gate_atk": "PASS (no-trigger, yaw~0)",
+   "gate_def": "PASS",
+   "gate": "PASS",
+   "source_core_intact_atk": true,
+   "source_core_intact_def": true,
+   "first_modified_frame_atk": null,
+   "first_modified_frame_def": 124,
+   "min_y_atk": -0.05,
+   "min_y_def": -0.035,
+   "kappa": 0.829,
+   "grip": 0.9,
+   "throw_angle_deg": 10,
+   "rel_velocity": 5.7,
+   "thrower_phi_dot": 1.4,
+   "opponent_phi_dot": 1.16,
+   "theta_air_deg": 24.9,
+   "theta_contact_deg": 3.0
+  }
+ },
+ {
+  "key": "german_opponent_no_yaw",
+  "title": "GERMAN \u2014 OPPONENT DOES NOT YAW (early release, cross angle)",
+  "lines": [
+   "grip=0.15 \u00b7 throw angle vs opponent axis=75 deg \u00b7 rel velocity=3.2 m/s -> kappa=0.005 (no follow)",
+   "thrower release phi_dot=+1.40 rad/s (labelled) \u00b7 opponent phi_dot=kappa*thrower=+0.01 rad/s",
+   "predicted opponent yaw +0 deg (air +0 + mat +0) \u00b7 attacker source/locked, yaw 0 \u00b7 BELOW THRESHOLD: opponent stays put"
+  ],
+  "blend": 151,
+  "contact": 124,
+  "vectors": {
+   "frame": 124,
+   "contacts": []
+  },
+  "metrics": {
+   "key": "german_opponent_no_yaw",
+   "title": "GERMAN \u2014 OPPONENT DOES NOT YAW (early release, cross angle)",
+   "frames": 493,
+   "blend": 151,
+   "contact": 124,
+   "predicted_yaw_atk_deg": 0.0,
+   "measured_yaw_atk_deg": 0.0,
+   "predicted_yaw_def_deg": 0.2,
+   "measured_yaw_def_deg": 0.2,
+   "triggered_atk": false,
+   "triggered_def": false,
+   "sign_ok_atk": true,
+   "sign_ok_def": true,
+   "pred_err_atk_deg": 0.0,
+   "pred_err_def_deg": 0.0,
+   "gate_atk": "PASS (no-trigger, yaw~0)",
+   "gate_def": "PASS (no-trigger, yaw~0)",
+   "gate": "PASS",
+   "source_core_intact_atk": true,
+   "source_core_intact_def": true,
+   "first_modified_frame_atk": null,
+   "first_modified_frame_def": 124,
+   "min_y_atk": -0.05,
+   "min_y_def": -0.035,
+   "kappa": 0.005,
+   "grip": 0.15,
+   "throw_angle_deg": 75,
+   "rel_velocity": 3.2,
+   "thrower_phi_dot": 1.4,
+   "opponent_phi_dot": 0.01,
+   "theta_air_deg": 0.2,
+   "theta_contact_deg": 0.0
+  }
+ },
+ {
+  "key": "brainbuster_opponent_partial",
+  "title": "BRAINBUSTER \u2014 OPPONENT PARTIAL YAW (mid grip, 30 deg)",
+  "lines": [
+   "grip=0.75 \u00b7 throw angle vs opponent axis=30 deg \u00b7 rel velocity=5.0 m/s -> kappa=0.469 (follows)",
+   "thrower release phi_dot=+1.50 rad/s (labelled) \u00b7 opponent phi_dot=kappa*thrower=+0.70 rad/s",
+   "predicted opponent yaw +16 deg (air +15 + mat +1) \u00b7 attacker source/locked, yaw 0 \u00b7 TRIGGERED"
+  ],
+  "blend": 286,
+  "contact": 259,
+  "vectors": {
+   "frame": 259,
+   "contacts": []
+  },
+  "metrics": {
+   "key": "brainbuster_opponent_partial",
+   "title": "BRAINBUSTER \u2014 OPPONENT PARTIAL YAW (mid grip, 30 deg)",
+   "frames": 592,
+   "blend": 286,
+   "contact": 259,
+   "predicted_yaw_atk_deg": 0.0,
+   "measured_yaw_atk_deg": 0.0,
+   "predicted_yaw_def_deg": 16.2,
+   "measured_yaw_def_deg": 16.2,
+   "triggered_atk": false,
+   "triggered_def": true,
+   "sign_ok_atk": true,
+   "sign_ok_def": true,
+   "pred_err_atk_deg": 0.0,
+   "pred_err_def_deg": 0.0,
+   "gate_atk": "PASS (no-trigger, yaw~0)",
+   "gate_def": "PASS",
+   "gate": "PASS",
+   "source_core_intact_atk": true,
+   "source_core_intact_def": true,
+   "first_modified_frame_atk": null,
+   "first_modified_frame_def": 259,
+   "min_y_atk": -0.036,
+   "min_y_def": -0.036,
+   "kappa": 0.469,
+   "grip": 0.75,
+   "throw_angle_deg": 30,
+   "rel_velocity": 5.0,
+   "thrower_phi_dot": 1.5,
+   "opponent_phi_dot": 0.7,
+   "theta_air_deg": 15.1,
+   "theta_contact_deg": 1.1
+  }
+ },
+ {
+  "key": "directional_throw_left",
+  "title": "GERMAN + INPUT LEFT \u2014 OPPONENT LANDS LEFT",
+  "lines": [
+   "same German Suplex 6 source \u00b7 input +55 deg from throw direction \u00b7 authority 0.65",
+   "release velocity (3.18, -0.35) -> (2.79, 1.57) m/s (rotated +36 deg, speed kept)",
+   "opponent landing lateral offset +1.85m (left of throw line) \u00b7 opponent yaw +36 deg \u00b7 attacker unchanged"
+  ],
+  "blend": 151,
+  "contact": 115,
+  "vectors": {
+   "frame": 115,
+   "contacts": [],
+   "release_vel": [
+    3.180460011708288,
+    -0.3530922173094683
+   ],
+   "steered_vel": [
+    2.787472606084822,
+    1.5716222416110974
+   ],
+   "input_vec": [
+    0.6604603534700719,
+    0.7508609202070565
+   ]
+  },
+  "metrics": {
+   "key": "directional_throw_left",
+   "title": "GERMAN + INPUT LEFT \u2014 OPPONENT LANDS LEFT",
+   "frames": 493,
+   "blend": 151,
+   "contact": 115,
+   "predicted_yaw_atk_deg": 0.0,
+   "measured_yaw_atk_deg": 0.0,
+   "predicted_yaw_def_deg": 35.8,
+   "measured_yaw_def_deg": 35.7,
+   "triggered_atk": false,
+   "triggered_def": true,
+   "sign_ok_atk": true,
+   "sign_ok_def": true,
+   "pred_err_atk_deg": 0.0,
+   "pred_err_def_deg": 0.0,
+   "gate_atk": "PASS (no-trigger, yaw~0)",
+   "gate_def": "PASS",
+   "gate": "PASS",
+   "source_core_intact_atk": true,
+   "source_core_intact_def": true,
+   "first_modified_frame_atk": null,
+   "first_modified_frame_def": 115,
+   "min_y_atk": -0.05,
+   "min_y_def": -0.035,
+   "input_angle_deg": 55,
+   "authority": 0.65,
+   "rotation_deg": 35.8,
+   "predicted_lateral_m": 1.85,
+   "measured_lateral_m": 1.85,
+   "landing_side": "left",
+   "side_ok": true
+  }
+ },
+ {
+  "key": "directional_throw_right",
+  "title": "GERMAN + INPUT RIGHT \u2014 OPPONENT LANDS RIGHT",
+  "lines": [
+   "same German Suplex 6 source \u00b7 input -55 deg from throw direction \u00b7 authority 0.65",
+   "release velocity (3.18, -0.35) -> (2.37, -2.14) m/s (rotated -36 deg, speed kept)",
+   "opponent landing lateral offset -2.01m (right of throw line) \u00b7 opponent yaw -36 deg \u00b7 attacker unchanged"
+  ],
+  "blend": 151,
+  "contact": 115,
+  "vectors": {
+   "frame": 115,
+   "contacts": [],
+   "release_vel": [
+    3.180460011708288,
+    -0.3530922173094683
+   ],
+   "steered_vel": [
+    2.374884586280348,
+    -2.144743155216499
+   ],
+   "input_vec": [
+    0.47968772120033204,
+    -0.8774392800243404
+   ]
+  },
+  "metrics": {
+   "key": "directional_throw_right",
+   "title": "GERMAN + INPUT RIGHT \u2014 OPPONENT LANDS RIGHT",
+   "frames": 493,
+   "blend": 151,
+   "contact": 115,
+   "predicted_yaw_atk_deg": 0.0,
+   "measured_yaw_atk_deg": 0.0,
+   "predicted_yaw_def_deg": -35.8,
+   "measured_yaw_def_deg": -35.7,
+   "triggered_atk": false,
+   "triggered_def": true,
+   "sign_ok_atk": true,
+   "sign_ok_def": true,
+   "pred_err_atk_deg": 0.0,
+   "pred_err_def_deg": 0.0,
+   "gate_atk": "PASS (no-trigger, yaw~0)",
+   "gate_def": "PASS",
+   "gate": "PASS",
+   "source_core_intact_atk": true,
+   "source_core_intact_def": true,
+   "first_modified_frame_atk": null,
+   "first_modified_frame_def": 115,
+   "min_y_atk": -0.05,
+   "min_y_def": -0.035,
+   "input_angle_deg": -55,
+   "authority": 0.65,
+   "rotation_deg": -35.8,
+   "predicted_lateral_m": -2.01,
+   "measured_lateral_m": -2.01,
+   "landing_side": "right",
+   "side_ok": true
+  }
+ }
+]

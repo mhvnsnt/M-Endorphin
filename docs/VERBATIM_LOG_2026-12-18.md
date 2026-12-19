@@ -61,3 +61,14 @@ dives/submissions all tired variations, deliveries, impacts, velocity
 versions; moves that could be tired get tired, already-tired get diversity.
 Rocket Kick tired really cool; dropkicks lay out instead of get up — pull
 more source tired, show different moves, confirm ways 2K does tired.
+
+## Dec 18 21:47-21:49 CST owner (substance)
+Good. Compute yaw direction generally: Rocket Kick sometimes other direction by foot hit;
+kicks/dropkicks/midair/coming down/sliding variances; opponent yaw may/may not follow thrower
+by angle/velocity; directional throw inputs; pull 2K26 code improve. Ring/rope/mat/apron/
+turnbuckle+pad physics in animation, climbing turnbuckles/middle rope, triggers/buttons/inputs.
+Vision: modding 2K26 quality, visual stripped Endorphin shell procedural models, improve
+muscles/bones, organs, GTA6 dismemberment extremes, wrestling to extremes.
+Correction: tired only trigger when you DON'T pin unless tired pin attached; Slapjack + next
+look normal move + normal pin not tired. Slapjack standing strike wrong, standing front grapple;
+label every move how it comes from 2K26 files, no guessing, gate+standard no regress.
