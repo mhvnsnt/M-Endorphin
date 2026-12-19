@@ -415,3 +415,17 @@ docs/BANNON_EXPORT_PACK.md (shared clip hashes 3,009; M-Endorphin-only
 
 ### Lane 4 proof (docs/dec18/lane4/)
 Placement-fix reel m-endorphin-lane4-placement-tired.mp4 69.9s (Famouser/Razor/F-5/Chop old pelvis FAIL -> PASS, Pedigree 3, SCM2 tired both-down, Corkscrew fresh vs tired), AUDIT.md gate counts before/after (1717/754 -> 2113 pass same-threshold, evidence 2336/2479, 143 quarantined), reselection 89 verified / 3 rejected, SCM pin-orbit measured (orbiting variants gate-fail coincident-start, quarantined). Eye-check defects: Famouser/Razor a/d label swap, F-5 starts mid-carry.
+
+### Dec 18 follow: variant system + pin-orbit gate landed (docs/dec18/variant/, docs/dec18/pinorbit/)
+Variant system labelled from held decoded material (docs/dec18/variant/VARIANT_SYSTEM.md):
+variants are extra equal-length clip pairs inside a motion, no branch labels stored;
+created tired variants for moves lacking them (German Suplex 6, Rocket Kick 1,
+Brainbuster 5) via donor collapse-aftermath graft, reel
+m-endorphin-created-tired-variants.mp4 + contact sheet; created_*.npz included
+(small, 117-237K). SCM stay-down pin orbit fixed (docs/dec18/pinorbit/AUDIT.md):
+dropped placement translation, defender translated by attacker J_anim_origin
+frame0 C=(-z,x)m no yaw; sep_end 1.265->0.398m pin contact. Class audit
+207 both-down paired: 192 PASS / 15 FAIL held not shown, 49 source-roll WARN.
+Permanent standard docs/DOWN_ORBIT_GATE.md (also docs/dec18/pinorbit/).
+Verbatim Dec 18 already landed (docs/VERBATIM_LOG_2026-12-18.md).
+No Bannon models/binaries in this repo.
