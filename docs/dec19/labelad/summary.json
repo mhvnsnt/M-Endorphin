@@ -1,0 +1,49 @@
+{
+ "registry": 2480,
+ "paired_ad_audited": 1450,
+ "ad_verdict": {
+  "CORRECT": 925,
+  "SWAPPED": 495,
+  "AMBIGUOUS": 19,
+  "PROBABLE_CORRECT": 7,
+  "PROBABLE_SWAPPED": 4
+ },
+ "ad_provenance": {
+  "FILE-CLIP-NAME-SIDE": 1411,
+  "MEASURED-OUTCOME-WEAK": 19,
+  "MEASURED-OUTCOME-VOTE": 11,
+  "MEASURED-OUTCOME-END-STATE": 9
+ },
+ "ad_file_side": {
+  "recorded_swapped": 493,
+  "recorded_correct": 918,
+  "unrecovered": 14,
+  "same_side": 25
+ },
+ "outcome_conflicts": 50,
+ "reversal_paired_ad": {
+  "CORRECT": 18,
+  "SWAPPED": 15
+ },
+ "unknown266_reasons": {
+  "NO_SOURCE_CLIPS_NO_MOTION": 9,
+  "MULTI_CAM_NAMES_BRANCH_UNPROVEN": 10,
+  "NONMOVE_MOTION_NO_CAM_NAME": 4,
+  "CAM_NAME_IS_TBD_IN_FILE": 243
+ },
+ "unknown266_fnv_recovered": 256,
+ "conflicting104": {
+  "INFERRED-bank-library-cat-name-matched": 98,
+  "INFERRED-CONFLICTING-name-matched-rows": 2,
+  "UNKNOWN-no-name-matched-library-row": 4
+ },
+ "conflicting104_resolved_cats": {
+  "strike_stand": 51,
+  "grapple_front": 42,
+  "corner": 3,
+  "strike_run": 2
+ },
+ "signature_situation_entries_any": 507,
+ "signature_situation_entries_only": 97,
+ "category_file_given": 0
+}

@@ -1,0 +1,1002 @@
+{
+ "moves": [
+  {
+   "name": "Front Slam 3",
+   "motion_id": "50679",
+   "rich_poor": "RICH",
+   "census_total_branches": 4,
+   "census_defender_down_branches": 3,
+   "contact_frame": 203,
+   "frames": 382,
+   "measured_v_down_mps": 4.79,
+   "beats": [
+    {
+     "branch": "source_sell",
+     "label": "SOURCE SELL",
+     "origin": "SOURCE",
+     "state_label": "mid-match, neutral state",
+     "reason": "near-neutral state: the move's own source sell plays (source first)",
+     "get_up_s": 6.7,
+     "seed": 0,
+     "contenders": [
+      "source_sell"
+     ],
+     "scores": {
+      "source_sell": 2.5,
+      "seated_clutch": 1.7,
+      "bounce_sit_up": 1.33,
+      "side_sprawl": 1.03,
+      "flat_sprawl": 0.92,
+      "kip_up": -1.02,
+      "roll_through": -99,
+      "ragdoll_loose": -99,
+      "prone_crawl": -99,
+      "roll_to_apron": -99
+     },
+     "yaw_deg_earned": 0.0,
+     "state": {
+      "stamina": 0.55,
+      "damage": 0.35,
+      "v_down": 4.8,
+      "v_horiz": 0.4,
+      "asym": 0.2,
+      "surface": "mat",
+      "dist_to_ropes_m": 2.5,
+      "momentum": 0.0,
+      "prior_big_moves": 0,
+      "same_move_repeats": 0
+     },
+     "facing_gate": {
+      "title": "Front Slam 3 SOURCE SELL",
+      "sep0": 1.262,
+      "face0": [
+       9.7,
+       14.3
+      ],
+      "between": 175.4,
+      "verdict": "PASS",
+      "fails": []
+     },
+     "setup_gate": {
+      "sep0_m": 1.262,
+      "contact_min_m": 0.065,
+      "verdict": "PASS"
+     },
+     "down_orbit_gate": {
+      "bearing_change_deg": 20.6,
+      "inward_slide_m": 0.016,
+      "pelvis_travel_m": 0.088,
+      "verdict": "PASS"
+     },
+     "pre_contact_max_diff": 0.0,
+     "min_joint_y_post": -0.012,
+     "seg_len_max_dev_m": 0.03261100071649797,
+     "pelvis_y_end": 0.089,
+     "torso_elev_end_deg": 4.1
+    },
+    {
+     "branch": "roll_through",
+     "label": "ROLL-THROUGH",
+     "origin": "CREATED",
+     "state_label": "fresh + driven through",
+     "reason": "horizontal momentum + fresh tone to tuck: angular momentum carries through",
+     "get_up_s": 1.0,
+     "seed": 0,
+     "contenders": [
+      "roll_through"
+     ],
+     "scores": {
+      "roll_through": 4.85,
+      "bounce_sit_up": 3.73,
+      "seated_clutch": 2.58,
+      "side_sprawl": 1.27,
+      "kip_up": 1.23,
+      "source_sell": 1.18,
+      "flat_sprawl": -0.17,
+      "ragdoll_loose": -99,
+      "prone_crawl": -99,
+      "roll_to_apron": -99
+     },
+     "yaw_deg_earned": 0.0,
+     "state": {
+      "stamina": 0.85,
+      "damage": 0.1,
+      "v_down": 4.8,
+      "v_horiz": 2.4,
+      "asym": 0.3,
+      "surface": "mat",
+      "dist_to_ropes_m": 2.5,
+      "momentum": 0.7,
+      "prior_big_moves": 0,
+      "same_move_repeats": 0
+     },
+     "facing_gate": {
+      "title": "Front Slam 3 ROLL-THROUGH",
+      "sep0": 1.262,
+      "face0": [
+       9.7,
+       14.3
+      ],
+      "between": 175.4,
+      "verdict": "PASS",
+      "fails": []
+     },
+     "setup_gate": {
+      "sep0_m": 1.262,
+      "contact_min_m": 0.065,
+      "verdict": "PASS"
+     },
+     "down_orbit_gate": {
+      "bearing_change_deg": 42.3,
+      "inward_slide_m": 0.002,
+      "pelvis_travel_m": 0.823,
+      "verdict": "PASS"
+     },
+     "pre_contact_max_diff": 0.0,
+     "min_joint_y_post": 0.045,
+     "seg_len_max_dev_m": 6.106226635438361e-16,
+     "pelvis_y_end": 0.388,
+     "torso_elev_end_deg": 15.2
+    },
+    {
+     "branch": "bounce_sit_up",
+     "label": "BOUNCE-SIT-UP",
+     "origin": "CREATED",
+     "state_label": "hard flat mat hit, core left",
+     "reason": "hard flat mat hit: restitution returns energy, core snaps to seated",
+     "get_up_s": 3.0,
+     "seed": 1,
+     "contenders": [
+      "bounce_sit_up",
+      "seated_clutch"
+     ],
+     "scores": {
+      "bounce_sit_up": 2.68,
+      "seated_clutch": 2.52,
+      "source_sell": 1.9,
+      "side_sprawl": 0.99,
+      "flat_sprawl": 0.62,
+      "kip_up": -0.54,
+      "roll_through": -99,
+      "ragdoll_loose": -99,
+      "prone_crawl": -99,
+      "roll_to_apron": -99
+     },
+     "yaw_deg_earned": 0.0,
+     "state": {
+      "stamina": 0.7,
+      "damage": 0.25,
+      "v_down": 5.6,
+      "v_horiz": 0.3,
+      "asym": 0.15,
+      "surface": "mat",
+      "dist_to_ropes_m": 2.5,
+      "momentum": 0.0,
+      "prior_big_moves": 0,
+      "same_move_repeats": 0
+     },
+     "facing_gate": {
+      "title": "Front Slam 3 BOUNCE-SIT-UP",
+      "sep0": 1.262,
+      "face0": [
+       9.7,
+       14.3
+      ],
+      "between": 175.4,
+      "verdict": "PASS",
+      "fails": []
+     },
+     "setup_gate": {
+      "sep0_m": 1.262,
+      "contact_min_m": 0.065,
+      "verdict": "PASS"
+     },
+     "down_orbit_gate": {
+      "bearing_change_deg": 25.8,
+      "inward_slide_m": 0.055,
+      "pelvis_travel_m": 0.1,
+      "verdict": "PASS"
+     },
+     "pre_contact_max_diff": 0.0,
+     "min_joint_y_post": 0.045,
+     "seg_len_max_dev_m": 6.661338147750939e-16,
+     "pelvis_y_end": 0.085,
+     "torso_elev_end_deg": 75.4
+    },
+    {
+     "branch": "ragdoll_loose",
+     "label": "RAGDOLL LOOSE",
+     "origin": "CREATED",
+     "state_label": "late, wrecked, shoulder-first, 3rd time hit",
+     "reason": "no tone left + shoulder-first torque: nothing catches the flop",
+     "get_up_s": 25.9,
+     "seed": 0,
+     "contenders": [
+      "ragdoll_loose"
+     ],
+     "scores": {
+      "ragdoll_loose": 10.15,
+      "side_sprawl": 4.97,
+      "flat_sprawl": 4.84,
+      "seated_clutch": 2.62,
+      "bounce_sit_up": 0.63,
+      "source_sell": -0.88,
+      "roll_through": -3.32,
+      "prone_crawl": -99,
+      "roll_to_apron": -99,
+      "kip_up": -99
+     },
+     "yaw_deg_earned": 30.7,
+     "state": {
+      "stamina": 0.05,
+      "damage": 0.9,
+      "v_down": 5.2,
+      "v_horiz": 0.9,
+      "asym": 0.85,
+      "surface": "mat",
+      "dist_to_ropes_m": 2.5,
+      "momentum": 0.0,
+      "prior_big_moves": 4,
+      "same_move_repeats": 2
+     },
+     "facing_gate": {
+      "title": "Front Slam 3 RAGDOLL LOOSE",
+      "sep0": 1.262,
+      "face0": [
+       9.7,
+       14.3
+      ],
+      "between": 175.4,
+      "verdict": "PASS",
+      "fails": []
+     },
+     "setup_gate": {
+      "sep0_m": 1.262,
+      "contact_min_m": 0.065,
+      "verdict": "PASS"
+     },
+     "down_orbit_gate": {
+      "bearing_change_deg": 13.8,
+      "inward_slide_m": 0.0,
+      "pelvis_travel_m": 0.418,
+      "verdict": "PASS"
+     },
+     "pre_contact_max_diff": 0.0,
+     "min_joint_y_post": 0.045,
+     "seg_len_max_dev_m": 7.216449660063518e-16,
+     "pelvis_y_end": 0.271,
+     "torso_elev_end_deg": 36.8
+    },
+    {
+     "branch": "kip_up",
+     "label": "KIP-UP GET-UP",
+     "origin": "CREATED",
+     "state_label": "early match, fresh, softer landing",
+     "reason": "fresh, low damage, mat spring: kip straight back to feet",
+     "get_up_s": 0.0,
+     "seed": 0,
+     "contenders": [
+      "bounce_sit_up",
+      "kip_up"
+     ],
+     "scores": {
+      "bounce_sit_up": 2.73,
+      "kip_up": 2.54,
+      "seated_clutch": 2.36,
+      "source_sell": 0.82,
+      "side_sprawl": 0.58,
+      "flat_sprawl": -0.7,
+      "roll_through": -99,
+      "ragdoll_loose": -99,
+      "prone_crawl": -99,
+      "roll_to_apron": -99
+     },
+     "yaw_deg_earned": 0.0,
+     "state": {
+      "stamina": 0.95,
+      "damage": 0.05,
+      "v_down": 3.4,
+      "v_horiz": 0.2,
+      "asym": 0.1,
+      "surface": "mat",
+      "dist_to_ropes_m": 2.5,
+      "momentum": 0.0,
+      "prior_big_moves": 0,
+      "same_move_repeats": 0
+     },
+     "facing_gate": {
+      "title": "Front Slam 3 KIP-UP GET-UP",
+      "sep0": 1.262,
+      "face0": [
+       9.7,
+       14.3
+      ],
+      "between": 175.4,
+      "verdict": "PASS",
+      "fails": []
+     },
+     "setup_gate": {
+      "sep0_m": 1.262,
+      "contact_min_m": 0.065,
+      "verdict": "PASS"
+     },
+     "down_orbit_gate": {
+      "bearing_change_deg": 26.4,
+      "inward_slide_m": 0.052,
+      "pelvis_travel_m": 0.12,
+      "verdict": "PASS"
+     },
+     "pre_contact_max_diff": 0.0,
+     "min_joint_y_post": 0.045,
+     "seg_len_max_dev_m": 7.216449660063518e-16,
+     "pelvis_y_end": 0.905,
+     "torso_elev_end_deg": 80.4
+    }
+   ]
+  },
+  {
+   "name": "Batista Bomb 1",
+   "motion_id": "50429",
+   "rich_poor": "POOR",
+   "census_total_branches": 1,
+   "census_defender_down_branches": 1,
+   "contact_frame": 423,
+   "frames": 612,
+   "measured_v_down_mps": 4.69,
+   "beats": [
+    {
+     "branch": "source_sell",
+     "label": "SOURCE SELL",
+     "origin": "SOURCE",
+     "state_label": "mid-match, neutral state",
+     "reason": "near-neutral state: the move's own source sell plays (source first)",
+     "get_up_s": 6.7,
+     "seed": 0,
+     "contenders": [
+      "source_sell"
+     ],
+     "scores": {
+      "source_sell": 2.3,
+      "seated_clutch": 1.67,
+      "bounce_sit_up": 1.29,
+      "side_sprawl": 1.03,
+      "flat_sprawl": 0.92,
+      "kip_up": -1.0,
+      "roll_through": -99,
+      "ragdoll_loose": -99,
+      "prone_crawl": -99,
+      "roll_to_apron": -99
+     },
+     "yaw_deg_earned": 0.0,
+     "state": {
+      "stamina": 0.55,
+      "damage": 0.35,
+      "v_down": 4.7,
+      "v_horiz": 0.4,
+      "asym": 0.2,
+      "surface": "mat",
+      "dist_to_ropes_m": 2.5,
+      "momentum": 0.0,
+      "prior_big_moves": 0,
+      "same_move_repeats": 0
+     },
+     "facing_gate": {
+      "title": "Batista Bomb 1 SOURCE SELL",
+      "sep0": 1.184,
+      "face0": [
+       11.7,
+       6.7
+      ],
+      "between": 175.1,
+      "verdict": "PASS",
+      "fails": []
+     },
+     "setup_gate": {
+      "sep0_m": 1.184,
+      "contact_min_m": 0.064,
+      "verdict": "PASS"
+     },
+     "down_orbit_gate": {
+      "bearing_change_deg": 45.5,
+      "inward_slide_m": 0.0,
+      "pelvis_travel_m": 0.461,
+      "verdict": "PASS"
+     },
+     "pre_contact_max_diff": 0.0,
+     "min_joint_y_post": -0.015,
+     "seg_len_max_dev_m": 0.04409438452930789,
+     "pelvis_y_end": 0.164,
+     "torso_elev_end_deg": 6.7
+    },
+    {
+     "branch": "flat_sprawl",
+     "label": "FLAT SPRAWL",
+     "origin": "CREATED",
+     "state_label": "wrecked, symmetric flat landing",
+     "reason": "wrecked + low restitution: energy absorbed, stays flat sprawled",
+     "get_up_s": 16.7,
+     "seed": 0,
+     "contenders": [
+      "flat_sprawl"
+     ],
+     "scores": {
+      "flat_sprawl": 5.73,
+      "seated_clutch": 4.93,
+      "side_sprawl": 3.64,
+      "bounce_sit_up": 0.85,
+      "source_sell": 0.5,
+      "roll_through": -99,
+      "ragdoll_loose": -99,
+      "prone_crawl": -99,
+      "roll_to_apron": -99,
+      "kip_up": -99
+     },
+     "yaw_deg_earned": 0.0,
+     "state": {
+      "stamina": 0.25,
+      "damage": 0.8,
+      "v_down": 4.7,
+      "v_horiz": 0.2,
+      "asym": 0.1,
+      "surface": "mat",
+      "dist_to_ropes_m": 2.5,
+      "momentum": 0.0,
+      "prior_big_moves": 3,
+      "same_move_repeats": 0
+     },
+     "facing_gate": {
+      "title": "Batista Bomb 1 FLAT SPRAWL",
+      "sep0": 1.184,
+      "face0": [
+       11.7,
+       6.7
+      ],
+      "between": 175.1,
+      "verdict": "PASS",
+      "fails": []
+     },
+     "setup_gate": {
+      "sep0_m": 1.184,
+      "contact_min_m": 0.064,
+      "verdict": "PASS"
+     },
+     "down_orbit_gate": {
+      "bearing_change_deg": 45.6,
+      "inward_slide_m": 0.0,
+      "pelvis_travel_m": 0.07,
+      "verdict": "PASS"
+     },
+     "pre_contact_max_diff": 0.0,
+     "min_joint_y_post": 0.045,
+     "seg_len_max_dev_m": 9.992007221626409e-16,
+     "pelvis_y_end": 0.117,
+     "torso_elev_end_deg": 11.8
+    },
+    {
+     "branch": "side_sprawl",
+     "label": "SIDE SPRAWL CLUTCH",
+     "origin": "CREATED",
+     "state_label": "damaged, hip-first asymmetric",
+     "reason": "asymmetric landing + damage: rolls to side clutching",
+     "get_up_s": 12.1,
+     "seed": 0,
+     "contenders": [
+      "side_sprawl"
+     ],
+     "scores": {
+      "side_sprawl": 5.71,
+      "flat_sprawl": 4.64,
+      "seated_clutch": 3.36,
+      "bounce_sit_up": 1.27,
+      "source_sell": 0.98,
+      "roll_through": -99,
+      "ragdoll_loose": -99,
+      "prone_crawl": -99,
+      "roll_to_apron": -99,
+      "kip_up": -99
+     },
+     "yaw_deg_earned": 19.8,
+     "state": {
+      "stamina": 0.35,
+      "damage": 0.7,
+      "v_down": 4.7,
+      "v_horiz": 0.5,
+      "asym": 0.8,
+      "surface": "mat",
+      "dist_to_ropes_m": 2.5,
+      "momentum": 0.0,
+      "prior_big_moves": 2,
+      "same_move_repeats": 0
+     },
+     "facing_gate": {
+      "title": "Batista Bomb 1 SIDE SPRAWL CLUTCH",
+      "sep0": 1.184,
+      "face0": [
+       11.7,
+       6.7
+      ],
+      "between": 175.1,
+      "verdict": "PASS",
+      "fails": []
+     },
+     "setup_gate": {
+      "sep0_m": 1.184,
+      "contact_min_m": 0.064,
+      "verdict": "PASS"
+     },
+     "down_orbit_gate": {
+      "bearing_change_deg": 55.2,
+      "inward_slide_m": 0.0,
+      "pelvis_travel_m": 0.259,
+      "verdict": "PASS"
+     },
+     "pre_contact_max_diff": 0.0,
+     "min_joint_y_post": 0.045,
+     "seg_len_max_dev_m": 1.1657341758564144e-15,
+     "pelvis_y_end": 0.144,
+     "torso_elev_end_deg": 53.5
+    },
+    {
+     "branch": "prone_crawl",
+     "label": "PRONE CRAWL TO ROPES",
+     "origin": "CREATED",
+     "state_label": "hurt near the ropes, crawls for them",
+     "reason": "near ropes + wrecked: prone crawl for the ropes instead of rising",
+     "get_up_s": 14.3,
+     "seed": 0,
+     "contenders": [
+      "prone_crawl"
+     ],
+     "scores": {
+      "prone_crawl": 6.46,
+      "flat_sprawl": 5.1,
+      "seated_clutch": 4.57,
+      "side_sprawl": 4.04,
+      "bounce_sit_up": 1.09,
+      "source_sell": 0.93,
+      "roll_through": -99,
+      "ragdoll_loose": -99,
+      "roll_to_apron": -99,
+      "kip_up": -99
+     },
+     "yaw_deg_earned": 0.0,
+     "state": {
+      "stamina": 0.38,
+      "damage": 0.75,
+      "v_down": 4.7,
+      "v_horiz": 0.2,
+      "asym": 0.3,
+      "surface": "mat",
+      "dist_to_ropes_m": 0.7,
+      "momentum": 0.0,
+      "prior_big_moves": 3,
+      "same_move_repeats": 0
+     },
+     "facing_gate": {
+      "title": "Batista Bomb 1 PRONE CRAWL TO ROPES",
+      "sep0": 1.184,
+      "face0": [
+       11.7,
+       6.7
+      ],
+      "between": 175.1,
+      "verdict": "PASS",
+      "fails": []
+     },
+     "setup_gate": {
+      "sep0_m": 1.184,
+      "contact_min_m": 0.064,
+      "verdict": "PASS"
+     },
+     "down_orbit_gate": {
+      "bearing_change_deg": 29.6,
+      "inward_slide_m": 0.0,
+      "pelvis_travel_m": 0.757,
+      "verdict": "PASS"
+     },
+     "pre_contact_max_diff": 0.0,
+     "min_joint_y_post": 0.045,
+     "seg_len_max_dev_m": 7.771561172376096e-16,
+     "pelvis_y_end": 0.132,
+     "torso_elev_end_deg": 30.4
+    },
+    {
+     "branch": "seated_clutch",
+     "label": "SEATED CLUTCH",
+     "origin": "CREATED",
+     "state_label": "hurt but tone left",
+     "reason": "damage high but tone left: sits up clutching, cannot stand yet",
+     "get_up_s": 8.3,
+     "seed": 0,
+     "contenders": [
+      "seated_clutch"
+     ],
+     "scores": {
+      "seated_clutch": 4.24,
+      "flat_sprawl": 3.13,
+      "side_sprawl": 2.71,
+      "source_sell": 1.34,
+      "bounce_sit_up": 0.88,
+      "roll_through": -99,
+      "ragdoll_loose": -99,
+      "prone_crawl": -99,
+      "roll_to_apron": -99,
+      "kip_up": -99
+     },
+     "yaw_deg_earned": 0.0,
+     "state": {
+      "stamina": 0.55,
+      "damage": 0.75,
+      "v_down": 4.6,
+      "v_horiz": 0.3,
+      "asym": 0.15,
+      "surface": "mat",
+      "dist_to_ropes_m": 2.5,
+      "momentum": 0.0,
+      "prior_big_moves": 0,
+      "same_move_repeats": 0
+     },
+     "facing_gate": {
+      "title": "Batista Bomb 1 SEATED CLUTCH",
+      "sep0": 1.184,
+      "face0": [
+       11.7,
+       6.7
+      ],
+      "between": 175.1,
+      "verdict": "PASS",
+      "fails": []
+     },
+     "setup_gate": {
+      "sep0_m": 1.184,
+      "contact_min_m": 0.064,
+      "verdict": "PASS"
+     },
+     "down_orbit_gate": {
+      "bearing_change_deg": 45.3,
+      "inward_slide_m": 0.0,
+      "pelvis_travel_m": 0.08,
+      "verdict": "PASS"
+     },
+     "pre_contact_max_diff": 0.0,
+     "min_joint_y_post": 0.045,
+     "seg_len_max_dev_m": 6.106226635438361e-16,
+     "pelvis_y_end": 0.064,
+     "torso_elev_end_deg": 73.7
+    }
+   ]
+  },
+  {
+   "name": "Powerbomb 4",
+   "motion_id": "50871",
+   "rich_poor": "POOR",
+   "census_total_branches": 2,
+   "census_defender_down_branches": 2,
+   "contact_frame": 235,
+   "frames": 386,
+   "measured_v_down_mps": 4.85,
+   "beats": [
+    {
+     "branch": "source_sell",
+     "label": "SOURCE SELL",
+     "origin": "SOURCE",
+     "state_label": "mid-match, neutral state",
+     "reason": "near-neutral state: the move's own source sell plays (source first)",
+     "get_up_s": 6.7,
+     "seed": 0,
+     "contenders": [
+      "source_sell"
+     ],
+     "scores": {
+      "source_sell": 2.4,
+      "seated_clutch": 1.73,
+      "bounce_sit_up": 1.37,
+      "side_sprawl": 1.03,
+      "flat_sprawl": 0.92,
+      "kip_up": -1.03,
+      "roll_through": -99,
+      "ragdoll_loose": -99,
+      "prone_crawl": -99,
+      "roll_to_apron": -99
+     },
+     "yaw_deg_earned": 0.0,
+     "state": {
+      "stamina": 0.55,
+      "damage": 0.35,
+      "v_down": 4.9,
+      "v_horiz": 0.4,
+      "asym": 0.2,
+      "surface": "mat",
+      "dist_to_ropes_m": 2.5,
+      "momentum": 0.0,
+      "prior_big_moves": 0,
+      "same_move_repeats": 0
+     },
+     "facing_gate": {
+      "title": "Powerbomb 4 SOURCE SELL",
+      "sep0": 1.031,
+      "face0": [
+       9.1,
+       9.1
+      ],
+      "between": 180.0,
+      "verdict": "PASS",
+      "fails": []
+     },
+     "setup_gate": {
+      "sep0_m": 1.031,
+      "contact_min_m": 0.058,
+      "verdict": "PASS"
+     },
+     "down_orbit_gate": {
+      "bearing_change_deg": 3.3,
+      "inward_slide_m": 0.0,
+      "pelvis_travel_m": 0.358,
+      "verdict": "PASS"
+     },
+     "pre_contact_max_diff": 0.0,
+     "min_joint_y_post": -0.02,
+     "seg_len_max_dev_m": 0.06213117805164045,
+     "pelvis_y_end": 0.089,
+     "torso_elev_end_deg": 4.1
+    },
+    {
+     "branch": "roll_through",
+     "label": "ROLL-THROUGH",
+     "origin": "CREATED",
+     "state_label": "fresh + momentum through",
+     "reason": "horizontal momentum + fresh tone to tuck: angular momentum carries through",
+     "get_up_s": 1.1,
+     "seed": 0,
+     "contenders": [
+      "roll_through"
+     ],
+     "scores": {
+      "roll_through": 4.87,
+      "bounce_sit_up": 3.69,
+      "seated_clutch": 3.19,
+      "side_sprawl": 1.4,
+      "source_sell": 1.2,
+      "kip_up": 0.96,
+      "flat_sprawl": -0.0,
+      "ragdoll_loose": -99,
+      "prone_crawl": -99,
+      "roll_to_apron": -99
+     },
+     "yaw_deg_earned": 0.0,
+     "state": {
+      "stamina": 0.85,
+      "damage": 0.15,
+      "v_down": 4.9,
+      "v_horiz": 2.2,
+      "asym": 0.25,
+      "surface": "mat",
+      "dist_to_ropes_m": 2.5,
+      "momentum": 0.6,
+      "prior_big_moves": 0,
+      "same_move_repeats": 0
+     },
+     "facing_gate": {
+      "title": "Powerbomb 4 ROLL-THROUGH",
+      "sep0": 1.031,
+      "face0": [
+       9.1,
+       9.1
+      ],
+      "between": 180.0,
+      "verdict": "PASS",
+      "fails": []
+     },
+     "setup_gate": {
+      "sep0_m": 1.031,
+      "contact_min_m": 0.058,
+      "verdict": "PASS"
+     },
+     "down_orbit_gate": {
+      "bearing_change_deg": 3.5,
+      "inward_slide_m": 0.0,
+      "pelvis_travel_m": 0.823,
+      "verdict": "PASS"
+     },
+     "pre_contact_max_diff": 0.0,
+     "min_joint_y_post": 0.045,
+     "seg_len_max_dev_m": 7.771561172376096e-16,
+     "pelvis_y_end": 0.276,
+     "torso_elev_end_deg": 10.1
+    },
+    {
+     "branch": "roll_to_apron",
+     "label": "ROLL TO APRON",
+     "origin": "CREATED",
+     "state_label": "near ropes, momentum toward apron",
+     "reason": "near ropes + horizontal momentum: rolls out toward the apron",
+     "get_up_s": 7.0,
+     "seed": 0,
+     "contenders": [
+      "roll_to_apron"
+     ],
+     "scores": {
+      "roll_to_apron": 3.49,
+      "prone_crawl": 3.03,
+      "seated_clutch": 2.31,
+      "side_sprawl": 2.09,
+      "source_sell": 1.92,
+      "flat_sprawl": 1.69,
+      "bounce_sit_up": 1.43,
+      "roll_through": 0.57,
+      "kip_up": -2.21,
+      "ragdoll_loose": -99
+     },
+     "yaw_deg_earned": 0.0,
+     "state": {
+      "stamina": 0.5,
+      "damage": 0.5,
+      "v_down": 4.9,
+      "v_horiz": 1.8,
+      "asym": 0.4,
+      "surface": "mat",
+      "dist_to_ropes_m": 0.6,
+      "momentum": 0.0,
+      "prior_big_moves": 0,
+      "same_move_repeats": 0
+     },
+     "facing_gate": {
+      "title": "Powerbomb 4 ROLL TO APRON",
+      "sep0": 1.031,
+      "face0": [
+       9.1,
+       9.1
+      ],
+      "between": 180.0,
+      "verdict": "PASS",
+      "fails": []
+     },
+     "setup_gate": {
+      "sep0_m": 1.031,
+      "contact_min_m": 0.058,
+      "verdict": "PASS"
+     },
+     "down_orbit_gate": {
+      "bearing_change_deg": 46.7,
+      "inward_slide_m": 0.0,
+      "pelvis_travel_m": 1.415,
+      "verdict": "PASS"
+     },
+     "pre_contact_max_diff": 0.0,
+     "min_joint_y_post": 0.045,
+     "seg_len_max_dev_m": 7.771561172376096e-16,
+     "pelvis_y_end": 0.078,
+     "torso_elev_end_deg": 27.4
+    },
+    {
+     "branch": "ragdoll_loose",
+     "label": "RAGDOLL LOOSE",
+     "origin": "CREATED",
+     "state_label": "late, wrecked, shoulder-first",
+     "reason": "no tone left + shoulder-first torque: nothing catches the flop",
+     "get_up_s": 25.4,
+     "seed": 0,
+     "contenders": [
+      "ragdoll_loose"
+     ],
+     "scores": {
+      "ragdoll_loose": 11.9,
+      "side_sprawl": 5.92,
+      "flat_sprawl": 5.73,
+      "seated_clutch": 3.0,
+      "bounce_sit_up": 0.58,
+      "source_sell": 0.0,
+      "roll_through": -99,
+      "prone_crawl": -99,
+      "roll_to_apron": -99,
+      "kip_up": -99
+     },
+     "yaw_deg_earned": 29.7,
+     "state": {
+      "stamina": 0.08,
+      "damage": 0.88,
+      "v_down": 4.9,
+      "v_horiz": 0.8,
+      "asym": 0.85,
+      "surface": "mat",
+      "dist_to_ropes_m": 2.5,
+      "momentum": 0.0,
+      "prior_big_moves": 4,
+      "same_move_repeats": 0
+     },
+     "facing_gate": {
+      "title": "Powerbomb 4 RAGDOLL LOOSE",
+      "sep0": 1.031,
+      "face0": [
+       9.1,
+       9.1
+      ],
+      "between": 180.0,
+      "verdict": "PASS",
+      "fails": []
+     },
+     "setup_gate": {
+      "sep0_m": 1.031,
+      "contact_min_m": 0.058,
+      "verdict": "PASS"
+     },
+     "down_orbit_gate": {
+      "bearing_change_deg": 18.7,
+      "inward_slide_m": 0.0,
+      "pelvis_travel_m": 0.418,
+      "verdict": "PASS"
+     },
+     "pre_contact_max_diff": 0.0,
+     "min_joint_y_post": 0.045,
+     "seg_len_max_dev_m": 8.326672684688674e-16,
+     "pelvis_y_end": 0.156,
+     "torso_elev_end_deg": 29.1
+    },
+    {
+     "branch": "bounce_sit_up",
+     "label": "BOUNCE-SIT-UP",
+     "origin": "CREATED",
+     "state_label": "hard flat mat hit, core left",
+     "reason": "hard flat mat hit: restitution returns energy, core snaps to seated",
+     "get_up_s": 2.7,
+     "seed": 0,
+     "contenders": [
+      "bounce_sit_up"
+     ],
+     "scores": {
+      "bounce_sit_up": 3.7,
+      "seated_clutch": 3.2,
+      "source_sell": 1.56,
+      "side_sprawl": 1.11,
+      "flat_sprawl": 0.47,
+      "kip_up": -0.19,
+      "roll_through": -99,
+      "ragdoll_loose": -99,
+      "prone_crawl": -99,
+      "roll_to_apron": -99
+     },
+     "yaw_deg_earned": 0.0,
+     "state": {
+      "stamina": 0.75,
+      "damage": 0.2,
+      "v_down": 5.8,
+      "v_horiz": 0.3,
+      "asym": 0.15,
+      "surface": "mat",
+      "dist_to_ropes_m": 2.5,
+      "momentum": 0.0,
+      "prior_big_moves": 0,
+      "same_move_repeats": 0
+     },
+     "facing_gate": {
+      "title": "Powerbomb 4 BOUNCE-SIT-UP",
+      "sep0": 1.031,
+      "face0": [
+       9.1,
+       9.1
+      ],
+      "between": 180.0,
+      "verdict": "PASS",
+      "fails": []
+     },
+     "setup_gate": {
+      "sep0_m": 1.031,
+      "contact_min_m": 0.058,
+      "verdict": "PASS"
+     },
+     "down_orbit_gate": {
+      "bearing_change_deg": 0.3,
+      "inward_slide_m": 0.0,
+      "pelvis_travel_m": 0.1,
+      "verdict": "PASS"
+     },
+     "pre_contact_max_diff": 0.0,
+     "min_joint_y_post": 0.045,
+     "seg_len_max_dev_m": 6.661338147750939e-16,
+     "pelvis_y_end": 0.055,
+     "torso_elev_end_deg": 71.2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "motion_1283_21DB2338_8173D730": [],
+ "motion_1285_BA814581_03DADD78": [],
+ "motion_1287_7269AFF4_26B4740C": [],
+ "motion_1289_642717F8_C42683FF": [],
+ "motion_33031_85CF3D4E_4FECA067": [],
+ "motion_50429_3A6C16CE_3294F0E8": [],
+ "motion_50679_750B2ACE_BB2A10B6": [
+  {
+   "key": "motion_50679_7E1E3ECE_B2175CB6",
+   "name": "Front Slam 3",
+   "frames": 141,
+   "mode": "as_is_own_root",
+   "best_form": "raw_overlay",
+   "down": {
+    "sep0": 0.504,
+    "sep_end": 0.491,
+    "contact_min": 0.073,
+    "contact_down_med": 0.076,
+    "orbit_all": 6.2,
+    "orbit_down": 6.2,
+    "down_frame": 0,
+    "a_y0": 0.409,
+    "d_y0": 0.087,
+    "a_y_end": 0.396,
+    "d_y_end": 0.089
+   },
+   "down_fails": []
+  }
+ ]
+}

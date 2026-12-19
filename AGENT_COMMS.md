@@ -482,3 +482,10 @@ Owner: opponent facing wrong direction from source. Cause: J_Opponent yaw double
 
 ## Dec 19 00:32 census + ground impact + facing rebuild batch1
 Owner: shown fixed/perfected good; what still broken, needs tired, dynamic reactions, ground-impact variants (many ways hit ground, freer ragdoll). Census docs/dec19/census: union broken/quarantined 462 keys (either-facing 636); facing defender>90 306/1003 standing, setup unresolved 28 + fixable 36, evidence gate fail 143/2471, down-orbit 15/207, label name UNKNOWN 266, category file-given 0, a/d audit owed, extraction 0/7224. Tired: true-tired 51 (19 gate-pass), normal-pin 35, tired-pin 0 proven, ambiguous 136; created candidates 227, wave1 212 pass/15 fail. Dynamic: 246 multi-branch groups, 148 groups >=2 defender-down ground-impact branches, reversals 90/75. Facing rebuild batch1 all 596 J_Opponent per-entry: facing-fail 419->165, contact-fail 52->17, both-pass 168->424, quarantine 172 named. Ground impact proof Front Slam 3 x4 flat/roll/bounce-sit/ragdoll-loose, source core identical to contact, physics branch after. Video docs/dec19/ground-impact/.
+
+## Dec 19 01:05 CST — ground-hit expansion + fix-broken + labels/a-d
+Owner: expand ground-hit branches beyond 2K26 unpredictable by match state; fix all still-broken from 2K26 files, source decides, no guessing.
+- Ground: 3 moves x5 proof proof/m-endorphin-ground-branch-expansion.mp4; coverage 12 groups >=5 before -> 485 groups >=10 effective after (473 newly >=5); gates 15/15.
+- Fix-broken: facing172->2 quarantine, setup28->6, gate143->5, down-orbit15->7 fixed+1 reselect+7 quarantine; union quarantine 21 keys. Proto-aligned opp-frame derivation.
+- Labels/a-d: a/d SWAPPED 493/1450 file-proven (FNV clip names a=attacker/b=receiver), correct 925, probable 11, ambiguous 19; name UNKNOWN 266 stays (243 TBD in file); category file-given 0/2480, slot-map fetch open. Census counts inheriting recorded a/d need recompute from overlay.
+Docs: docs/dec19/{groundbranch,fixbroken,labelad}/

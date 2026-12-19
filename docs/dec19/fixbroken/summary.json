@@ -1,0 +1,47 @@
+{
+ "facing172": {
+  "before_quarantine": 172,
+  "after": {
+   "SOURCE_TRUE": 7,
+   "FIXED": 163,
+   "QUARANTINE": 2
+  },
+  "fixed_both_pass": 163,
+  "behind_source_true": 7,
+  "quarantine": 2
+ },
+ "setup28": {
+  "before_unresolved": 28,
+  "fixed": 22,
+  "quarantine": 6,
+  "by_form": {
+   "proto_aligned_def_at_atk": 17,
+   "anim_origin_d_translate_other": 2,
+   "anim_origin_a_translate_other": 3
+  }
+ },
+ "down15": {
+  "before_fail": 15,
+  "fixed": 7,
+  "reselect": 1,
+  "quarantine": 7,
+  "by_form": {
+   "proto_aligned_def_at_atk": 4,
+   "anim_origin_d_translate_other": 2,
+   "translation_exactvec": 1
+  }
+ },
+ "gate143": {
+  "before_fail": 143,
+  "fixed_in_place": 25,
+  "promote": 113,
+  "quarantine": 5,
+  "promote_tiers": {
+   "1": 15,
+   "0": 95,
+   "2": 3
+  },
+  "segment_verified": 62
+ },
+ "guides_entries": 195
+}

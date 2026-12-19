@@ -1,0 +1,4468 @@
+[
+ {
+  "key": "motion_50_5650F2D5_single",
+  "name": "non-move motion 50",
+  "frames": 120,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_50_5650ECD5_single",
+    "tier": 1,
+    "frames": 59,
+    "subseq": {
+     "pose_err_med": 0.092,
+     "offset": 0,
+     "pose_err_p90": 0.446
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_50_5650EED5_single",
+    "tier": 1,
+    "frames": 35,
+    "subseq": {
+     "pose_err_med": 0.137,
+     "offset": 0,
+     "pose_err_p90": 0.475
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33001_39A29188_single",
+  "name": "Last Shot 1",
+  "frames": 35,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33001_1AFDAE6D_single",
+    "tier": 0,
+    "frames": 192,
+    "subseq": {
+     "pose_err_med": 0.115,
+     "offset": 138,
+     "pose_err_p90": 0.536
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33001_1AFDAF6D_single",
+    "tier": 0,
+    "frames": 172,
+    "subseq": {
+     "pose_err_med": 0.2,
+     "offset": 137,
+     "pose_err_p90": 0.524
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33001_39A29788_single",
+  "name": "Last Shot 1",
+  "frames": 54,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33001_1AFDAE6D_single",
+    "tier": 0,
+    "frames": 192,
+    "subseq": {
+     "pose_err_med": 0.152,
+     "offset": 137,
+     "pose_err_p90": 0.556
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33001_1AFDAF6D_single",
+    "tier": 0,
+    "frames": 172,
+    "subseq": {
+     "pose_err_med": 0.267,
+     "offset": 118,
+     "pose_err_p90": 0.659
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33002_ACF4D660_single",
+  "name": "Hogan Leg Drop - reversal",
+  "frames": 50,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33002_4CA3605A_ACD94C60",
+    "tier": 0,
+    "frames": 206,
+    "subseq": {
+     "pose_err_med": 0.476,
+     "offset": 20,
+     "pose_err_p90": 0.929
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33002_ACF4DC60_4C88505A",
+    "tier": 0,
+    "frames": 131,
+    "subseq": {
+     "pose_err_med": 0.22,
+     "offset": 63,
+     "pose_err_p90": 0.621
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33003_E19EAF1B_single",
+  "name": "TBD",
+  "frames": 50,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33003_E19EB01B_single",
+    "tier": 1,
+    "frames": 33,
+    "subseq": {
+     "pose_err_med": 0.277,
+     "offset": 0,
+     "pose_err_p90": 0.617
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33003_E19EB11B_single",
+    "tier": 1,
+    "frames": 30,
+    "subseq": {
+     "pose_err_med": 0.164,
+     "offset": 0,
+     "pose_err_p90": 0.684
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33003_E19EAB1B_single",
+  "name": "TBD",
+  "frames": 77,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33003_E19EB01B_single",
+    "tier": 1,
+    "frames": 33,
+    "subseq": {
+     "pose_err_med": 0.185,
+     "offset": 0,
+     "pose_err_p90": 0.579
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33003_E19EB11B_single",
+    "tier": 1,
+    "frames": 30,
+    "subseq": {
+     "pose_err_med": 0.197,
+     "offset": 0,
+     "pose_err_p90": 0.514
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33006_F71CE3E0_single",
+  "name": "Leg Drop Bulldog",
+  "frames": 27,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33006_F7206AE0_single",
+    "tier": 0,
+    "frames": 186,
+    "subseq": {
+     "pose_err_med": 0.132,
+     "offset": 159,
+     "pose_err_p90": 0.382
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33006_56B212D7_single",
+    "tier": 0,
+    "frames": 160,
+    "subseq": {
+     "pose_err_med": 0.286,
+     "offset": 13,
+     "pose_err_p90": 0.67
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33006_F71CE8E0_single",
+  "name": "Leg Drop Bulldog",
+  "frames": 33,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33006_F7206AE0_single",
+    "tier": 0,
+    "frames": 186,
+    "subseq": {
+     "pose_err_med": 0.082,
+     "offset": 148,
+     "pose_err_p90": 0.315
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33006_56B212D7_single",
+    "tier": 0,
+    "frames": 160,
+    "subseq": {
+     "pose_err_med": 0.317,
+     "offset": 8,
+     "pose_err_p90": 0.603
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33007_3E3D7BDC_single",
+  "name": "Knee Trembler - Reversal",
+  "frames": 86,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33007_3E3D75DC_single",
+    "tier": 0,
+    "frames": 91,
+    "subseq": {
+     "pose_err_med": 0.294,
+     "offset": 1,
+     "pose_err_p90": 0.686
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33007_3E3D7ADC_DEA548E4",
+    "tier": 0,
+    "frames": 87,
+    "subseq": {
+     "pose_err_med": 0.133,
+     "offset": 0,
+     "pose_err_p90": 0.614
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33010_A6D5D159_single",
+  "name": "Basement Dropkick 4",
+  "frames": 47,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33010_5BFFDF62_single",
+    "tier": 0,
+    "frames": 91,
+    "subseq": {
+     "pose_err_med": 0.193,
+     "offset": 1,
+     "pose_err_p90": 0.612
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33010_A6D5D359_single",
+  "name": "Basement Dropkick 4",
+  "frames": 91,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33010_5BFFDF62_single",
+    "tier": 1,
+    "frames": 91,
+    "subseq": {
+     "pose_err_med": 0.26,
+     "offset": 0,
+     "pose_err_p90": 0.634
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33013_B90DA7B4_single",
+  "name": "Marti-Knees",
+  "frames": 17,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33013_B92C38B4_834310CC",
+    "tier": 0,
+    "frames": 311,
+    "subseq": {
+     "pose_err_med": 0.124,
+     "offset": 253,
+     "pose_err_p90": 0.446
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33013_B90DAAB4_83618ECC",
+    "tier": 0,
+    "frames": 210,
+    "subseq": {
+     "pose_err_med": 0.097,
+     "offset": 0,
+     "pose_err_p90": 0.466
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33013_B90DA5B4_single",
+  "name": "Marti-Knees",
+  "frames": 48,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33013_B92C38B4_834310CC",
+    "tier": 0,
+    "frames": 311,
+    "subseq": {
+     "pose_err_med": 0.154,
+     "offset": 237,
+     "pose_err_p90": 0.353
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33013_B90DAAB4_83618ECC",
+    "tier": 0,
+    "frames": 210,
+    "subseq": {
+     "pose_err_med": 0.124,
+     "offset": 126,
+     "pose_err_p90": 0.408
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33013_B90DA3B4_single",
+  "name": "Marti-Knees",
+  "frames": 156,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33013_B92C38B4_834310CC",
+    "tier": 0,
+    "frames": 311,
+    "subseq": {
+     "pose_err_med": 0.416,
+     "offset": 132,
+     "pose_err_p90": 0.845
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33013_B90DAAB4_83618ECC",
+    "tier": 0,
+    "frames": 210,
+    "subseq": {
+     "pose_err_med": 0.445,
+     "offset": 0,
+     "pose_err_p90": 0.809
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33015_BC540D1E_single",
+  "name": "Drive-By 1",
+  "frames": 55,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33015_BC54091E_single",
+    "tier": 0,
+    "frames": 216,
+    "subseq": {
+     "pose_err_med": 0.478,
+     "offset": 8,
+     "pose_err_p90": 0.743
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33015_BC54131E_single",
+    "tier": 0,
+    "frames": 211,
+    "subseq": {
+     "pose_err_med": 0.127,
+     "offset": 95,
+     "pose_err_p90": 0.497
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33021_86018768_single",
+  "name": "Running Knee Lift/Lariat Combo",
+  "frames": 74,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33021_86050D68_E5FDED6F",
+    "tier": 0,
+    "frames": 461,
+    "subseq": {
+     "pose_err_med": 0.102,
+     "offset": 3,
+     "pose_err_p90": 0.403
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33021_E601716F_single",
+    "tier": 0,
+    "frames": 75,
+    "subseq": {
+     "pose_err_med": 0.263,
+     "offset": 0,
+     "pose_err_p90": 0.587
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33021_86018568_single",
+  "name": "Running Knee Lift/Lariat Combo",
+  "frames": 75,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33021_86050D68_E5FDED6F",
+    "tier": 0,
+    "frames": 461,
+    "subseq": {
+     "pose_err_med": 0.102,
+     "offset": 3,
+     "pose_err_p90": 0.411
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33021_E601716F_single",
+    "tier": 1,
+    "frames": 75,
+    "subseq": {
+     "pose_err_med": 0.253,
+     "offset": 0,
+     "pose_err_p90": 0.63
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33030_B6ED1B60_single",
+  "name": "Axe Kick 2",
+  "frames": 95,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33030_ACA86A45_B6F01A60",
+    "tier": 0,
+    "frames": 258,
+    "subseq": {
+     "pose_err_med": 0.174,
+     "offset": 146,
+     "pose_err_p90": 0.541
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33030_ACA86B45_B6F01D60",
+    "tier": 0,
+    "frames": 258,
+    "subseq": {
+     "pose_err_med": 0.295,
+     "offset": 105,
+     "pose_err_p90": 0.721
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33031_85F13C4E_single",
+  "name": "Axe Kick 3",
+  "frames": 48,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33031_4FCE1067_single",
+    "tier": 0,
+    "frames": 296,
+    "subseq": {
+     "pose_err_med": 0.184,
+     "offset": 162,
+     "pose_err_p90": 0.726
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33031_4FCE0C67_single",
+    "tier": 0,
+    "frames": 261,
+    "subseq": {
+     "pose_err_med": 0.582,
+     "offset": 17,
+     "pose_err_p90": 1.112
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33032_73B969F4_single",
+  "name": "Knee Smash/Basement Punch",
+  "frames": 28,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33032_73B2D9F4_141A2DFC",
+    "tier": 0,
+    "frames": 511,
+    "subseq": {
+     "pose_err_med": 0.11,
+     "offset": 237,
+     "pose_err_p90": 0.582
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33032_73B2DAF4_141A28FC",
+    "tier": 0,
+    "frames": 511,
+    "subseq": {
+     "pose_err_med": 0.131,
+     "offset": 438,
+     "pose_err_p90": 0.507
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33032_73B2D7F4_single",
+  "name": "Knee Smash/Basement Punch",
+  "frames": 50,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33032_73B2D9F4_141A2DFC",
+    "tier": 0,
+    "frames": 511,
+    "subseq": {
+     "pose_err_med": 0.096,
+     "offset": 420,
+     "pose_err_p90": 0.413
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33032_73B2DAF4_141A28FC",
+    "tier": 0,
+    "frames": 511,
+    "subseq": {
+     "pose_err_med": 0.098,
+     "offset": 421,
+     "pose_err_p90": 0.42
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33034_7065828A_single",
+  "name": "Elbows/Running Clothesline Combo",
+  "frames": 99,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33034_7065868A_single",
+    "tier": 0,
+    "frames": 686,
+    "subseq": {
+     "pose_err_med": 0.132,
+     "offset": 373,
+     "pose_err_p90": 0.404
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33034_A6889272_single",
+    "tier": 0,
+    "frames": 271,
+    "subseq": {
+     "pose_err_med": 0.222,
+     "offset": 171,
+     "pose_err_p90": 0.619
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33037_3727397B_single",
+  "name": "Snapmare & Single Leg Dropkick 2",
+  "frames": 44,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33037_37273F7B_37273E7B",
+    "tier": 0,
+    "frames": 203,
+    "subseq": {
+     "pose_err_med": 0.169,
+     "offset": 0,
+     "pose_err_p90": 0.456
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33037_37273C7B_single",
+    "tier": 0,
+    "frames": 81,
+    "subseq": {
+     "pose_err_med": 0.217,
+     "offset": 0,
+     "pose_err_p90": 1.028
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33043_FAFFF5C4_single",
+  "name": "Snapmare & Sliding Knee Strike 2",
+  "frames": 91,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33043_FAFFFCC4_5B6CE8CB",
+    "tier": 0,
+    "frames": 198,
+    "subseq": {
+     "pose_err_med": 0.198,
+     "offset": 106,
+     "pose_err_p90": 0.577
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33043_FAFFF7C4_single",
+    "tier": 0,
+    "frames": 92,
+    "subseq": {
+     "pose_err_med": 0.115,
+     "offset": 0,
+     "pose_err_p90": 0.566
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33046_6B0C3633_single",
+  "name": "Snapmare & Penalty Kick 1",
+  "frames": 59,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33046_6B0C3933_single",
+    "tier": 0,
+    "frames": 721,
+    "subseq": {
+     "pose_err_med": 0.302,
+     "offset": 224,
+     "pose_err_p90": 1.162
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33046_6B0C3C33_single",
+    "tier": 0,
+    "frames": 721,
+    "subseq": {
+     "pose_err_med": 0.302,
+     "offset": 224,
+     "pose_err_p90": 1.162
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33070_95416EB1_single",
+  "name": "Big Boot/Senton Combo",
+  "frames": 74,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33070_769C8696_954168B1",
+    "tier": 0,
+    "frames": 330,
+    "subseq": {
+     "pose_err_med": 0.474,
+     "offset": 0,
+     "pose_err_p90": 1.137
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33070_769C8596_single",
+    "tier": 0,
+    "frames": 135,
+    "subseq": {
+     "pose_err_med": 0.264,
+     "offset": 49,
+     "pose_err_p90": 0.494
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_1202_E500CC1E_B09AB037",
+  "name": "TBD",
+  "frames": 182,
+  "evidence_fails": [
+   "below_floor"
+  ],
+  "cands": [
+   {
+    "key": "motion_1286_A8D57E9A_DE819A81",
+    "tier": 2,
+    "frames": 733,
+    "subseq": {
+     "pose_err_med": 0.205,
+     "offset": 9,
+     "pose_err_p90": 0.562
+    },
+    "def_subseq": {
+     "pose_err_med": 0.148,
+     "offset": 52,
+     "pose_err_p90": 0.403
+    }
+   },
+   {
+    "key": "motion_1901_40AF1C53_76542C3A",
+    "tier": 2,
+    "frames": 683,
+    "subseq": {
+     "pose_err_med": 0.301,
+     "offset": 3,
+     "pose_err_p90": 0.765
+    },
+    "def_subseq": {
+     "pose_err_med": 0.239,
+     "offset": 480,
+     "pose_err_p90": 0.581
+    }
+   }
+  ]
+ },
+ {
+  "key": "motion_1203_657B1D7B_848C8196",
+  "name": "TBD",
+  "frames": 192,
+  "evidence_fails": [
+   "below_floor"
+  ],
+  "cands": [
+   {
+    "key": "motion_1286_A8D57E9A_DE819A81",
+    "tier": 2,
+    "frames": 733,
+    "subseq": {
+     "pose_err_med": 0.21,
+     "offset": 0,
+     "pose_err_p90": 0.564
+    },
+    "def_subseq": {
+     "pose_err_med": 0.326,
+     "offset": 499,
+     "pose_err_p90": 0.897
+    }
+   },
+   {
+    "key": "motion_1901_40AF1C53_76542C3A",
+    "tier": 2,
+    "frames": 683,
+    "subseq": {
+     "pose_err_med": 0.169,
+     "offset": 8,
+     "pose_err_p90": 0.523
+    },
+    "def_subseq": {
+     "pose_err_med": 0.266,
+     "offset": 451,
+     "pose_err_p90": 0.721
+    }
+   }
+  ]
+ },
+ {
+  "key": "motion_1220_5BA9F611_B67E03FA",
+  "name": "TBD",
+  "frames": 275,
+  "evidence_fails": [
+   "below_floor"
+  ],
+  "cands": [
+   {
+    "key": "motion_1220_63031F11_AD71DAFA",
+    "tier": 1,
+    "frames": 211,
+    "subseq": {
+     "pose_err_med": 0.301,
+     "offset": 0,
+     "pose_err_p90": 0.706
+    },
+    "def_subseq": {
+     "pose_err_med": 0.114,
+     "offset": 0,
+     "pose_err_p90": 0.322
+    }
+   },
+   {
+    "key": "motion_1286_A8D57E9A_DE819A81",
+    "tier": 2,
+    "frames": 733,
+    "subseq": {
+     "pose_err_med": 0.286,
+     "offset": 0,
+     "pose_err_p90": 0.775
+    },
+    "def_subseq": {
+     "pose_err_med": 0.149,
+     "offset": 6,
+     "pose_err_p90": 0.421
+    }
+   }
+  ]
+ },
+ {
+  "key": "motion_1220_63031E11_AD71DBFA",
+  "name": "TBD",
+  "frames": 196,
+  "evidence_fails": [
+   "below_floor"
+  ],
+  "cands": [
+   {
+    "key": "motion_1220_63031F11_AD71DAFA",
+    "tier": 0,
+    "frames": 211,
+    "subseq": {
+     "pose_err_med": 0.282,
+     "offset": 0,
+     "pose_err_p90": 0.671
+    },
+    "def_subseq": {
+     "pose_err_med": 0.116,
+     "offset": 15,
+     "pose_err_p90": 0.36
+    }
+   },
+   {
+    "key": "motion_1286_A8D57E9A_DE819A81",
+    "tier": 2,
+    "frames": 733,
+    "subseq": {
+     "pose_err_med": 0.26,
+     "offset": 33,
+     "pose_err_p90": 0.67
+    },
+    "def_subseq": {
+     "pose_err_med": 0.134,
+     "offset": 34,
+     "pose_err_p90": 0.344
+    }
+   }
+  ]
+ },
+ {
+  "key": "motion_1283_21DB2338_8173D730",
+  "name": "TBD",
+  "frames": 561,
+  "evidence_fails": [
+   "pelvis_penetration"
+  ],
+  "cands": [
+   {
+    "key": "motion_1286_A8D57E9A_DE819A81",
+    "tier": 2,
+    "frames": 733,
+    "subseq": {
+     "pose_err_med": 0.445,
+     "offset": 6,
+     "pose_err_p90": 1.065
+    },
+    "def_subseq": {
+     "pose_err_med": 0.242,
+     "offset": 2,
+     "pose_err_p90": 1.026
+    }
+   },
+   {
+    "key": "motion_1901_40AF1C53_76542C3A",
+    "tier": 2,
+    "frames": 683,
+    "subseq": {
+     "pose_err_med": 0.387,
+     "offset": 0,
+     "pose_err_p90": 0.854
+    },
+    "def_subseq": {
+     "pose_err_med": 0.416,
+     "offset": 1,
+     "pose_err_p90": 0.965
+    }
+   }
+  ]
+ },
+ {
+  "key": "motion_1288_60D8F30C_ABAEE703",
+  "name": "TBD",
+  "frames": 202,
+  "evidence_fails": [
+   "end_unsettled",
+   "joint_speed"
+  ],
+  "cands": [
+   {
+    "key": "motion_1286_A8D57E9A_DE819A81",
+    "tier": 2,
+    "frames": 733,
+    "subseq": {
+     "pose_err_med": 0.245,
+     "offset": 0,
+     "pose_err_p90": 1.027
+    },
+    "def_subseq": {
+     "pose_err_med": 0.36,
+     "offset": 121,
+     "pose_err_p90": 0.719
+    }
+   },
+   {
+    "key": "motion_1901_40AF1C53_76542C3A",
+    "tier": 2,
+    "frames": 683,
+    "subseq": {
+     "pose_err_med": 0.267,
+     "offset": 135,
+     "pose_err_p90": 0.71
+    },
+    "def_subseq": {
+     "pose_err_med": 0.32,
+     "offset": 452,
+     "pose_err_p90": 0.971
+    }
+   }
+  ]
+ },
+ {
+  "key": "motion_50746_AC897792_0CF66399",
+  "name": "Foot Stomp/Discus Lariat Combo",
+  "frames": 393,
+  "evidence_fails": [
+   "pelvis_penetration"
+  ],
+  "cands": []
+ },
+ {
+  "key": "motion_50817_87B2FB6E_E74BAF66",
+  "name": "Phenomenal Blitz",
+  "frames": 443,
+  "evidence_fails": [
+   "pelvis_penetration"
+  ],
+  "cands": []
+ },
+ {
+  "key": "motion_50824_4F9344FB_1B2DA914",
+  "name": "School Boy Powerbomb 2",
+  "frames": 470,
+  "evidence_fails": [
+   "pelvis_penetration"
+  ],
+  "cands": [
+   {
+    "key": "motion_50824_1B2DAA14_single",
+    "tier": 1,
+    "frames": 251,
+    "subseq": {
+     "pose_err_med": 0.515,
+     "offset": 0,
+     "pose_err_p90": 1.193
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_50824_4F9347FB_single",
+    "tier": 1,
+    "frames": 244,
+    "subseq": {
+     "pose_err_med": 0.756,
+     "offset": 0,
+     "pose_err_p90": 1.476
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_50970_0BAEDAFD_0BC9CBFD",
+  "name": "Venus Fly-Trap",
+  "frames": 85,
+  "evidence_fails": [
+   "pelvis_penetration"
+  ],
+  "cands": [
+   {
+    "key": "motion_50970_0BAEDBFD_single",
+    "tier": 0,
+    "frames": 907,
+    "subseq": {
+     "pose_err_med": 0.243,
+     "offset": 440,
+     "pose_err_p90": 0.499
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_50970_C0D8C806_single",
+    "tier": 0,
+    "frames": 907,
+    "subseq": {
+     "pose_err_med": 0.316,
+     "offset": 180,
+     "pose_err_p90": 0.572
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_50973_E83A8F70_DD7ECB56",
+  "name": "Full Nelson Slam 2",
+  "frames": 388,
+  "evidence_fails": [
+   "no_contact"
+  ],
+  "cands": []
+ },
+ {
+  "key": "motion_717_3C88817B_single",
+  "name": "Running Ring Out - Slide",
+  "frames": 119,
+  "evidence_fails": [
+   "below_floor"
+  ],
+  "cands": []
+ },
+ {
+  "key": "motion_717_3C88827B_single",
+  "name": "Running Ring Out - Slide",
+  "frames": 102,
+  "evidence_fails": [
+   "below_floor"
+  ],
+  "cands": []
+ },
+ {
+  "key": "motion_33002_ACF4D860_4C88545A",
+  "name": "Hogan Leg Drop - reversal",
+  "frames": 86,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33002_4CA3605A_ACD94C60",
+    "tier": 0,
+    "frames": 206,
+    "subseq": {
+     "pose_err_med": 0.546,
+     "offset": 30,
+     "pose_err_p90": 1.072
+    },
+    "def_subseq": {
+     "pose_err_med": 0.454,
+     "offset": 85,
+     "pose_err_p90": 1.168
+    }
+   },
+   {
+    "key": "motion_33002_ACF4DC60_4C88505A",
+    "tier": 0,
+    "frames": 131,
+    "subseq": {
+     "pose_err_med": 0.19,
+     "offset": 36,
+     "pose_err_p90": 0.568
+    },
+    "def_subseq": {
+     "pose_err_med": 0.56,
+     "offset": 44,
+     "pose_err_p90": 1.098
+    }
+   }
+  ]
+ },
+ {
+  "key": "motion_33002_ACF4D960_4C88535A",
+  "name": "Hogan Leg Drop - reversal",
+  "frames": 81,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33002_4CA3605A_ACD94C60",
+    "tier": 0,
+    "frames": 206,
+    "subseq": {
+     "pose_err_med": 0.611,
+     "offset": 31,
+     "pose_err_p90": 0.993
+    },
+    "def_subseq": {
+     "pose_err_med": 0.469,
+     "offset": 85,
+     "pose_err_p90": 1.159
+    }
+   },
+   {
+    "key": "motion_33002_ACF4DC60_4C88505A",
+    "tier": 0,
+    "frames": 131,
+    "subseq": {
+     "pose_err_med": 0.296,
+     "offset": 38,
+     "pose_err_p90": 0.863
+    },
+    "def_subseq": {
+     "pose_err_med": 0.563,
+     "offset": 48,
+     "pose_err_p90": 1.039
+    }
+   }
+  ]
+ },
+ {
+  "key": "motion_33003_E19EAC1B_single",
+  "name": "The Stomp 2",
+  "frames": 77,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33003_E1B6B71B_96B12F24",
+    "tier": 0,
+    "frames": 364,
+    "subseq": {
+     "pose_err_med": 0.426,
+     "offset": 0,
+     "pose_err_p90": 0.888
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33003_E19EAA1B_single",
+    "tier": 0,
+    "frames": 151,
+    "subseq": {
+     "pose_err_med": 0.412,
+     "offset": 6,
+     "pose_err_p90": 0.86
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33005_2B073745_single",
+  "name": "Snapmare & Big Boot",
+  "frames": 11,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33005_2B0E4345_single",
+    "tier": 0,
+    "frames": 243,
+    "subseq": {
+     "pose_err_med": 0.174,
+     "offset": 72,
+     "pose_err_p90": 0.726
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33005_7564F62D_single",
+    "tier": 0,
+    "frames": 181,
+    "subseq": {
+     "pose_err_med": 0.141,
+     "offset": 127,
+     "pose_err_p90": 0.67
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33005_2B0AB845_single",
+  "name": "Snapmare & Big Boot",
+  "frames": 15,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33005_2B0E4345_single",
+    "tier": 0,
+    "frames": 243,
+    "subseq": {
+     "pose_err_med": 0.184,
+     "offset": 158,
+     "pose_err_p90": 0.993
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33005_7564F62D_single",
+    "tier": 0,
+    "frames": 181,
+    "subseq": {
+     "pose_err_med": 0.145,
+     "offset": 138,
+     "pose_err_p90": 0.518
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33005_2B0E4945_single",
+  "name": "Snapmare & Big Boot",
+  "frames": 35,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33005_2B0E4345_single",
+    "tier": 0,
+    "frames": 243,
+    "subseq": {
+     "pose_err_med": 0.26,
+     "offset": 150,
+     "pose_err_p90": 1.048
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33005_7564F62D_single",
+    "tier": 0,
+    "frames": 181,
+    "subseq": {
+     "pose_err_med": 0.185,
+     "offset": 103,
+     "pose_err_p90": 0.654
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33005_2B0E4A45_single",
+  "name": "Snapmare & Big Boot",
+  "frames": 21,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33005_2B0E4345_single",
+    "tier": 0,
+    "frames": 243,
+    "subseq": {
+     "pose_err_med": 0.197,
+     "offset": 99,
+     "pose_err_p90": 1.015
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33005_7564F62D_single",
+    "tier": 0,
+    "frames": 181,
+    "subseq": {
+     "pose_err_med": 0.137,
+     "offset": 126,
+     "pose_err_p90": 0.487
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33006_F71CE4E0_56B598D7",
+  "name": "Leg Drop Bulldog",
+  "frames": 109,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33006_F7206AE0_single",
+    "tier": 0,
+    "frames": 186,
+    "subseq": {
+     "pose_err_med": 0.394,
+     "offset": 0,
+     "pose_err_p90": 1.021
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33006_56B212D7_single",
+    "tier": 0,
+    "frames": 160,
+    "subseq": {
+     "pose_err_med": 0.406,
+     "offset": 8,
+     "pose_err_p90": 0.872
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33007_3E3D76DC_single",
+  "name": "Knee Trembler - Reversal",
+  "frames": 100,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33007_3E3D75DC_single",
+    "tier": 1,
+    "frames": 91,
+    "subseq": {
+     "pose_err_med": 0.182,
+     "offset": 0,
+     "pose_err_p90": 0.591
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33007_3E3D7ADC_DEA548E4",
+    "tier": 1,
+    "frames": 87,
+    "subseq": {
+     "pose_err_med": 0.362,
+     "offset": 0,
+     "pose_err_p90": 0.706
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33009_CA495819_D5051C34",
+  "name": "Scoop Slam & Dropkick",
+  "frames": 257,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33009_D5019634_single",
+    "tier": 1,
+    "frames": 161,
+    "subseq": {
+     "pose_err_med": 0.596,
+     "offset": 0,
+     "pose_err_p90": 1.27
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33009_CA4CDE19_single",
+    "tier": 1,
+    "frames": 157,
+    "subseq": {
+     "pose_err_med": 0.636,
+     "offset": 0,
+     "pose_err_p90": 1.193
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33009_D4FE0F34_single",
+  "name": "Scoop Slam & Dropkick",
+  "frames": 13,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33009_D5019634_single",
+    "tier": 0,
+    "frames": 161,
+    "subseq": {
+     "pose_err_med": 0.101,
+     "offset": 0,
+     "pose_err_p90": 0.31
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33009_CA4CDE19_single",
+    "tier": 0,
+    "frames": 157,
+    "subseq": {
+     "pose_err_med": 0.218,
+     "offset": 8,
+     "pose_err_p90": 0.729
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33010_A6D5D259_single",
+  "name": "Basement Dropkick 4",
+  "frames": 73,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33010_5BFFDF62_single",
+    "tier": 0,
+    "frames": 91,
+    "subseq": {
+     "pose_err_med": 0.301,
+     "offset": 2,
+     "pose_err_p90": 0.727
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33011_74777C5E_BF4D7055",
+  "name": "Throat Thrust 4",
+  "frames": 107,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33011_747AE25E_single",
+    "tier": 0,
+    "frames": 201,
+    "subseq": {
+     "pose_err_med": 0.219,
+     "offset": 94,
+     "pose_err_p90": 0.636
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33011_BF4A6A55_single",
+    "tier": 0,
+    "frames": 198,
+    "subseq": {
+     "pose_err_med": 0.445,
+     "offset": 52,
+     "pose_err_p90": 0.982
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33012_AF70346D_single",
+  "name": "Low-Angle Crossbody",
+  "frames": 66,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33012_AF6CAD6D_E3D95555",
+    "tier": 0,
+    "frames": 266,
+    "subseq": {
+     "pose_err_med": 0.153,
+     "offset": 25,
+     "pose_err_p90": 0.516
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33012_AF702E6D_E3D5CC55",
+    "tier": 0,
+    "frames": 217,
+    "subseq": {
+     "pose_err_med": 0.1,
+     "offset": 109,
+     "pose_err_p90": 0.414
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33012_AF70356D_E3D5D155",
+  "name": "Low-Angle Crossbody",
+  "frames": 141,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33012_AF6CAD6D_E3D95555",
+    "tier": 0,
+    "frames": 266,
+    "subseq": {
+     "pose_err_med": 0.289,
+     "offset": 8,
+     "pose_err_p90": 0.642
+    },
+    "def_subseq": {
+     "pose_err_med": 0.188,
+     "offset": 125,
+     "pose_err_p90": 0.582
+    }
+   },
+   {
+    "key": "motion_33012_AF702E6D_E3D5CC55",
+    "tier": 0,
+    "frames": 217,
+    "subseq": {
+     "pose_err_med": 0.235,
+     "offset": 17,
+     "pose_err_p90": 0.796
+    },
+    "def_subseq": {
+     "pose_err_med": 0.474,
+     "offset": 75,
+     "pose_err_p90": 0.977
+    }
+   }
+  ]
+ },
+ {
+  "key": "motion_33014_077395D9_single",
+  "name": "Corkscrew Axe Kick 2",
+  "frames": 44,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33014_A627E6E2_single",
+    "tier": 0,
+    "frames": 601,
+    "subseq": {
+     "pose_err_med": 0.535,
+     "offset": 496,
+     "pose_err_p90": 0.923
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33014_A627E5E2_077399D9",
+    "tier": 0,
+    "frames": 337,
+    "subseq": {
+     "pose_err_med": 0.491,
+     "offset": 217,
+     "pose_err_p90": 0.927
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33014_07739AD9_single",
+  "name": "Corkscrew Axe Kick 2",
+  "frames": 120,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33014_A627E6E2_single",
+    "tier": 0,
+    "frames": 601,
+    "subseq": {
+     "pose_err_med": 0.623,
+     "offset": 439,
+     "pose_err_p90": 0.945
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33014_A627E5E2_077399D9",
+    "tier": 0,
+    "frames": 337,
+    "subseq": {
+     "pose_err_med": 0.589,
+     "offset": 139,
+     "pose_err_p90": 0.947
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33016_F43D5743_single",
+  "name": "Snapmare & Dropkick",
+  "frames": 13,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33016_F440DE43_single",
+    "tier": 0,
+    "frames": 171,
+    "subseq": {
+     "pose_err_med": 0.101,
+     "offset": 0,
+     "pose_err_p90": 0.309
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33016_3EB6262B_single",
+    "tier": 0,
+    "frames": 157,
+    "subseq": {
+     "pose_err_med": 0.22,
+     "offset": 2,
+     "pose_err_p90": 0.749
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33016_F4446443_3EB3202B",
+  "name": "Snapmare & Dropkick",
+  "frames": 122,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33016_F440DE43_single",
+    "tier": 0,
+    "frames": 171,
+    "subseq": {
+     "pose_err_med": 0.407,
+     "offset": 44,
+     "pose_err_p90": 1.083
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33016_3EB6262B_single",
+    "tier": 0,
+    "frames": 157,
+    "subseq": {
+     "pose_err_med": 0.61,
+     "offset": 1,
+     "pose_err_p90": 1.15
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33021_85FE8168_single",
+  "name": "Running Knee Lift/Lariat Combo",
+  "frames": 74,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33021_86050D68_E5FDED6F",
+    "tier": 0,
+    "frames": 461,
+    "subseq": {
+     "pose_err_med": 0.131,
+     "offset": 103,
+     "pose_err_p90": 0.351
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33021_E601716F_single",
+    "tier": 0,
+    "frames": 75,
+    "subseq": {
+     "pose_err_med": 0.317,
+     "offset": 0,
+     "pose_err_p90": 0.69
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33021_E601746F_86018668",
+  "name": "Running Knee Lift/Lariat Combo",
+  "frames": 85,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33021_86050D68_E5FDED6F",
+    "tier": 0,
+    "frames": 461,
+    "subseq": {
+     "pose_err_med": 0.213,
+     "offset": 368,
+     "pose_err_p90": 0.688
+    },
+    "def_subseq": {
+     "pose_err_med": 0.235,
+     "offset": 171,
+     "pose_err_p90": 0.78
+    }
+   },
+   {
+    "key": "motion_33021_E601716F_single",
+    "tier": 1,
+    "frames": 75,
+    "subseq": {
+     "pose_err_med": 0.047,
+     "offset": 0,
+     "pose_err_p90": 0.139
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33022_57D1FAC1_single",
+  "name": "Leaping Headbutt",
+  "frames": 29,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33022_0D7AC4D9_57B9ECC1",
+    "tier": 0,
+    "frames": 373,
+    "subseq": {
+     "pose_err_med": 0.207,
+     "offset": 291,
+     "pose_err_p90": 0.594
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33022_57D1F8C1_single",
+    "tier": 0,
+    "frames": 51,
+    "subseq": {
+     "pose_err_med": 0.157,
+     "offset": 19,
+     "pose_err_p90": 0.478
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33026_63453B3E_single",
+  "name": "Running Hip Attack 3",
+  "frames": 24,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33026_6345403E_single",
+    "tier": 0,
+    "frames": 401,
+    "subseq": {
+     "pose_err_med": 0.112,
+     "offset": 10,
+     "pose_err_p90": 0.553
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33026_634C2B3E_6DF9F759",
+    "tier": 0,
+    "frames": 326,
+    "subseq": {
+     "pose_err_med": 0.128,
+     "offset": 281,
+     "pose_err_p90": 0.431
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33026_63453F3E_6E010359",
+  "name": "Running Hip Attack 3",
+  "frames": 191,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33026_6345403E_single",
+    "tier": 0,
+    "frames": 401,
+    "subseq": {
+     "pose_err_med": 0.55,
+     "offset": 165,
+     "pose_err_p90": 0.967
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33026_634C2B3E_6DF9F759",
+    "tier": 0,
+    "frames": 326,
+    "subseq": {
+     "pose_err_med": 0.004,
+     "offset": 0,
+     "pose_err_p90": 0.347
+    },
+    "def_subseq": {
+     "pose_err_med": 0.0,
+     "offset": 0,
+     "pose_err_p90": 0.0
+    }
+   }
+  ]
+ },
+ {
+  "key": "motion_33028_061B95A2_BB4C8DAB",
+  "name": "Hyperdrive 1",
+  "frames": 153,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33028_BB4C90AB_single",
+    "tier": 0,
+    "frames": 411,
+    "subseq": {
+     "pose_err_med": 0.203,
+     "offset": 258,
+     "pose_err_p90": 0.513
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33028_061B9AA2_single",
+    "tier": 0,
+    "frames": 400,
+    "subseq": {
+     "pose_err_med": 0.192,
+     "offset": 247,
+     "pose_err_p90": 0.416
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33028_061B96A2_BB4C8CAB",
+  "name": "Hyperdrive 1",
+  "frames": 303,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33028_BB4C90AB_single",
+    "tier": 0,
+    "frames": 411,
+    "subseq": {
+     "pose_err_med": 0.419,
+     "offset": 1,
+     "pose_err_p90": 0.911
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33028_061B9AA2_single",
+    "tier": 0,
+    "frames": 400,
+    "subseq": {
+     "pose_err_med": 0.56,
+     "offset": 97,
+     "pose_err_p90": 1.147
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33028_061F18A2_BB4926AB",
+  "name": "Hyperdrive 1",
+  "frames": 253,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33028_BB4C90AB_single",
+    "tier": 0,
+    "frames": 411,
+    "subseq": {
+     "pose_err_med": 0.365,
+     "offset": 1,
+     "pose_err_p90": 0.8
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33028_061B9AA2_single",
+    "tier": 0,
+    "frames": 400,
+    "subseq": {
+     "pose_err_med": 0.594,
+     "offset": 0,
+     "pose_err_p90": 1.101
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33028_BB4925AB_single",
+  "name": "Hyperdrive 1",
+  "frames": 66,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33028_BB4C90AB_single",
+    "tier": 0,
+    "frames": 411,
+    "subseq": {
+     "pose_err_med": 0.138,
+     "offset": 270,
+     "pose_err_p90": 0.45
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33028_061B9AA2_single",
+    "tier": 0,
+    "frames": 400,
+    "subseq": {
+     "pose_err_med": 0.115,
+     "offset": 285,
+     "pose_err_p90": 0.324
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33029_EDA77EA7_4E140AAD",
+  "name": "Rocket Kick 1",
+  "frames": 107,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33029_EDA3F8A7_4E1770AD",
+    "tier": 0,
+    "frames": 214,
+    "subseq": {
+     "pose_err_med": 0.315,
+     "offset": 107,
+     "pose_err_p90": 0.757
+    },
+    "def_subseq": {
+     "pose_err_med": 0.468,
+     "offset": 0,
+     "pose_err_p90": 1.195
+    }
+   },
+   {
+    "key": "motion_33029_EDA77DA7_single",
+    "tier": 1,
+    "frames": 61,
+    "subseq": {
+     "pose_err_med": 0.426,
+     "offset": 0,
+     "pose_err_p90": 0.83
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33030_B6ED2260_single",
+  "name": "Axe Kick 2",
+  "frames": 99,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33030_ACA86A45_B6F01A60",
+    "tier": 0,
+    "frames": 258,
+    "subseq": {
+     "pose_err_med": 0.278,
+     "offset": 98,
+     "pose_err_p90": 0.681
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33030_ACA86B45_B6F01D60",
+    "tier": 0,
+    "frames": 258,
+    "subseq": {
+     "pose_err_med": 0.133,
+     "offset": 155,
+     "pose_err_p90": 0.484
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33031_85EAAB4E_single",
+  "name": "Axe Kick 3",
+  "frames": 50,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33031_4FCE1067_single",
+    "tier": 0,
+    "frames": 296,
+    "subseq": {
+     "pose_err_med": 0.143,
+     "offset": 185,
+     "pose_err_p90": 0.41
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33031_4FCE0C67_single",
+    "tier": 0,
+    "frames": 261,
+    "subseq": {
+     "pose_err_med": 0.467,
+     "offset": 15,
+     "pose_err_p90": 0.864
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33031_85F1314E_single",
+  "name": "Axe Kick 3",
+  "frames": 48,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33031_4FCE1067_single",
+    "tier": 0,
+    "frames": 296,
+    "subseq": {
+     "pose_err_med": 0.176,
+     "offset": 204,
+     "pose_err_p90": 0.633
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33031_4FCE0C67_single",
+    "tier": 0,
+    "frames": 261,
+    "subseq": {
+     "pose_err_med": 0.555,
+     "offset": 53,
+     "pose_err_p90": 1.277
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33031_85F13E4E_single",
+  "name": "Axe Kick 3",
+  "frames": 23,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33031_4FCE1067_single",
+    "tier": 0,
+    "frames": 296,
+    "subseq": {
+     "pose_err_med": 0.099,
+     "offset": 198,
+     "pose_err_p90": 0.341
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33031_4FCE0C67_single",
+    "tier": 0,
+    "frames": 261,
+    "subseq": {
+     "pose_err_med": 0.407,
+     "offset": 5,
+     "pose_err_p90": 0.852
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33032_73AF60F4_single",
+  "name": "Knee Smash/Basement Punch",
+  "frames": 28,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33032_73B2D9F4_141A2DFC",
+    "tier": 0,
+    "frames": 511,
+    "subseq": {
+     "pose_err_med": 0.134,
+     "offset": 438,
+     "pose_err_p90": 0.504
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33032_73B2DAF4_141A28FC",
+    "tier": 0,
+    "frames": 511,
+    "subseq": {
+     "pose_err_med": 0.118,
+     "offset": 237,
+     "pose_err_p90": 0.601
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33033_2DE6C6E2_single",
+  "name": "Corkscrew Axe Kick",
+  "frames": 50,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33033_2DDFDBE2_single",
+    "tier": 0,
+    "frames": 343,
+    "subseq": {
+     "pose_err_med": 0.293,
+     "offset": 2,
+     "pose_err_p90": 0.578
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33033_8D7BF0DA_2DEA45E2",
+    "tier": 0,
+    "frames": 263,
+    "subseq": {
+     "pose_err_med": 0.153,
+     "offset": 174,
+     "pose_err_p90": 0.558
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33035_254CE5CE_single",
+  "name": "Hurricanrana Driver",
+  "frames": 39,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33035_254FEACE_F15063E7",
+    "tier": 0,
+    "frames": 381,
+    "subseq": {
+     "pose_err_med": 0.102,
+     "offset": 198,
+     "pose_err_p90": 0.362
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33035_F15062E7_254FE9CE",
+    "tier": 0,
+    "frames": 381,
+    "subseq": {
+     "pose_err_med": 0.219,
+     "offset": 23,
+     "pose_err_p90": 0.693
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33035_254CE6CE_single",
+  "name": "Hurricanrana Driver",
+  "frames": 63,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33035_254FEACE_F15063E7",
+    "tier": 0,
+    "frames": 381,
+    "subseq": {
+     "pose_err_med": 0.163,
+     "offset": 227,
+     "pose_err_p90": 0.475
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33035_F15062E7_254FE9CE",
+    "tier": 0,
+    "frames": 381,
+    "subseq": {
+     "pose_err_med": 0.385,
+     "offset": 0,
+     "pose_err_p90": 0.843
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33035_254CEACE_single",
+  "name": "Hurricanrana Driver",
+  "frames": 49,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33035_254FEACE_F15063E7",
+    "tier": 0,
+    "frames": 381,
+    "subseq": {
+     "pose_err_med": 0.137,
+     "offset": 178,
+     "pose_err_p90": 0.457
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33035_F15062E7_254FE9CE",
+    "tier": 0,
+    "frames": 381,
+    "subseq": {
+     "pose_err_med": 0.219,
+     "offset": 0,
+     "pose_err_p90": 0.67
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33036_6ED60D20_single",
+  "name": "Last Shot 2",
+  "frames": 34,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33036_CF2A8927_6EF49D20",
+    "tier": 0,
+    "frames": 231,
+    "subseq": {
+     "pose_err_med": 0.438,
+     "offset": 2,
+     "pose_err_p90": 0.988
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33036_CF497F27_6ED60720",
+    "tier": 0,
+    "frames": 209,
+    "subseq": {
+     "pose_err_med": 0.439,
+     "offset": 2,
+     "pose_err_p90": 0.988
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33036_6ED98E20_single",
+  "name": "Last Shot 2",
+  "frames": 61,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33036_CF2A8927_6EF49D20",
+    "tier": 0,
+    "frames": 231,
+    "subseq": {
+     "pose_err_med": 0.583,
+     "offset": 0,
+     "pose_err_p90": 1.158
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33036_CF497F27_6ED60720",
+    "tier": 0,
+    "frames": 209,
+    "subseq": {
+     "pose_err_med": 0.583,
+     "offset": 0,
+     "pose_err_p90": 1.156
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33036_6ED98F20_single",
+  "name": "Last Shot 2",
+  "frames": 41,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33036_CF2A8927_6EF49D20",
+    "tier": 0,
+    "frames": 231,
+    "subseq": {
+     "pose_err_med": 0.487,
+     "offset": 3,
+     "pose_err_p90": 1.116
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33036_CF497F27_6ED60720",
+    "tier": 0,
+    "frames": 209,
+    "subseq": {
+     "pose_err_med": 0.483,
+     "offset": 3,
+     "pose_err_p90": 1.116
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33036_6ED99520_single",
+  "name": "Last Shot 2",
+  "frames": 22,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33036_CF2A8927_6EF49D20",
+    "tier": 0,
+    "frames": 231,
+    "subseq": {
+     "pose_err_med": 0.29,
+     "offset": 0,
+     "pose_err_p90": 0.748
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33036_CF497F27_6ED60720",
+    "tier": 0,
+    "frames": 209,
+    "subseq": {
+     "pose_err_med": 0.29,
+     "offset": 0,
+     "pose_err_p90": 0.748
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33037_3727367B_single",
+  "name": "Snapmare & Single Leg Dropkick 2",
+  "frames": 16,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33037_37273F7B_37273E7B",
+    "tier": 0,
+    "frames": 203,
+    "subseq": {
+     "pose_err_med": 0.142,
+     "offset": 0,
+     "pose_err_p90": 0.457
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33037_37273C7B_single",
+    "tier": 0,
+    "frames": 81,
+    "subseq": {
+     "pose_err_med": 0.239,
+     "offset": 0,
+     "pose_err_p90": 0.992
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33038_11EEB20A_single",
+  "name": "The Premier Combo 1",
+  "frames": 68,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33038_11EEAD0A_45E7C8F2",
+    "tier": 0,
+    "frames": 288,
+    "subseq": {
+     "pose_err_med": 0.178,
+     "offset": 220,
+     "pose_err_p90": 0.597
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33038_11EEAF0A_single",
+    "tier": 0,
+    "frames": 197,
+    "subseq": {
+     "pose_err_med": 0.452,
+     "offset": 0,
+     "pose_err_p90": 0.869
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33040_CE83641D_single",
+  "name": "201 Facebreaker",
+  "frames": 14,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33040_CE86F21D_single",
+    "tier": 0,
+    "frames": 351,
+    "subseq": {
+     "pose_err_med": 0.083,
+     "offset": 234,
+     "pose_err_p90": 0.356
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33040_82CB2A35_single",
+    "tier": 0,
+    "frames": 327,
+    "subseq": {
+     "pose_err_med": 0.142,
+     "offset": 27,
+     "pose_err_p90": 0.385
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33040_CE836A1D_single",
+  "name": "201 Facebreaker",
+  "frames": 30,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33040_CE86F21D_single",
+    "tier": 0,
+    "frames": 351,
+    "subseq": {
+     "pose_err_med": 0.12,
+     "offset": 315,
+     "pose_err_p90": 0.482
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33040_82CB2A35_single",
+    "tier": 0,
+    "frames": 327,
+    "subseq": {
+     "pose_err_med": 0.283,
+     "offset": 15,
+     "pose_err_p90": 0.579
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33040_CE836B1D_single",
+  "name": "201 Facebreaker",
+  "frames": 33,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33040_CE86F21D_single",
+    "tier": 0,
+    "frames": 351,
+    "subseq": {
+     "pose_err_med": 0.18,
+     "offset": 230,
+     "pose_err_p90": 0.394
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33040_82CB2A35_single",
+    "tier": 0,
+    "frames": 327,
+    "subseq": {
+     "pose_err_med": 0.15,
+     "offset": 12,
+     "pose_err_p90": 0.517
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33042_167C92AA_167C91AA",
+  "name": "Forearm/Basement Haymaker",
+  "frames": 201,
+  "evidence_fails": [
+   "no_contact"
+  ],
+  "cands": [
+   {
+    "key": "motion_33042_CBAA03B3_168017AA",
+    "tier": 1,
+    "frames": 195,
+    "subseq": {
+     "pose_err_med": 0.552,
+     "offset": 0,
+     "pose_err_p90": 1.194
+    },
+    "def_subseq": {
+     "pose_err_med": 0.5,
+     "offset": 0,
+     "pose_err_p90": 1.126
+    }
+   },
+   {
+    "key": "motion_33042_CBAA08B3_single",
+    "tier": 1,
+    "frames": 144,
+    "subseq": {
+     "pose_err_med": 0.473,
+     "offset": 0,
+     "pose_err_p90": 1.194
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33042_CBAA06B3_CBA9FCB3",
+  "name": "Forearm/Basement Haymaker",
+  "frames": 121,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33042_CBAA03B3_168017AA",
+    "tier": 0,
+    "frames": 195,
+    "subseq": {
+     "pose_err_med": 0.13,
+     "offset": 74,
+     "pose_err_p90": 0.329
+    },
+    "def_subseq": {
+     "pose_err_med": 0.154,
+     "offset": 0,
+     "pose_err_p90": 0.632
+    }
+   },
+   {
+    "key": "motion_33042_CBAA08B3_single",
+    "tier": 0,
+    "frames": 144,
+    "subseq": {
+     "pose_err_med": 0.0,
+     "offset": 0,
+     "pose_err_p90": 0.31
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33042_CBAD89B3_CBAD88B3",
+  "name": "Forearm/Basement Haymaker",
+  "frames": 201,
+  "evidence_fails": [
+   "no_contact",
+   "joint_speed"
+  ],
+  "cands": [
+   {
+    "key": "motion_33042_CBAA03B3_168017AA",
+    "tier": 1,
+    "frames": 195,
+    "subseq": {
+     "pose_err_med": 0.157,
+     "offset": 0,
+     "pose_err_p90": 0.464
+    },
+    "def_subseq": {
+     "pose_err_med": 0.19,
+     "offset": 0,
+     "pose_err_p90": 0.616
+    }
+   },
+   {
+    "key": "motion_33042_CBAA08B3_single",
+    "tier": 1,
+    "frames": 144,
+    "subseq": {
+     "pose_err_med": 0.296,
+     "offset": 0,
+     "pose_err_p90": 0.679
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33044_6E52249D_single",
+  "name": "619",
+  "frames": 24,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33044_6E52289D_single",
+    "tier": 0,
+    "frames": 147,
+    "subseq": {
+     "pose_err_med": 0.271,
+     "offset": 122,
+     "pose_err_p90": 0.772
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33044_6E55AC9D_single",
+    "tier": 0,
+    "frames": 146,
+    "subseq": {
+     "pose_err_med": 0.277,
+     "offset": 16,
+     "pose_err_p90": 0.713
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33044_6E52299D_single",
+  "name": "619",
+  "frames": 82,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33044_6E52289D_single",
+    "tier": 0,
+    "frames": 147,
+    "subseq": {
+     "pose_err_med": 0.306,
+     "offset": 23,
+     "pose_err_p90": 0.804
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33044_6E55AC9D_single",
+    "tier": 0,
+    "frames": 146,
+    "subseq": {
+     "pose_err_med": 0.305,
+     "offset": 27,
+     "pose_err_p90": 0.789
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33044_6E55A19D_single",
+  "name": "619",
+  "frames": 50,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33044_6E52289D_single",
+    "tier": 0,
+    "frames": 147,
+    "subseq": {
+     "pose_err_med": 0.191,
+     "offset": 41,
+     "pose_err_p90": 0.638
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33044_6E55AC9D_single",
+    "tier": 0,
+    "frames": 146,
+    "subseq": {
+     "pose_err_med": 0.192,
+     "offset": 40,
+     "pose_err_p90": 0.645
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33044_78A0DEB7_6E521C9D",
+  "name": "619",
+  "frames": 174,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33044_6E52289D_single",
+    "tier": 1,
+    "frames": 147,
+    "subseq": {
+     "pose_err_med": 0.304,
+     "offset": 0,
+     "pose_err_p90": 0.689
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33044_6E55AC9D_single",
+    "tier": 1,
+    "frames": 146,
+    "subseq": {
+     "pose_err_med": 0.29,
+     "offset": 0,
+     "pose_err_p90": 0.678
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33044_78A0E7B7_6E52239D",
+  "name": "619",
+  "frames": 172,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33044_6E52289D_single",
+    "tier": 1,
+    "frames": 147,
+    "subseq": {
+     "pose_err_med": 0.319,
+     "offset": 0,
+     "pose_err_p90": 0.667
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33044_6E55AC9D_single",
+    "tier": 1,
+    "frames": 146,
+    "subseq": {
+     "pose_err_med": 0.299,
+     "offset": 0,
+     "pose_err_p90": 0.665
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33045_A3661058_single",
+  "name": "Float-Over Neckbreaker 3",
+  "frames": 31,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33045_EF21D640_A3660E58",
+    "tier": 0,
+    "frames": 265,
+    "subseq": {
+     "pose_err_med": 0.36,
+     "offset": 92,
+     "pose_err_p90": 1.104
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33045_A3691458_EF1E5040",
+    "tier": 0,
+    "frames": 104,
+    "subseq": {
+     "pose_err_med": 0.195,
+     "offset": 0,
+     "pose_err_p90": 0.58
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33045_A3690C58_single",
+  "name": "Float-Over Neckbreaker 3",
+  "frames": 17,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33045_EF21D640_A3660E58",
+    "tier": 0,
+    "frames": 265,
+    "subseq": {
+     "pose_err_med": 0.226,
+     "offset": 14,
+     "pose_err_p90": 0.742
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33045_A3691458_EF1E5040",
+    "tier": 0,
+    "frames": 104,
+    "subseq": {
+     "pose_err_med": 0.133,
+     "offset": 87,
+     "pose_err_p90": 0.374
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33045_A3691158_single",
+  "name": "Float-Over Neckbreaker 3",
+  "frames": 81,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33045_EF21D640_A3660E58",
+    "tier": 0,
+    "frames": 265,
+    "subseq": {
+     "pose_err_med": 0.522,
+     "offset": 0,
+     "pose_err_p90": 1.06
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33045_A3691458_EF1E5040",
+    "tier": 0,
+    "frames": 104,
+    "subseq": {
+     "pose_err_med": 0.184,
+     "offset": 0,
+     "pose_err_p90": 0.634
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33045_A3691258_single",
+  "name": "Float-Over Neckbreaker 3",
+  "frames": 42,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33045_EF21D640_A3660E58",
+    "tier": 0,
+    "frames": 265,
+    "subseq": {
+     "pose_err_med": 0.366,
+     "offset": 92,
+     "pose_err_p90": 1.085
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33045_A3691458_EF1E5040",
+    "tier": 0,
+    "frames": 104,
+    "subseq": {
+     "pose_err_med": 0.185,
+     "offset": 16,
+     "pose_err_p90": 0.539
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33046_6B0FC733_6B0C3533",
+  "name": "Snapmare & Penalty Kick 1",
+  "frames": 26,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33046_6B0C3933_single",
+    "tier": 0,
+    "frames": 721,
+    "subseq": {
+     "pose_err_med": 0.282,
+     "offset": 109,
+     "pose_err_p90": 1.069
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33046_6B0C3C33_single",
+    "tier": 0,
+    "frames": 721,
+    "subseq": {
+     "pose_err_med": 0.282,
+     "offset": 109,
+     "pose_err_p90": 1.069
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33047_A1D62CEE_single",
+  "name": "Kairopractor",
+  "frames": 88,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33047_A1D2A5EE_56969DF7",
+    "tier": 0,
+    "frames": 331,
+    "subseq": {
+     "pose_err_med": 0.279,
+     "offset": 231,
+     "pose_err_p90": 0.654
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_33047_A1BB1BEE_56AEA7F7",
+    "tier": 0,
+    "frames": 202,
+    "subseq": {
+     "pose_err_med": 0.582,
+     "offset": 26,
+     "pose_err_p90": 0.95
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33060_E8FFDD03_89A4350B",
+  "name": "Reigns' Island Combo",
+  "frames": 681,
+  "evidence_fails": [
+   "pelvis_penetration"
+  ],
+  "cands": [
+   {
+    "key": "motion_33060_89A4330B_E8FFDB03",
+    "tier": 1,
+    "frames": 230,
+    "subseq": {
+     "pose_err_med": 0.35,
+     "offset": 0,
+     "pose_err_p90": 0.798
+    },
+    "def_subseq": {
+     "pose_err_med": 0.313,
+     "offset": 0,
+     "pose_err_p90": 0.78
+    }
+   },
+   {
+    "key": "motion_33060_89A0AD0B_E902E103",
+    "tier": 1,
+    "frames": 228,
+    "subseq": {
+     "pose_err_med": 0.484,
+     "offset": 0,
+     "pose_err_p90": 1.103
+    },
+    "def_subseq": {
+     "pose_err_med": 0.668,
+     "offset": 0,
+     "pose_err_p90": 1.211
+    }
+   }
+  ]
+ },
+ {
+  "key": "motion_33402_4434C22C_single",
+  "name": "Flashing Elbow 1",
+  "frames": 19,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33402_4434C42C_single",
+    "tier": 0,
+    "frames": 173,
+    "subseq": {
+     "pose_err_med": 0.13,
+     "offset": 74,
+     "pose_err_p90": 0.455
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33402_4434C32C_single",
+  "name": "Flashing Elbow 1",
+  "frames": 42,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33402_4434C42C_single",
+    "tier": 0,
+    "frames": 173,
+    "subseq": {
+     "pose_err_med": 0.001,
+     "offset": 100,
+     "pose_err_p90": 0.006
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_33402_4434C92C_single",
+  "name": "Flashing Elbow 1",
+  "frames": 46,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_33402_4434C42C_single",
+    "tier": 0,
+    "frames": 173,
+    "subseq": {
+     "pose_err_med": 0.179,
+     "offset": 53,
+     "pose_err_p90": 0.524
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_42562_02A63ED3_F86BFEB9",
+  "name": "Finn Comeback 2",
+  "frames": 281,
+  "evidence_fails": [
+   "no_contact"
+  ],
+  "cands": [
+   {
+    "key": "motion_42562_02AD47D3_F86515B9",
+    "tier": 1,
+    "frames": 191,
+    "subseq": {
+     "pose_err_med": 0.346,
+     "offset": 0,
+     "pose_err_p90": 0.907
+    },
+    "def_subseq": {
+     "pose_err_med": 0.499,
+     "offset": 0,
+     "pose_err_p90": 1.035
+    }
+   },
+   {
+    "key": "motion_42562_02B050D3_single",
+    "tier": 1,
+    "frames": 131,
+    "subseq": {
+     "pose_err_med": 0.483,
+     "offset": 0,
+     "pose_err_p90": 1.112
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_42562_02A9C4D3_F86898B9",
+  "name": "Finn Comeback 2",
+  "frames": 111,
+  "evidence_fails": [
+   "no_contact"
+  ],
+  "cands": [
+   {
+    "key": "motion_42562_02AD47D3_F86515B9",
+    "tier": 0,
+    "frames": 191,
+    "subseq": {
+     "pose_err_med": 0.243,
+     "offset": 80,
+     "pose_err_p90": 0.613
+    },
+    "def_subseq": {
+     "pose_err_med": 0.385,
+     "offset": 20,
+     "pose_err_p90": 0.928
+    }
+   },
+   {
+    "key": "motion_42562_02B050D3_single",
+    "tier": 0,
+    "frames": 131,
+    "subseq": {
+     "pose_err_med": 0.374,
+     "offset": 0,
+     "pose_err_p90": 0.753
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_42562_02A9C7D3_F86C01B9",
+  "name": "Finn Comeback 2",
+  "frames": 181,
+  "evidence_fails": [
+   "no_contact"
+  ],
+  "cands": [
+   {
+    "key": "motion_42562_02AD47D3_F86515B9",
+    "tier": 0,
+    "frames": 191,
+    "subseq": {
+     "pose_err_med": 0.129,
+     "offset": 0,
+     "pose_err_p90": 0.366
+    },
+    "def_subseq": {
+     "pose_err_med": 0.261,
+     "offset": 0,
+     "pose_err_p90": 0.544
+    }
+   },
+   {
+    "key": "motion_42562_02B050D3_single",
+    "tier": 1,
+    "frames": 131,
+    "subseq": {
+     "pose_err_med": 0.13,
+     "offset": 0,
+     "pose_err_p90": 0.541
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_42562_F86895B9_02A643D3",
+  "name": "Finn Comeback 2",
+  "frames": 181,
+  "evidence_fails": [
+   "no_contact"
+  ],
+  "cands": [
+   {
+    "key": "motion_42562_02AD47D3_F86515B9",
+    "tier": 0,
+    "frames": 191,
+    "subseq": {
+     "pose_err_med": 0.407,
+     "offset": 0,
+     "pose_err_p90": 0.827
+    },
+    "def_subseq": {
+     "pose_err_med": 0.239,
+     "offset": 3,
+     "pose_err_p90": 0.873
+    }
+   },
+   {
+    "key": "motion_42562_02B050D3_single",
+    "tier": 1,
+    "frames": 131,
+    "subseq": {
+     "pose_err_med": 0.413,
+     "offset": 0,
+     "pose_err_p90": 0.839
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_42574_FCF5FE5D_single",
+  "name": "Lunatic Comeback",
+  "frames": 66,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_42574_FCF9035D_C738E375",
+    "tier": 0,
+    "frames": 495,
+    "subseq": {
+     "pose_err_med": 0.132,
+     "offset": 388,
+     "pose_err_p90": 0.426
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_42574_FCF9065D_C738E875",
+    "tier": 0,
+    "frames": 341,
+    "subseq": {
+     "pose_err_med": 0.351,
+     "offset": 0,
+     "pose_err_p90": 0.837
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_42594_8E5CC9E2_D92BD1D9",
+  "name": "Zayn Comeback",
+  "frames": 278,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_42594_8E5CCBE2_single",
+    "tier": 1,
+    "frames": 60,
+    "subseq": {
+     "pose_err_med": 0.518,
+     "offset": 0,
+     "pose_err_p90": 0.868
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_42594_8E5CCAE2_single",
+    "tier": 1,
+    "frames": 31,
+    "subseq": {
+     "pose_err_med": 0.239,
+     "offset": 0,
+     "pose_err_p90": 0.687
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_42595_C3002A9D_C3002B9D",
+  "name": "Generic Comeback 1",
+  "frames": 179,
+  "evidence_fails": [
+   "pelvis_penetration"
+  ],
+  "cands": [
+   {
+    "key": "motion_42595_C300319D_single",
+    "tier": 1,
+    "frames": 179,
+    "subseq": {
+     "pose_err_med": 0.352,
+     "offset": 0,
+     "pose_err_p90": 0.78
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_42595_C303349D_single",
+    "tier": 1,
+    "frames": 121,
+    "subseq": {
+     "pose_err_med": 0.513,
+     "offset": 0,
+     "pose_err_p90": 1.063
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_42595_C3002C9D_single",
+  "name": "Generic Comeback 1",
+  "frames": 29,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_42595_C300319D_single",
+    "tier": 0,
+    "frames": 179,
+    "subseq": {
+     "pose_err_med": 0.21,
+     "offset": 140,
+     "pose_err_p90": 0.575
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_42595_C303349D_single",
+    "tier": 0,
+    "frames": 121,
+    "subseq": {
+     "pose_err_med": 0.201,
+     "offset": 61,
+     "pose_err_p90": 0.631
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_500_345CBE84_single",
+  "name": "Fall - Airborne Prone",
+  "frames": 36,
+  "evidence_fails": [
+   "below_floor"
+  ],
+  "cands": [
+   {
+    "key": "motion_500_34603C84_single",
+    "tier": 0,
+    "frames": 151,
+    "subseq": {
+     "pose_err_med": 0.184,
+     "offset": 14,
+     "pose_err_p90": 0.532
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_500_345CBC84_single",
+    "tier": 0,
+    "frames": 110,
+    "subseq": {
+     "pose_err_med": 0.351,
+     "offset": 61,
+     "pose_err_p90": 0.976
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_50385_25505B8D_5B327775",
+  "name": "The Devil Inside 1",
+  "frames": 113,
+  "evidence_fails": [
+   "below_floor"
+  ],
+  "cands": []
+ },
+ {
+  "key": "motion_50385_5B176775_256B4B8D",
+  "name": "The Devil Inside 1",
+  "frames": 443,
+  "evidence_fails": [
+   "pelvis_penetration"
+  ],
+  "cands": []
+ },
+ {
+  "key": "motion_50393_5D584C0F_67A71029",
+  "name": "Knee Strikes & Roundhouse Kick",
+  "frames": 403,
+  "evidence_fails": [
+   "pelvis_penetration"
+  ],
+  "cands": []
+ },
+ {
+  "key": "motion_50430_15C27B3A_single",
+  "name": "Basement Splash",
+  "frames": 213,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_50430_15E1113A_753C3931",
+    "tier": 0,
+    "frames": 317,
+    "subseq": {
+     "pose_err_med": 0.364,
+     "offset": 0,
+     "pose_err_p90": 0.816
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_50430_755B2F31_single",
+    "tier": 0,
+    "frames": 277,
+    "subseq": {
+     "pose_err_med": 0.344,
+     "offset": 0,
+     "pose_err_p90": 0.926
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_50430_15C27C3A_single",
+  "name": "Basement Splash",
+  "frames": 218,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_50430_15E1113A_753C3931",
+    "tier": 0,
+    "frames": 317,
+    "subseq": {
+     "pose_err_med": 0.329,
+     "offset": 99,
+     "pose_err_p90": 0.755
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_50430_755B2F31_single",
+    "tier": 0,
+    "frames": 277,
+    "subseq": {
+     "pose_err_med": 0.287,
+     "offset": 2,
+     "pose_err_p90": 0.899
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_50430_15C2803A_single",
+  "name": "Basement Splash",
+  "frames": 41,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_50430_15E1113A_753C3931",
+    "tier": 0,
+    "frames": 317,
+    "subseq": {
+     "pose_err_med": 0.148,
+     "offset": 272,
+     "pose_err_p90": 0.518
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_50430_755B2F31_single",
+    "tier": 0,
+    "frames": 277,
+    "subseq": {
+     "pose_err_med": 0.133,
+     "offset": 3,
+     "pose_err_p90": 0.528
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_50430_755B2C31_15C27A3A",
+  "name": "Basement Splash",
+  "frames": 206,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_50430_15E1113A_753C3931",
+    "tier": 0,
+    "frames": 317,
+    "subseq": {
+     "pose_err_med": 0.444,
+     "offset": 111,
+     "pose_err_p90": 0.977
+    },
+    "def_subseq": {
+     "pose_err_med": 0.299,
+     "offset": 91,
+     "pose_err_p90": 0.759
+    }
+   },
+   {
+    "key": "motion_50430_755B2F31_single",
+    "tier": 0,
+    "frames": 277,
+    "subseq": {
+     "pose_err_med": 0.207,
+     "offset": 67,
+     "pose_err_p90": 0.869
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_50433_49B3D99F_94229887",
+  "name": "Snapmare & Penalty Kick 3",
+  "frames": 236,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": []
+ },
+ {
+  "key": "motion_50433_94229787_49B3DC9F",
+  "name": "Snapmare & Penalty Kick 3",
+  "frames": 236,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": []
+ },
+ {
+  "key": "motion_50446_7786FC41_81D5C05B",
+  "name": "Dragon Screw",
+  "frames": 277,
+  "evidence_fails": [
+   "below_floor"
+  ],
+  "cands": []
+ },
+ {
+  "key": "motion_50583_3EB55F8E_1FA3FB74",
+  "name": "Dropkick 11",
+  "frames": 207,
+  "evidence_fails": [
+   "pelvis_penetration"
+  ],
+  "cands": []
+ },
+ {
+  "key": "motion_50711_B7A50EEE_580C5AF6",
+  "name": "Riptide 2",
+  "frames": 293,
+  "evidence_fails": [
+   "pelvis_penetration"
+  ],
+  "cands": [
+   {
+    "key": "motion_50711_B7A510EE_580C5CF6",
+    "tier": 0,
+    "frames": 554,
+    "subseq": {
+     "pose_err_med": 0.116,
+     "offset": 245,
+     "pose_err_p90": 0.709
+    },
+    "def_subseq": {
+     "pose_err_med": 0.238,
+     "offset": 162,
+     "pose_err_p90": 0.685
+    }
+   },
+   {
+    "key": "motion_50711_580C5BF6_B7A50DEE",
+    "tier": 1,
+    "frames": 290,
+    "subseq": {
+     "pose_err_med": 0.594,
+     "offset": 0,
+     "pose_err_p90": 1.081
+    },
+    "def_subseq": {
+     "pose_err_med": 0.623,
+     "offset": 0,
+     "pose_err_p90": 1.032
+    }
+   }
+  ]
+ },
+ {
+  "key": "reversal_motion40_5D8F5946",
+  "name": "Punch reversal - Hogan / Reversal - Venom Strike Payback - Left / Reversal - Venom Strike Payback - Right / Reversal - gutkick - humberto carillo / Reversal - punch - keith lee / Reversal - punch - trent seven",
+  "frames": 221,
+  "evidence_fails": [
+   "no_contact"
+  ],
+  "cands": [
+   {
+    "key": "motion_40_A872E43D_single",
+    "tier": 4,
+    "frames": 365,
+    "subseq": {
+     "pose_err_med": 0.127,
+     "offset": 126,
+     "pose_err_p90": 0.507
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_40_5D8F5846_single",
+    "tier": 4,
+    "frames": 365,
+    "subseq": {
+     "pose_err_med": 0.136,
+     "offset": 126,
+     "pose_err_p90": 0.532
+    },
+    "def_subseq": null
+   }
+  ]
+ },
+ {
+  "key": "motion_100_7057E959_CFE2A551",
+  "name": "Waist Lock Grab & Lockup (2k22)",
+  "frames": 155,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_100_CFD89351_7061FB59",
+    "tier": 0,
+    "frames": 322,
+    "subseq": {
+     "pose_err_med": 0.192,
+     "offset": 77,
+     "pose_err_p90": 0.562
+    },
+    "def_subseq": {
+     "pose_err_med": 0.27,
+     "offset": 161,
+     "pose_err_p90": 0.578
+    }
+   },
+   {
+    "key": "motion_100_CFD89451_7061FA59",
+    "tier": 0,
+    "frames": 322,
+    "subseq": {
+     "pose_err_med": 0.192,
+     "offset": 77,
+     "pose_err_p90": 0.562
+    },
+    "def_subseq": {
+     "pose_err_med": 0.27,
+     "offset": 161,
+     "pose_err_p90": 0.579
+    }
+   }
+  ]
+ },
+ {
+  "key": "motion_100_80B93559_E215E651",
+  "name": "Waist Lock Grab & Lockup (2k22)",
+  "frames": 121,
+  "evidence_fails": [
+   "pelvis_penetration"
+  ],
+  "cands": [
+   {
+    "key": "motion_100_CFD89351_7061FB59",
+    "tier": 0,
+    "frames": 322,
+    "subseq": {
+     "pose_err_med": 0.285,
+     "offset": 106,
+     "pose_err_p90": 0.635
+    },
+    "def_subseq": {
+     "pose_err_med": 0.235,
+     "offset": 81,
+     "pose_err_p90": 0.458
+    }
+   },
+   {
+    "key": "motion_100_CFD89451_7061FA59",
+    "tier": 0,
+    "frames": 322,
+    "subseq": {
+     "pose_err_med": 0.285,
+     "offset": 106,
+     "pose_err_p90": 0.635
+    },
+    "def_subseq": {
+     "pose_err_med": 0.235,
+     "offset": 81,
+     "pose_err_p90": 0.458
+    }
+   }
+  ]
+ },
+ {
+  "key": "motion_100_80C04059_7050E359",
+  "name": "Waist Lock Grab & Lockup (2k22)",
+  "frames": 101,
+  "evidence_fails": [
+   "no_contact"
+  ],
+  "cands": [
+   {
+    "key": "motion_100_CFD89351_7061FB59",
+    "tier": 0,
+    "frames": 322,
+    "subseq": {
+     "pose_err_med": 0.247,
+     "offset": 72,
+     "pose_err_p90": 0.654
+    },
+    "def_subseq": {
+     "pose_err_med": 0.372,
+     "offset": 35,
+     "pose_err_p90": 0.947
+    }
+   },
+   {
+    "key": "motion_100_CFD89451_7061FA59",
+    "tier": 0,
+    "frames": 322,
+    "subseq": {
+     "pose_err_med": 0.247,
+     "offset": 72,
+     "pose_err_p90": 0.654
+    },
+    "def_subseq": {
+     "pose_err_med": 0.372,
+     "offset": 35,
+     "pose_err_p90": 0.947
+    }
+   }
+  ]
+ },
+ {
+  "key": "motion_100_80C04159_80CA3759",
+  "name": "Waist Lock Grab & Lockup (2k22)",
+  "frames": 71,
+  "evidence_fails": [
+   "pelvis_penetration"
+  ],
+  "cands": [
+   {
+    "key": "motion_100_CFD89351_7061FB59",
+    "tier": 0,
+    "frames": 322,
+    "subseq": {
+     "pose_err_med": 0.193,
+     "offset": 70,
+     "pose_err_p90": 0.384
+    },
+    "def_subseq": {
+     "pose_err_med": 0.239,
+     "offset": 100,
+     "pose_err_p90": 0.437
+    }
+   },
+   {
+    "key": "motion_100_CFD89451_7061FA59",
+    "tier": 0,
+    "frames": 322,
+    "subseq": {
+     "pose_err_med": 0.193,
+     "offset": 70,
+     "pose_err_p90": 0.384
+    },
+    "def_subseq": {
+     "pose_err_med": 0.239,
+     "offset": 100,
+     "pose_err_p90": 0.437
+    }
+   }
+  ]
+ },
+ {
+  "key": "motion_100_80C6CD59_80CA3859",
+  "name": "Waist Lock Grab & Lockup (2k22)",
+  "frames": 76,
+  "evidence_fails": [
+   "pelvis_penetration"
+  ],
+  "cands": [
+   {
+    "key": "motion_100_CFD89351_7061FB59",
+    "tier": 0,
+    "frames": 322,
+    "subseq": {
+     "pose_err_med": 0.288,
+     "offset": 229,
+     "pose_err_p90": 0.76
+    },
+    "def_subseq": {
+     "pose_err_med": 0.463,
+     "offset": 21,
+     "pose_err_p90": 1.168
+    }
+   },
+   {
+    "key": "motion_100_CFD89451_7061FA59",
+    "tier": 0,
+    "frames": 322,
+    "subseq": {
+     "pose_err_med": 0.288,
+     "offset": 229,
+     "pose_err_p90": 0.76
+    },
+    "def_subseq": {
+     "pose_err_med": 0.464,
+     "offset": 181,
+     "pose_err_p90": 1.169
+    }
+   }
+  ]
+ },
+ {
+  "key": "motion_100_89E06D59_D8FFCD51",
+  "name": "Waist Lock Grab & Lockup (2k22)",
+  "frames": 245,
+  "evidence_fails": [
+   "pelvis_penetration"
+  ],
+  "cands": [
+   {
+    "key": "motion_100_CFD89351_7061FB59",
+    "tier": 0,
+    "frames": 322,
+    "subseq": {
+     "pose_err_med": 0.243,
+     "offset": 77,
+     "pose_err_p90": 0.834
+    },
+    "def_subseq": {
+     "pose_err_med": 0.258,
+     "offset": 62,
+     "pose_err_p90": 0.555
+    }
+   },
+   {
+    "key": "motion_100_CFD89451_7061FA59",
+    "tier": 0,
+    "frames": 322,
+    "subseq": {
+     "pose_err_med": 0.243,
+     "offset": 77,
+     "pose_err_p90": 0.834
+    },
+    "def_subseq": {
+     "pose_err_med": 0.258,
+     "offset": 62,
+     "pose_err_p90": 0.555
+    }
+   }
+  ]
+ },
+ {
+  "key": "motion_100_E204E951_E215E351",
+  "name": "Waist Lock Grab & Lockup (2k22)",
+  "frames": 71,
+  "evidence_fails": [
+   "no_contact"
+  ],
+  "cands": [
+   {
+    "key": "motion_100_CFD89351_7061FB59",
+    "tier": 0,
+    "frames": 322,
+    "subseq": {
+     "pose_err_med": 0.242,
+     "offset": 245,
+     "pose_err_p90": 0.529
+    },
+    "def_subseq": {
+     "pose_err_med": 0.284,
+     "offset": 77,
+     "pose_err_p90": 0.618
+    }
+   },
+   {
+    "key": "motion_100_CFD89451_7061FA59",
+    "tier": 0,
+    "frames": 322,
+    "subseq": {
+     "pose_err_med": 0.242,
+     "offset": 245,
+     "pose_err_p90": 0.529
+    },
+    "def_subseq": {
+     "pose_err_med": 0.284,
+     "offset": 77,
+     "pose_err_p90": 0.618
+    }
+   }
+  ]
+ },
+ {
+  "key": "motion_100_E204EA51_CFE98C51",
+  "name": "Waist Lock Grab & Lockup (2k22)",
+  "frames": 101,
+  "evidence_fails": [
+   "no_contact"
+  ],
+  "cands": [
+   {
+    "key": "motion_100_CFD89351_7061FB59",
+    "tier": 0,
+    "frames": 322,
+    "subseq": {
+     "pose_err_med": 0.183,
+     "offset": 88,
+     "pose_err_p90": 0.416
+    },
+    "def_subseq": {
+     "pose_err_med": 0.293,
+     "offset": 106,
+     "pose_err_p90": 0.63
+    }
+   },
+   {
+    "key": "motion_100_CFD89451_7061FA59",
+    "tier": 0,
+    "frames": 322,
+    "subseq": {
+     "pose_err_med": 0.183,
+     "offset": 88,
+     "pose_err_p90": 0.416
+    },
+    "def_subseq": {
+     "pose_err_med": 0.293,
+     "offset": 106,
+     "pose_err_p90": 0.63
+    }
+   }
+  ]
+ },
+ {
+  "key": "motion_100_E215E551_E215E751",
+  "name": "Waist Lock Grab & Lockup (2k22)",
+  "frames": 46,
+  "evidence_fails": [
+   "pelvis_penetration"
+  ],
+  "cands": [
+   {
+    "key": "motion_100_CFD89351_7061FB59",
+    "tier": 0,
+    "frames": 322,
+    "subseq": {
+     "pose_err_med": 0.122,
+     "offset": 118,
+     "pose_err_p90": 0.303
+    },
+    "def_subseq": {
+     "pose_err_med": 0.201,
+     "offset": 95,
+     "pose_err_p90": 0.511
+    }
+   },
+   {
+    "key": "motion_100_CFD89451_7061FA59",
+    "tier": 0,
+    "frames": 322,
+    "subseq": {
+     "pose_err_med": 0.122,
+     "offset": 118,
+     "pose_err_p90": 0.303
+    },
+    "def_subseq": {
+     "pose_err_med": 0.201,
+     "offset": 95,
+     "pose_err_p90": 0.511
+    }
+   }
+  ]
+ },
+ {
+  "key": "motion_100_F2F31060_F2F30F60",
+  "name": "Waist Lock Grab & Lockup (2k22)",
+  "frames": 80,
+  "evidence_fails": [
+   "no_contact"
+  ],
+  "cands": [
+   {
+    "key": "motion_100_CFD89351_7061FB59",
+    "tier": 0,
+    "frames": 322,
+    "subseq": {
+     "pose_err_med": 0.165,
+     "offset": 144,
+     "pose_err_p90": 0.334
+    },
+    "def_subseq": {
+     "pose_err_med": 0.309,
+     "offset": 221,
+     "pose_err_p90": 0.526
+    }
+   },
+   {
+    "key": "motion_100_CFD89451_7061FA59",
+    "tier": 0,
+    "frames": 322,
+    "subseq": {
+     "pose_err_med": 0.165,
+     "offset": 144,
+     "pose_err_p90": 0.334
+    },
+    "def_subseq": {
+     "pose_err_med": 0.309,
+     "offset": 221,
+     "pose_err_p90": 0.526
+    }
+   }
+  ]
+ },
+ {
+  "key": "motion_131_21418566_6C17995D",
+  "name": "Prone (Upper) Grab",
+  "frames": 383,
+  "evidence_fails": [
+   "pelvis_penetration"
+  ],
+  "cands": [
+   {
+    "key": "motion_131_6301605D_single",
+    "tier": 1,
+    "frames": 380,
+    "subseq": {
+     "pose_err_med": 0.64,
+     "offset": 0,
+     "pose_err_p90": 1.195
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_131_6C179B5D_21418766",
+    "tier": 1,
+    "frames": 363,
+    "subseq": {
+     "pose_err_med": 0.474,
+     "offset": 0,
+     "pose_err_p90": 1.004
+    },
+    "def_subseq": {
+     "pose_err_med": 0.381,
+     "offset": 0,
+     "pose_err_p90": 0.884
+    }
+   }
+  ]
+ },
+ {
+  "key": "motion_800_978D81EE_F725B5E6",
+  "name": "Whip to Corner - From Waistlock",
+  "frames": 186,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_800_9EF0BDEF_EE0F9DE6",
+    "tier": 0,
+    "frames": 228,
+    "subseq": {
+     "pose_err_med": 0.382,
+     "offset": 0,
+     "pose_err_p90": 0.972
+    },
+    "def_subseq": {
+     "pose_err_med": 0.451,
+     "offset": 0,
+     "pose_err_p90": 0.881
+    }
+   },
+   {
+    "key": "motion_800_978697EE_F72CC3E6",
+    "tier": 0,
+    "frames": 211,
+    "subseq": {
+     "pose_err_med": 0.506,
+     "offset": 24,
+     "pose_err_p90": 1.001
+    },
+    "def_subseq": {
+     "pose_err_med": 0.371,
+     "offset": 14,
+     "pose_err_p90": 0.872
+    }
+   }
+  ]
+ },
+ {
+  "key": "motion_800_978D82EE_F725B4E6",
+  "name": "Whip to Corner - From Waistlock",
+  "frames": 161,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_800_9EF0BDEF_EE0F9DE6",
+    "tier": 0,
+    "frames": 228,
+    "subseq": {
+     "pose_err_med": 0.435,
+     "offset": 67,
+     "pose_err_p90": 0.895
+    },
+    "def_subseq": {
+     "pose_err_med": 0.35,
+     "offset": 67,
+     "pose_err_p90": 0.777
+    }
+   },
+   {
+    "key": "motion_800_978697EE_F72CC3E6",
+    "tier": 0,
+    "frames": 211,
+    "subseq": {
+     "pose_err_med": 0.346,
+     "offset": 35,
+     "pose_err_p90": 0.835
+    },
+    "def_subseq": {
+     "pose_err_med": 0.286,
+     "offset": 47,
+     "pose_err_p90": 0.671
+    }
+   }
+  ]
+ },
+ {
+  "key": "motion_800_978D83EE_F725B7E6",
+  "name": "Whip to Corner - From Waistlock",
+  "frames": 121,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_800_9EF0BDEF_EE0F9DE6",
+    "tier": 0,
+    "frames": 228,
+    "subseq": {
+     "pose_err_med": 0.155,
+     "offset": 100,
+     "pose_err_p90": 0.488
+    },
+    "def_subseq": {
+     "pose_err_med": 0.155,
+     "offset": 78,
+     "pose_err_p90": 0.437
+    }
+   },
+   {
+    "key": "motion_800_978697EE_F72CC3E6",
+    "tier": 0,
+    "frames": 211,
+    "subseq": {
+     "pose_err_med": 0.202,
+     "offset": 39,
+     "pose_err_p90": 0.556
+    },
+    "def_subseq": {
+     "pose_err_med": 0.192,
+     "offset": 7,
+     "pose_err_p90": 0.501
+    }
+   }
+  ]
+ },
+ {
+  "key": "motion_50276_55C393B2_F556A7AC",
+  "name": "Crowning Glory 1",
+  "frames": 49,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_50276_55C395B2_F556A9AC",
+    "tier": 1,
+    "frames": 16,
+    "subseq": {
+     "pose_err_med": 0.273,
+     "offset": 0,
+     "pose_err_p90": 0.625
+    },
+    "def_subseq": {
+     "pose_err_med": 0.144,
+     "offset": 0,
+     "pose_err_p90": 1.2
+    }
+   }
+  ]
+ },
+ {
+  "key": "motion_50276_55C396B2_F556A8AC",
+  "name": "Crowning Glory 1",
+  "frames": 56,
+  "evidence_fails": [
+   "end_unsettled"
+  ],
+  "cands": [
+   {
+    "key": "motion_50276_55C395B2_F556A9AC",
+    "tier": 1,
+    "frames": 16,
+    "subseq": {
+     "pose_err_med": 0.299,
+     "offset": 0,
+     "pose_err_p90": 0.716
+    },
+    "def_subseq": {
+     "pose_err_med": 0.151,
+     "offset": 0,
+     "pose_err_p90": 1.205
+    }
+   }
+  ]
+ },
+ {
+  "key": "motion_40_5D95DF46_5D994A46",
+  "name": "Reversal - punch - trent seven",
+  "frames": 221,
+  "evidence_fails": [
+   "no_contact"
+  ],
+  "cands": [
+   {
+    "key": "motion_40_5D8F5846_single",
+    "tier": 0,
+    "frames": 365,
+    "subseq": {
+     "pose_err_med": 0.138,
+     "offset": 97,
+     "pose_err_p90": 0.626
+    },
+    "def_subseq": null
+   },
+   {
+    "key": "motion_40_5D8F5746_A872E13D",
+    "tier": 0,
+    "frames": 331,
+    "subseq": {
+     "pose_err_med": 0.328,
+     "offset": 0,
+     "pose_err_p90": 0.793
+    },
+    "def_subseq": {
+     "pose_err_med": 0.415,
+     "offset": 36,
+     "pose_err_p90": 1.06
+    }
+   }
+  ]
+ }
+]

@@ -1,0 +1,64 @@
+{
+ "universe": "715 motion+name groups / 1,449 paired branches (census Dec 19)",
+ "distribution": [
+  {
+   "defender_down_source_branches": 0,
+   "groups": 230,
+   "effective_options_after": 0,
+   "created_reachable": 0
+  },
+  {
+   "defender_down_source_branches": 1,
+   "groups": 337,
+   "effective_options_after": 10,
+   "created_reachable": 9
+  },
+  {
+   "defender_down_source_branches": 2,
+   "groups": 85,
+   "effective_options_after": 11,
+   "created_reachable": 9
+  },
+  {
+   "defender_down_source_branches": 3,
+   "groups": 35,
+   "effective_options_after": 12,
+   "created_reachable": 9
+  },
+  {
+   "defender_down_source_branches": 4,
+   "groups": 16,
+   "effective_options_after": 13,
+   "created_reachable": 9
+  },
+  {
+   "defender_down_source_branches": 5,
+   "groups": 11,
+   "effective_options_after": 14,
+   "created_reachable": 9
+  },
+  {
+   "defender_down_source_branches": 6,
+   "groups": 1,
+   "effective_options_after": 15,
+   "created_reachable": 9
+  }
+ ],
+ "before_groups_ge5_options": 12,
+ "after_groups_ge5_options": 485,
+ "newly_ge5": 473,
+ "excluded_no_defender_down": 230,
+ "poorest_1_branch_groups": 337,
+ "created_families_reachable": [
+  "bounce_sit_up",
+  "flat_sprawl",
+  "kip_up",
+  "prone_crawl",
+  "ragdoll_loose",
+  "roll_through",
+  "roll_to_apron",
+  "seated_clutch",
+  "side_sprawl"
+ ],
+ "note": "Effective = reachable across match states/ring positions/surfaces, not all available in one state. Source sells count per held defender-down branch; created families count once each. Per-move proof exists for 3 moves; the rest is selector-reachability projection assuming a defender-down contact pose, not per-move proof."
+}
