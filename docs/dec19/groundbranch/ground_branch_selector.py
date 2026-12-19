@@ -5,7 +5,7 @@ Beyond-2K26 ground-hit system: when a defender hits the ground, WHICH branch
 plays is decided by match state + how the hit lands, not by a fixed per-move
 sell. Source branches first (the move's own held defender-down branches win
 near neutral state); created branches are labelled CREATED and only take over
-when state pushes (fresh + momentum -> roll/kip, wrecked -> ragdoll/sprawl,
+when state pushes (fresh + momentum -> roll, wrecked -> ragdoll/sprawl,
 near ropes -> crawl/apron, hard flat mat hit + core -> bounce-sit).
 
 Poor-branch moves get more: the created-branch weight multiplier grows as the
@@ -46,6 +46,16 @@ BRANCHES = [
     ('roll_to_apron',  'ROLL TO APRON',      'CREATED'),
     ('kip_up',         'KIP-UP GET-UP',      'CREATED'),
 ]
+# Owner Dec 19 05:08 CST: kip-up is a NO-SELL / RESILIENT reaction, not a
+# knockdown reaction. It is NOT in the automatic ground-hit pool at any
+# stamina/damage. Separate class, explicit trigger only (see resilient_check).
+AUTOMATIC_BRANCHES = [k for k, _, _ in BRANCHES if k != 'kip_up']
+RESILIENT_BRANCHES = ['kip_up']  # no-sell class; audit Dec 19: only kip-up qualifies
+# bounce_sit_up ends SEATED (sell continues), roll_through needs real
+# horizontal momentum and ends moving/prone-to-stand via roll: both are
+# physical knockdown reactions, not no-sells. seated/flat/side/prone/apron/
+# ragdoll/source all stay down. Only kip-up returns straight to feet
+# ignoring the knockdown = no-sell.
 ORIGIN = {k: o for k, _, o in BRANCHES}
 LABEL = {k: l for k, l, _ in BRANCHES}
 
@@ -67,6 +77,12 @@ class MatchState:
     secs_since_knockdown: float = 30.0
     source_def_down_branches: int = 1   # held census count for this move
     source_branches_total: int = 1
+    # --- resilient / no-sell trigger inputs (all default OFF) ---
+    resilient_flag: bool = False    # explicit gate: kip impossible without this
+    resilience: float = 0.0         # character resilience stat 0..1
+    no_sell_input: bool = False     # player/AI explicitly spends no-sell
+    comeback_state: bool = False    # comeback/hot-tag style state active
+    resilient_trait: bool = False   # character trait: resilient/no-sell artist
 
 
 def poor_branch_boost(source_def_down):
@@ -95,10 +111,8 @@ def _scores(s):
     sc['seated_clutch'] = -0.2 + 1.2 * s.damage + 0.8 * s.stamina + 0.25 * s.v_down - 0.8 * s.asym
     sc['prone_crawl'] = -1.1 + 3.6 * near_ropes + 1.2 * wrecked + 0.6 * s.damage
     sc['roll_to_apron'] = -1.6 + 2.8 * near_ropes + 0.9 * s.v_horiz + (0.8 if s.near_apron else 0.0)
-    sc['kip_up'] = -1.2 + 3.4 * fresh + 0.5 * rest - 0.15 * s.v_down - 1.5 * s.damage
+    # kip_up deliberately ABSENT from automatic scores (no-sell class).
     # hard gates: physically/state impossible branches are out, not just unlikely
-    if s.stamina < 0.45 or s.damage > 0.55 or s.surface != 'mat':
-        sc['kip_up'] = -99
     if s.dist_to_ropes_m > 1.6:
         sc['prone_crawl'] = -99; sc['roll_to_apron'] = -99
     if s.stamina > 0.28:
@@ -132,7 +146,7 @@ REASONS = {
     'seated_clutch': 'damage high but tone left: sits up clutching, cannot stand yet',
     'prone_crawl': 'near ropes + wrecked: prone crawl for the ropes instead of rising',
     'roll_to_apron': 'near ropes + horizontal momentum: rolls out toward the apron',
-    'kip_up': 'fresh, low damage, mat spring: kip straight back to feet',
+    'kip_up': 'RESILIENT NO-SELL (explicit trigger only): kip straight back to feet',
 }
 
 
@@ -149,19 +163,69 @@ def get_up_seconds(s, branch):
     return round(base * scale, 1)
 
 
+def resilient_check(s, seed=0):
+    """No-sell gate. Returns dict(triggered, probability, conditions, blocked).
+    Kip fires ONLY if resilient_flag AND an explicit source (no_sell_input OR
+    comeback_state OR resilient_trait) AND physical state allows (mat,
+    stamina>=0.45, damage<=0.55) AND seeded draw < probability.
+    Probability labelled: base from resilience stat + comeback/input boosts,
+    cut by damage. Never automatic: flag off => probability 0, blocked."""
+    cond = []
+    if not s.resilient_flag:
+        return dict(triggered=False, probability=0.0, conditions=[],
+                    blocked='resilient_flag off (automatic pool has no kip-up)')
+    cond.append('resilient_flag')
+    sources = [n for n, v in (('no_sell_input', s.no_sell_input),
+               ('comeback_state', s.comeback_state),
+               ('resilient_trait', s.resilient_trait)) if v]
+    if not sources:
+        return dict(triggered=False, probability=0.0, conditions=cond,
+                    blocked='no explicit source (input/comeback/trait)')
+    cond += sources
+    if s.surface != 'mat':
+        return dict(triggered=False, probability=0.0, conditions=cond,
+                    blocked=f'surface {s.surface}: no mat spring for kip')
+    if s.stamina < 0.45:
+        return dict(triggered=False, probability=0.0, conditions=cond,
+                    blocked=f'stamina {s.stamina} < 0.45: body cannot kip')
+    if s.damage > 0.55:
+        return dict(triggered=False, probability=0.0, conditions=cond,
+                    blocked=f'damage {s.damage} > 0.55: too hurt to no-sell')
+    cond += [f'stamina {s.stamina}', f'damage {s.damage}', 'mat']
+    p = 0.15 + 0.55 * s.resilience + (0.20 if s.comeback_state else 0) \
+        + (0.15 if s.no_sell_input else 0) + (0.10 if s.resilient_trait else 0) \
+        - 0.45 * s.damage
+    p = round(max(0.05, min(0.95, p)), 3)
+    draw = random.Random(seed * 7919 + 104729).random()
+    return dict(triggered=draw < p, probability=p, draw=round(draw, 3),
+                conditions=cond,
+                blocked=None if draw < p else f'draw {draw:.3f} >= p {p}: sells normally')
+
+
 def select(s, seed=0):
     """Returns dict(branch, label, origin, reason, get_up_s, scores).
     Near-tie band: branches within 0.35 of the top score are drawn by seed,
     so the same state does not always land identically; a clear state winner
     always wins. Spin/yaw only from asym (earned), returned for the sim."""
+    rc = resilient_check(s, seed=seed)
+    if rc['triggered']:
+        return dict(branch='kip_up', label=LABEL['kip_up'], origin=ORIGIN['kip_up'],
+                    branch_class='RESILIENT_NO_SELL',
+                    reason=' + '.join(rc['conditions']) +
+                           f" | p={rc['probability']} draw={rc['draw']}",
+                    get_up_s=0.0, contenders=['kip_up'], scores={},
+                    resilient=rc, yaw_deg_earned=0.0)
     sc = _scores(s)
+    assert 'kip_up' not in sc, 'GATE: kip-up leaked into automatic pool'
     top = max(sc.values())
     contenders = [k for k, v in sc.items() if v >= top - 0.35]
     rng = random.Random(seed)
     weights = [math.exp(sc[k] - top) for k in contenders]
     branch = rng.choices(contenders, weights=weights)[0]
     return dict(branch=branch, label=LABEL[branch], origin=ORIGIN[branch],
+                branch_class='AUTOMATIC_KNOCKDOWN',
                 reason=REASONS[branch], get_up_s=get_up_seconds(s, branch),
+                resilient=rc,
                 contenders=contenders,
                 scores={k: round(v, 2) for k, v in sorted(sc.items(), key=lambda x: -x[1])},
                 yaw_deg_earned=round(38.0 * s.asym * (1 - s.stamina)
