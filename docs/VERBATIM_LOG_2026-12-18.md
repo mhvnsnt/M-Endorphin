@@ -48,3 +48,16 @@ that gives him all those different degrees of spinning on different
 animations like show me each one like That I named and name how many degrees
 you rotated him right there and make one that gives him reason to rotate
 that much and show it to me but at default he shouldn't be rotating.
+
+## Dec 18, 2026 21:10-21:18 CST — yaw direction, surfaces, tired/velocity (owner, substance)
+Rocket Kick spin yawed wrong direction: foot/angle he hit with should yaw
+other way. Pull top industry/retail physics giving real reasons to yaw in
+right direction: force, velocity, torque, speed, impact. 360 after German
+suplex needs extreme velocity/torque; no reason = random = glitch not
+feature. Same all yaw/rotation. Pull all surfaces/friction points from
+2K26 files: mat, apron, floor, concrete, post metal, ropes, steps, table;
+friction, zoning, impact sounds + timing, footstep sounds. Strikes/grapples/
+dives/submissions all tired variations, deliveries, impacts, velocity
+versions; moves that could be tired get tired, already-tired get diversity.
+Rocket Kick tired really cool; dropkicks lay out instead of get up — pull
+more source tired, show different moves, confirm ways 2K does tired.

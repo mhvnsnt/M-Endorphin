@@ -451,3 +451,16 @@ momentum, Coulomb friction alpha 1.10 rad/s2, I=26, friction torque 28.6Nm
 identical all variants, only release impulse varies; measured 45.0/90.0/
 180.0/360.0deg. Rocket Kick 1 same system default/180. Permanent standard
 docs/SPIN_ORIENTATION_GATE.md. Reel m-endorphin-german-spin.mp4 64.3s.
+
+### Dec 18 late: yaw-from-impulse + surfaces + tired/velocity (docs/dec18/yaw-surfaces-tired/)
+Owner 21:10 Rocket Kick spin yawed wrong direction; 21:12 surfaces/friction/
+sound; 21:15 tired+velocity all families; 21:18 source tired lay-outs.
+Root cause: spin direction was labelled +phi; measured foot geometry gives
+L_y>0 => delta_phi negative. System yaw_physics.py: delta_L=r x J, sign gate,
+trigger thresholds (no random spin), 360 only extreme inputs (355deg predicted
+140kg/7.8m/s), surfaces mat/apron/floor/concrete/post/ropes/table/steps
+(labelled estimates, no 2K values held), contact-impulse sound triggers +
+footstep plants, synthesized surface audio in reel. Tired census 222 both-down
+/132 gate-pass/14 full lay-out; created candidates 227. Source-tired reel
+Slapjack/Corkscrew Axe Kick/Running Knee 6/Cave-In/Rolling Pin SOURCE.
+Gate docs/YAW_SURFACE_GATE.md. All 12 beats PASS sign+magnitude+no-trigger.

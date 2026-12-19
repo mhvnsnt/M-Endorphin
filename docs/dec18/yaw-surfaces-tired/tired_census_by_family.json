@@ -1,0 +1,79 @@
+{
+ "carry": {
+  "total": 6,
+  "both_down": 0,
+  "fresh_up_down": 5,
+  "gate_pass": 3,
+  "created_candidates_gatepass": 2
+ },
+ "corner": {
+  "total": 73,
+  "both_down": 18,
+  "fresh_up_down": 35,
+  "gate_pass": 27,
+  "created_candidates_gatepass": 15
+ },
+ "dive": {
+  "total": 14,
+  "both_down": 3,
+  "fresh_up_down": 6,
+  "gate_pass": 8,
+  "created_candidates_gatepass": 1
+ },
+ "grapple_front": {
+  "total": 843,
+  "both_down": 154,
+  "fresh_up_down": 332,
+  "gate_pass": 431,
+  "created_candidates_gatepass": 158
+ },
+ "ground": {
+  "total": 53,
+  "both_down": 10,
+  "fresh_up_down": 15,
+  "gate_pass": 29,
+  "created_candidates_gatepass": 5
+ },
+ "rope": {
+  "total": 3,
+  "both_down": 1,
+  "fresh_up_down": 2,
+  "gate_pass": 0,
+  "created_candidates_gatepass": 0
+ },
+ "strike_run": {
+  "total": 14,
+  "both_down": 4,
+  "fresh_up_down": 3,
+  "gate_pass": 1,
+  "created_candidates_gatepass": 0
+ },
+ "strike_stand": {
+  "total": 155,
+  "both_down": 9,
+  "fresh_up_down": 58,
+  "gate_pass": 68,
+  "created_candidates_gatepass": 21
+ },
+ "system": {
+  "total": 9,
+  "both_down": 0,
+  "fresh_up_down": 6,
+  "gate_pass": 2,
+  "created_candidates_gatepass": 1
+ },
+ "taunt": {
+  "total": 5,
+  "both_down": 2,
+  "fresh_up_down": 3,
+  "gate_pass": 3,
+  "created_candidates_gatepass": 2
+ },
+ "unknown": {
+  "total": 274,
+  "both_down": 21,
+  "fresh_up_down": 30,
+  "gate_pass": 244,
+  "created_candidates_gatepass": 22
+ }
+}

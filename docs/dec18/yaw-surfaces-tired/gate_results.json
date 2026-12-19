@@ -1,0 +1,459 @@
+[
+ {
+  "key": "german_default",
+  "title": "GERMAN TIRED DEFAULT \u2014 NO TRIGGER",
+  "surface": "mat",
+  "predicted_deg": 0.2,
+  "measured_deg": 0.2,
+  "triggered": false,
+  "sign_ok": true,
+  "pred_err_deg": 0.0,
+  "alpha": 3.32,
+  "theta_air_deg": 0.2,
+  "theta_contact_deg": 0.0,
+  "sound": {
+   "surface": "mat",
+   "sound": "canvas thump + fabric rustle",
+   "zone": "ring canvas inside ropes",
+   "j_n": 520,
+   "intensity_rtpc": 0.578,
+   "trigger": "j_n>=120 Ns contact threshold"
+  },
+  "yaw_start": 133,
+  "r": [
+   0.0,
+   0.0,
+   -0.05
+  ],
+  "J": [
+   6.5280000000000005,
+   0.0,
+   0.0
+  ],
+  "L_y": -0.3,
+  "omega_phi": 0.013,
+  "m_def": 102,
+  "v_entry": 3.2,
+  "kappa": 0.02,
+  "offset": 0.05,
+  "slide_m": 0.06,
+  "gate": "PASS (no-trigger, yaw~0)"
+ },
+ {
+  "key": "german_hard",
+  "title": "GERMAN HARD \u2014 LATE RIGHT-ARM RELEASE",
+  "surface": "mat",
+  "predicted_deg": 59.6,
+  "measured_deg": 59.6,
+  "triggered": true,
+  "sign_ok": true,
+  "pred_err_deg": 0.0,
+  "alpha": 3.32,
+  "theta_air_deg": 34.3,
+  "theta_contact_deg": 25.3,
+  "sound": {
+   "surface": "mat",
+   "sound": "canvas thump + fabric rustle",
+   "zone": "ring canvas inside ropes",
+   "j_n": 780,
+   "intensity_rtpc": 0.867,
+   "trigger": "j_n>=120 Ns contact threshold"
+  },
+  "yaw_start": 130,
+  "r": [
+   0.0,
+   0.0,
+   -0.32
+  ],
+  "J": [
+   139.08,
+   0.0,
+   0.0
+  ],
+  "L_y": -44.5,
+  "omega_phi": 1.712,
+  "m_def": 122,
+  "v_entry": 5.7,
+  "kappa": 0.2,
+  "offset": 0.32,
+  "slide_m": 0.24,
+  "gate": "PASS"
+ },
+ {
+  "key": "german_extreme",
+  "title": "GERMAN EXTREME \u2014 ~360 CLASS, EXTREME INPUTS ONLY",
+  "surface": "mat",
+  "predicted_deg": 355.1,
+  "measured_deg": 355.1,
+  "triggered": true,
+  "sign_ok": true,
+  "pred_err_deg": 0.0,
+  "alpha": 2.08,
+  "theta_air_deg": 98.8,
+  "theta_contact_deg": 256.3,
+  "sound": {
+   "surface": "mat",
+   "sound": "canvas thump + fabric rustle",
+   "zone": "ring canvas inside ropes",
+   "j_n": 780,
+   "intensity_rtpc": 0.867,
+   "trigger": "j_n>=120 Ns contact threshold"
+  },
+  "yaw_start": 127,
+  "r": [
+   0.0,
+   0.0,
+   -0.38
+  ],
+  "J": [
+   294.84000000000003,
+   0.0,
+   0.0
+  ],
+  "L_y": -112.0,
+  "omega_phi": 4.309,
+  "m_def": 140,
+  "v_entry": 7.8,
+  "kappa": 0.27,
+  "offset": 0.38,
+  "slide_m": 0.45,
+  "gate": "PASS"
+ },
+ {
+  "key": "rocket_centred",
+  "title": "ROCKET KICK CENTRED \u2014 NO TRIGGER (through COM line)",
+  "surface": "mat",
+  "predicted_deg": -0.1,
+  "measured_deg": -0.1,
+  "triggered": false,
+  "sign_ok": true,
+  "pred_err_deg": 0.0,
+  "alpha": 6.23,
+  "theta_air_deg": -0.1,
+  "theta_contact_deg": -0.0,
+  "sound": {
+   "surface": "mat",
+   "sound": "canvas thump + fabric rustle",
+   "zone": "ring canvas inside ropes",
+   "j_n": 430,
+   "intensity_rtpc": 0.478,
+   "trigger": "j_n>=120 Ns contact threshold"
+  },
+  "yaw_start": 23,
+  "r": [
+   0.82,
+   0.33,
+   0.231
+  ],
+  "J": [
+   -37.4,
+   0.0,
+   -10.6
+  ],
+  "L_y": 0.0,
+  "omega_phi": -0.002,
+  "foot_vel_xz": [
+   5.34,
+   1.51
+  ],
+  "slide_m": 0.0,
+  "gate": "PASS (no-trigger, yaw~0)"
+ },
+ {
+  "key": "rocket_correct",
+  "title": "ROCKET KICK \u2014 CORRECT YAW DIRECTION FROM FOOT GEOMETRY",
+  "surface": "mat",
+  "predicted_deg": -6.1,
+  "measured_deg": -6.1,
+  "triggered": false,
+  "sign_ok": true,
+  "pred_err_deg": 0.0,
+  "alpha": 6.23,
+  "theta_air_deg": -5.9,
+  "theta_contact_deg": -0.2,
+  "sound": {
+   "surface": "mat",
+   "sound": "canvas thump + fabric rustle",
+   "zone": "ring canvas inside ropes",
+   "j_n": 430,
+   "intensity_rtpc": 0.478,
+   "trigger": "j_n>=120 Ns contact threshold"
+  },
+  "yaw_start": 23,
+  "r": [
+   0.82,
+   0.33,
+   0.15
+  ],
+  "J": [
+   -37.4,
+   0.0,
+   -10.6
+  ],
+  "L_y": 3.1,
+  "omega_phi": -0.219,
+  "foot_vel_xz": [
+   5.34,
+   1.51
+  ],
+  "slide_m": 0.0,
+  "gate": "PASS (no-trigger, yaw~0)"
+ },
+ {
+  "key": "rocket_glancing",
+  "title": "ROCKET KICK FAST + GLANCING \u2014 BIG CORRECT-DIRECTION YAW",
+  "surface": "mat",
+  "predicted_deg": -69.9,
+  "measured_deg": -69.9,
+  "triggered": true,
+  "sign_ok": true,
+  "pred_err_deg": 0.0,
+  "alpha": 6.23,
+  "theta_air_deg": -52.5,
+  "theta_contact_deg": -17.5,
+  "sound": {
+   "surface": "mat",
+   "sound": "canvas thump + fabric rustle",
+   "zone": "ring canvas inside ropes",
+   "j_n": 430,
+   "intensity_rtpc": 0.478,
+   "trigger": "j_n>=120 Ns contact threshold"
+  },
+  "yaw_start": 23,
+  "r": [
+   0.85,
+   0.33,
+   0.2
+  ],
+  "J": [
+   -70.2,
+   0.0,
+   -48.6
+  ],
+  "L_y": 27.3,
+  "omega_phi": -1.948,
+  "foot_vel_xz": [
+   6.5,
+   4.5
+  ],
+  "slide_m": 0.0,
+  "gate": "PASS"
+ },
+ {
+  "key": "german_apron",
+  "title": "GERMAN HARD ON APRON (canvas over wood)",
+  "surface": "apron",
+  "predicted_deg": 63.3,
+  "measured_deg": 63.3,
+  "triggered": true,
+  "sign_ok": true,
+  "pred_err_deg": 0.0,
+  "alpha": 2.9,
+  "theta_air_deg": 34.3,
+  "theta_contact_deg": 29.0,
+  "sound": {
+   "surface": "apron",
+   "sound": "hollow wood-backed thud",
+   "zone": "apron canvas over wood, outside ropes",
+   "j_n": 840,
+   "intensity_rtpc": 0.933,
+   "trigger": "j_n>=120 Ns contact threshold"
+  },
+  "yaw_start": 130,
+  "r": [
+   0.0,
+   0.0,
+   -0.32
+  ],
+  "J": [
+   139.08,
+   0.0,
+   0.0
+  ],
+  "L_y": -44.5,
+  "omega_phi": 1.712,
+  "slide_m": 0.51,
+  "gate": "PASS"
+ },
+ {
+  "key": "german_concrete",
+  "title": "GERMAN HARD ON CONCRETE",
+  "surface": "concrete",
+  "predicted_deg": 55.7,
+  "measured_deg": 55.7,
+  "triggered": true,
+  "sign_ok": true,
+  "pred_err_deg": 0.0,
+  "alpha": 3.92,
+  "theta_air_deg": 34.3,
+  "theta_contact_deg": 21.4,
+  "sound": {
+   "surface": "concrete",
+   "sound": "concrete slap + grit scrape",
+   "zone": "exposed concrete / ramp / stage",
+   "j_n": 840,
+   "intensity_rtpc": 0.933,
+   "trigger": "j_n>=120 Ns contact threshold"
+  },
+  "yaw_start": 130,
+  "r": [
+   0.0,
+   0.0,
+   -0.32
+  ],
+  "J": [
+   139.08,
+   0.0,
+   0.0
+  ],
+  "L_y": -44.5,
+  "omega_phi": 1.712,
+  "slide_m": 0.38,
+  "gate": "PASS"
+ },
+ {
+  "key": "german_post",
+  "title": "GERMAN HARD INTO RING POST \u2014 CLANG + ARREST",
+  "surface": "post",
+  "predicted_deg": 55.2,
+  "measured_deg": 55.2,
+  "triggered": true,
+  "sign_ok": true,
+  "pred_err_deg": 0.0,
+  "alpha": 3.32,
+  "theta_air_deg": 34.3,
+  "theta_contact_deg": 25.3,
+  "sound": {
+   "surface": "post",
+   "sound": "metal clang/ring",
+   "zone": "ring post / steps metal (vertical)",
+   "j_n": 980,
+   "intensity_rtpc": 1.0,
+   "trigger": "j_n>=120 Ns contact threshold"
+  },
+  "yaw_start": 130,
+  "r": [
+   0.0,
+   0.0,
+   -0.32
+  ],
+  "J": [
+   139.08,
+   0.0,
+   0.0
+  ],
+  "L_y": -44.5,
+  "omega_phi": 1.712,
+  "slide_m": 0.0,
+  "rebound_m": 0.16,
+  "gate": "PASS"
+ },
+ {
+  "key": "brainbuster_fresh",
+  "title": "BRAINBUSTER 5 FRESH \u2014 attacker rises (source)",
+  "surface": "mat",
+  "predicted_deg": 0.9,
+  "measured_deg": 0.0,
+  "triggered": false,
+  "sign_ok": true,
+  "pred_err_deg": 0.9,
+  "alpha": 6.23,
+  "theta_air_deg": 0.9,
+  "theta_contact_deg": 0.0,
+  "sound": {
+   "surface": "mat",
+   "sound": "canvas thump + fabric rustle",
+   "zone": "ring canvas inside ropes",
+   "j_n": 700,
+   "intensity_rtpc": 0.778,
+   "trigger": "j_n>=120 Ns contact threshold"
+  },
+  "yaw_start": 286,
+  "r": [
+   0,
+   0,
+   0
+  ],
+  "J": [
+   0,
+   0,
+   0
+  ],
+  "L_y": 0,
+  "omega_phi": 0.05,
+  "slide_m": 0,
+  "gate": "PASS (no-trigger, yaw~0)"
+ },
+ {
+  "key": "brainbuster_tired",
+  "title": "BRAINBUSTER 5 TIRED \u2014 stays down (created variant)",
+  "surface": "mat",
+  "predicted_deg": 0.9,
+  "measured_deg": 0.0,
+  "triggered": false,
+  "sign_ok": true,
+  "pred_err_deg": 0.9,
+  "alpha": 6.23,
+  "theta_air_deg": 0.9,
+  "theta_contact_deg": 0.0,
+  "sound": {
+   "surface": "mat",
+   "sound": "canvas thump + fabric rustle",
+   "zone": "ring canvas inside ropes",
+   "j_n": 700,
+   "intensity_rtpc": 0.778,
+   "trigger": "j_n>=120 Ns contact threshold"
+  },
+  "yaw_start": 286,
+  "r": [
+   0,
+   0,
+   0
+  ],
+  "J": [
+   0,
+   0,
+   0
+  ],
+  "L_y": 0,
+  "omega_phi": 0.05,
+  "slide_m": 0,
+  "gate": "PASS (no-trigger, yaw~0)"
+ },
+ {
+  "key": "german_fast",
+  "title": "GERMAN FAST DELIVERY \u2014 VELOCITY VARIANT",
+  "surface": "mat",
+  "predicted_deg": 77.1,
+  "measured_deg": 77.1,
+  "triggered": true,
+  "sign_ok": true,
+  "pred_err_deg": 0.0,
+  "alpha": 3.32,
+  "theta_air_deg": 34.3,
+  "theta_contact_deg": 42.7,
+  "sound": {
+   "surface": "mat",
+   "sound": "canvas thump + fabric rustle",
+   "zone": "ring canvas inside ropes",
+   "j_n": 900,
+   "intensity_rtpc": 1.0,
+   "trigger": "j_n>=120 Ns contact threshold"
+  },
+  "yaw_start": 101,
+  "r": [
+   0.0,
+   0.0,
+   -0.32
+  ],
+  "J": [
+   180.80400000000003,
+   0.0,
+   0.0
+  ],
+  "L_y": -57.9,
+  "omega_phi": 2.225,
+  "slide_m": 0.37,
+  "gate": "PASS"
+ }
+]

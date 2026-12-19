@@ -1,0 +1,52 @@
+{
+ "DBAB25B0": {
+  "name": "Slapjack",
+  "family": "strike_stand",
+  "way": "strike lay-out: attacker down with defender",
+  "key": "motion_50788_DBAB25B0_FA8609CA",
+  "frames": 432,
+  "a_pelvis_y_end": 0.275,
+  "d_pelvis_y_end": 0.09,
+  "pelvis_sep_end": 0.4745977243940388
+ },
+ "2E01D4E2": {
+  "name": "Corkscrew Axe Kick",
+  "family": "dive",
+  "way": "dive lay-out: lands down, stays down",
+  "key": "motion_33033_2E01D4E2_8D7BF2DA",
+  "frames": 236,
+  "a_pelvis_y_end": 0.221,
+  "d_pelvis_y_end": 0.108,
+  "pelvis_sep_end": 0.6096179131226379
+ },
+ "DF3EC60E": {
+  "name": "Running Knee Strike 6",
+  "family": "corner",
+  "way": "corner strike both-down",
+  "key": "motion_33039_DF3EC60E_E9C40A28",
+  "frames": 258,
+  "a_pelvis_y_end": 0.222,
+  "d_pelvis_y_end": 0.103,
+  "pelvis_sep_end": 0.4632698997344854
+ },
+ "B4085200": {
+  "name": "Cave-In",
+  "family": "grapple_front",
+  "way": "grapple both-down finish",
+  "key": "motion_42564_B4085200_68FC3E09",
+  "frames": 178,
+  "a_pelvis_y_end": 0.111,
+  "d_pelvis_y_end": 0.399,
+  "pelvis_sep_end": 1.0317257387503715
+ },
+ "97D8E0AB": {
+  "name": "Rolling Pin",
+  "family": "ground",
+  "way": "ground/pin both-down",
+  "key": "motion_50522_97D8E0AB_E2AEF4A2",
+  "frames": 286,
+  "a_pelvis_y_end": 0.392,
+  "d_pelvis_y_end": 0.195,
+  "pelvis_sep_end": 0.6003682203448147
+ }
+}
