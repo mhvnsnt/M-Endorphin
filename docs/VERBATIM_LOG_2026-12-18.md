@@ -82,3 +82,9 @@ off from source, opponent positioned and contact wrong, animation not
 landing correctly. Fix any animations where that is happening; can't
 build on broken animations. Some don't need changing; audit which are
 and which aren't having that issue like Dropkick 11.
+
+## Dec 18, 2026 23:58 CST — opponent facing wrong (verbatim)
+"You have the opponent facing in the wrong direction from the source why do
+you keep bringing stuff in from the source wrong you need to correct that
+and make a gate so you stop doing the things wrong so I stop having to
+correct you."

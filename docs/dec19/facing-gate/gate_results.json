@@ -1,0 +1,68 @@
+[
+ {
+  "title": "Dropkick 11 corrected",
+  "sep0": 1.373,
+  "face0": [
+   24.7,
+   25.0
+  ],
+  "between": 179.7,
+  "verdict": "PASS",
+  "fails": []
+ },
+ {
+  "title": "DROPKICK 11 \u2014 YAW BEGINS MIDAIR (glancing contact, friction impulse)",
+  "sep0": 1.373,
+  "face0": [
+   24.7,
+   25.0
+  ],
+  "between": 179.7,
+  "verdict": "PASS",
+  "fails": []
+ },
+ {
+  "title": "DROPKICK 11 MIRROR \u2014 SLIP OTHER WAY, MIDAIR YAW FLIPS SIGN",
+  "sep0": 1.373,
+  "face0": [
+   24.7,
+   25.0
+  ],
+  "between": 179.7,
+  "verdict": "PASS",
+  "fails": []
+ },
+ {
+  "title": "DROPKICK 11 CENTRED \u2014 SQUARE BOTH FEET, NO MIDAIR YAW",
+  "sep0": 1.373,
+  "face0": [
+   24.7,
+   25.0
+  ],
+  "between": 179.7,
+  "verdict": "PASS",
+  "fails": []
+ },
+ {
+  "title": "ROCKET KICK \u2014 YAW BEGINS MIDAIR (foot right of COM)",
+  "sep0": 2.016,
+  "face0": [
+   20.0,
+   0.1
+  ],
+  "between": 160.1,
+  "verdict": "PASS",
+  "fails": []
+ },
+ {
+  "title": "ROCKET KICK CENTRED \u2014 LINE THROUGH COM, NO YAW",
+  "sep0": 2.016,
+  "face0": [
+   20.0,
+   0.1
+  ],
+  "between": 160.1,
+  "verdict": "PASS",
+  "fails": []
+ }
+]
