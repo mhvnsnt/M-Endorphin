@@ -440,3 +440,14 @@ Show fixes/improvements on VIDEO and keep improving by pulling GTA VI, Lyra/Unre
 ### Top Rope convergence note (owner order 2026-12-18 20:41 CST)
 
 Top Rope converges into Bannon (mix both branches, each fixes/adds to the other, video proof per wave; Savi builds Top Rope, Muse messenger only; HUD + labeled buttons always; referee-clean; source-exact animations with physics variation on top; no procedural ring fallback). Full text lives in mhvnsnt/Bannon-game and mhvnsnt/m-spawn.
+
+### Dec 18 late: German Suplex tired orientation fixed + coded spin (docs/dec18/german-spin/)
+Owner verdict 20:48 CST: liked tired German, attacker rotated on back when
+should stay perpendicular; spin 45/90/180/360 only with enough force/torque.
+Root cause: donor tired segment yaws +101deg in aftermath, aligned only at
+start. Fix: per-frame orientation lock to source landing yaw + pelvis anchor;
+default yaw change 0.59deg, pelvis slide 0. Spin variants coded angular
+momentum, Coulomb friction alpha 1.10 rad/s2, I=26, friction torque 28.6Nm
+identical all variants, only release impulse varies; measured 45.0/90.0/
+180.0/360.0deg. Rocket Kick 1 same system default/180. Permanent standard
+docs/SPIN_ORIENTATION_GATE.md. Reel m-endorphin-german-spin.mp4 64.3s.

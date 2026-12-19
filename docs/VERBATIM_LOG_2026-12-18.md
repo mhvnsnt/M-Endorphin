@@ -27,3 +27,24 @@ that fixes animations crosses — whatever is missing/broken, all
 animations, cleaner source mapping/mechanics. Both crews share the same
 animation bank; exact bank difference with counts in
 docs/BANNON_EXPORT_PACK.md.
+
+## Dec 18, 2026 20:48 CST — German Suplex tired orientation + spin (owner)
+Okay I like the tired variant of the German suplex but you gotta pull in how
+WWE 2K does their rotation and orientation and stuff from their sources
+because you kind of rotated when he got tired you kind of rotated him a
+little bit while he was on his back when he should have kind of stayed
+perpendicular. It's some moves where yeah the force and velocity of what
+they were doing might spin them or turn them. Like it's some possibility
+somebody might German suplex somebody so hard they hit a 45 degree 90 degree
+180 or even 360 or more degree spin once they land on their back on the
+ground after releasing but in that moment he didn't look like he had enough
+torque to do that but you can code in all that stuff where it's possible and
+where it actually looks realistic. And has that variant and dynamic stuff.
+But in that one you need to show it to me again where he doesn't rotate once
+he hits his back. But then show me ones where it has real code and industry
+standard and retail game code of how their moves and IK and positioning
+work. That shows him doing a version a variation of it with enough force
+that gives him all those different degrees of spinning on different
+animations like show me each one like That I named and name how many degrees
+you rotated him right there and make one that gives him reason to rotate
+that much and show it to me but at default he shouldn't be rotating.
