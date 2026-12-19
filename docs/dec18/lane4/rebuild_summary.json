@@ -1,0 +1,22 @@
+{
+ "total": 2479,
+ "gate_pass": 2113,
+ "evidence_pass": 2336,
+ "quarantined": 143,
+ "reselect_verified": 89,
+ "reselect_rejected": 3,
+ "evidence_fail_reasons": {
+  "end_unsettled": 104,
+  "below_floor": 9,
+  "pelvis_penetration": 17,
+  "joint_speed": 2,
+  "no_contact": 13
+ },
+ "gate_fail_reasons": {
+  "joint_speed": 56,
+  "end_unsettled": 104,
+  "below_floor": 126,
+  "pelvis_penetration": 47,
+  "no_contact": 58
+ }
+}

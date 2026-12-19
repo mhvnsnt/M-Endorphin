@@ -412,3 +412,6 @@ into M-Endorphin; M-Endorphin procedural models/ring never to Bannon.
 Same animation bank both crews — exact difference with counts in
 docs/BANNON_EXPORT_PACK.md (shared clip hashes 3,009; M-Endorphin-only
 875; Bannon-only 2,791; not the same bank yet).
+
+### Lane 4 proof (docs/dec18/lane4/)
+Placement-fix reel m-endorphin-lane4-placement-tired.mp4 69.9s (Famouser/Razor/F-5/Chop old pelvis FAIL -> PASS, Pedigree 3, SCM2 tired both-down, Corkscrew fresh vs tired), AUDIT.md gate counts before/after (1717/754 -> 2113 pass same-threshold, evidence 2336/2479, 143 quarantined), reselection 89 verified / 3 rejected, SCM pin-orbit measured (orbiting variants gate-fail coincident-start, quarantined). Eye-check defects: Famouser/Razor a/d label swap, F-5 starts mid-carry.
