@@ -1,0 +1,258 @@
+{
+ "moves": [
+  {
+   "name": "Front Slam 3",
+   "motion_id": "50679",
+   "rich_poor": "RICH",
+   "census_total_branches": 4,
+   "census_defender_down_branches": 3,
+   "contact_frame": 203,
+   "frames": 382,
+   "measured_v_down_mps": 4.79,
+   "beats": [
+    {
+     "branch": "bounce_sit_up",
+     "label": "BOUNCE-SIT-UP",
+     "origin": "CREATED",
+     "state_label": "NORMAL fresh, NO resilient flag: sells, seated (was kip state)",
+     "reason": "hard flat mat hit: restitution returns energy, core snaps to seated",
+     "get_up_s": 1.7,
+     "seed": 0,
+     "contenders": [
+      "bounce_sit_up"
+     ],
+     "scores": {
+      "bounce_sit_up": 2.73,
+      "seated_clutch": 2.36,
+      "source_sell": 0.82,
+      "side_sprawl": 0.58,
+      "flat_sprawl": -0.7,
+      "roll_through": -99,
+      "ragdoll_loose": -99,
+      "prone_crawl": -99,
+      "roll_to_apron": -99
+     },
+     "yaw_deg_earned": 0.0,
+     "state": {
+      "stamina": 0.95,
+      "damage": 0.05,
+      "v_down": 3.4,
+      "v_horiz": 0.2,
+      "asym": 0.1,
+      "surface": "mat",
+      "dist_to_ropes_m": 2.5,
+      "momentum": 0.0,
+      "prior_big_moves": 0,
+      "same_move_repeats": 0
+     },
+     "facing_gate": {
+      "title": "Front Slam 3 BOUNCE-SIT-UP",
+      "sep0": 1.262,
+      "face0": [
+       9.7,
+       14.3
+      ],
+      "between": 175.4,
+      "verdict": "PASS",
+      "fails": []
+     },
+     "setup_gate": {
+      "sep0_m": 1.262,
+      "contact_min_m": 0.065,
+      "verdict": "PASS"
+     },
+     "down_orbit_gate": {
+      "bearing_change_deg": 25.8,
+      "inward_slide_m": 0.055,
+      "pelvis_travel_m": 0.1,
+      "verdict": "PASS"
+     },
+     "pre_contact_max_diff": 0.0,
+     "min_joint_y_post": 0.061,
+     "seg_len_max_dev_m": 7.771561172376096e-16,
+     "pelvis_y_end": 0.085,
+     "torso_elev_end_deg": 75.4
+    },
+    {
+     "branch": "ragdoll_loose",
+     "label": "RAGDOLL LOOSE",
+     "origin": "CREATED",
+     "state_label": "NORMAL wrecked, no flag: ragdoll loose",
+     "reason": "no tone left + shoulder-first torque: nothing catches the flop",
+     "get_up_s": 25.9,
+     "seed": 0,
+     "contenders": [
+      "ragdoll_loose"
+     ],
+     "scores": {
+      "ragdoll_loose": 10.15,
+      "side_sprawl": 4.97,
+      "flat_sprawl": 4.84,
+      "seated_clutch": 2.62,
+      "bounce_sit_up": 0.63,
+      "source_sell": -0.88,
+      "roll_through": -3.32,
+      "prone_crawl": -99,
+      "roll_to_apron": -99
+     },
+     "yaw_deg_earned": 30.7,
+     "state": {
+      "stamina": 0.05,
+      "damage": 0.9,
+      "v_down": 5.2,
+      "v_horiz": 0.9,
+      "asym": 0.85,
+      "surface": "mat",
+      "dist_to_ropes_m": 2.5,
+      "momentum": 0.0,
+      "prior_big_moves": 4,
+      "same_move_repeats": 2
+     },
+     "facing_gate": {
+      "title": "Front Slam 3 RAGDOLL LOOSE",
+      "sep0": 1.262,
+      "face0": [
+       9.7,
+       14.3
+      ],
+      "between": 175.4,
+      "verdict": "PASS",
+      "fails": []
+     },
+     "setup_gate": {
+      "sep0_m": 1.262,
+      "contact_min_m": 0.065,
+      "verdict": "PASS"
+     },
+     "down_orbit_gate": {
+      "bearing_change_deg": 13.8,
+      "inward_slide_m": 0.0,
+      "pelvis_travel_m": 0.418,
+      "verdict": "PASS"
+     },
+     "pre_contact_max_diff": 0.0,
+     "min_joint_y_post": 0.045,
+     "seg_len_max_dev_m": 7.216449660063518e-16,
+     "pelvis_y_end": 0.271,
+     "torso_elev_end_deg": 36.8
+    },
+    {
+     "branch": "kip_up",
+     "label": "KIP-UP GET-UP",
+     "origin": "CREATED",
+     "state_label": "RESILIENT TRIGGERED: flag+input+comeback, p labelled",
+     "reason": "resilient_flag + no_sell_input + comeback_state + stamina 0.95 + damage 0.05 + mat | p=0.95 draw=0.216",
+     "get_up_s": 0.0,
+     "seed": 0,
+     "contenders": [
+      "kip_up"
+     ],
+     "scores": {},
+     "yaw_deg_earned": 0.0,
+     "state": {
+      "stamina": 0.95,
+      "damage": 0.05,
+      "v_down": 3.4,
+      "v_horiz": 0.2,
+      "asym": 0.1,
+      "surface": "mat",
+      "dist_to_ropes_m": 2.5,
+      "momentum": 0.0,
+      "prior_big_moves": 0,
+      "same_move_repeats": 0
+     },
+     "facing_gate": {
+      "title": "Front Slam 3 KIP-UP GET-UP",
+      "sep0": 1.262,
+      "face0": [
+       9.7,
+       14.3
+      ],
+      "between": 175.4,
+      "verdict": "PASS",
+      "fails": []
+     },
+     "setup_gate": {
+      "sep0_m": 1.262,
+      "contact_min_m": 0.065,
+      "verdict": "PASS"
+     },
+     "down_orbit_gate": {
+      "bearing_change_deg": 26.4,
+      "inward_slide_m": 0.052,
+      "pelvis_travel_m": 0.12,
+      "verdict": "PASS"
+     },
+     "pre_contact_max_diff": 0.0,
+     "min_joint_y_post": 0.045,
+     "seg_len_max_dev_m": 7.216449660063518e-16,
+     "pelvis_y_end": 0.905,
+     "torso_elev_end_deg": 80.4
+    },
+    {
+     "branch": "flat_sprawl",
+     "label": "FLAT SPRAWL",
+     "origin": "CREATED",
+     "state_label": "RESILIENT BLOCKED: flag+input but too hurt, sells flat",
+     "reason": "wrecked + low restitution: energy absorbed, stays flat sprawled",
+     "get_up_s": 16.7,
+     "seed": 0,
+     "contenders": [
+      "flat_sprawl"
+     ],
+     "scores": {
+      "flat_sprawl": 4.06,
+      "seated_clutch": 3.54,
+      "side_sprawl": 2.58,
+      "source_sell": 0.7,
+      "bounce_sit_up": 0.67,
+      "roll_through": -99,
+      "ragdoll_loose": -99,
+      "prone_crawl": -99,
+      "roll_to_apron": -99
+     },
+     "yaw_deg_earned": 0.0,
+     "state": {
+      "stamina": 0.25,
+      "damage": 0.8,
+      "v_down": 4.8,
+      "v_horiz": 0.2,
+      "asym": 0.1,
+      "surface": "mat",
+      "dist_to_ropes_m": 2.5,
+      "momentum": 0.0,
+      "prior_big_moves": 3,
+      "same_move_repeats": 0
+     },
+     "facing_gate": {
+      "title": "Front Slam 3 FLAT SPRAWL",
+      "sep0": 1.262,
+      "face0": [
+       9.7,
+       14.3
+      ],
+      "between": 175.4,
+      "verdict": "PASS",
+      "fails": []
+     },
+     "setup_gate": {
+      "sep0_m": 1.262,
+      "contact_min_m": 0.065,
+      "verdict": "PASS"
+     },
+     "down_orbit_gate": {
+      "bearing_change_deg": 24.9,
+      "inward_slide_m": 0.058,
+      "pelvis_travel_m": 0.07,
+      "verdict": "PASS"
+     },
+     "pre_contact_max_diff": 0.0,
+     "min_joint_y_post": 0.045,
+     "seg_len_max_dev_m": 6.106226635438361e-16,
+     "pelvis_y_end": 0.198,
+     "torso_elev_end_deg": 10.1
+    }
+   ]
+  }
+ ]
+}
