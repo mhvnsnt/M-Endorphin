@@ -1,0 +1,91 @@
+key,name,paired,frames,mode,old_gate_pass,old_fails,evidence_gate_fail
+rev938,Reversal - Running Spear to Opp on Apron / Spear opp on Apron,True,265,as_is_shared_space_no_j_opponent,True,,False
+motion_40_A868CC3D_single,Reversal - punch - trent seven,False,168,single_actor_world_root,True,,False
+motion_40_A872E23D_single,Reversal - punch - trent seven,False,183,single_actor,True,,False
+motion_40_5D994346_single,Reversal - punch - trent seven,False,200,single_actor_world_root,True,,False
+motion_40_A86BD23D_single,Reversal - punch - trent seven,False,230,single_actor_world_root,True,,False
+motion_40_A868CE3D_single,Reversal - punch - trent seven,False,231,single_actor,False,joint_speed,False
+motion_825_08E2907A_single,Kick Reversal - Holding Foot,False,21,single_actor_world_root,True,,False
+motion_825_FFD2E67A_single,Kick Reversal - Holding Foot,False,33,single_actor_world_root,True,,False
+motion_825_08DF0A7A_single,Kick Reversal - Holding Foot,False,91,single_actor_world_root,True,,False
+motion_825_FFD2E37A_single,Kick Reversal - Holding Foot,False,121,single_actor_world_root,True,,False
+motion_4793_4EEEC0BD_single,Reversal - Double Palm Strike (Corner),False,141,single_actor,True,,False
+motion_33002_ACF4DA60_single,Hogan Leg Drop - reversal,False,27,single_actor_world_root,True,,False
+motion_33002_ACF4DD60_single,Hogan Leg Drop - reversal,False,40,single_actor_world_root,True,,False
+motion_33002_ACF4D660_single,Hogan Leg Drop - reversal,False,50,single_actor_world_root,False,end_unsettled,True
+motion_33007_3E3D7BDC_single,Knee Trembler - Reversal,False,86,single_actor_world_root,False,end_unsettled,True
+motion_825_07367660_single,Kick Reversal - Holding Foot,False,33,single_actor,True,,False
+motion_825_08DB847A_FE2DB860,Kick Reversal - Holding Foot,True,132,as_is_own_root,True,,False
+motion_825_08E28F7A_single,Kick Reversal - Holding Foot,False,111,single_actor,True,,False
+motion_825_1A91487A_1064A060,Kick Reversal - Holding Foot,True,131,as_is_own_root,True,,False
+motion_825_FE26CC60_single,Kick Reversal - Holding Foot,False,21,single_actor,True,,False
+motion_825_FE2A5260_single,Kick Reversal - Holding Foot,False,91,single_actor,True,,False
+motion_825_FFD2E47A_07367460,Kick Reversal - Holding Foot,True,161,as_is_own_root,True,,False
+motion_24_0E6B46B7_single,Ground Attack Reversal - Head,False,111,single_actor,True,,False
+motion_25_598AD772_single,Ground Attack Reversal - Attack from Right,False,96,single_actor,True,,False
+motion_26_2045A063_single,Ground Attack Reversal - Lower,False,96,single_actor,True,,False
+motion_27_57F7EF08_single,Ground Attack Reversal - Attack From Left,False,96,single_actor,True,,False
+motion_33002_4C884E5A_single,Hogan Leg Drop - reversal,False,27,single_actor,True,,False
+motion_33002_4CA3605A_ACD94C60,Hogan Leg Drop - reversal,True,206,as_is_own_root,True,,False
+motion_33002_ACF4D860_4C88545A,Hogan Leg Drop - reversal,True,86,as_is_own_root,False,end_unsettled,True
+motion_33002_ACF4D960_4C88535A,Hogan Leg Drop - reversal,True,81,as_is_own_root,False,end_unsettled,True
+motion_33002_ACF4DC60_4C88505A,Hogan Leg Drop - reversal,True,131,as_is_own_root,False,joint_speed,False
+motion_33007_3E3D75DC_single,Knee Trembler - Reversal,False,91,single_actor,True,,False
+motion_33007_3E3D76DC_single,Knee Trembler - Reversal,False,100,single_actor,False,end_unsettled,True
+motion_33007_3E3D7ADC_DEA548E4,Knee Trembler - Reversal,True,87,defender_at_attacker_j_opponent_frame0_yaw,False,pelvis_penetration,False
+motion_33007_DEA547E4_single,Knee Trembler - Reversal,False,86,single_actor,True,,False
+motion_40_5D8F5646_single,Punch reversal - Hogan,False,183,single_actor,True,,False
+motion_40_5D92D846_single,Punch reversal - Hogan,False,281,single_actor,True,,False
+motion_40_5D95D846_single,Punch reversal - Hogan,False,116,single_actor,True,,False
+motion_40_5D994646_single,Punch reversal - Hogan,False,231,single_actor,True,,False
+motion_40_A86BD03D_single,Punch reversal - Hogan,False,220,single_actor,True,,False
+motion_40_A872E33D_single,Punch reversal - Hogan,False,221,single_actor,True,,False
+motion_40_A872E43D_single,Punch reversal - Hogan,False,365,single_actor,True,,False
+motion_42555_3F91DDF6_F48C55FF,Reversal - Running Knee Lift 4,True,259,as_is_own_root,True,,False
+motion_42555_3FB073F6_single,Reversal - Running Knee Lift 4,False,244,single_actor,True,,False
+motion_42592_36555B76_single,Reversal - Shotgun Dropkick,False,314,single_actor,True,,False
+motion_42592_40A11990_single,Reversal - Shotgun Dropkick,False,348,single_actor,True,,False
+motion_50539_B0F857E6_12440BDE,Body Slam & Splash - Reversal,True,351,defender_at_attacker_j_opponent_frame0_yaw,False,pelvis_penetration,False
+motion_50539_B113E7E6_12291BDE,Body Slam & Splash - Reversal,True,132,as_is_own_root,True,,False
+reversal_motion42555_3FACEDF6,Reversal - Running Knee Lift 4 / Running Knee Lift 4,True,226,defender_at_attacker_j_opponent_frame0_yaw_rotated,False,pelvis_penetration,False
+reversal_motion42592_3658E176,Reversal - Shotgun Dropkick / Shotgun Dropkick (Sync) / Shotgun Dropkick 1,False,348,single_actor,True,,False
+strike_motion4794_2B43F430,Reach - Double Chop / Reversal - Dbl Throat Chop,False,259,single_actor,True,,False
+reversal_motion135_65F7CA89,Apron Grab Breaker (placeholder) / Grab Reversal - Rope Stunned / Rope Grab,True,386,attacker_at_defender_j_opponent_frame0_yaw_rotated,False,pelvis_penetration,False
+reversal_motion18164_78B1E911,Reversal - Bro-Ton / SYCN - Bro-Ton / Seated PK/Senton Combo,True,356,as_is_shared_space_no_j_opponent,True,,False
+reversal_motion41_8FF43541,Reversal - Venom Strike - Left / Reversal - Venom Strike - Right,True,269,as_is_shared_space_no_j_opponent,True,,False
+spear_motion938_4F392BDE,Reversal - Running Spear to Opp on Apron / Spear opp on Apron,True,265,as_is_shared_space_no_j_opponent,True,,False
+reversal_motion40_5D8F5946,Punch reversal - Hogan / Reversal - Venom Strike Payback - Left / Reversal - Venom Strike Payback - Right / Reversal - gutkick - humberto carillo / Reversal - punch - keith lee / Reversal - punch - trent seven,True,221,attacker_at_defender_j_opponent_frame0_yaw_rotated,True,,True
+reversal_motion4832_2D036314,Reach Reversal,False,245,single_actor,True,,False
+motion_28_C841B7F6_single,Ground Attack Reversal - Upper,False,111,single_actor,True,,False
+motion_29_FB0D0EF2_single,Ground Attack Reversal - Attack from Right 2,False,121,single_actor,True,,False
+motion_30_275BDDC4_single,Ground Attack Reversal - Lower,False,96,single_actor,True,,False
+motion_31_E03B46C8_single,Ground Attack Reversal - Attack from Left,False,96,single_actor,True,,False
+motion_40_5D8F5746_A872E13D,Reversal - punch - trent seven,True,331,as_is_own_root,True,,False
+motion_40_5D8F5846_single,Reversal - punch - trent seven,False,365,single_actor,True,,False
+motion_40_5D8F5946_A86BD13D,Reversal - punch - trent seven,True,221,as_is_own_root,True,,False
+motion_40_5D95DB46_A86BD53D,Reversal - punch - trent seven,True,262,as_is_own_root,True,,False
+motion_40_5D95DC46_single,Reversal - punch - trent seven,False,220,single_actor,True,,False
+motion_40_5D95DF46_5D994A46,Reversal - punch - trent seven,True,221,as_is_own_root,False,no_contact,True
+motion_40_5D994846_A868D03D,Reversal - punch - trent seven,True,286,as_is_own_root,True,,False
+motion_40_A868CC3D_5D994446,Reversal - punch - trent seven,True,168,as_is_own_root,True,,False
+motion_40_A868CD3D_5D994346,Reversal - punch - trent seven,True,200,as_is_own_root,False,joint_speed,False
+motion_40_A868CF3D_5D994546,Reversal - punch - trent seven,True,170,as_is_own_root,True,,False
+motion_40_A868D13D_5D994746,Reversal - punch - trent seven,True,316,as_is_own_root,True,,False
+motion_40_A86BCF3D_5D95DD46,Reversal - punch - trent seven,True,226,as_is_own_root,True,,False
+motion_40_A86BD23D_5D95DE46,Reversal - punch - trent seven,True,230,as_is_own_root,True,,False
+motion_40_A86BD43D_single,Reversal - punch - trent seven,False,116,single_actor,True,,False
+motion_40_A86BD63D_5D95DA46,Reversal - punch - trent seven,True,218,as_is_own_root,True,,False
+motion_40_A86F583D_single,Reversal - punch - trent seven,False,281,single_actor,True,,False
+motion_40_A872D53D_5D8F4B46,Reversal - punch - trent seven,True,272,as_is_own_root,True,,False
+motion_40_A872D63D_5D8F4A46,Reversal - punch - trent seven,True,241,as_is_own_root,True,,False
+motion_40_A872DD3D_5D8F5346,Reversal - punch - trent seven,True,184,as_is_own_root,True,,False
+motion_40_A872DF3D_5D8F5546,Reversal - punch - trent seven,True,184,as_is_own_root,True,,False
+motion_40_A872E03D_5D8F5446,Reversal - punch - trent seven,True,159,as_is_own_root,True,,False
+motion_41_451E424A_8FF43441,Reversal - Venom Strike - Left,True,211,as_is_own_root,True,,False
+motion_41_8FF43541_451E414A,Reversal - Venom Strike - Left,True,269,as_is_own_root,True,,False
+motion_135_5CE51589_CF0A6B90,Grab Reversal - Rope Stunned,True,297,defender_at_attacker_j_opponent_frame0_yaw,False,pelvis_penetration,False
+motion_135_65F7CA89_C5F7B690,Grab Reversal - Rope Stunned,True,386,defender_at_attacker_j_opponent_frame0_yaw,False,pelvis_penetration,False
+motion_4832_4BBFB12F_single,Reach Reversal,False,222,single_actor,True,,False
+motion_18164_2CF62129_78B1E911,Reversal - Bro-Ton,True,356,as_is_own_root,True,,False
+motion_18164_78AE6311_single,Reversal - Bro-Ton,False,193,single_actor,True,,False
+motion_18164_78CCD911_single,Reversal - Bro-Ton,False,200,single_actor,True,,False

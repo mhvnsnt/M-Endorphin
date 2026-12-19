@@ -1,0 +1,16 @@
+key,name,motion,cat_map_derived_UNVERIFIED,frames,created_status,donor_type,donor_name,fails
+motion_1000_D0724440_068B6028,TBD,1000,unknown,64,FAIL,collapse_stay_down,GTK,aftermath_too_short
+motion_50753_2BACB155_E13DF36D,Tombstone Lungblower,50753,grapple_front,206,FAIL,collapse_stay_down,Brainbuster 5,pelvis_penetration_aftermath
+motion_50802_04ACFC38_3AC6181F,Gorilla Press/Moonsault Combo,50802,grapple_front,745,FAIL,delayed_getup,Fisherman Suplex 1,pelvis_penetration_aftermath
+motion_50857_F712F1B9_5712DFBF,Styles Clash 1,50857,grapple_front,232,FAIL,delayed_getup,May Day,pelvis_penetration_aftermath;below_floor
+motion_50897_D802D320_386FBF26,Spinebuster 15,50897,corner,297,FAIL,collapse_stay_down,Fireman's Carry Cutter,below_floor
+motion_50969_94A7666B_8A58A251,Sit-Out Piledriver 2,50969,grapple_front,481,FAIL,both_down_layout,Sit-Out Powerbomb 3,pelvis_penetration_aftermath
+motion_33012_AF702E6D_E3D5CC55,Low-Angle Crossbody,33012,grapple_front,217,FAIL,both_down_layout,Sit-Out Powerbomb 3,pelvis_penetration_aftermath
+motion_33035_254FEACE_F15063E7,Hurricanrana Driver,33035,grapple_front,381,FAIL,both_down_layout,Swinging Leghook Slam,below_floor
+motion_33047_A1D2A5EE_56969DF7,Kairopractor,33047,grapple_front,331,FAIL,delayed_getup,Jackhammer,pelvis_penetration_aftermath
+motion_50452_377E3A8E_82542E85,Seventh Heaven,50452,corner,384,FAIL,delayed_getup,School Boy Powerbomb 2,pelvis_penetration_aftermath
+motion_50593_C6CE9326_105EA71D,Project Ciampa,50593,corner,492,FAIL,delayed_getup,End of Days 1,pelvis_penetration_aftermath
+motion_50642_F2311A2C_52310633,Attitude Adjustment Piledriver,50642,grapple_front,503,FAIL,pin_cover,Spinebuster 15,pelvis_penetration_aftermath
+motion_50677_DB091FE4_3B75ABEB,Short-Arm Clothesline 2,50677,strike_stand,213,FAIL,collapse_stay_down,Burning Hammer 1,below_floor
+grapple_throw_motion50254_6A0FAF0D,Hip Toss 1,,unknown,156,FAIL,delayed_getup,Sit-Out Last Ride Powerbomb 2,pelvis_penetration_aftermath
+motion_50723_2F14D2D6_64C0EEBE,Triple Clotheslines,50723,strike_stand,527,FAIL,collapse_stay_down,Hangman's Neckbreaker 4,pelvis_penetration_aftermath

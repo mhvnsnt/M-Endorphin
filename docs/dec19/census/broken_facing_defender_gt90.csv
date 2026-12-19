@@ -1,0 +1,307 @@
+key,name,mode,frames,face0_atk,face0_def,sep0,contact_min,setup_verdict,setup_class
+motion_103_9DCFBEA9_6969A2C1,TBD,as_is_own_root,225,5.4,173.8,0.502,0.074,CLEAN,clean_raw_shared_space_no_jopp
+motion_103_9DCFBFA9_6969A1C1,TBD,as_is_own_root,186,5.3,179.5,0.471,0.091,CLEAN,clean_raw_shared_space_no_jopp
+motion_103_9DCFC0A9_6969A4C1,TBD,as_is_own_root,172,5.4,173.8,0.502,0.095,CLEAN,clean_raw_shared_space_no_jopp
+motion_103_9DCFC2A9_6969A6C1,TBD,as_is_own_root,213,5.4,173.7,0.502,0.072,CLEAN,clean_raw_shared_space_no_jopp
+motion_103_9DCFC3A9_6969A5C1,TBD,as_is_own_root,320,7.7,178.7,0.505,0.04,CLEAN,clean_raw_shared_space_no_jopp
+motion_103_9DCFC4A9_6969A8C1,TBD,as_is_own_root,129,5.4,173.7,0.502,0.062,CLEAN,clean_raw_shared_space_no_jopp
+motion_103_9DE748A9_696D28C1,TBD,as_is_own_root,152,5.4,173.8,0.502,0.091,CLEAN,clean_raw_shared_space_no_jopp
+motion_103_9DE74AA9_6970ADC1,TBD,as_is_own_root,72,5.4,173.8,0.502,0.032,CLEAN,clean_raw_shared_space_no_jopp
+motion_103_AFAE09A9_79DFF3C1,TBD,as_is_own_root,239,5.4,173.8,0.502,0.074,CLEAN,clean_raw_shared_space_no_jopp
+motion_103_AFAE0AA9_79DFF2C1,TBD,as_is_own_root,239,5.4,173.8,0.502,0.074,CLEAN,clean_raw_shared_space_no_jopp
+motion_103_AFAE0BA9_79DFF5C1,TBD,as_is_own_root,236,4.0,162.5,0.41,0.11,CLEAN,clean_raw_shared_space_no_jopp
+motion_1220_63031F11_AD71DAFA,TBD,defender_at_attacker_j_opponent_frame0_yaw,211,1.0,173.5,1.865,0.099,CLEAN,clean_recorded_jopp
+motion_1273_BEA1F73B_0910B323,TBD,as_is_own_root,211,14.8,158.7,0.927,0.164,CLEAN,clean_raw_shared_space_no_jopp
+motion_1279_6B723793_209C239C,Double Samoan Drop,defender_at_attacker_j_opponent_frame0_yaw,661,3.0,171.6,1.052,0.032,CLEAN,clean_recorded_jopp
+motion_1281_144674B4_5F8908AB,TBD,as_is_own_root,507,3.9,174.7,0.343,0.106,CLEAN,clean_raw_shared_space_no_jopp
+motion_1281_144677B4_5F8909AB,TBD,as_is_own_root,271,3.9,174.7,0.343,0.105,CLEAN,clean_raw_shared_space_no_jopp
+motion_1284_048B9D4C_BB329755,Spear vs Double Stacked Opp in Corner,as_is_own_root,206,3.9,174.7,0.343,0.076,CLEAN,clean_raw_shared_space_no_jopp
+motion_1285_BA814581_03DADD78,TBD,defender_at_attacker_j_opponent_frame0_yaw,179,11.5,171.1,0.314,0.091,CLEAN,clean_recorded_jopp
+motion_1287_7269AFF4_26B4740C,TBD,as_is_own_root,301,17.9,170.7,0.54,0.11,CLEAN,clean_raw_shared_space_no_jopp
+motion_1293_7C864FC8_E66DA7D9,Double Attitude Adjustment 1,defender_at_attacker_j_opponent_frame0_yaw,631,18.5,177.0,1.28,0.108,CLEAN,clean_recorded_jopp
+motion_1294_A9338FF6_B3EF5411,Double Chokeslam 2,defender_at_attacker_j_opponent_frame0_yaw,471,30.1,165.4,1.364,0.33,CLEAN,clean_recorded_jopp
+motion_1299_3927B188_CF405976,Double Tornado Slam,defender_at_attacker_j_opponent_frame0_yaw,841,3.0,177.5,1.052,0.039,CLEAN,clean_recorded_jopp
+motion_132_3DE78AB6_48A34ED0,Corner Front Breaker - Right Elbow to Head,defender_at_attacker_j_opponent_frame0_yaw,364,28.7,161.6,1.042,0.086,CLEAN,clean_recorded_jopp
+motion_167_D54201A5_1ED2159C,Reposition - Corner Out -> In,as_is_own_root,210,36.1,171.9,0.961,0.053,CLEAN,clean_raw_shared_space_no_jopp
+motion_167_D54202A5_1ED2149C,Reposition - Corner Out -> In,as_is_own_root,401,27.6,177.5,1.072,0.059,CLEAN,clean_raw_shared_space_no_jopp
+motion_50755_2EF296BF_79C8AAB6,Step-Over Heel Kick,defender_at_attacker_j_opponent_frame0_yaw,446,40.3,139.7,1.322,0.074,CLEAN,clean_recorded_jopp
+motion_50767_5A87D403_A4F68FEB,Swinging Knee Lift 2,defender_at_attacker_j_opponent_frame0_yaw,241,40.1,139.9,1.223,0.047,CLEAN,clean_recorded_jopp
+motion_50770_D375FAAD_09221695,Wind-Up Uppercut,defender_at_attacker_j_opponent_frame0_yaw,411,46.8,133.2,1.074,0.13,CLEAN,clean_recorded_jopp
+motion_50772_CEDAB459_2F47A05F,Sit-Out Pendulum Facebuster,defender_at_attacker_j_opponent_frame0_yaw,461,18.2,175.8,0.957,0.025,CLEAN,clean_recorded_jopp
+motion_50774_71EFD443_BDA5102B,Fireman's Carry Roundhouse Kick,defender_at_attacker_j_opponent_frame0_yaw,361,35.1,154.4,0.86,0.083,CLEAN,clean_recorded_jopp
+motion_50783_BE95C4AD_73BFB0B6,Chop Combination,defender_at_attacker_j_opponent_frame0_yaw,441,44.5,135.6,1.274,0.022,CLEAN,clean_recorded_jopp
+motion_50789_11C58455_5C34403D,Victory Roll Jumping Foot Stomp 2 ,defender_at_attacker_j_opponent_frame0_yaw,381,9.8,170.7,1.433,0.266,CLEAN,clean_recorded_jopp
+motion_50795_41673711_F624A31A,Pop-Up KO ,defender_at_attacker_j_opponent_frame0_yaw,489,49.7,142.0,1.231,0.065,CLEAN,clean_recorded_jopp
+motion_50797_F96A8B84_03B94F9E,Euro Uppercut Combo,defender_at_attacker_j_opponent_frame0_yaw,416,43.8,142.8,1.295,0.021,CLEAN,clean_recorded_jopp
+motion_50800_031A13CE_63869FD4,Fire Driver,defender_at_attacker_j_opponent_frame0_yaw,586,17.2,160.2,1.171,0.028,CLEAN,clean_recorded_jopp
+motion_50804_07F364A2_A85AB0AA,Arm Wringer/Kick Combo,defender_at_attacker_j_opponent_frame0_yaw,630,37.9,171.5,1.2,0.443,BROKEN_FIXABLE,broken_jopp_yaw_double_applied_translation_only_fixes
+motion_50807_1A2B33FC_E4121815,Falling Powerbomb,defender_at_attacker_j_opponent_frame0_yaw,467,21.7,156.4,1.016,0.007,CLEAN,clean_recorded_jopp
+motion_50809_665D2BD4_AFED3FCB,Empress Combination 1,defender_at_attacker_j_opponent_frame0_yaw,457,39.8,140.3,1.335,0.013,CLEAN,clean_recorded_jopp
+motion_50812_AAC00FEC_F59603E3,Razor's Edge 2,defender_at_attacker_j_opponent_frame0_yaw,528,25.7,151.3,1.052,0.046,CLEAN,clean_recorded_jopp
+motion_50813_E11D60A7_96476CB0,Feint Spinning Heel Kick,defender_at_attacker_j_opponent_frame0_yaw,218,39.3,140.6,1.527,0.107,CLEAN,clean_recorded_jopp
+motion_50814_F82E80D6_C3C864EE,Knee Lift/Axe Kick Combo,defender_at_attacker_j_opponent_frame0_yaw,396,43.7,176.5,0.982,0.254,CLEAN,clean_recorded_jopp
+motion_50815_2A8C77D1_203DB3B7,Front Thrust Kick 1,defender_at_attacker_j_opponent_frame0_yaw,281,37.2,158.6,1.605,0.034,CLEAN,clean_recorded_jopp
+motion_50818_4CFAD8C2_57499CDC,Thump,defender_at_attacker_j_opponent_frame0_yaw,556,49.0,146.2,1.229,0.043,CLEAN,clean_recorded_jopp
+motion_50831_3616B29C_EAD41EA5,Headlock Eye Poke,defender_at_attacker_j_opponent_frame0_yaw,338,42.5,153.8,1.051,0.034,CLEAN,clean_recorded_jopp
+motion_50832_0292AA4A_0CE16E65,Swinging Side Slam 4,defender_at_attacker_j_opponent_frame0_yaw,402,44.2,139.7,1.034,0.02,CLEAN,clean_recorded_jopp
+motion_50836_62C3F2CB_170EB6E2,Pumphandle Suplex 4,defender_at_attacker_j_opponent_frame0_yaw,307,41.5,154.3,1.239,0.091,CLEAN,clean_recorded_jopp
+motion_50841_955F6C79_E0358070,Hair Whip 2,defender_at_attacker_j_opponent_frame0_yaw,194,52.1,111.6,1.248,0.251,CLEAN,clean_recorded_jopp
+motion_50847_47AAC827_9219840F,Scoop Slam/Leg Drop,defender_at_attacker_j_opponent_frame0_yaw,697,43.2,152.2,1.334,0.387,BROKEN_FIXABLE,broken_jopp_yaw_double_applied_translation_only_fixes
+motion_50851_35C727C8_01CE0BE1,Shotgun Dropkick Combo,defender_at_attacker_j_opponent_frame0_yaw,536,30.3,146.2,1.025,0.225,CLEAN,clean_recorded_jopp
+motion_50853_FD32C58C_B25CB195,Headbutt 6,defender_at_attacker_j_opponent_frame0_yaw,241,44.8,135.2,1.191,0.004,CLEAN,clean_recorded_jopp
+motion_50858_75CA0C25_3FB0F03E,Pumphandle Slam 2,defender_at_attacker_j_opponent_frame0_yaw,421,49.7,160.8,1.104,0.035,CLEAN,clean_recorded_jopp
+motion_50864_862B4FFA_7BDC8BE0,Marching Suplex,defender_at_attacker_j_opponent_frame0_yaw,690,38.8,126.0,1.08,0.058,CLEAN,clean_recorded_jopp
+motion_50881_1145318C_5C87C583,Powerbomb H-Bomb 1,defender_at_attacker_j_opponent_frame0_yaw,407,31.2,148.8,1.466,0.063,CLEAN,clean_recorded_jopp
+motion_50895_DC9E1974_124A355C,Spinning Fisherman Driver,defender_at_attacker_j_opponent_frame0_yaw,448,26.8,162.9,0.942,0.014,CLEAN,clean_recorded_jopp
+motion_50909_DAA62AB9_8FD036C2,Knee Lift / Poison Rana,defender_at_attacker_j_opponent_frame0_yaw,346,26.7,157.9,1.401,0.041,CLEAN,clean_recorded_jopp
+motion_50915_68BC10E3_330FF4FC,Leg Pick & Leg Drop 1,defender_at_attacker_j_opponent_frame0_yaw,397,47.3,132.7,1.203,0.029,CLEAN,clean_recorded_jopp
+motion_50923_210F5E71_D6396C7A,Inverted Atomic Drop 1,defender_at_attacker_j_opponent_frame0_yaw,369,9.2,176.5,1.041,0.032,CLEAN,clean_recorded_jopp
+motion_50923_210F5F71_D6396B7A,Inverted Atomic Drop 1,defender_at_attacker_j_opponent_frame0_yaw,421,9.2,176.5,1.041,0.031,CLEAN,clean_recorded_jopp
+motion_50926_368D9735_9625CB2D,Arm Wrench Dropkick,defender_at_attacker_j_opponent_frame0_yaw,332,9.6,170.3,1.113,0.179,CLEAN,clean_recorded_jopp
+motion_50929_0DD3F42E_C1E8B846,GTS 4,defender_at_attacker_j_opponent_frame0_yaw,191,136.8,160.9,0.728,0.084,CLEAN,clean_recorded_jopp
+motion_50929_C203C846_0DB9042E,GTS 4,defender_at_attacker_j_opponent_frame0_yaw,436,42.9,139.8,1.297,0.034,CLEAN,clean_recorded_jopp
+motion_50932_F2DF5F82_27457B69,Combination 8,defender_at_attacker_j_opponent_frame0_yaw,489,38.7,147.1,1.085,0.189,CLEAN,clean_recorded_jopp
+motion_50934_F5C7C5D6_962F11DF,Emerald Flowsion,defender_at_attacker_j_opponent_frame0_yaw,366,22.9,173.3,0.989,0.019,CLEAN,clean_recorded_jopp
+motion_50940_CCF54920_2C8DFD18,Irish Curse Trifecta,defender_at_attacker_j_opponent_frame0_yaw,961,8.6,178.0,0.895,0.039,CLEAN,clean_recorded_jopp
+motion_50959_E88BAFB4_F2DA73CE,Snapmare & Corkscrew Roundhouse,defender_at_attacker_j_opponent_frame0_yaw,337,44.2,135.8,1.154,0.212,CLEAN,clean_recorded_jopp
+motion_50962_B8A92FC5_583C43BF,Snapmare & Hesitation Dropkick 1,defender_at_attacker_j_opponent_frame0_yaw,390,43.9,143.1,1.322,0.023,CLEAN,clean_recorded_jopp
+motion_50965_E82DBE57_322FFA3F,TKO 1,defender_at_attacker_j_opponent_frame0_yaw,344,28.0,159.4,0.928,0.009,CLEAN,clean_recorded_jopp
+motion_50971_D5516B42_20277F39,Tripleta,defender_at_attacker_j_opponent_frame0_yaw,1056,46.3,141.4,1.308,0.03,CLEAN,clean_recorded_jopp
+motion_50972_104A2252_44433E39,Eat Defeat 1,defender_at_attacker_j_opponent_frame0_yaw,328,24.8,157.2,1.368,0.027,CLEAN,clean_recorded_jopp
+motion_50978_720E533C_12759F44,Sit-Out Powerbomb 4,defender_at_attacker_j_opponent_frame0_yaw,526,2.9,173.5,0.935,0.304,CLEAN,clean_recorded_jopp
+motion_50979_26EE4280_8686F678,Suplex Toss 2,defender_at_attacker_j_opponent_frame0_yaw,437,46.0,137.1,1.357,0.263,CLEAN,clean_recorded_jopp
+motion_50986_AB0BBF1D_76A5A336,Fisherman Neckbreaker 2,defender_at_attacker_j_opponent_frame0_yaw,719,2.1,176.6,1.112,0.023,CLEAN,clean_recorded_jopp
+motion_628_CC19E2DE_15A9F6D5,TBD,as_is_own_root,198,17.9,149.9,1.108,0.078,CLEAN,clean_raw_shared_space_no_jopp
+motion_900_94A19802_F50E8409,TBD,as_is_own_root,65,4.7,175.9,0.813,0.011,CLEAN,clean_raw_shared_space_no_jopp
+motion_1902_E4C03643_3003283A,TBD,as_is_own_root,227,0.4,167.1,0.466,0.042,CLEAN,clean_raw_shared_space_no_jopp
+motion_1902_F532FD43_4016893A,TBD,as_is_own_root,141,0.4,167.1,0.466,0.1,CLEAN,clean_raw_shared_space_no_jopp
+motion_1902_F5330043_40168A3A,TBD,as_is_own_root,331,0.4,167.1,0.466,0.056,CLEAN,clean_raw_shared_space_no_jopp
+motion_1902_F5330143_40168D3A,TBD,as_is_own_root,461,0.4,167.1,0.466,0.056,CLEAN,clean_raw_shared_space_no_jopp
+motion_1902_F5368343_4013033A,TBD,as_is_own_root,341,0.4,167.1,0.466,0.071,CLEAN,clean_raw_shared_space_no_jopp
+motion_1902_F53CEF43_400C773A,TBD,as_is_own_root,459,0.4,167.1,0.466,0.085,CLEAN,clean_raw_shared_space_no_jopp
+motion_1911_AF4ED62B_F8D76022,TBD,as_is_own_root,201,5.4,173.8,0.502,0.006,CLEAN,clean_raw_shared_space_no_jopp
+motion_1911_BFBE1E2B_0AA1A822,TBD,as_is_own_root,401,5.4,173.8,0.502,0.072,CLEAN,clean_raw_shared_space_no_jopp
+motion_1911_BFC1212B_0A9E2122,TBD,as_is_own_root,231,11.0,179.4,0.493,0.069,CLEAN,clean_raw_shared_space_no_jopp
+motion_1911_BFC4A82B_0A9A9A22,TBD,as_is_own_root,42,2.5,163.2,0.835,0.037,CLEAN,clean_raw_shared_space_no_jopp
+motion_1911_BFC80C2B_0A971622,TBD,as_is_own_root,239,5.4,173.8,0.502,0.069,CLEAN,clean_raw_shared_space_no_jopp
+motion_1911_BFC80D2B_0A971722,TBD,as_is_own_root,239,4.9,174.2,0.509,0.073,CLEAN,clean_raw_shared_space_no_jopp
+motion_1911_BFC80F2B_0A971522,TBD,as_is_own_root,239,5.9,173.3,0.495,0.066,CLEAN,clean_raw_shared_space_no_jopp
+motion_1911_BFC8102B_0A971A22,TBD,as_is_own_root,121,11.0,179.4,0.493,0.095,CLEAN,clean_raw_shared_space_no_jopp
+motion_1911_BFD5A52B_0AA4AD22,TBD,as_is_own_root,246,5.4,173.8,0.502,0.028,CLEAN,clean_raw_shared_space_no_jopp
+motion_1911_C8D7BE2B_01F48822,TBD,as_is_own_root,231,5.4,173.8,0.502,0.095,CLEAN,clean_raw_shared_space_no_jopp
+motion_1911_C8E1D02B_01EA7622,TBD,as_is_own_root,190,5.4,173.8,0.502,0.035,CLEAN,clean_raw_shared_space_no_jopp
+motion_226_02ACB852_CD009A6A,TBD,as_is_own_root,261,20.1,179.9,0.636,0.033,CLEAN,clean_raw_shared_space_no_jopp
+motion_33004_FA62CD49_1907B164,Triple Hip Attack,defender_at_attacker_j_opponent_frame0_yaw,881,26.8,173.1,1.414,0.428,BROKEN_FIXABLE,broken_wrong_jopp_direction_alt_direction_fixes
+motion_33005_2B0E4445_757D002D,Snapmare & Big Boot,defender_at_attacker_j_opponent_frame0_yaw,146,2.1,179.1,1.16,0.112,CLEAN,clean_recorded_jopp
+motion_33007_3E3D7ADC_DEA548E4,Knee Trembler - Reversal,defender_at_attacker_j_opponent_frame0_yaw,87,37.8,140.7,1.347,0.058,CLEAN,clean_recorded_jopp
+motion_33013_B90DAAB4_83618ECC,Marti-Knees,as_is_own_root,210,3.6,172.3,1.238,0.163,CLEAN,clean_raw_shared_space_no_jopp
+motion_33013_B92C38B4_834310CC,Marti-Knees,as_is_own_root,311,7.7,174.3,0.733,0.367,UNRESOLVED,unresolved_no_contact_gt035
+motion_33018_463753C5_FAF4BFCE,Spike DDT 1,defender_at_attacker_j_opponent_frame0_yaw,90,0.5,179.5,0.984,0.108,CLEAN,clean_recorded_jopp
+motion_33018_463E3FC5_FAEDB3CE,Spike DDT 1,defender_at_attacker_j_opponent_frame0_yaw,903,14.5,164.4,0.746,0.246,CLEAN,clean_recorded_jopp
+motion_33021_E601746F_86018668,Running Knee Lift/Lariat Combo,defender_at_attacker_j_opponent_frame0_yaw,85,45.5,141.2,1.248,0.664,BROKEN_FIXABLE,broken_jopp_yaw_double_applied_translation_only_fixes
+motion_33025_46842BEF_91903FE6,Kinshasa 1,as_is_own_root,226,78.0,124.9,0.751,0.041,CLEAN,clean_raw_shared_space_no_jopp
+motion_33037_37273F7B_37273E7B,Snapmare & Single Leg Dropkick 2,as_is_own_root,203,1.6,166.4,0.951,0.113,CLEAN,clean_raw_shared_space_no_jopp
+motion_33042_CBAA03B3_168017AA,Forearm/Basement Haymaker,defender_at_attacker_j_opponent_frame0_yaw,195,11.8,173.5,0.886,0.114,CLEAN,clean_recorded_jopp
+motion_33042_CBAA06B3_CBA9FCB3,Forearm/Basement Haymaker,defender_at_attacker_j_opponent_frame0_yaw,121,160.1,160.1,0.85,0.156,CLEAN,clean_recorded_jopp
+motion_33042_CBAD89B3_CBAD88B3,Forearm/Basement Haymaker,defender_at_attacker_j_opponent_frame0_yaw,201,2.6,147.0,1.496,0.95,UNRESOLVED,unresolved_no_contact_gt035
+motion_33057_3788439A_41D707B4,Slam Dunk - Rebound Sync,defender_at_attacker_j_opponent_frame0_yaw,102,40.2,139.8,1.352,0.276,CLEAN,clean_recorded_jopp
+motion_33057_3788449A_41D706B4,Slam Dunk - Rebound Sync,defender_at_attacker_j_opponent_frame0_yaw,106,40.2,139.8,1.352,0.276,CLEAN,clean_recorded_jopp
+motion_33057_378F4F9A_41D07BB4,Slam Dunk - Rebound Sync,defender_at_attacker_j_opponent_frame0_yaw,391,38.3,141.7,1.442,0.02,CLEAN,clean_recorded_jopp
+motion_33060_89A4330B_E8FFDB03,Reigns' Island Combo,defender_at_attacker_j_opponent_frame0_yaw,230,47.7,176.1,1.514,0.077,CLEAN,clean_recorded_jopp
+motion_33070_95416CB1_769C8B96,Big Boot/Senton Combo,defender_at_attacker_j_opponent_frame0_yaw,86,41.1,165.6,0.772,0.016,CLEAN,clean_recorded_jopp
+motion_42551_9FDE3677_9FE52777,RVD Comeback,as_is_own_root,151,39.7,172.2,1.191,0.041,CLEAN,clean_raw_shared_space_no_jopp
+motion_42557_97B0D663_8CFC1E49,Running European Uppercut 2,defender_at_attacker_j_opponent_frame0_yaw,191,78.2,176.5,1.377,0.025,CLEAN,clean_recorded_jopp
+motion_42561_C7B18AC4_290AB4BC,Finn Comeback 1,defender_at_attacker_j_opponent_frame0_yaw,246,57.6,138.0,1.692,0.03,CLEAN,clean_recorded_jopp
+motion_42561_C7BB7FC4_290027BC,Finn Comeback 1,defender_at_attacker_j_opponent_frame0_yaw,131,25.1,159.4,2.412,0.011,CLEAN,clean_recorded_jopp
+motion_42562_02AD47D3_F86515B9,Finn Comeback 2,defender_at_attacker_j_opponent_frame0_yaw,191,27.3,168.3,1.967,0.024,CLEAN,clean_recorded_jopp
+motion_42562_02AD4AD3_F86512B9,Finn Comeback 2,defender_at_attacker_j_opponent_frame0_yaw,111,19.6,163.3,1.199,0.052,CLEAN,clean_recorded_jopp
+motion_42572_00385FC7_5FCA87BE,Running Knee Lift 3,defender_at_attacker_j_opponent_frame0_yaw,222,14.8,150.2,0.788,0.032,CLEAN,clean_recorded_jopp
+motion_42574_C73F6F75_C73BEC75,Lunatic Comeback,as_is_own_root,271,12.0,172.4,0.334,0.136,CLEAN,clean_raw_shared_space_no_jopp
+motion_42575_27BA9EFD_F34E0116,Apollo Comeback,defender_at_attacker_j_opponent_frame0_yaw,401,178.0,95.8,1.375,0.035,CLEAN,clean_recorded_jopp
+motion_42579_E7DA5398_1D8D5B80,Lass Kicker Comeback,defender_at_attacker_j_opponent_frame0_yaw,497,42.2,136.6,2.488,0.045,CLEAN,clean_recorded_jopp
+motion_42584_83597C27_4EECD43F,Jumping Knee Strike 4,defender_at_attacker_j_opponent_frame0_yaw,147,170.1,110.2,1.104,0.469,UNRESOLVED,unresolved_no_contact_gt035
+motion_42588_43792BC1_792C33A9,Corkscrew Shoulder Block,defender_at_attacker_j_opponent_frame0_yaw,194,11.7,166.3,1.166,0.009,CLEAN,clean_recorded_jopp
+motion_42596_9136324C_457A6A64,Spear 4,defender_at_attacker_j_opponent_frame0_yaw,154,26.8,164.1,1.116,0.032,CLEAN,clean_recorded_jopp
+motion_42602_C2BDE237_8E513A50,Clothesline 18,defender_at_attacker_j_opponent_frame0_yaw,206,38.2,158.0,0.757,0.112,CLEAN,clean_recorded_jopp
+motion_42613_3E7B7F4B_895F0B42,Generic Comeback 3,defender_at_attacker_j_opponent_frame0_yaw,227,40.7,134.1,1.106,0.111,CLEAN,clean_recorded_jopp
+motion_42613_3E7E884B_895B8242,Generic Comeback 3,defender_at_attacker_j_opponent_frame0_yaw,94,16.6,156.5,1.462,0.109,CLEAN,clean_recorded_jopp
+motion_42613_3E820B4B_89547942,Generic Comeback 3,defender_at_attacker_j_opponent_frame0_yaw,128,32.1,146.5,1.552,0.153,CLEAN,clean_recorded_jopp
+motion_42617_E9F241C2_88AD99CB,Rolling Wheel Kick 1,defender_at_attacker_j_opponent_frame0_yaw,181,95.1,144.3,1.029,0.019,CLEAN,clean_recorded_jopp
+motion_42620_07295E1B_11DE1635,Clothesline 22,defender_at_attacker_j_opponent_frame0_yaw,143,86.5,148.9,0.885,0.203,CLEAN,clean_recorded_jopp
+motion_42621_39EDC917_6DED50FE,Left Arm Clothesline 4,defender_at_attacker_j_opponent_frame0_yaw,223,11.6,159.8,1.94,0.059,CLEAN,clean_recorded_jopp
+motion_42623_355262C2_EA835ACB,Rolling Clothesline,defender_at_attacker_j_opponent_frame0_yaw,147,35.4,162.7,1.079,0.062,CLEAN,clean_recorded_jopp
+motion_42626_FA22AD34_43ABB52B,Calf Kick 2,defender_at_attacker_j_opponent_frame0_yaw,183,1.7,155.0,1.466,0.049,CLEAN,clean_recorded_jopp
+motion_42628_ADD5455B_77EC1D74,Pump Kick 3,defender_at_attacker_j_opponent_frame0_yaw,116,39.5,140.8,3.109,0.043,CLEAN,clean_recorded_jopp
+motion_42630_FFF870AA_B4F2E8B3,Running Superkick 2,defender_at_attacker_j_opponent_frame0_yaw,322,63.0,172.0,2.109,0.045,CLEAN,clean_recorded_jopp
+motion_42650_9D756EC9_E7EAB6B1,Hex Effect,defender_at_attacker_j_opponent_frame0_yaw,336,26.9,121.9,1.117,0.119,CLEAN,clean_recorded_jopp
+motion_50377_995422AE_FA9FD6A6,Belly-to-Belly Suplex 9,defender_at_attacker_j_opponent_frame0_yaw,359,53.4,126.6,1.331,0.117,CLEAN,clean_recorded_jopp
+motion_50385_5B176775_256B4B8D,The Devil Inside 1,defender_at_attacker_j_opponent_frame0_yaw,443,31.7,145.0,1.115,0.042,CLEAN,clean_recorded_jopp
+motion_50393_5D584C0F_67A71029,Knee Strikes & Roundhouse Kick,defender_at_attacker_j_opponent_frame0_yaw,403,40.1,139.9,1.393,0.013,CLEAN,clean_recorded_jopp
+motion_50397_BD2B927A_73295691,Butterfly Powerbomb 2,defender_at_attacker_j_opponent_frame0_yaw,498,44.8,135.2,1.211,0.056,CLEAN,clean_recorded_jopp
+motion_50403_264BFD6F_3107C18A,Jackknife Powerbomb 1,defender_at_attacker_j_opponent_frame0_yaw,500,25.6,179.4,1.49,0.036,CLEAN,clean_recorded_jopp
+motion_50404_49084599_A90831A0,Sliding Lariat,defender_at_attacker_j_opponent_frame0_yaw,688,49.0,131.0,2.012,0.128,CLEAN,clean_recorded_jopp
+motion_50411_8BD82147_6CC6BD2C,Slingshot Backbreaker 3,defender_at_attacker_j_opponent_frame0_yaw,441,51.8,139.3,1.168,0.078,CLEAN,clean_recorded_jopp
+motion_50412_017661DF_A10975D8,High Cross,defender_at_attacker_j_opponent_frame0_yaw,486,23.3,176.9,0.963,0.098,CLEAN,clean_recorded_jopp
+motion_50413_33D458DB_E8FE44E3,Military Press Powerslam 1,defender_at_attacker_j_opponent_frame0_yaw,592,39.6,140.7,1.337,0.077,CLEAN,clean_recorded_jopp
+motion_50422_C57B69B3_7AA575BC,Butterfly Backbreaker 2,defender_at_attacker_j_opponent_frame0_yaw,706,49.7,130.3,1.238,0.27,CLEAN,clean_recorded_jopp
+motion_50424_12E9FA9D_5D58B685,Rapid Bionic Elbows,defender_at_attacker_j_opponent_frame0_yaw,573,44.5,135.5,1.453,0.05,CLEAN,clean_recorded_jopp
+motion_50426_26193233_C4CD7E3C,RKO 1,defender_at_attacker_j_opponent_frame0_yaw,209,33.4,143.4,1.422,0.082,CLEAN,clean_recorded_jopp
+motion_50428_666FD289_B2250E71,Pumphandle Powerslam 1,defender_at_attacker_j_opponent_frame0_yaw,526,6.8,173.2,1.485,0.462,BROKEN_FIXABLE,broken_jopp_yaw_double_applied_translation_only_fixes
+motion_50430_755B2C31_15C27A3A,Basement Splash,defender_at_attacker_j_opponent_frame0_yaw,206,38.9,144.3,0.966,0.005,CLEAN,clean_recorded_jopp
+motion_50433_94229787_49B3DC9F,Snapmare & Penalty Kick 3,defender_at_attacker_j_opponent_frame0_yaw,236,41.8,139.0,1.463,0.02,CLEAN,clean_recorded_jopp
+motion_50435_00444375_B56E4F7E,Gorilla Press Slam 3,defender_at_attacker_j_opponent_frame0_yaw,441,50.3,134.0,1.344,0.284,CLEAN,clean_recorded_jopp
+motion_50436_0D281B26_D77BFF3E,Cactus Driver,defender_at_attacker_j_opponent_frame0_yaw,401,25.0,179.1,0.868,0.401,BROKEN_FIXABLE,broken_jopp_yaw_double_applied_translation_only_fixes
+motion_50439_F6841AF8_ABAE0700,Multiple Powerbombs,defender_at_attacker_j_opponent_frame0_yaw,765,37.5,140.0,1.493,0.021,CLEAN,clean_recorded_jopp
+motion_50440_3312B188_E83CBD91,Jumping Armbreaker,defender_at_attacker_j_opponent_frame0_yaw,224,45.3,126.9,1.393,0.082,CLEAN,clean_recorded_jopp
+motion_50448_CCC23834_8332243D,Falcon Arrow 4,defender_at_attacker_j_opponent_frame0_yaw,401,41.4,147.1,1.1,0.21,CLEAN,clean_recorded_jopp
+motion_50450_7C1460E5_466844FD,Perfect-Plex,defender_at_attacker_j_opponent_frame0_yaw,631,46.2,123.2,1.156,0.276,CLEAN,clean_recorded_jopp
+motion_50454_8641A962_51DC0D7B,European Uppercut 7 ,defender_at_attacker_j_opponent_frame0_yaw,334,45.8,134.2,1.308,0.094,CLEAN,clean_recorded_jopp
+motion_50458_D5BA09A4_E008CDBF,Chokeslam 9 2,defender_at_attacker_j_opponent_frame0_yaw,382,59.7,120.3,1.231,0.057,CLEAN,clean_recorded_jopp
+motion_50459_0AD0FA60_56863648,Belly-to-Belly Suplex 11,defender_at_attacker_j_opponent_frame0_yaw,441,45.4,134.6,1.23,0.285,CLEAN,clean_recorded_jopp
+motion_50461_BD698B7A_DC0E6F95,Neckbreaker 5,defender_at_attacker_j_opponent_frame0_yaw,264,42.0,135.0,1.375,0.308,CLEAN,clean_recorded_jopp
+motion_50463_19BC5708_BA23A310,Diamond Cutter 1,defender_at_attacker_j_opponent_frame0_yaw,556,40.6,146.8,1.251,0.061,CLEAN,clean_recorded_jopp
+motion_50468_D2242720_9C780B38,Snapmare & Fist Drop,defender_at_attacker_j_opponent_frame0_yaw,486,47.1,149.5,1.375,0.246,CLEAN,clean_recorded_jopp
+motion_50472_E40ED4EF_99A01907,Cemetery Drive ,defender_at_attacker_j_opponent_frame0_yaw,561,48.5,131.5,1.282,0.07,CLEAN,clean_recorded_jopp
+motion_50488_06C90AA3_6735F6A9,Sit-Out Powerbomb 1,defender_at_attacker_j_opponent_frame0_yaw,508,4.4,175.6,1.483,0.04,CLEAN,clean_recorded_jopp
+motion_50490_61CAB351_806F976C,Back Stabber 3 ,defender_at_attacker_j_opponent_frame0_yaw,597,49.5,130.5,1.411,0.36,BROKEN_FIXABLE,broken_jopp_yaw_double_applied_translation_only_fixes
+motion_50492_5E84CAE7_BE1D7EDF,Samoan Driver 1,defender_at_attacker_j_opponent_frame0_yaw,536,4.4,175.6,1.483,0.056,CLEAN,clean_recorded_jopp
+motion_50493_A5A561E4_460D2DEC,Dance Appealing Punch 1,defender_at_attacker_j_opponent_frame0_yaw,196,40.1,139.9,1.411,0.042,CLEAN,clean_recorded_jopp
+motion_50495_A10A7B8F_82659774,World's Strongest Slam,defender_at_attacker_j_opponent_frame0_yaw,651,44.0,113.5,1.087,0.061,CLEAN,clean_recorded_jopp
+motion_50497_49069323_FE309F2C,Bulldog 1,defender_at_attacker_j_opponent_frame0_yaw,292,2.6,175.5,1.483,0.062,CLEAN,clean_recorded_jopp
+motion_50498_1BD21E18_111659FE,F-10 2,defender_at_attacker_j_opponent_frame0_yaw,696,44.8,125.9,1.295,0.201,CLEAN,clean_recorded_jopp
+motion_50507_983A2AAB_CE534693,Nattie by Nature,defender_at_attacker_j_opponent_frame0_yaw,312,36.7,178.8,1.143,0.035,CLEAN,clean_recorded_jopp
+motion_50518_FCD2D155_F2170D3A,Facelock Knee Smash,defender_at_attacker_j_opponent_frame0_yaw,277,4.4,175.6,1.483,0.476,BROKEN_FIXABLE,broken_jopp_yaw_double_applied_translation_only_fixes
+motion_50519_CA07DA59_7F991E71,CX '02,defender_at_attacker_j_opponent_frame0_yaw,694,2.2,169.2,1.082,0.028,CLEAN,clean_recorded_jopp
+motion_50529_2166110D_6BD4CCF6,Headbutt 15,defender_at_attacker_j_opponent_frame0_yaw,311,41.5,121.1,1.383,0.38,BROKEN_FIXABLE,broken_wrong_jopp_direction_alt_direction_fixes
+motion_50530_3CFC77A1_F22663AA,Fury Punch,defender_at_attacker_j_opponent_frame0_yaw,139,4.4,175.6,1.484,0.086,CLEAN,clean_recorded_jopp
+motion_50537_090B183C_1359DC56,Elbow Breaker,defender_at_attacker_j_opponent_frame0_yaw,663,36.9,143.5,1.297,0.351,BROKEN_FIXABLE,broken_jopp_yaw_double_applied_translation_only_fixes
+motion_50538_A35BEEE0_43C33AE8,Penta Driver 1,defender_at_attacker_j_opponent_frame0_yaw,591,41.7,124.3,1.314,0.227,CLEAN,clean_recorded_jopp
+motion_50539_B0F857E6_12440BDE,Body Slam & Splash - Reversal,defender_at_attacker_j_opponent_frame0_yaw,351,40.5,139.5,1.151,0.041,CLEAN,clean_recorded_jopp
+motion_50541_57845C0A_B7844810,Juggernaut Slam ,defender_at_attacker_j_opponent_frame0_yaw,481,49.1,126.9,1.273,0.066,CLEAN,clean_recorded_jopp
+motion_50547_623F7332_96388F1A,Juggernaut Driver,defender_at_attacker_j_opponent_frame0_yaw,592,34.5,137.2,1.426,0.214,CLEAN,clean_recorded_jopp
+motion_50550_88767B01_7E27B6E7,Fallaway Slam 3,defender_at_attacker_j_opponent_frame0_yaw,416,4.4,175.6,1.483,0.529,BROKEN_FIXABLE,broken_jopp_yaw_double_applied_translation_only_fixes
+motion_50551_52198A46_1C006E5F,Overhand Brain Chop 2 ,defender_at_attacker_j_opponent_frame0_yaw,415,34.5,149.5,1.349,0.03,CLEAN,clean_recorded_jopp
+motion_50555_F6CFB970_C2D69D88,Jumping DDT 2,defender_at_attacker_j_opponent_frame0_yaw,208,1.6,175.5,1.025,0.083,CLEAN,clean_recorded_jopp
+motion_50557_08AA131C_53800713,Belly-to-Belly Suplex 12,defender_at_attacker_j_opponent_frame0_yaw,341,47.4,130.2,1.278,0.055,CLEAN,clean_recorded_jopp
+motion_50562_7E77B102_1E0B24FB,Snap Suplex 5 ,defender_at_attacker_j_opponent_frame0_yaw,431,26.0,156.1,1.149,0.443,BROKEN_FIXABLE,broken_wrong_jopp_direction_alt_direction_fixes
+motion_50564_C691AA41_E5368E5C,SVB,defender_at_attacker_j_opponent_frame0_yaw,540,48.7,109.0,1.408,0.029,CLEAN,clean_recorded_jopp
+motion_50565_FC9118E7_46FFD4CF,Forearm Smash 7,defender_at_attacker_j_opponent_frame0_yaw,297,4.4,175.6,1.483,0.024,CLEAN,clean_recorded_jopp
+motion_50566_C34BC1D7_22E475CF,Half Hatch Knee Strikes,defender_at_attacker_j_opponent_frame0_yaw,357,40.0,140.0,0.893,0.051,CLEAN,clean_recorded_jopp
+motion_50568_6E690230_23FA4647,Standing Shiranui 1,defender_at_attacker_j_opponent_frame0_yaw,290,4.4,175.6,1.483,0.005,CLEAN,clean_recorded_jopp
+motion_50569_A133F92B_96783511,Chokeslam 12 3,defender_at_attacker_j_opponent_frame0_yaw,471,43.4,136.6,1.115,0.032,CLEAN,clean_recorded_jopp
+motion_50570_7858A7FB_2D82B404,Shining Wizard 4,defender_at_attacker_j_opponent_frame0_yaw,386,67.6,101.7,1.158,0.251,CLEAN,clean_recorded_jopp
+motion_50571_45FA50FF_90D044F6,Headbutt 14,defender_at_attacker_j_opponent_frame0_yaw,301,42.4,134.9,1.12,0.081,CLEAN,clean_recorded_jopp
+motion_50576_C5C738E4_1035F4CC,Knee Lift 6,defender_at_attacker_j_opponent_frame0_yaw,244,44.0,136.0,1.132,0.06,CLEAN,clean_recorded_jopp
+motion_50583_3EB55F8E_1FA3FB74,Dropkick 11,defender_at_attacker_j_opponent_frame0_yaw,207,45.0,129.4,1.373,0.008,CLEAN,clean_recorded_jopp
+motion_50584_F568EBA0_AA2657A9,Powerbomb Backbreaker,defender_at_attacker_j_opponent_frame0_yaw,479,41.1,158.6,1.271,0.086,CLEAN,clean_recorded_jopp
+motion_50589_47BD16B7_E82462BF,KOD 1,defender_at_attacker_j_opponent_frame0_yaw,444,4.4,175.6,1.483,0.134,CLEAN,clean_recorded_jopp
+motion_50599_19FED2CD_E605B6E6,Sit-Out Piledriver 4,defender_at_attacker_j_opponent_frame0_yaw,611,42.0,138.0,1.137,0.203,CLEAN,clean_recorded_jopp
+motion_50610_E0A70F22_2B7D0319,Wind-Up Punch,defender_at_attacker_j_opponent_frame0_yaw,299,44.1,124.5,1.182,0.535,BROKEN_FIXABLE,broken_jopp_yaw_double_applied_translation_only_fixes
+motion_50616_2F6A7DF5_FB04E20E,Body Scissors 1,defender_at_attacker_j_opponent_frame0_yaw,131,5.5,179.5,1.48,0.08,CLEAN,clean_recorded_jopp
+motion_50627_390D2017_43C8E432,Snapmare & Face Scrape,defender_at_attacker_j_opponent_frame0_yaw,311,48.6,133.7,1.328,0.276,CLEAN,clean_recorded_jopp
+motion_50631_9F2CA217_9470DDFC,Monti-Fisto,defender_at_attacker_j_opponent_frame0_yaw,412,43.4,139.7,1.297,0.053,CLEAN,clean_recorded_jopp
+motion_50633_96924203_F6922E09,Cravate Suplex,defender_at_attacker_j_opponent_frame0_yaw,308,42.8,137.2,1.224,0.251,CLEAN,clean_recorded_jopp
+motion_50634_7E91BDF3_73D5F9D9,Paul-Verizer,defender_at_attacker_j_opponent_frame0_yaw,349,23.1,153.9,0.942,0.267,CLEAN,clean_recorded_jopp
+motion_50641_C4018985_7992CD9D,Standing Ovation,defender_at_attacker_j_opponent_frame0_yaw,482,40.3,158.3,1.095,0.024,CLEAN,clean_recorded_jopp
+motion_50644_363944E6_024028FE,Windmill Gutbuster,defender_at_attacker_j_opponent_frame0_yaw,413,1.2,146.3,1.492,0.053,CLEAN,clean_recorded_jopp
+motion_50653_3500F5DA_15EF91BF,Blue Thunder Bomb,defender_at_attacker_j_opponent_frame0_yaw,429,45.7,150.4,0.98,0.033,CLEAN,clean_recorded_jopp
+motion_50658_4BA51608_ACF0CA00,Bridging Package Powerbomb,defender_at_attacker_j_opponent_frame0_yaw,889,5.4,178.0,1.026,0.228,CLEAN,clean_recorded_jopp
+motion_50658_4BC0A608_ACD5DA00,Bridging Package Powerbomb,defender_at_attacker_j_opponent_frame0_yaw,86,16.3,159.6,0.357,0.042,CLEAN,clean_recorded_jopp
+motion_50659_435CA4AC_E3C3F0B4,Spinning Powerbomb 1,defender_at_attacker_j_opponent_frame0_yaw,479,26.4,175.3,1.053,0.407,BROKEN_FIXABLE,broken_jopp_yaw_double_applied_translation_only_fixes
+motion_50666_A5D2284B_872D4431,Sit-Out Piledriver 6,defender_at_attacker_j_opponent_frame0_yaw,593,42.8,131.5,1.288,0.363,BROKEN_FIXABLE,broken_jopp_yaw_double_applied_translation_only_fixes
+motion_50669_11AFA066_5C85B45D,motion 50669,defender_at_attacker_j_opponent_frame0_yaw,443,39.4,134.7,1.582,0.041,CLEAN,clean_recorded_jopp
+motion_50670_F21A4012_BC01242B,RKO 2,defender_at_attacker_j_opponent_frame0_yaw,244,18.7,165.3,1.471,0.157,CLEAN,clean_recorded_jopp
+motion_50676_A356D13F_EE2CC536,Tombstone Piledriver 3,defender_at_attacker_j_opponent_frame0_yaw,541,6.4,176.6,1.032,0.013,CLEAN,clean_recorded_jopp
+motion_50682_3B8148E1_DBE894E9,Float-Over Snap Suplex,defender_at_attacker_j_opponent_frame0_yaw,361,43.0,137.0,1.592,0.208,CLEAN,clean_recorded_jopp
+motion_50683_F5B52FCF_554DE3C7,Fisherman Driver 2,defender_at_attacker_j_opponent_frame0_yaw,389,47.5,132.5,0.993,0.039,CLEAN,clean_recorded_jopp
+motion_50685_ED1B4FBB_B92233D4,Triple Headbutts,defender_at_attacker_j_opponent_frame0_yaw,654,46.1,130.2,1.464,0.069,CLEAN,clean_recorded_jopp
+motion_50687_FEF5A968_49CB9D5F,Triple Back Elbows,defender_at_attacker_j_opponent_frame0_yaw,576,56.6,143.8,1.227,0.025,CLEAN,clean_recorded_jopp
+motion_50691_4DCFF255_ADCFDE5C,Uranage 7,defender_at_attacker_j_opponent_frame0_yaw,408,40.1,139.9,1.08,0.01,CLEAN,clean_recorded_jopp
+motion_50692_1FA061AE_D531A5C6,European Uppercut 3,defender_at_attacker_j_opponent_frame0_yaw,176,43.0,137.0,1.017,0.141,CLEAN,clean_recorded_jopp
+motion_50694_22E64A18_6DBC5E0F,Forearm Smash 6,defender_at_attacker_j_opponent_frame0_yaw,206,44.3,135.6,1.07,0.041,CLEAN,clean_recorded_jopp
+motion_50695_5943BAD3_0E6DA6DC,Rock Bottom 1,defender_at_attacker_j_opponent_frame0_yaw,421,50.6,153.7,1.583,0.232,CLEAN,clean_recorded_jopp
+motion_50697_5DDF0127_91D81D0F,Suplex City,defender_at_attacker_j_opponent_frame0_yaw,850,26.6,167.7,0.962,0.027,CLEAN,clean_recorded_jopp
+motion_50700_936789E6_5F016DFE,Step Kick 1,defender_at_attacker_j_opponent_frame0_yaw,375,43.8,136.2,1.026,0.032,CLEAN,clean_recorded_jopp
+motion_50704_347CC165_538E2580,Standing Shiranui 3 ,defender_at_attacker_j_opponent_frame0_yaw,281,22.2,164.7,1.089,0.026,CLEAN,clean_recorded_jopp
+motion_50705_7F9C5221_B4026E09,Fisherman Neckbreaker 1,defender_at_attacker_j_opponent_frame0_yaw,343,43.9,136.1,1.212,0.068,CLEAN,clean_recorded_jopp
+motion_50710_A32C6DB2_4393B9BA,School Boy Superkick,defender_at_attacker_j_opponent_frame0_yaw,278,40.7,139.3,1.234,0.05,CLEAN,clean_recorded_jopp
+motion_50711_B7A510EE_580C5CF6,Riptide 2,defender_at_attacker_j_opponent_frame0_yaw,554,38.0,140.9,1.278,0.39,BROKEN_FIXABLE,broken_jopp_yaw_double_applied_translation_only_fixes
+motion_50715_B191D22F_6685BE38,Float-Over Neckbreaker 2,as_is_own_root,146,175.8,133.7,0.907,0.078,CLEAN,clean_raw_shared_space_no_jopp
+motion_50718_3CCCF673_F1F6E27C,Back/Neckbreaker Combo,defender_at_attacker_j_opponent_frame0_yaw,449,15.4,174.0,1.682,0.081,CLEAN,clean_recorded_jopp
+motion_50724_9A85CAF0_E5C85EE8,School Boy Rolling Enzuigiri,defender_at_attacker_j_opponent_frame0_yaw,271,49.0,128.1,1.266,0.058,CLEAN,clean_recorded_jopp
+motion_50727_CD8EAC6C_1943E854,Tombstone Slam 1,defender_at_attacker_j_opponent_frame0_yaw,346,10.6,159.7,0.743,0.035,CLEAN,clean_recorded_jopp
+motion_50732_94D3E1EA_4B43CDF3,Terminating Knee Smash,defender_at_attacker_j_opponent_frame0_yaw,229,52.6,131.7,1.174,0.034,CLEAN,clean_recorded_jopp
+motion_50736_9AF332BE_501D1EC6,Whippersnapper,defender_at_attacker_j_opponent_frame0_yaw,291,13.8,158.8,1.165,0.088,CLEAN,clean_recorded_jopp
+motion_50741_3C7AF22A_867D2E13,Roshambo,defender_at_attacker_j_opponent_frame0_yaw,605,42.0,138.0,1.344,0.022,CLEAN,clean_recorded_jopp
+motion_50744_65E249EF_1BE00E07,Gut Kick & Forearm Smash 1,defender_at_attacker_j_opponent_frame0_yaw,307,51.8,141.8,1.537,0.018,CLEAN,clean_recorded_jopp
+clothesline_motion42556_64EC6B67,Clothesline 14,defender_at_attacker_j_opponent_frame0_yaw_rotated,166,25.4,138.1,0.9,0.078,CLEAN,clean_recorded_jopp
+big_boot_motion42569_26B5202E,Big Boot 10,defender_at_attacker_j_opponent_frame0_yaw_rotated,176,11.5,145.3,1.512,0.017,CLEAN,clean_recorded_jopp
+spear_motion42552_6C613A25,Spear 11,defender_at_attacker_j_opponent_frame0_yaw_rotated,239,17.2,170.3,1.042,0.041,CLEAN,clean_recorded_jopp
+lariat_motion42670_3B39B104,Running Lariat,defender_at_attacker_j_opponent_frame0_yaw_rotated,230,3.4,157.9,0.808,0.048,CLEAN,clean_recorded_jopp
+lariat_motion50577_8F69C829,Short-Arm Lariat 2,attacker_at_defender_j_opponent_frame0_yaw_rotated,321,57.4,127.7,1.049,0.52,BROKEN_FIXABLE,broken_jopp_yaw_double_applied_translation_only_fixes
+reversal_motion42555_3FACEDF6,Reversal - Running Knee Lift 4 / Running Knee Lift 4,defender_at_attacker_j_opponent_frame0_yaw_rotated,226,42.0,138.0,3.357,0.06,CLEAN,clean_recorded_jopp
+grapple_throw_motion50501_A0D48ABF,Suplex 1,attacker_at_defender_j_opponent_frame0_yaw_rotated,401,34.7,147.8,1.274,0.079,CLEAN,clean_recorded_jopp
+reversal_motion135_65F7CA89,Apron Grab Breaker (placeholder) / Grab Reversal - Rope Stunned / Rope Grab,attacker_at_defender_j_opponent_frame0_yaw_rotated,386,39.5,124.9,1.328,0.026,CLEAN,clean_recorded_jopp
+spear_motion1284_A455A245,Spear vs Double Stacked Opp in Corner,defender_at_attacker_j_opponent_frame0_yaw_rotated,198,28.2,179.1,1.11,0.041,CLEAN,clean_recorded_jopp
+reversal_motion40_5D8F5946,Punch reversal - Hogan / Reversal - Venom Strike Payback - Left / Reversal - Venom Strike Payback - Right / Reversal - gutkick - humberto carillo / Reversal - punch - keith lee / Reversal - punch - trent seven,attacker_at_defender_j_opponent_frame0_yaw_rotated,221,20.1,162.7,2.428,1.534,BROKEN_FIXABLE,broken_recorded_jopp_raw_shared_space_fixes
+motion_50049_168BD9F6_6161EDED,Milan Strike 1,defender_at_attacker_j_opponent_frame0_yaw,702,4.2,175.8,1.483,0.327,CLEAN,clean_recorded_jopp
+motion_50310_4BE745E7_AC53D1EE,Fireman's Carry Leg Drop,defender_at_attacker_j_opponent_frame0_yaw,621,44.4,136.8,1.169,0.041,CLEAN,clean_recorded_jopp
+motion_50496_145CC268_B3F03661,Dance Appealing Punch 2,defender_at_attacker_j_opponent_frame0_yaw,466,40.1,139.9,1.431,0.255,CLEAN,clean_recorded_jopp
+motion_50722_F8A90431_ACF3C848,Repeated Headbutts,defender_at_attacker_j_opponent_frame0_yaw,450,36.6,140.3,1.251,0.02,CLEAN,clean_recorded_jopp
+motion_50759_89CFE796_D4A5DB8D,Single Axe/Mongolian Chop Combo,defender_at_attacker_j_opponent_frame0_yaw,411,47.6,128.9,1.178,0.249,CLEAN,clean_recorded_jopp
+motion_50875_738618D3_28B024DC,Double Axe Handle Barrage,defender_at_attacker_j_opponent_frame0_yaw,781,58.5,122.2,1.149,0.249,CLEAN,clean_recorded_jopp
+motion_100_7057E959_CFE2A551,Waist Lock Grab & Lockup (2k22),as_is_own_root,155,46.2,112.4,0.771,0.07,CLEAN,clean_raw_shared_space_no_jopp
+motion_100_80C04659_E204F051,Waist Lock Grab & Lockup (2k22),as_is_own_root,32,49.8,116.3,0.727,0.099,CLEAN,clean_raw_shared_space_no_jopp
+motion_100_E20BF451_80B93259,Waist Lock Grab & Lockup (2k22),as_is_own_root,30,85.3,101.4,0.662,0.083,CLEAN,clean_raw_shared_space_no_jopp
+motion_100_E215E251_80CA3259,Waist Lock Grab & Lockup (2k22),as_is_own_root,76,5.0,171.9,0.521,0.08,CLEAN,clean_raw_shared_space_no_jopp
+motion_100_E215E451_E2196D51,Waist Lock Grab & Lockup (2k22),as_is_own_root,76,2.3,177.1,0.635,0.017,CLEAN,clean_raw_shared_space_no_jopp
+motion_100_F2F31060_F2F30F60,Waist Lock Grab & Lockup (2k22),as_is_own_root,80,3.6,179.8,0.986,0.503,UNRESOLVED,unresolved_no_contact_gt035
+motion_134_30E0D9CE_7A70EDC5,"Apron ""Breaker""",defender_at_attacker_j_opponent_frame0_yaw,296,38.2,175.9,1.3,0.089,CLEAN,clean_recorded_jopp
+motion_800_978D81EE_F725B5E6,Whip to Corner - From Waistlock,defender_at_attacker_j_opponent_frame0_yaw,186,58.8,122.8,1.026,0.272,CLEAN,clean_recorded_jopp
+motion_800_978D82EE_F725B4E6,Whip to Corner - From Waistlock,defender_at_attacker_j_opponent_frame0_yaw,161,58.8,122.8,1.025,0.164,CLEAN,clean_recorded_jopp
+motion_800_978D83EE_F725B7E6,Whip to Corner - From Waistlock,defender_at_attacker_j_opponent_frame0_yaw,121,58.8,122.8,1.026,0.071,CLEAN,clean_recorded_jopp
+motion_800_978D84EE_F725B6E6,Whip to Corner - From Waistlock,defender_at_attacker_j_opponent_frame0_yaw,166,58.8,122.8,1.026,0.188,CLEAN,clean_recorded_jopp
+motion_843_4632C95D_91E80745,Drag to Table Lean,defender_at_attacker_j_opponent_frame0_yaw,143,96.0,137.9,0.798,0.549,UNRESOLVED,unresolved_no_contact_gt035
+motion_1292_49BB58CC_349160BC,Double Cradle Lift Samoan Drop,defender_at_attacker_j_opponent_frame0_yaw,1121,28.5,174.2,1.474,0.25,CLEAN,clean_recorded_jopp
+motion_50012_13E60295_B3E6168F,Payback - Poison Mist - Red Mist,defender_at_attacker_j_opponent_frame0_yaw,471,40.7,139.3,1.612,0.039,CLEAN,clean_recorded_jopp
+motion_50023_AB362318_F63BAB0F,Samoan Spike 1,defender_at_attacker_j_opponent_frame0_yaw,282,0.9,179.2,1.007,0.257,CLEAN,clean_recorded_jopp
+motion_50083_34F9C0EE_540B2509,Drum Roll,defender_at_attacker_j_opponent_frame0_yaw,686,38.1,123.5,1.115,0.026,CLEAN,clean_recorded_jopp
+motion_50102_6E0A6791_385E4BAA,Back Wheel Trip,defender_at_attacker_j_opponent_frame0_yaw,168,2.4,175.7,1.012,0.026,CLEAN,clean_recorded_jopp
+motion_50106_7837B00F_43D21427,Deadlift German Suplex 2,defender_at_attacker_j_opponent_frame0_yaw,545,47.2,132.8,1.345,0.022,CLEAN,clean_recorded_jopp
+motion_50111_F0B976B9_A6B73AD1,F-10 1,defender_at_attacker_j_opponent_frame0_yaw,491,48.2,141.7,1.125,0.021,CLEAN,clean_recorded_jopp
+motion_50124_BCA32BF3_C75EF00D,Sit-Out Crucifix Powerbomb 2,defender_at_attacker_j_opponent_frame0_yaw,766,51.3,139.3,1.231,0.037,CLEAN,clean_recorded_jopp
+motion_50172_E00B0923_2A79C50B,Hangman's Neckbreaker 5,defender_at_attacker_j_opponent_frame0_yaw,566,43.4,103.0,1.005,0.02,CLEAN,clean_recorded_jopp
+motion_50208_473775C1_7B9D91A9,Toxic Driver,defender_at_attacker_j_opponent_frame0_yaw,539,43.8,144.9,1.585,0.008,CLEAN,clean_recorded_jopp
+motion_50226_E35F3FB7_19785B9F,Monster Plex 1,defender_at_attacker_j_opponent_frame0_yaw,282,34.3,145.2,0.964,0.018,CLEAN,clean_recorded_jopp
+motion_50232_D39A5BEB_34E60FE3,The Code Blue,defender_at_attacker_j_opponent_frame0_yaw,222,4.6,166.4,1.068,0.029,CLEAN,clean_recorded_jopp
+motion_50256_6D559777_8BFA7B92,Pumphandle Powerslam 3,defender_at_attacker_j_opponent_frame0_yaw,706,43.7,141.0,1.611,0.048,CLEAN,clean_recorded_jopp
+motion_50276_55C395B2_F556A9AC,Crowning Glory 1,defender_at_attacker_j_opponent_frame0_yaw,16,44.8,145.0,1.153,0.504,BROKEN_FIXABLE,broken_jopp_yaw_double_applied_translation_only_fixes
+motion_50281_54D156F8_20D83B10,Crowning Glory 2,defender_at_attacker_j_opponent_frame0_yaw,471,42.5,138.4,1.268,0.352,BROKEN_FIXABLE,broken_jopp_yaw_double_applied_translation_only_fixes
+motion_50307_3018E17F_D0802D87,Ripcord Flatliner,defender_at_attacker_j_opponent_frame0_yaw,580,41.2,117.5,1.119,0.05,CLEAN,clean_recorded_jopp
+motion_50311_1434F742_5F0AEB39,Chokeslam Backstabber,defender_at_attacker_j_opponent_frame0_yaw,465,1.1,113.7,1.233,0.039,CLEAN,clean_recorded_jopp
+motion_50501_A0D48ABF_413BD6C7,Suplex 1,defender_at_attacker_j_opponent_frame0_yaw,401,32.3,150.3,1.274,0.1,CLEAN,clean_recorded_jopp
+motion_50504_6448EB45_AF1EDF3C,Standing Shiranui 2,defender_at_attacker_j_opponent_frame0_yaw,325,6.7,173.3,1.428,0.64,BROKEN_FIXABLE,broken_jopp_yaw_double_applied_translation_only_fixes
+motion_50509_3A751380_EF9EFF89,The Message,defender_at_attacker_j_opponent_frame0_yaw,376,33.5,132.0,1.09,0.165,CLEAN,clean_recorded_jopp
+motion_50515_2230826A_40D56685,Straight Jacket Neckbreaker 1,defender_at_attacker_j_opponent_frame0_yaw,410,4.4,175.6,1.483,0.114,CLEAN,clean_recorded_jopp
+motion_50549_BF2A5348_1F96DF4F,Scoop Slam 2,defender_at_attacker_j_opponent_frame0_yaw,191,40.2,131.6,1.493,0.026,CLEAN,clean_recorded_jopp
+motion_50605_4818FE35_5267C24F,Canadian Rack DDT 1,defender_at_attacker_j_opponent_frame0_yaw,455,22.7,154.4,1.2,0.232,CLEAN,clean_recorded_jopp
+motion_50632_66CF48F2_B05F5CE9,High Angle Slam,defender_at_attacker_j_opponent_frame0_yaw,347,41.6,138.4,1.131,0.007,CLEAN,clean_recorded_jopp
+motion_50708_42B33092_F8B0F4AA,Sit Out Tombstone Piledriver,defender_at_attacker_j_opponent_frame0_yaw,457,45.5,130.6,1.18,0.008,CLEAN,clean_recorded_jopp
+motion_50803_8578DF94_B9A87B7C,Bankrupt,defender_at_attacker_j_opponent_frame0_yaw,194,20.9,176.5,0.647,0.287,CLEAN,clean_recorded_jopp
+motion_50803_B98D6B7C_85944F94,Bankrupt,defender_at_attacker_j_opponent_frame0_yaw,443,11.9,164.4,1.173,0.353,BROKEN_FIXABLE,broken_jopp_yaw_double_applied_translation_only_fixes
+motion_50843_998DD2CD_A44996E7,Yokosuka Cutter 1,defender_at_attacker_j_opponent_frame0_yaw,506,40.3,125.5,0.997,0.096,CLEAN,clean_recorded_jopp
+motion_50855_FA595D23_EF9D9908,Spinebuster 13,defender_at_attacker_j_opponent_frame0_yaw,343,40.3,172.3,0.989,0.024,CLEAN,clean_recorded_jopp
+motion_50902_9B41A2D6_50D2E6ED,Sit-Out Chokebomb 1,defender_at_attacker_j_opponent_frame0_yaw,391,40.1,125.4,1.09,0.033,CLEAN,clean_recorded_jopp
+motion_50921_29A9BF84_5E0F5B6C,Shoulder Breaker 3,defender_at_attacker_j_opponent_frame0_yaw,568,41.9,110.8,1.171,0.018,CLEAN,clean_recorded_jopp
+motion_40_5D95DF46_5D994A46,Reversal - punch - trent seven,as_is_own_root,221,2.7,162.9,0.845,0.381,BROKEN_FIXABLE,broken_unused_jopp_placement
+motion_40_A872E03D_5D8F5446,Reversal - punch - trent seven,as_is_own_root,159,27.2,98.7,1.249,0.072,CLEAN,clean_raw_shared_space_no_jopp
+motion_135_5CE51589_CF0A6B90,Grab Reversal - Rope Stunned,defender_at_attacker_j_opponent_frame0_yaw,297,39.9,125.1,1.827,0.061,CLEAN,clean_recorded_jopp
+motion_135_65F7CA89_C5F7B690,Grab Reversal - Rope Stunned,defender_at_attacker_j_opponent_frame0_yaw,386,39.5,124.9,1.328,0.026,CLEAN,clean_recorded_jopp
+motion_938_AF7622E5_4F392CDE,Spear opp on Apron,defender_at_attacker_j_opponent_frame0_yaw,259,0.2,176.2,3.018,0.296,CLEAN,clean_recorded_jopp
+motion_1284_A455A245_BB329E55,Spear vs Double Stacked Opp in Corner,defender_at_attacker_j_opponent_frame0_yaw,198,28.2,179.1,1.11,0.041,CLEAN,clean_recorded_jopp
+motion_1284_BB329D55_A455A145,Spear vs Double Stacked Opp in Corner,defender_at_attacker_j_opponent_frame0_yaw,286,19.4,162.1,0.377,0.052,CLEAN,clean_recorded_jopp
+motion_842_2195ABA2_2BE46EBC,Drag Lean on Ropes,defender_at_attacker_j_opponent_frame0_yaw,312,6.0,132.1,0.798,0.238,CLEAN,clean_recorded_jopp
+motion_842_2195ACA2_2BE46FBC,Drag Lean on Ropes,defender_at_attacker_j_opponent_frame0_yaw,312,6.0,132.1,0.798,0.238,CLEAN,clean_recorded_jopp
+motion_842_2195B3A2_2BE477BC,Drag Lean on Ropes,defender_at_attacker_j_opponent_frame0_yaw,228,6.0,132.1,0.798,0.242,CLEAN,clean_recorded_jopp
+motion_842_2195B4A2_2BE476BC,Drag Lean on Ropes,defender_at_attacker_j_opponent_frame0_yaw,201,6.0,132.1,0.798,0.404,UNRESOLVED,unresolved_no_contact_gt035
+motion_842_2195B8A2_2BE479BC,Drag Lean on Ropes,defender_at_attacker_j_opponent_frame0_yaw,246,6.0,132.1,0.798,0.403,UNRESOLVED,unresolved_no_contact_gt035

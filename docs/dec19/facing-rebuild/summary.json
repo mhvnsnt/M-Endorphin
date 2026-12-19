@@ -1,0 +1,72 @@
+{
+ "total": 596,
+ "ok": 596,
+ "errors": 0,
+ "before_recorded": {
+  "n": 596,
+  "facing_fail": 419,
+  "contact_fail": 52,
+  "both_pass": 168,
+  "either_fail": 428,
+  "pelvis_fail": 0,
+  "sep_fail": 0,
+  "between_collapse": 426,
+  "standing_n": 434,
+  "def_face_gt90_standing": 253,
+  "atk_face_gt90_standing": 172
+ },
+ "blanket_translation_exactvec": {
+  "n": 586,
+  "facing_fail": 175,
+  "contact_fail": 125,
+  "both_pass": 395,
+  "either_fail": 191,
+  "pelvis_fail": 2,
+  "sep_fail": 0,
+  "between_collapse": 0,
+  "standing_n": 407,
+  "def_face_gt90_standing": 165,
+  "atk_face_gt90_standing": 168
+ },
+ "blanket_translation_delta": {
+  "n": 586,
+  "facing_fail": 172,
+  "contact_fail": 127,
+  "both_pass": 396,
+  "either_fail": 190,
+  "pelvis_fail": 1,
+  "sep_fail": 0,
+  "between_collapse": 0,
+  "standing_n": 407,
+  "def_face_gt90_standing": 162,
+  "atk_face_gt90_standing": 160
+ },
+ "after_chosen": {
+  "n": 596,
+  "facing_fail": 165,
+  "contact_fail": 17,
+  "both_pass": 424,
+  "either_fail": 172,
+  "pelvis_fail": 0,
+  "sep_fail": 0,
+  "between_collapse": 102,
+  "standing_n": 416,
+  "def_face_gt90_standing": 69,
+  "atk_face_gt90_standing": 154
+ },
+ "chosen_counts": {
+  "recorded_rigid": 124,
+  "translation_exactvec": 184,
+  "alt_rigid": 61,
+  "translation_delta": 213,
+  "translation_place0": 13,
+  "raw_overlay": 1
+ },
+ "changed": 472,
+ "quarantine": 172,
+ "quarantine_reasons": {
+  "facing": 155,
+  "facing+contact": 10,
+  "+contact": 7
+ }
+}

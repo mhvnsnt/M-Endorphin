@@ -1,0 +1,150 @@
+{
+ "slam": "Front Slam 3 (file-given name)",
+ "contact_frame": 203,
+ "source_core_frames": 204,
+ "post_frames": 170,
+ "beats": [
+  {
+   "key": "flat",
+   "branch": "FLAT",
+   "why": "energy absorbed flat, low tone: source sell, stays down",
+   "inputs": {
+    "v_down": 4.8,
+    "v_horiz": 0.4,
+    "tilt_deg": 10,
+    "asym": 0.2,
+    "stamina": 0.25
+   },
+   "facing_gate": {
+    "title": "FLAT",
+    "sep0": 1.262,
+    "face0": [
+     9.7,
+     14.3
+    ],
+    "between": 175.4,
+    "verdict": "PASS",
+    "fails": []
+   },
+   "pre_contact_max_diff": 0.0,
+   "attacker_source_max_diff": 0.0,
+   "min_joint_y_post": -0.012000000104308128,
+   "seg_len_max_dev_m": 0.03261100071649797,
+   "pelvis_travel_m": 0.088,
+   "pelvis_y_end": 0.089,
+   "torso_elev_end_deg": 4.1,
+   "body_yaw_change_deg": 17.5
+  },
+  {
+   "key": "roll",
+   "branch": "ROLL-THROUGH",
+   "why": "horizontal momentum + tone to tuck: angular momentum carries through",
+   "inputs": {
+    "v_down": 4.8,
+    "v_horiz": 2.4,
+    "tilt_deg": 18,
+    "asym": 0.3,
+    "stamina": 0.85
+   },
+   "facing_gate": {
+    "title": "ROLL-THROUGH",
+    "sep0": 1.262,
+    "face0": [
+     9.7,
+     14.3
+    ],
+    "between": 175.4,
+    "verdict": "PASS",
+    "fails": []
+   },
+   "pre_contact_max_diff": 0.0,
+   "attacker_source_max_diff": 0.0,
+   "min_joint_y_post": 0.044999999999999984,
+   "seg_len_max_dev_m": 6.661338147750939e-16,
+   "pelvis_travel_m": 0.823,
+   "pelvis_y_end": 0.389,
+   "torso_elev_end_deg": 15.2,
+   "body_yaw_change_deg": 0.4
+  },
+  {
+   "key": "situp",
+   "branch": "BOUNCE-SIT-UP",
+   "why": "mat restitution returns energy + core strength: bounce into sit-up",
+   "inputs": {
+    "v_down": 5.6,
+    "v_horiz": 0.3,
+    "tilt_deg": 14,
+    "asym": 0.15,
+    "stamina": 0.7
+   },
+   "facing_gate": {
+    "title": "BOUNCE-SIT-UP",
+    "sep0": 1.262,
+    "face0": [
+     9.7,
+     14.3
+    ],
+    "between": 175.4,
+    "verdict": "PASS",
+    "fails": []
+   },
+   "pre_contact_max_diff": 0.0,
+   "attacker_source_max_diff": 0.0,
+   "min_joint_y_post": 0.048097101695532746,
+   "seg_len_max_dev_m": 6.661338147750939e-16,
+   "pelvis_travel_m": 0.1,
+   "pelvis_y_end": 0.085,
+   "torso_elev_end_deg": 75.4,
+   "body_yaw_change_deg": 35.3
+  },
+  {
+   "key": "ragdoll",
+   "branch": "RAGDOLL LOOSE",
+   "why": "no muscle tone + shoulder-first torque: nothing catches the roll",
+   "inputs": {
+    "v_down": 5.2,
+    "v_horiz": 0.9,
+    "tilt_deg": 4,
+    "asym": 0.85,
+    "stamina": 0.05
+   },
+   "facing_gate": {
+    "title": "RAGDOLL LOOSE",
+    "sep0": 1.262,
+    "face0": [
+     9.7,
+     14.3
+    ],
+    "between": 175.4,
+    "verdict": "PASS",
+    "fails": []
+   },
+   "pre_contact_max_diff": 0.0,
+   "attacker_source_max_diff": 0.0,
+   "min_joint_y_post": 0.044999999999999984,
+   "seg_len_max_dev_m": 7.216449660063518e-16,
+   "pelvis_travel_m": 0.419,
+   "pelvis_y_end": 0.34,
+   "torso_elev_end_deg": 15.7,
+   "body_yaw_change_deg": 9.7
+  }
+ ],
+ "census": {
+  "registry_total": 2480,
+  "paired": 1449,
+  "end_state_census": {
+   "('up', 'down')": 495,
+   "('down', 'down')": 222,
+   "('down', 'up')": 267,
+   "('up', 'up')": 376,
+   "('low', 'up')": 11,
+   "('up', 'low')": 25,
+   "('low', 'down')": 38,
+   "('low', 'low')": 3,
+   "('down', 'low')": 12
+  },
+  "multi_branch_groups": 246,
+  "fresh_vs_tired_groups": 6,
+  "both_down_reaudit": "222 both-down: TRUE-TIRED 51, NORMAL-PIN 35, TIRED-PIN 0 proven, AMBIGUOUS 136 (tiredpin-dec18)"
+ }
+}
