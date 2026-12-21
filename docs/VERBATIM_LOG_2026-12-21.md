@@ -1,0 +1,8 @@
+# Verbatim log Dec 19-21, 2026 (owner orders, substance + quotes)
+
+- Dec 19 05:08 CST kip-up: "The K-pop [kip-up] get up is not like a knock down thing... that's a no sell... resilient reaction which we can code those but that shouldn't be a automatic thing." Landed cb2389d.
+- Dec 20 21:39 CST snowball: show/project should compound like snowball into avalanche; banned shortcuts/regression opposite of named clean method (Gumball/Foster's/Grease Pencil for show work) costs more tokens in corrections than doing it his way first time. Names = stuff mentioned in conversation/repo/project, not show names.
+- Dec 20 22:11-22:20 CST: connect Xbox/Steam, pull files extracted/decrypted from modding communities for games he owns, physical copies, no PC/disc route; "I really only be telling you to go get games that I own." Lawful routes worked; no pirated dumps/cracked copies.
+- Dec 20 22:23-22:30 CST ownership corrections: UFC 6 Xbox, GTA V+VI Xbox, GTA V physical disc, AEW Fight Forever Xbox, WWE 2K26 Xbox owned; account filter missing != not owned. FiveM free, owns GTA V. Exanima claimed free owner-approved (deep search found paid EULA + community mods only; exact source requested).
+- Dec 20 free Steam claims approved and claimed $0: Gladio and Glory, Brawlhalla, Half Sword Tech Demo.
+- Dec 21 13:58 CST: "Yes, go ahead anyway: process the M-Endorphin clone and land the queue53 guides/proof on main" + "make sure you're getting all this pushed and merged cleanly into the repo all your work and all the conversations and everything on the computer nothing held hostage in the home hatch or secret folders or anywhere on your computer. Everything into the repos."

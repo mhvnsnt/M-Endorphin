@@ -1,0 +1,65 @@
+{
+ "carry": {
+  "candidates": 2,
+  "created_pass": 2,
+  "fail": 0
+ },
+ "corner": {
+  "candidates": 15,
+  "created_pass": 12,
+  "fail": 3
+ },
+ "dive": {
+  "candidates": 1,
+  "created_pass": 1,
+  "fail": 0
+ },
+ "grapple_front": {
+  "candidates": 158,
+  "created_pass": 150,
+  "fail": 8
+ },
+ "ground": {
+  "candidates": 5,
+  "created_pass": 5,
+  "fail": 0
+ },
+ "strike_stand": {
+  "candidates": 21,
+  "created_pass": 19,
+  "fail": 2
+ },
+ "system": {
+  "candidates": 1,
+  "created_pass": 1,
+  "fail": 0
+ },
+ "taunt": {
+  "candidates": 2,
+  "created_pass": 2,
+  "fail": 0
+ },
+ "unknown": {
+  "candidates": 22,
+  "created_pass": 20,
+  "fail": 2
+ },
+ "_total": {
+  "candidates": 227,
+  "created_pass": 212,
+  "fail": 15,
+  "velocity_variants": 36,
+  "donor_types_used": {
+   "delayed_getup": 53,
+   "collapse_stay_down": 57,
+   "both_down_layout": 51,
+   "pin_cover": 51
+  },
+  "yaw_triggered": 20,
+  "fail_reasons": {
+   "aftermath_too_short": 1,
+   "pelvis_penetration_aftermath": 11,
+   "below_floor": 4
+  }
+ }
+}

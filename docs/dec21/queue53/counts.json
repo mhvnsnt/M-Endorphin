@@ -1,0 +1,43 @@
+{
+ "clips_total": 53,
+ "body_clips": 39,
+ "non_body_clips": 14,
+ "fnv_recovered": 39,
+ "pairs": 15,
+ "pairs_pass": 15,
+ "pairs_quarantined": 0,
+ "singles": 9,
+ "guides": 24,
+ "by_motion": {
+  "22602": {
+   "clips": 28,
+   "pairs": 7,
+   "singles": 0,
+   "non_body": 14
+  },
+  "33902": {
+   "clips": 11,
+   "pairs": 3,
+   "singles": 5,
+   "non_body": 0
+  },
+  "33965": {
+   "clips": 8,
+   "pairs": 2,
+   "singles": 4,
+   "non_body": 0
+  },
+  "56221": {
+   "clips": 2,
+   "pairs": 1,
+   "singles": 0,
+   "non_body": 0
+  },
+  "56520": {
+   "clips": 4,
+   "pairs": 2,
+   "singles": 0,
+   "non_body": 0
+  }
+ }
+}

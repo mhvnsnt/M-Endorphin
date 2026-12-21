@@ -1,0 +1,619 @@
+{
+ "generated": "2026-12-20",
+ "source_banks_dir": "~/workspace/top-rope-oracle-clips/pull-dec19/clips-flat/ (Oracle bf03 pull Dec 19, sha256 verified 290/290)",
+ "motions": {
+  "33902": {
+   "name": "Sweet Chin Music 1 (SCM1)",
+   "bank": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+   "entries": [
+    {
+     "hash": "2C209ACA5AB29F06",
+     "motion": 33902,
+     "frames": 32,
+     "tracks": 26,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+     "index": 31,
+     "size": 3168,
+     "decoded_where": "already bundled anim26_full_03.zip"
+    },
+    {
+     "hash": "E14E0DD34DEB15D3",
+     "motion": 33902,
+     "frames": 166,
+     "tracks": 26,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+     "index": 99,
+     "size": 10608,
+     "decoded_where": "already bundled anim26_full_13.zip"
+    },
+    {
+     "hash": "EA5D3CD35329468C",
+     "motion": 33902,
+     "frames": 315,
+     "tracks": 73,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+     "index": 118,
+     "size": 25592,
+     "decoded_where": "already bundled anim26_full_13.zip"
+    },
+    {
+     "hash": "2C209BCA5AB2A0B9",
+     "motion": 33902,
+     "frames": 639,
+     "tracks": 26,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+     "index": 172,
+     "size": 36176,
+     "decoded_where": "already bundled anim26_full_03.zip"
+    },
+    {
+     "hash": "2C2099CA5AB29D53",
+     "motion": 33902,
+     "frames": 48,
+     "tracks": 26,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+     "index": 244,
+     "size": 3928,
+     "decoded_where": "already bundled anim26_full_03.zip"
+    },
+    {
+     "hash": "2C1D15CA5AAF8730",
+     "motion": 33902,
+     "frames": 166,
+     "tracks": 26,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+     "index": 259,
+     "size": 11160,
+     "decoded_where": "already bundled anim26_full_03.zip"
+    },
+    {
+     "hash": "2C3825CA5AC66A18",
+     "motion": 33902,
+     "frames": 116,
+     "tracks": 26,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+     "index": 264,
+     "size": 8016,
+     "decoded_where": "already bundled anim26_full_03.zip"
+    },
+    {
+     "hash": "E1329DD34DD38FCB",
+     "motion": 33902,
+     "frames": 98,
+     "tracks": 26,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+     "index": 268,
+     "size": 7056,
+     "decoded_where": "already bundled anim26_full_13.zip"
+    },
+    {
+     "hash": "2C209ECA5AB2A5D2",
+     "motion": 33902,
+     "frames": 191,
+     "tracks": 73,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+     "index": 455,
+     "size": 18712,
+     "decoded_where": "already bundled anim26_full_03.zip"
+    },
+    {
+     "hash": "2C209DCA5AB2A41F",
+     "motion": 33902,
+     "frames": 231,
+     "tracks": 73,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+     "index": 650,
+     "size": 21896,
+     "decoded_where": "already bundled anim26_full_03.zip"
+    },
+    {
+     "hash": "237A86CA55CD8537",
+     "motion": 33902,
+     "frames": 315,
+     "tracks": 73,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+     "index": 651,
+     "size": 26792,
+     "decoded_where": "already bundled anim26_full_03.zip"
+    }
+   ]
+  },
+  "22602": {
+   "name": "Pedigree 5 (+6 other CAM names, same motion)",
+   "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+   "entries": [
+    {
+     "hash": "202A7A0B55BEF1BA",
+     "motion": 22602,
+     "frames": 1346,
+     "tracks": 26,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+     "index": 0,
+     "size": 80072,
+     "decoded_where": "anim26_26-55 new (bf03_new_clips)"
+    },
+    {
+     "hash": "202DE00B55C1D4E3",
+     "motion": 22602,
+     "frames": 1161,
+     "tracks": 26,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+     "index": 1,
+     "size": 73400,
+     "decoded_where": "anim26_26-55 new (bf03_new_clips)"
+    },
+    {
+     "hash": "2023EE0B55B99828",
+     "motion": 22602,
+     "frames": 1857,
+     "tracks": 26,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+     "index": 2,
+     "size": 121152,
+     "decoded_where": "anim26_26-55 new (bf03_new_clips)"
+    },
+    {
+     "hash": "6B006E0262895FC9",
+     "motion": 22602,
+     "frames": 1346,
+     "tracks": 26,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+     "index": 3,
+     "size": 70232,
+     "decoded_where": "anim26_26-55 new (bf03_new_clips)"
+    },
+    {
+     "hash": "2026F40B55BBD831",
+     "motion": 22602,
+     "frames": 1857,
+     "tracks": 26,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+     "index": 4,
+     "size": 99416,
+     "decoded_where": "anim26_26-55 new (bf03_new_clips)"
+    },
+    {
+     "hash": "2037F20B55CA47FE",
+     "motion": 22602,
+     "frames": 1351,
+     "tracks": 26,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+     "index": 5,
+     "size": 85768,
+     "decoded_where": "anim26_26-55 new (bf03_new_clips)"
+    },
+    {
+     "hash": "3EC30923265FB105",
+     "motion": 22602,
+     "frames": 1857,
+     "tracks": 3,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+     "index": 6,
+     "size": 30880,
+     "decoded_where": "anim26_26-55 new (bf03_new_clips)"
+    },
+    {
+     "hash": "203B780B55CD6187",
+     "motion": 22602,
+     "frames": 1191,
+     "tracks": 26,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+     "index": 7,
+     "size": 74760,
+     "decoded_where": "anim26_26-55 new (bf03_new_clips)"
+    },
+    {
+     "hash": "2031660B55C4EE6C",
+     "motion": 22602,
+     "frames": 1064,
+     "tracks": 26,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+     "index": 8,
+     "size": 67232,
+     "decoded_where": "anim26_26-55 new (bf03_new_clips)"
+    },
+    {
+     "hash": "6AFCE80262864640",
+     "motion": 22602,
+     "frames": 1161,
+     "tracks": 26,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+     "index": 9,
+     "size": 56928,
+     "decoded_where": "anim26_26-55 new (bf03_new_clips)"
+    },
+    {
+     "hash": "6B077A02628F92DB",
+     "motion": 22602,
+     "frames": 1857,
+     "tracks": 26,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+     "index": 10,
+     "size": 117504,
+     "decoded_where": "anim26_26-55 new (bf03_new_clips)"
+    },
+    {
+     "hash": "6B03F402628C7952",
+     "motion": 22602,
+     "frames": 1857,
+     "tracks": 26,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+     "index": 11,
+     "size": 116608,
+     "decoded_where": "anim26_26-55 new (bf03_new_clips)"
+    },
+    {
+     "hash": "885145C54FB41B2F",
+     "motion": 22602,
+     "frames": 1161,
+     "tracks": 3,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+     "index": 12,
+     "size": 25960,
+     "decoded_where": "anim26_26-55 new (bf03_new_clips)"
+    },
+    {
+     "hash": "6B0E06026294EC6D",
+     "motion": 22602,
+     "frames": 1345,
+     "tracks": 26,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+     "index": 13,
+     "size": 86960,
+     "decoded_where": "anim26_26-55 new (bf03_new_clips)"
+    },
+    {
+     "hash": "6B0A80026291D2E4",
+     "motion": 22602,
+     "frames": 1191,
+     "tracks": 26,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+     "index": 14,
+     "size": 66136,
+     "decoded_where": "anim26_26-55 new (bf03_new_clips)"
+    },
+    {
+     "hash": "6B14F202629AE91F",
+     "motion": 22602,
+     "frames": 1064,
+     "tracks": 26,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+     "index": 15,
+     "size": 55712,
+     "decoded_where": "anim26_26-55 new (bf03_new_clips)"
+    },
+    {
+     "hash": "F8AEDBFA3BA4B880",
+     "motion": 22602,
+     "frames": 1346,
+     "tracks": 3,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+     "index": 16,
+     "size": 25984,
+     "decoded_where": "anim26_26-55 new (bf03_new_clips)"
+    },
+    {
+     "hash": "AEEA1F581221E566",
+     "motion": 22602,
+     "frames": 1857,
+     "tracks": 3,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+     "index": 17,
+     "size": 42224,
+     "decoded_where": "anim26_26-55 new (bf03_new_clips)"
+    },
+    {
+     "hash": "B709B74DFA1B6394",
+     "motion": 22602,
+     "frames": 1345,
+     "tracks": 3,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+     "index": 18,
+     "size": 26360,
+     "decoded_where": "anim26_26-55 new (bf03_new_clips)"
+    },
+    {
+     "hash": "46E281190E58F8D3",
+     "motion": 22602,
+     "frames": 1191,
+     "tracks": 3,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+     "index": 19,
+     "size": 23880,
+     "decoded_where": "anim26_26-55 new (bf03_new_clips)"
+    },
+    {
+     "hash": "181C379063E5B70A",
+     "motion": 22602,
+     "frames": 1064,
+     "tracks": 3,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+     "index": 20,
+     "size": 25960,
+     "decoded_where": "anim26_26-55 new (bf03_new_clips)"
+    },
+    {
+     "hash": "EFE1BF6147C2A041",
+     "motion": 22602,
+     "frames": 1345,
+     "tracks": 11,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+     "index": 21,
+     "size": 3024,
+     "decoded_where": "anim26_26-55 new (bf03_new_clips)"
+    },
+    {
+     "hash": "A4CE3B6A3AC38F64",
+     "motion": 22602,
+     "frames": 1161,
+     "tracks": 11,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+     "index": 22,
+     "size": 3544,
+     "decoded_where": "anim26_26-55 new (bf03_new_clips)"
+    },
+    {
+     "hash": "59BB1B732DC52873",
+     "motion": 22602,
+     "frames": 1857,
+     "tracks": 11,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+     "index": 23,
+     "size": 5320,
+     "decoded_where": "anim26_26-55 new (bf03_new_clips)"
+    },
+    {
+     "hash": "0F819F7C217FC8EE",
+     "motion": 22602,
+     "frames": 1857,
+     "tracks": 11,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+     "index": 24,
+     "size": 4032,
+     "decoded_where": "anim26_26-55 new (bf03_new_clips)"
+    },
+    {
+     "hash": "838E7F408A90D1C5",
+     "motion": 22602,
+     "frames": 1345,
+     "tracks": 11,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+     "index": 25,
+     "size": 3432,
+     "decoded_where": "anim26_26-55 new (bf03_new_clips)"
+    },
+    {
+     "hash": "387B7B497D929A68",
+     "motion": 22602,
+     "frames": 1191,
+     "tracks": 11,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+     "index": 26,
+     "size": 3904,
+     "decoded_where": "anim26_26-55 new (bf03_new_clips)"
+    },
+    {
+     "hash": "ED67FB5270939057",
+     "motion": 22602,
+     "frames": 1064,
+     "tracks": 11,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_22602_22603.clips",
+     "index": 27,
+     "size": 2992,
+     "decoded_where": "anim26_26-55 new (bf03_new_clips)"
+    }
+   ]
+  },
+  "56221": {
+   "name": "Avalanche Pedigree 1",
+   "bank": "Animation/Acts/Basic/MotionArea_56200_56250.clips",
+   "entries": [
+    {
+     "hash": "EECD8B3600542074",
+     "motion": 56221,
+     "frames": 686,
+     "tracks": 26,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_56200_56250.clips",
+     "index": 123,
+     "size": 43880,
+     "decoded_where": "already bundled anim26_full_13.zip"
+    },
+    {
+     "hash": "A4CB4F4DC951A3C7",
+     "motion": 56221,
+     "frames": 676,
+     "tracks": 26,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_56200_56250.clips",
+     "index": 124,
+     "size": 40576,
+     "decoded_where": "already bundled anim26_full_09.zip"
+    }
+   ]
+  },
+  "56520": {
+   "name": "Avalanche Pedigree 2",
+   "bank": "Animation/Acts/Basic/MotionArea_56500_56900.clips",
+   "entries": [
+    {
+     "hash": "37B998CC88494E06",
+     "motion": 56520,
+     "frames": 350,
+     "tracks": 73,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_56500_56900.clips",
+     "index": 5,
+     "size": 31632,
+     "decoded_where": "already bundled anim26_full_04.zip"
+    },
+    {
+     "hash": "37D4A8CC886030EE",
+     "motion": 56520,
+     "frames": 1281,
+     "tracks": 73,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_56500_56900.clips",
+     "index": 18,
+     "size": 120296,
+     "decoded_where": "already bundled anim26_full_04.zip"
+    },
+    {
+     "hash": "82C5ACC3954181E5",
+     "motion": 56520,
+     "frames": 350,
+     "tracks": 73,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_56500_56900.clips",
+     "index": 33,
+     "size": 30928,
+     "decoded_where": "already bundled anim26_full_08.zip"
+    },
+    {
+     "hash": "82AABCC3952AD55D",
+     "motion": 56520,
+     "frames": 1281,
+     "tracks": 73,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_56500_56900.clips",
+     "index": 45,
+     "size": 113008,
+     "decoded_where": "already bundled anim26_full_08.zip"
+    }
+   ]
+  },
+  "33965": {
+   "name": "Spear / Spear 17",
+   "bank": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+   "entries": [
+    {
+     "hash": "B18BAE89BDC4E596",
+     "motion": 33965,
+     "frames": 237,
+     "tracks": 73,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+     "index": 206,
+     "size": 19656,
+     "decoded_where": "already bundled anim26_full_10.zip"
+    },
+    {
+     "hash": "B18BAF89BDC4E749",
+     "motion": 33965,
+     "frames": 279,
+     "tracks": 73,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+     "index": 211,
+     "size": 15800,
+     "decoded_where": "already bundled anim26_full_10.zip"
+    },
+    {
+     "hash": "B18BAC89BDC4E230",
+     "motion": 33965,
+     "frames": 127,
+     "tracks": 73,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+     "index": 216,
+     "size": 12448,
+     "decoded_where": "already bundled anim26_full_10.zip"
+    },
+    {
+     "hash": "B18BB389BDC4EE15",
+     "motion": 33965,
+     "frames": 289,
+     "tracks": 73,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+     "index": 217,
+     "size": 32080,
+     "decoded_where": "already bundled anim26_full_10.zip"
+    },
+    {
+     "hash": "B18F3489BDC7FF1F",
+     "motion": 33965,
+     "frames": 331,
+     "tracks": 73,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+     "index": 221,
+     "size": 33168,
+     "decoded_where": "already bundled anim26_full_10.zip"
+    },
+    {
+     "hash": "B1A6BE89BDDBC87E",
+     "motion": 33965,
+     "frames": 96,
+     "tracks": 73,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+     "index": 222,
+     "size": 12240,
+     "decoded_where": "already bundled anim26_full_10.zip"
+    },
+    {
+     "hash": "1120DC81672FE0BC",
+     "motion": 33965,
+     "frames": 331,
+     "tracks": 73,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+     "index": 228,
+     "size": 29240,
+     "decoded_where": "already bundled anim26_21_base.zip"
+    },
+    {
+     "hash": "1108F281671B743D",
+     "motion": 33965,
+     "frames": 96,
+     "tracks": 73,
+     "fps": 60.0,
+     "bank": "Animation/Acts/Basic/MotionArea_33901_34000.clips",
+     "index": 235,
+     "size": 11528,
+     "decoded_where": "already bundled anim26_21_base.zip"
+    }
+   ]
+  }
+ }
+}

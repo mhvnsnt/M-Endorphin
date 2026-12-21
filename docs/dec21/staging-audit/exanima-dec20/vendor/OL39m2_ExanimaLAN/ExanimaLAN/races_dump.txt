@@ -1,0 +1,22 @@
+; === Exanima 0.9.5.0 Races (cnt=18) ===
+; ID | sgGnd_Byte | Flags  | Name
+
+1   | 0x0000     | 0x1BF  | Human
+2   | 0x0100     | 0x4    | Skel
+3   | 0x0200     | 0x86   | Ancient
+4   | 0x0300     | 0x4    | Ogre
+5   | 0x0400     | 0x0    | HrtOgr
+6   | 0x0500     | 0x0    | HrtAFael
+7   | 0x0600     | 0x0    | HrtAGhlA
+8   | 0x0700     | 0x0    | HrtAGhlH
+9   | 0x0800     | 0x0    | Gobbler
+10  | 0x0900     | 0x4    | tntclskl
+11  | 0x0A00     | 0x0    | HrtAHrvs
+12  | 0x0B00     | 0x0    | DemonA01
+13  | 0x0C00     | 0x0    | human
+15  | 0x0E00     | 0x1000 | Wraithha
+17  | 0x1000     | 0x0    | Golem
+18  | 0x1100     | 0x0    | GlmBsA
+19  | 0x1200     | 0x0    | GlmStA
+20  | 0x1300     | 0x0    | GolemBM
+21  | 0x1400     | 0x0    | GolemBF

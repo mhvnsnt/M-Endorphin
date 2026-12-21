@@ -1,0 +1,10 @@
+{
+ "guide": "Pedigree3 attacker F84AF2D4 frame0",
+ "flex_frame": 118,
+ "flex_elbow_deg": 71.7,
+ "joint_projection_error_px": 0.0,
+ "pose_mutation_error": 0.0,
+ "silhouette_old_px": 45766,
+ "silhouette_new_px": 49343,
+ "silhouette_increase_pct": 7.8
+}

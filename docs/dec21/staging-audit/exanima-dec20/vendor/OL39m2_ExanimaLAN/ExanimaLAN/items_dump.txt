@@ -1,0 +1,1425 @@
+; === Exanima 0.9.5.0 Item Catalog (1422 items) ===
+; ID (Hex) | ID (Dec) | Size | Item Name
+
+0x1    | 1     | 636  | Breastplate A
+0x2    | 2     | 636  | ## FREE SLOT ##
+0x3    | 3     | 636  | Helm F B
+0x4    | 4     | 636  | Boots Ltr A
+0x5    | 5     | 32   | +Keys
+0x6    | 6     | 636  | Sallet Visored
+0x7    | 7     | 168  | Shield K16
+0x8    | 8     | 588  | Braies_A
+0x9    | 9     | 636  | +Head
+0xA    | 10    | 636  | Mail Shirt SS A
+0xB    | 11    | 148  | Key A01
+0xC    | 12    | 184  | Falchion A
+0xD    | 13    | 184  | Mace Spiked A1
+0xE    | 14    | 184  | Sword A
+0xF    | 15    | 168  | RoundShield R01
+0x10   | 16    | 80   | +Misc
+0x11   | 17    | 636  | +Body
+0x12   | 18    | 148  | Healing Salve
+0x13   | 19    | 184  | BattleAxe A
+0x14   | 20    | 636  | Boots L Ltr C
+0x15   | 21    | 184  | BattleAxe B
+0x16   | 22    | 184  | Mace Spiked B
+0x17   | 23    | 184  | Hatchet A01
+0x18   | 24    | 184  | Sword 2hA
+0x19   | 25    | 184  | Maul A
+0x1A   | 26    | 184  | Hammer Hrs PA
+0x1B   | 27    | 636  | +Arms
+0x1C   | 28    | 32   | +Containers
+0x1D   | 29    | 636  | +Hands
+0x1E   | 30    | 184  | BarMace A
+0x1F   | 31    | 208  | Torch A01
+0x20   | 32    | 184  | Axe Great A
+0x21   | 33    | 184  | PoleAxe PA
+0x22   | 34    | 184  | Halberd A
+0x23   | 35    | 636  | Mail Legs C
+0x24   | 36    | 168  | SquareShield A
+0x25   | 37    | 184  | Bardiche A1
+0x26   | 38    | 636  | Shoes A Ltr
+0x27   | 39    | 184  | Pole Sickle A
+0x28   | 40    | 636  | Leather Vest FA
+0x29   | 41    | 184  | Pitchfork A
+0x2A   | 42    | 112  | Chest A01
+0x2B   | 43    | 636  | Vambrace Ltr B
+0x2C   | 44    | 32   | +Books
+0x2D   | 45    | 636  | MtlHelm C
+0x2E   | 46    | 184  | Bill A
+0x2F   | 47    | 184  | Sword 2hB
+0x30   | 48    | 636  | +Apparel
+0x31   | 49    | 32   | +Weapons
+0x32   | 50    | 32   | +One-handed
+0x33   | 51    | 32   | +Two-handed
+0x34   | 52    | 32   | +Polearms
+0x35   | 53    | 636  | Tunic NS A Suede
+0x36   | 54    | 636  | Boots Ltr B
+0x37   | 55    | 636  | Mail Gaunts A
+0x38   | 56    | 168  | +Shields
+0x39   | 57    | 636  | Belt Ltr A
+0x3A   | 58    | 80   | Ghosts
+0x3B   | 59    | 168  | HeatShield HCG
+0x3C   | 60    | 184  | Falchion 2H B
+0x3D   | 61    | 184  | PoleHammer A
+0x3E   | 62    | 184  | Bill Guisarme
+0x3F   | 63    | 184  | Spetum PA1
+0x40   | 64    | 184  | Sword 1h96
+0x41   | 65    | 184  | Mace Flng PA1
+0x42   | 66    | 184  | Golem_SwrdB1
+0x43   | 67    | 636  | Sabatons A
+0x44   | 68    | 184  | Ogre SpkClub
+0x45   | 69    | 636  | Leggings Plt SA
+0x46   | 70    | 636  | +Legs
+0x47   | 71    | 636  | +Armour
+0x48   | 72    | 636  | +Clothes
+0x49   | 73    | 636  | +Head
+0x4A   | 74    | 636  | +Body
+0x4B   | 75    | 636  | +Arms
+0x4C   | 76    | 636  | +Hands
+0x4D   | 77    | 168  | Book
+0x4E   | 78    | 636  | Trouser Ltr A
+0x4F   | 79    | 184  | Mace A
+0x50   | 80    | 168  | Buckler A
+0x51   | 81    | 636  | Helm F SetA
+0x52   | 82    | 184  | Sword 2H C
+0x53   | 83    | 184  | Sword B
+0x54   | 84    | 636  | +Legs
+0x55   | 85    | 636  | Gauntlet Plt SA
+0x56   | 86    | 636  | PltArmour SetA
+0x57   | 87    | 636  | +Feet
+0x58   | 88    | 636  | +Feet
+0x59   | 89    | 636  | Leather Vest A
+0x5A   | 90    | 148  | Key B01
+0x5B   | 91    | 636  | +Misc
+0x5C   | 92    | 80   | Book_cl01
+0x5D   | 93    | 636  | Vambrace Plt L
+0x5E   | 94    | 80   | Book_cl02
+0x5F   | 95    | 80   | Book_cl03
+0x60   | 96    | 80   | Book_cl04
+0x61   | 97    | 636  | Gloves FL A01
+0x62   | 98    | 80   | Book_cl05
+0x63   | 99    | 80   | Book_cl06
+0x64   | 100   | 80   | Book_cl07
+0x65   | 101   | 80   | Book_cl08
+0x66   | 102   | 80   | Forgotten
+0x67   | 103   | 80   | Deconstructing
+0x68   | 104   | 80   | Life of Linus F
+0x69   | 105   | 636  | Hose A
+0x6A   | 106   | 80   | Bottle 01
+0x6B   | 107   | 636  | ArenaExp Boots
+0x6C   | 108   | 80   | Jar 02
+0x6D   | 109   | 80   | Bottle 03
+0x6E   | 110   | 80   | Bottle 04
+0x6F   | 111   | 636  | Vambrace Ltr A
+0x70   | 112   | 80   | Flask 05
+0x71   | 113   | 80   | Jar 06
+0x72   | 114   | 80   | Bottle 07
+0x73   | 115   | 148  | Compass 01
+0x74   | 116   | 112  | Chest A02
+0x75   | 117   | 112  | Chest A03
+0x76   | 118   | 636  | Spaulders Plt A
+0x77   | 119   | 636  | Spaulders Ltr A
+0x78   | 120   | 148  | Key A02
+0x79   | 121   | 636  | ArenaExp Tunic
+0x7A   | 122   | 148  | Key A03
+0x7B   | 123   | 148  | Key A04
+0x7C   | 124   | 148  | Key C01
+0x7D   | 125   | 184  | Bedpan
+0x7E   | 126   | 636  | Cap Ltr A
+0x7F   | 127   | 184  | BillHook M A1
+0x80   | 128   | 184  | CandleHold4
+0x81   | 129   | 636  | Vambraces Lmr L
+0x82   | 130   | 112  | Chest of Drawers
+0x83   | 131   | 112  | Table_Desk
+0x84   | 132   | 80   | The Forgotten P
+0x85   | 133   | 80   | Parchment
+0x86   | 134   | 80   | Binding of the
+0x87   | 135   | 32   | +Misc
+0x88   | 136   | 80   | Mdical Tl Srg 06
+0x89   | 137   | 80   | Funnel
+0x8A   | 138   | 80   | Bottle Candle 1
+0x8B   | 139   | 636  | PltArmour C
+0x8C   | 140   | 80   | CopperBowl
+0x8D   | 141   | 636  | ArenaNov Trouse
+0x8E   | 142   | 636  | ArenaNov Shoes
+0x8F   | 143   | 636  | ArenaNov Shoes
+0x90   | 144   | 636  | Shirt Clt El B
+0x91   | 145   | 636  | ArenaNov Shirt
+0x92   | 146   | 80   | Terradish
+0x93   | 147   | 636  | Leggings Plt SB
+0x94   | 148   | 636  | Mail Vest A
+0x95   | 149   | 636  | Gambeson AB
+0x96   | 150   | 168  | Buckler B
+0x97   | 151   | 636  | Armet B
+0x98   | 152   | 636  | Greaves Lmr L
+0x99   | 153   | 636  | PltArmour SetB
+0x9A   | 154   | 636  | Gauntlet Plt SB
+0x9B   | 155   | 636  | Sabatons B
+0x9C   | 156   | 80   | TerraBowl
+0x9D   | 157   | 80   | TerraPlate
+0x9E   | 158   | 636  | Sallet Simple
+0x9F   | 159   | 184  | Voulge A
+0xA0   | 160   | 636  | Mail Tunic A
+0xA1   | 161   | 80   | TerraBowlM
+0xA2   | 162   | 80   | TerraBowlS
+0xA3   | 163   | 80   | TerraJug
+0xA4   | 164   | 80   | Terracup
+0xA5   | 165   | 80   | Bottle 01 Brown
+0xA6   | 166   | 636  | ## FREE SLOT ##
+0xA7   | 167   | 80   | Jar 02 Brown
+0xA8   | 168   | 80   | Bottle 03 Brown
+0xA9   | 169   | 80   | Bottle 04 Brown
+0xAA   | 170   | 80   | Bottle 01 Blue
+0xAB   | 171   | 80   | Jar 02 Blue
+0xAC   | 172   | 80   | Bottle 03 Blue
+0xAD   | 173   | 636  | Rerebrace Plt A
+0xAE   | 174   | 80   | Bottle 04 Blue
+0xAF   | 175   | 80   | Jar 02 Empty
+0xB0   | 176   | 80   | Bottle 01 Red
+0xB1   | 177   | 80   | Bottle 03 Red
+0xB2   | 178   | 80   | Bottle 05 Red
+0xB3   | 179   | 108  | Door UW01B
+0xB4   | 180   | 112  | TrunkA
+0xB5   | 181   | 108  | Latrine_Door
+0xB6   | 182   | 108  | Door UW05A
+0xB7   | 183   | 636  | Vambrace Ltr B
+0xB8   | 184   | 80   | Crpntry Tl01
+0xB9   | 185   | 636  | ## FREE SLOT ##
+0xBA   | 186   | 168  | HeatShield HCG2
+0xBB   | 187   | 80   | NecMt01
+0xBC   | 188   | 636  | ArenaExp VestF
+0xBD   | 189   | 80   | NecMt02
+0xBE   | 190   | 80   | NecSaw
+0xBF   | 191   | 184  | Chisel01
+0xC0   | 192   | 184  | Chisel02
+0xC1   | 193   | 80   | NecMt03
+0xC2   | 194   | 80   | Scissors
+0xC3   | 195   | 184  | Hammer 01
+0xC4   | 196   | 636  | ArenaExp Greave
+0xC5   | 197   | 636  | Legg Cloth Lay B
+0xC6   | 198   | 80   | Tongs
+0xC7   | 199   | 636  | ArenaExp Gambe
+0xC8   | 200   | 80   | Cer Bottle 01
+0xC9   | 201   | 80   | Cer Bottle 02
+0xCA   | 202   | 80   | Cer Bottle 03
+0xCB   | 203   | 636  | Waistcoat Clth A
+0xCC   | 204   | 80   | ScrollRoll B
+0xCD   | 205   | 148  | Door UW01LA
+0xCE   | 206   | 184  | SpikedClub A
+0xCF   | 207   | 636  | ArenaExp Shoes Avm
+0xD0   | 208   | 112  | uw1_cupboard a
+0xD1   | 209   | 112  | Drawer A01
+0xD2   | 210   | 184  | Sword Shrt PA1
+0xD3   | 211   | 32   | +Drop Tables
+0xD4   | 212   | 184  | WarHammer PA1
+0xD5   | 213   | 184  | Axe Hrs A1
+0xD6   | 214   | 112  | Table_Desk 01
+0xD7   | 215   | 148  | Key D01
+0xD8   | 216   | 636  | Mail Shirt LS A
+0xD9   | 217   | 636  | ArenaExp Mail
+0xDA   | 218   | 148  | Key D02
+0xDB   | 219   | 32   | +Doors
+0xDC   | 220   | 148  | Key D03
+0xDD   | 221   | 108  | Door UW01A
+0xDE   | 222   | 184  | Cleaver A
+0xDF   | 223   | 184  | ProsLeg A
+0xE0   | 224   | 184  | HandSaw A
+0xE1   | 225   | 184  | Longknife A
+0xE2   | 226   | 184  | WoodDebris C
+0xE3   | 227   | 184  | Metal Bar A
+0xE4   | 228   | 184  | WoodenCrutch A
+0xE5   | 229   | 168  | BarrelLid A
+0xE6   | 230   | 184  | WoodenStake A
+0xE7   | 231   | 184  | MetalStake B
+0xE8   | 232   | 184  | Sledgehammer A
+0xE9   | 233   | 108  | Prison Gate UW01
+0xEA   | 234   | 184  | WoodDebris A
+0xEB   | 235   | 184  | WoodDebris B
+0xEC   | 236   | 184  | Broom A
+0xED   | 237   | 184  | Hook A
+0xEE   | 238   | 184  | CandleHold 2
+0xEF   | 239   | 184  | CandleHold 1
+0xF0   | 240   | 184  | CandleHold 3
+0xF1   | 241   | 636  | # Greaves Plt L
+0xF2   | 242   | 636  | Greaves Ltr L
+0xF3   | 243   | 636  | Tunic NS A Lthr
+0xF4   | 244   | 636  | Tunic NS A Clth
+0xF5   | 245   | 636  | Tunic NS Velvet
+0xF6   | 246   | 636  | Shirt Slk LS A
+0xF7   | 247   | 636  | Shirt Clt LS A
+0xF8   | 248   | 636  | Shirt Vel LS A
+0xF9   | 249   | 636  | Trouser Clt A
+0xFA   | 250   | 636  | - Trouser Silk A
+0xFB   | 251   | 636  | Legg Cloth Lay A
+0xFC   | 252   | 636  | - Trouser Sue A
+0xFD   | 253   | 636  | Shoes A Sue
+0xFE   | 254   | 32   | +Improvised
+0xFF   | 255   | 148  | Key E01
+0x100  | 256   | 148  | Key E02
+0x101  | 257   | 148  | Key E03
+0x102  | 258   | 80   | Coin Talin 01
+0x103  | 259   | 80   | Comb A01
+0x104  | 260   | 80   | Guardian Cult
+0x105  | 261   | 80   | Guardian's Wrath
+0x106  | 262   | 184  | Hammer BSA1
+0x107  | 263   | 184  | Throwing Axe A01
+0x108  | 264   | 80   | Tongs02
+0x109  | 265   | 184  | Pick Axe 1H
+0x10A  | 266   | 80   | Tongs03
+0x10B  | 267   | 32   | +Unique
+0x10C  | 268   | 80   | _XA StartLetter
+0x10D  | 269   | 108  | Door Secret UW01
+0x10E  | 270   | 184  | Sword 2H D
+0x10F  | 271   | 636  | UW Helm NV
+0x110  | 272   | 112  | Wardrobe A01
+0x111  | 273   | 148  | Secret Swt Brk
+0x112  | 274   | 80   | Bottle 08
+0x113  | 275   | 80   | Bottle 09
+0x114  | 276   | 80   | Bottle 10
+0x115  | 277   | 80   | Bottle 11
+0x116  | 278   | 80   | Bottle 04 Red
+0x117  | 279   | 636  | Mail Coif A
+0x118  | 280   | 636  | Gambeson BA
+0x119  | 281   | 636  | WaistcoatQui A
+0x11A  | 282   | 184  | Cudgel A
+0x11B  | 283   | 636  | Gloves Ltr A
+0x11C  | 284   | 636  | - CltThiTrouser
+0x11D  | 285   | 636  | Trouser Qui A
+0x11E  | 286   | 636  | - LtrBreastplate
+0x11F  | 287   | 636  | ## FREE SLOT ##
+0x120  | 288   | 636  | PltVambracesRus
+0x121  | 289   | 636  | PltRerebraceRus
+0x122  | 290   | 636  | PltSpauldersRus
+0x123  | 291   | 636  | Mail Gaunts B
+0x124  | 292   | 636  | # FREE SLOT #
+0x125  | 293   | 636  | ## FREE SLOT ##
+0x126  | 294   | 636  | ##FREE SLOT##
+0x127  | 295   | 636  | - CltQuiLegs C
+0x128  | 296   | 636  | - CltLayLegs C
+0x129  | 297   | 80   | counterred
+0x12A  | 298   | 80   | counterblue
+0x12B  | 299   | 80   | countertri
+0x12C  | 300   | 80   | countertrib
+0x12D  | 301   | 112  | Pouch A
+0x12E  | 302   | 80   | pipe01
+0x12F  | 303   | 112  | Chest A04
+0x130  | 304   | 80   | Dice 01
+0x131  | 305   | 80   | Dice 02
+0x132  | 306   | 80   | Proctor's Seal
+0x133  | 307   | 108  | PortCullis UWA
+0x134  | 308   | 148  | Lever A01
+0x135  | 309   | 80   | +Bottles & Jars
+0x136  | 310   | 148  | PressPlate U01
+0x137  | 311   | 148  | TrapDoor01
+0x138  | 312   | 148  | Ladder01
+0x139  | 313   | 80   | GlassPipe01
+0x13A  | 314   | 112  | ChestRi A05
+0x13B  | 315   | 112  | StrongBox A01
+0x13C  | 316   | 112  | Chest A07
+0x13D  | 317   | 184  | CageBar01
+0x13E  | 318   | 184  | CageBar02
+0x13F  | 319   | 636  | Tunic LS Clth A
+0x140  | 320   | 636  | Coat C
+0x141  | 321   | 636  | Vambrace Plt C
+0x142  | 322   | 636  | MittsA
+0x143  | 323   | 636  | Gloves Pugil
+0x144  | 324   | 636  | Brigandine C
+0x145  | 325   | 108  | Pit Door UW01A
+0x146  | 326   | 32   | +Operatives
+0x147  | 327   | 148  | Button A01
+0x148  | 328   | 148  | Button A02
+0x149  | 329   | 148  | PressPlate UWA1
+0x14A  | 330   | 32   | +Tools
+0x14B  | 331   | 80   | +TableWare
+0x14C  | 332   | 636  | Greaves Plt B
+0x14D  | 333   | 636  | Spaulders Plt B
+0x14E  | 334   | 636  | Couters Plt A
+0x14F  | 335   | 636  | Coat AA
+0x150  | 336   | 636  | Spaulders Plt C
+0x151  | 337   | 636  | UGA Helm F
+0x152  | 338   | 636  | UGA Armour A
+0x153  | 339   | 636  | UGA Gauntlets
+0x154  | 340   | 636  | UGA Legging A
+0x155  | 341   | 636  | UGA Arms A
+0x156  | 342   | 636  | UGA Cuirass A1
+0x157  | 343   | 636  | Shoes Ltr B
+0x158  | 344   | 108  | Door UWB01B
+0x159  | 345   | 112  | Chest UWBB01
+0x15A  | 346   | 112  | Chest UWBB02
+0x15B  | 347   | 112  | UWB Cabinet B1
+0x15C  | 348   | 112  | UWB Cabinet B2
+0x15D  | 349   | 112  | UWB Cabinet B3
+0x15E  | 350   | 112  | UWB Cabinet B4
+0x15F  | 351   | 636  | Coat B Ltr
+0x160  | 352   | 108  | Door UWB02B
+0x161  | 353   | 108  | Door UWB01D
+0x162  | 354   | 636  | Bracelet StRec A
+0x163  | 355   | 636  | UGA Cuirass A2
+0x164  | 356   | 148  | Door UWB01D OW
+0x165  | 357   | 80   | UWB_ForkA01
+0x166  | 358   | 80   | UWB_KnifeA01
+0x167  | 359   | 80   | UWB Plate A01
+0x168  | 360   | 80   | UWB Goblet A01
+0x169  | 361   | 80   | UWB Goblet B01
+0x16A  | 362   | 112  | UWB03 Latrine
+0x16B  | 363   | 112  | UWB03 Desk
+0x16C  | 364   | 184  | UWB Sword 1H A
+0x16D  | 365   | 184  | UWB Mace 1H A
+0x16E  | 366   | 184  | UWB Axe 1H A
+0x16F  | 367   | 184  | UBW Mace 2H A
+0x170  | 368   | 184  | UWB Sword 2H A
+0x171  | 369   | 184  | UWB PoleAxe A
+0x172  | 370   | 168  | UWB Buckler A
+0x173  | 371   | 636  | UGA Helmet B
+0x174  | 372   | 636  | ## FREE SLOT ##
+0x175  | 373   | 636  | UGA Pldrn B
+0x176  | 374   | 636  | UGA VBrace B
+0x177  | 375   | 636  | UGA Greaves B
+0x178  | 376   | 148  | Key UWB 01
+0x179  | 377   | 148  | Key UWB 02
+0x17A  | 378   | 112  | Chest UWBB03
+0x17B  | 379   | 108  | UWB Gate B03
+0x17C  | 380   | 636  | Boots S Ltr D
+0x17D  | 381   | 636  | Coat B Rhd
+0x17E  | 382   | 636  | Tabard A
+0x17F  | 383   | 184  | Dagger A01
+0x180  | 384   | 32   | +Conceptual
+0x181  | 385   | 32   | Combat
+0x182  | 386   | 32   | Clothing
+0x183  | 387   | 32   | Crafts
+0x184  | 388   | 184  | Sword 1H S01
+0x185  | 389   | 636  | Helmet H
+0x186  | 390   | 636  | Barbute A
+0x187  | 391   | 636  | Bascinet B
+0x188  | 392   | 636  | Bascinet C
+0x189  | 393   | 636  | Bascinet A
+0x18A  | 394   | 636  | Barbute Faceted
+0x18B  | 395   | 184  | Dagger P A01
+0x18C  | 396   | 184  | Mallet Large
+0x18D  | 397   | 108  | ArenaDoor01
+0x18E  | 398   | 636  | PltArmour SetC
+0x18F  | 399   | 636  | Gauntlet Plt SC
+0x190  | 400   | 636  | Leggings Plt SC
+0x191  | 401   | 636  | Sabatons C
+0x192  | 402   | 636  | Cap Arm A
+0x193  | 403   | 112  | Desk L01
+0x194  | 404   | 112  | Cupboard L01
+0x195  | 405   | 112  | Wardrobe L01
+0x196  | 406   | 184  | QuarterStaff A
+0x197  | 407   | 184  | QuarterStaff B1
+0x198  | 408   | 636  | Cap Pad B
+0x199  | 409   | 636  | Helm Kettle B
+0x19A  | 410   | 636  | Leather Vest B
+0x19B  | 411   | 636  | Breastplate C
+0x19C  | 412   | 636  | Coat AB
+0x19D  | 413   | 636  | Coat C Ltr
+0x19E  | 414   | 636  | Coat BA
+0x19F  | 415   | 636  | Greaves Plt C
+0x1A0  | 416   | 184  | Fire Shovel
+0x1A1  | 417   | 184  | Fire Poker
+0x1A2  | 418   | 80   | Tongs Fireplace
+0x1A3  | 419   | 184  | BattleAxe B
+0x1A4  | 420   | 184  | Warhammer 2H
+0x1A5  | 421   | 184  | Spear A
+0x1A6  | 422   | 184  | Spear Short A
+0x1A7  | 423   | 184  | Mace Spiked 2H A
+0x1A8  | 424   | 184  | Mace 2H A
+0x1A9  | 425   | 636  | Braies_P
+0x1AA  | 426   | 636  | Cuirass A
+0x1AB  | 427   | 636  | Vambrace Plt G
+0x1AC  | 428   | 636  | Couters Plt B
+0x1AD  | 429   | 636  | Doublet A
+0x1AE  | 430   | 636  | Doublet B
+0x1AF  | 431   | 148  | Power Crystal A
+0x1B0  | 432   | 108  | Door UWB01C
+0x1B1  | 433   | 108  | Door UWB02C
+0x1B2  | 434   | 108  | Door UWB01G
+0x1B3  | 435   | 636  | Leggings Plt SD
+0x1B4  | 436   | 636  | PltArmour SetD
+0x1B5  | 437   | 184  | Golem Halberd
+0x1B6  | 438   | 636  | UW Mask Heal
+0x1B7  | 439   | 636  | Helm F SetD
+0x1B8  | 440   | 184  | Sword Arm PA1
+0x1B9  | 441   | 636  | THIS IS A DUPE
+0x1BA  | 442   | 636  | UBE Helm F
+0x1BB  | 443   | 636  | UBE Helmet B
+0x1BC  | 444   | 636  | UBE Helmet C
+0x1BD  | 445   | 636  | UBE PltArmour
+0x1BE  | 446   | 636  | UBE Cuirass
+0x1BF  | 447   | 636  | UBE Vambrace
+0x1C0  | 448   | 636  | UBE Cuisses
+0x1C1  | 449   | 636  | UBE Boots Plt
+0x1C2  | 450   | 636  | UBE Gauntlets
+0x1C3  | 451   | 148  | Power Crystal B
+0x1C4  | 452   | 148  | Power Crystal A
+0x1C5  | 453   | 108  | PortCullis UWB
+0x1C6  | 454   | 148  | Lever UBA1
+0x1C7  | 455   | 148  | Lever UBA2
+0x1C8  | 456   | 184  | UB5 Awl Pike
+0x1C9  | 457   | 112  | UB5 Cabinet T1
+0x1CA  | 458   | 184  | UB5 Spetum
+0x1CB  | 459   | 184  | UB5 PoleHammer A
+0x1CC  | 460   | 112  | UB5 Cabinet D1
+0x1CD  | 461   | 112  | UB5 Cabinet T2
+0x1CE  | 462   | 112  | UB5 Settle A1
+0x1CF  | 463   | 112  | Desk UBM A01
+0x1D0  | 464   | 168  | HeatShield UB5
+0x1D1  | 465   | 168  | RoundShield R01
+0x1D2  | 466   | 184  | UB5 PoleAxe A
+0x1D3  | 467   | 184  | UB5 FlangedMace
+0x1D4  | 468   | 184  | UB5 Sword1HA
+0x1D5  | 469   | 184  | UB5 Axe 1H A
+0x1D6  | 470   | 184  | UB5 Hammer1HA
+0x1D7  | 471   | 184  | UB5 Greatsword Aum
+0x1D8  | 472   | 184  | UB5 Dagger A01
+0x1D9  | 473   | 184  | UB5 Sword1HS01
+0x1DA  | 474   | 80   | Key Tkn UB5 A
+0x1DB  | 475   | 80   | Key Tkn UB5 B
+0x1DC  | 476   | 80   | Key Tkn UB5 C
+0x1DD  | 477   | 80   | Key Tkn UB5 D
+0x1DE  | 478   | 80   | Key Tkn UB5 E
+0x1DF  | 479   | 80   | Key Tkn UB5 F
+0x1E0  | 480   | 636  | UBE Cuirass C
+0x1E1  | 481   | 112  | Chest UBM A1
+0x1E2  | 482   | 112  | Chest UBM A2
+0x1E3  | 483   | 112  | Chest UBM A3
+0x1E4  | 484   | 108  | DoorArch Orn A01
+0x1E5  | 485   | 80   | Bottle_Cer Red 1
+0x1E6  | 486   | 80   | Bottle_Cer Red 2
+0x1E7  | 487   | 80   | Bottle_Cer Red 3
+0x1E8  | 488   | 80   | Bottle_Cer Blu 1
+0x1E9  | 489   | 80   | Bottle_Cer Blu 2
+0x1EA  | 490   | 80   | Bottle_Cer Blu 3
+0x1EB  | 491   | 80   | UB5 Goblet A1
+0x1EC  | 492   | 80   | UB5 Goblet A2
+0x1ED  | 493   | 80   | UB5Bottle01
+0x1EE  | 494   | 80   | UB5Bottle02
+0x1EF  | 495   | 80   | Funnel Ub5
+0x1F0  | 496   | 112  | UB5 Cabinet D2
+0x1F1  | 497   | 184  | Sceptre A
+0x1F2  | 498   | 636  | Golem Suit
+0x1F3  | 499   | 148  | Power Crystal AR
+0x1F4  | 500   | 148  | Power Crystal L
+0x1F5  | 501   | 184  | Golem PoleHam
+0x1F6  | 502   | 184  | Ogre Hammer
+0x1F7  | 503   | 636  | OgreArmr Ma
+0x1F8  | 504   | 636  | Helm Kettle C
+0x1F9  | 505   | 636  | OgreArmr PB
+0x1FA  | 506   | 636  | OGB Helm
+0x1FB  | 507   | 636  | OGB Gauntlets
+0x1FC  | 508   | 636  | OGB Greaves
+0x1FD  | 509   | 168  | FREE SLOT
+0x1FE  | 510   | 636  | Helm F Siege A
+0x1FF  | 511   | 636  | Helm F Close A
+0x200  | 512   | 636  | Helm F Pigface A
+0x201  | 513   | 636  | Helm F Sallet A
+0x202  | 514   | 636  | Helm F G
+0x203  | 515   | 636  | Cuisses A
+0x204  | 516   | 636  | PltArmour SetG
+0x205  | 517   | 636  | Gauntlet Plt SG
+0x206  | 518   | 636  | Leggings Plt SG
+0x207  | 519   | 184  | Ogre Flail
+0x208  | 520   | 636  | Cuisses B
+0x209  | 521   | 636  | Helmet Barb A
+0x20A  | 522   | 636  | Helmet Burg A
+0x20B  | 523   | 636  | Helmet Lob B
+0x20C  | 524   | 636  | Helmet Lob A
+0x20D  | 525   | 636  | Breastplate F
+0x20E  | 526   | 636  | OgreArmr PC
+0x20F  | 527   | 636  | OGC Gauntlets
+0x210  | 528   | 636  | OGB Greaves
+0x211  | 529   | 636  | Cuirass B
+0x212  | 530   | 636  | Cuirass S
+0x213  | 531   | 636  | OGC Helm
+0x214  | 532   | 636  | OGA Greaves
+0x215  | 533   | 636  | OGA Gauntlets
+0x216  | 534   | 636  | OGA Helm
+0x217  | 535   | 636  | Greaves Plt D
+0x218  | 536   | 636  | Cuirass Spl A
+0x219  | 537   | 636  | Gauntlet Spl A
+0x21A  | 538   | 636  | Cuisses Spl A
+0x21B  | 539   | 636  | Spaulder Spl A
+0x21C  | 540   | 636  | Couters Spl A
+0x21D  | 541   | 636  | Vambrace Plt D
+0x21E  | 542   | 184  | Ogre Mace A01
+0x21F  | 543   | 636  | Brigandine A
+0x220  | 544   | 636  | Cuirass C
+0x221  | 545   | 636  | Brigandine B
+0x222  | 546   | 80   | Plate Pewter A01
+0x223  | 547   | 80   | Plate Silver A01
+0x224  | 548   | 80   | Trowel
+0x225  | 549   | 80   | Rake B
+0x226  | 550   | 80   | Jug Mtl 01
+0x227  | 551   | 80   | Inkpot A01
+0x228  | 552   | 80   | Tankard Wod A01
+0x229  | 553   | 80   | Jug Cer 01
+0x22A  | 554   | 80   | Spoon Wod
+0x22B  | 555   | 80   | Ladle Wod A01
+0x22C  | 556   | 80   | Goblet Silver
+0x22D  | 557   | 80   | Hourglass
+0x22E  | 558   | 80   | Cup Wod 01
+0x22F  | 559   | 80   | Mug Wod
+0x230  | 560   | 80   | Fork Big
+0x231  | 561   | 80   | Spatula Wod
+0x232  | 562   | 80   | Jar_Cer White 01
+0x233  | 563   | 80   | Jug Cer White 02
+0x234  | 564   | 80   | Jar_Cer White 03
+0x235  | 565   | 80   | Candle A
+0x236  | 566   | 80   | Jug Cer Blu 01
+0x237  | 567   | 80   | Jug Cer Blu 02
+0x238  | 568   | 80   | Tankard Brass A0
+0x239  | 569   | 80   | UB5 Bowl 01
+0x23A  | 570   | 80   | Jug iron A01
+0x23B  | 571   | 80   | Sprayer
+0x23C  | 572   | 636  | Boots Ltr E
+0x23D  | 573   | 636  | Boots Ltr F
+0x23E  | 574   | 636  | Jacket Ltr A
+0x23F  | 575   | 636  | Jacket Ltr B
+0x240  | 576   | 168  | RoundShield M01
+0x241  | 577   | 636  | Jacket Ltr C
+0x242  | 578   | 168  | HeatShield A
+0x243  | 579   | 168  | KiteShield A
+0x244  | 580   | 168  | KiteShield B
+0x245  | 581   | 636  | Shoes Ltr D
+0x246  | 582   | 636  | jacket Clt B
+0x247  | 583   | 636  | Jacket Clt C
+0x248  | 584   | 636  | Boots Ltr G
+0x249  | 585   | 148  | Fire Medium 01
+0x24A  | 586   | 636  | Sandals A
+0x24B  | 587   | 112  | JewelBox A01
+0x24C  | 588   | 148  | Proctor's Seal *
+0x24D  | 589   | 148  | Brazier Hang 01
+0x24E  | 590   | 636  | Sandals B
+0x24F  | 591   | 636  | Sandals C
+0x250  | 592   | 636  | Sandals D
+0x251  | 593   | 108  | Door UWB01C
+0x252  | 594   | 636  | UCA Helm A
+0x253  | 595   | 636  | UCA Armour A
+0x254  | 596   | 636  | UCA Cuisses
+0x255  | 597   | 636  | UCA Gaunts
+0x256  | 598   | 636  | UCA Boots A
+0x257  | 599   | 80   | Urn01
+0x258  | 600   | 80   | Urn02
+0x259  | 601   | 80   | Urn03
+0x25A  | 602   | 80   | Urn04
+0x25B  | 603   | 80   | Urn05
+0x25C  | 604   | 112  | Chest A09
+0x25D  | 605   | 112  | Chest A10
+0x25E  | 606   | 112  | StrongBox A02
+0x25F  | 607   | 80   | Pnt Palette01
+0x260  | 608   | 80   | Pnt Palette02
+0x261  | 609   | 80   | Pnt Palette03
+0x262  | 610   | 80   | PaintPot01
+0x263  | 611   | 80   | PaintPot02
+0x264  | 612   | 80   | PaintPot03
+0x265  | 613   | 184  | Crem Pan
+0x266  | 614   | 184  | Crem Scraper
+0x267  | 615   | 184  | Musical Instr01
+0x268  | 616   | 184  | Rolling Pin
+0x269  | 617   | 184  | Shovel 01
+0x26A  | 618   | 184  | Pan large 01
+0x26B  | 619   | 108  | Crypt Gate Brk
+0x26C  | 620   | 636  | UW Helm Armet A
+0x26D  | 621   | 636  | Bevor A
+0x26E  | 622   | 636  | UAPA Helm F A
+0x26F  | 623   | 636  | UAPA Helmet A
+0x270  | 624   | 636  | UAL Helm A
+0x271  | 625   | 636  | UAL Helm B
+0x272  | 626   | 636  | Helmet Plr A
+0x273  | 627   | 636  | Helmet Kettle A
+0x274  | 628   | 636  | Helmet D
+0x275  | 629   | 636  | UA Helm F C
+0x276  | 630   | 636  | Helmet Sld D
+0x277  | 631   | 636  | Helm F E
+0x278  | 632   | 636  | Helmet HatMsk
+0x279  | 633   | 636  | Cuirass Spl B
+0x27A  | 634   | 636  | UAPA Cuirass B
+0x27B  | 635   | 636  | UAL Cuirass A
+0x27C  | 636   | 636  | UAPB BPlate G
+0x27D  | 637   | 636  | Lamellar Vest B
+0x27E  | 638   | 636  | UAPA BPlate B
+0x27F  | 639   | 636  | UAPA BPlate A
+0x280  | 640   | 636  | Spaluders Spl B
+0x281  | 641   | 636  | Couters Spl B
+0x282  | 642   | 636  | Vambrace Spl B
+0x283  | 643   | 636  | UAPA VBrace B
+0x284  | 644   | 636  | UAPA Couter B
+0x285  | 645   | 636  | UAPA Spauld B
+0x286  | 646   | 636  | UAL Spauld A
+0x287  | 647   | 636  | UAPB Vambrace
+0x288  | 648   | 636  | UAPB Spaulder
+0x289  | 649   | 636  | Spaulders Plt E
+0x28A  | 650   | 636  | Vambrace Plt F
+0x28B  | 651   | 636  | Spaulders Plt F
+0x28C  | 652   | 636  | Spaulders Plt G
+0x28D  | 653   | 636  | UAPA Gntl B
+0x28E  | 654   | 636  | UAL Gauntlet
+0x28F  | 655   | 636  | Gauntlet Plt A
+0x290  | 656   | 636  | Cuisses Spl B
+0x291  | 657   | 636  | Greaves Spl B
+0x292  | 658   | 636  | UAPA Greaves B
+0x293  | 659   | 636  | UAPB Greaves A
+0x294  | 660   | 636  | UAPB Cuisses A
+0x295  | 661   | 636  | Sabatons Spl B
+0x296  | 662   | 636  | UAPA Sabaton B
+0x297  | 663   | 636  | UAL Boots A
+0x298  | 664   | 636  | Sabatons Spl A
+0x299  | 665   | 112  | Chest MtOb A01
+0x29A  | 666   | 112  | Chest MtOb A02
+0x29B  | 667   | 80   | Brazier Crypt01
+0x29C  | 668   | 184  | Dagger Orn01
+0x29D  | 669   | 184  | Sword Orn01
+0x29E  | 670   | 80   | BattleHorn01
+0x29F  | 671   | 184  | KriegMesser
+0x2A0  | 672   | 636  | Shoes Scp E
+0x2A1  | 673   | 184  | Sword GS PA01
+0x2A2  | 674   | 108  | UB6 Gate Brass A
+0x2A3  | 675   | 108  | UB6 Gate City
+0x2A4  | 676   | 108  | UB6 Door D1
+0x2A5  | 677   | 108  | UB6 Door S01
+0x2A6  | 678   | 112  | UB6 Chest A1
+0x2A7  | 679   | 112  | UB6 Chest A2
+0x2A8  | 680   | 108  | UB6 Door D1
+0x2A9  | 681   | 108  | UB6 Door S02
+0x2AA  | 682   | 108  | UB6 Secret Dr A
+0x2AB  | 683   | 636  | UAL Cuirass B
+0x2AC  | 684   | 636  | UAPA BPlate AT
+0x2AD  | 685   | 636  | UAPA BPlate BT
+0x2AE  | 686   | 636  | Bevor B
+0x2AF  | 687   | 636  | Shoes Ltr F
+0x2B0  | 688   | 636  | Shoes Ltr H
+0x2B1  | 689   | 636  | UAPA Bevor
+0x2B2  | 690   | 636  | Hat A
+0x2B3  | 691   | 636  | Hat B
+0x2B4  | 692   | 636  | Hat C
+0x2B5  | 693   | 636  | Hat D
+0x2B6  | 694   | 636  | Hat E
+0x2B7  | 695   | 636  | Helm SgrL E
+0x2B8  | 696   | 636  | Kerchief A
+0x2B9  | 697   | 636  | Cuirass Lth A
+0x2BA  | 698   | 636  | Hat F
+0x2BB  | 699   | 636  | Hat G
+0x2BC  | 700   | 636  | Hat H
+0x2BD  | 701   | 636  | Hat I
+0x2BE  | 702   | 636  | Hat J
+0x2BF  | 703   | 80   | Pestle01
+0x2C0  | 704   | 80   | Scoop01
+0x2C1  | 705   | 112  | Purse A01
+0x2C2  | 706   | 112  | Purse A02
+0x2C3  | 707   | 112  | Purse A03
+0x2C4  | 708   | 112  | Scroll Holder01
+0x2C5  | 709   | 112  | PouchC01
+0x2C6  | 710   | 112  | PouchC02
+0x2C7  | 711   | 112  | PouchC03
+0x2C8  | 712   | 184  | Baton Lvl5 01
+0x2C9  | 713   | 80   | BottleApth01a
+0x2CA  | 714   | 80   | BottleApth02
+0x2CB  | 715   | 80   | BottleApth03
+0x2CC  | 716   | 80   | BottleApth04a
+0x2CD  | 717   | 80   | BotApth05
+0x2CE  | 718   | 80   | BottleApth06a
+0x2CF  | 719   | 184  | Hammer Cob A1
+0x2D0  | 720   | 184  | Hammer 05
+0x2D1  | 721   | 184  | Tailor's Knife01
+0x2D2  | 722   | 80   | Pipe 03
+0x2D3  | 723   | 80   | Pipe 04
+0x2D4  | 724   | 80   | Pipe 05
+0x2D5  | 725   | 80   | Pipe 06
+0x2D6  | 726   | 80   | Pipe 07
+0x2D7  | 727   | 80   | Pipe 08
+0x2D8  | 728   | 80   | Pipe 09
+0x2D9  | 729   | 184  | Tailor's Tool 01
+0x2DA  | 730   | 80   | Tailor's tool 02
+0x2DB  | 731   | 80   | Tailor's tool 03
+0x2DC  | 732   | 80   | Weight A
+0x2DD  | 733   | 80   | Weight B
+0x2DE  | 734   | 80   | Weight C
+0x2DF  | 735   | 80   | Weight D
+0x2E0  | 736   | 80   | Weight E
+0x2E1  | 737   | 112  | Cabinet T5 A01
+0x2E2  | 738   | 112  | Cabinet T5 A02
+0x2E3  | 739   | 112  | Desk UB5 A01
+0x2E4  | 740   | 112  | Cabinet T5 WL01
+0x2E5  | 741   | 112  | Cabinet T5 WL02
+0x2E6  | 742   | 112  | Cabinet T5 WL03
+0x2E7  | 743   | 112  | Cabinet T5 WL04
+0x2E8  | 744   | 80   | BottleApth07a
+0x2E9  | 745   | 80   | BottleApth08a
+0x2EA  | 746   | 80   | BottleApth09a
+0x2EB  | 747   | 80   | BottleApth10
+0x2EC  | 748   | 80   | BottleApth11a
+0x2ED  | 749   | 80   | BottleApth12
+0x2EE  | 750   | 80   | BottleApth13a
+0x2EF  | 751   | 184  | CrutchUB501
+0x2F0  | 752   | 32   | +Gemstones
+0x2F1  | 753   | 80   | Candle 02
+0x2F2  | 754   | 80   | Candle 03
+0x2F3  | 755   | 80   | Candle 04
+0x2F4  | 756   | 80   | Candle 05
+0x2F5  | 757   | 80   | Candle 06
+0x2F6  | 758   | 80   | Candle 07
+0x2F7  | 759   | 80   | Candle 08
+0x2F8  | 760   | 80   | Candle 09
+0x2F9  | 761   | 80   | Candle 10
+0x2FA  | 762   | 80   | Candle 11
+0x2FB  | 763   | 80   | Candle 12
+0x2FC  | 764   | 80   | Candle 13
+0x2FD  | 765   | 80   | Candle 14
+0x2FE  | 766   | 80   | Candle 15
+0x2FF  | 767   | 80   | BottleApth01b
+0x300  | 768   | 80   | BottleApth01c
+0x301  | 769   | 80   | BottleApth02b
+0x302  | 770   | 80   | BottleApth03b
+0x303  | 771   | 80   | BottleApth04b
+0x304  | 772   | 80   | BottleApth06b
+0x305  | 773   | 80   | BottleApth07b
+0x306  | 774   | 80   | BottleApth08b
+0x307  | 775   | 80   | BottleApth08c
+0x308  | 776   | 80   | BottleApth09b
+0x309  | 777   | 80   | BottleApth09c
+0x30A  | 778   | 80   | BottleApth11b
+0x30B  | 779   | 80   | BottleApth11c
+0x30C  | 780   | 80   | BottleApth12b
+0x30D  | 781   | 80   | BottleApth12c
+0x30E  | 782   | 80   | BottleApth13b
+0x30F  | 783   | 80   | BottleApth13c
+0x310  | 784   | 80   | BottleApth14
+0x311  | 785   | 80   | BottleApth14b
+0x312  | 786   | 80   | BottleApth15
+0x313  | 787   | 112  | Counter_Apo B
+0x314  | 788   | 112  | Desk UB5 B01
+0x315  | 789   | 184  | UBF Axe 1H
+0x316  | 790   | 184  | UBF Mace 2h
+0x317  | 791   | 184  | UBF Mace 1h
+0x318  | 792   | 184  | UBF Sword 1Ha
+0x319  | 793   | 184  | UBF Dagger 01
+0x31A  | 794   | 184  | UBF Club 01
+0x31B  | 795   | 636  | Doublet_C
+0x31C  | 796   | 636  | Doublet_D
+0x31D  | 797   | 636  | UPA Gauntlet A
+0x31E  | 798   | 636  | UPA Cuirass A
+0x31F  | 799   | 636  | UPA Cuisses A
+0x320  | 800   | 636  | UPA Boots A
+0x321  | 801   | 636  | UPA Spaulders A
+0x322  | 802   | 636  | UPA Vambrace A
+0x323  | 803   | 636  | UPA Couters A
+0x324  | 804   | 636  | UPA Helm A
+0x325  | 805   | 636  | UPA BPlate A
+0x326  | 806   | 636  | UPB Cuirass A
+0x327  | 807   | 636  | UPB Helm A
+0x328  | 808   | 636  | UPB Spaulders A
+0x329  | 809   | 636  | UPB Vambrace A
+0x32A  | 810   | 636  | UPB Couters A
+0x32B  | 811   | 636  | UPB Gauntlet A
+0x32C  | 812   | 636  | UPB Cuisses A
+0x32D  | 813   | 636  | UPB Boots A
+0x32E  | 814   | 636  | UBS Helm A
+0x32F  | 815   | 636  | UBS Cuirass A
+0x330  | 816   | 636  | UBS Vambrace A
+0x331  | 817   | 636  | UBS Gauntlet A
+0x332  | 818   | 636  | UBS Cuisses A
+0x333  | 819   | 636  | UBS Boots A
+0x334  | 820   | 184  | UBS Sword 1H
+0x335  | 821   | 636  | Theatre Mask 1
+0x336  | 822   | 636  | Theatre Mask 2
+0x337  | 823   | 636  | Theatre Mask 3
+0x338  | 824   | 184  | UBF Axe 2H
+0x339  | 825   | 184  | JugglingClub01
+0x33A  | 826   | 184  | JugglingClub02
+0x33B  | 827   | 184  | JugglingClub03
+0x33C  | 828   | 80   | CottonThr01
+0x33D  | 829   | 80   | CottonThr02
+0x33E  | 830   | 80   | CottonThr03
+0x33F  | 831   | 108  | UB6 Gate Cell
+0x340  | 832   | 148  | Button UB6 Scrt
+0x341  | 833   | 168  | UBP Shield SqA
+0x342  | 834   | 148  | Healing Salve
+0x343  | 835   | 168  | UBP Shield SqA
+0x344  | 836   | 80   | Spoon Brass
+0x345  | 837   | 80   | Powder Box
+0x346  | 838   | 80   | Makeup Box blue
+0x347  | 839   | 80   | Makeup Box red
+0x348  | 840   | 80   | UB5 Bowl 02
+0x349  | 841   | 328  | Clothes Tier 01
+0x34A  | 842   | 80   | ArmProsthetic A
+0x34B  | 843   | 112  | Wood Box 01
+0x34C  | 844   | 112  | Wood Box 02
+0x34D  | 845   | 148  | Brush Scrub 01
+0x34E  | 846   | 184  | Crpnter's Awl 01
+0x34F  | 847   | 80   | Draw Knife 01
+0x350  | 848   | 184  | Crpnter's Knf 01
+0x351  | 849   | 80   | Plane 01
+0x352  | 850   | 80   | Right Angle 01
+0x353  | 851   | 80   | CrtWrght Tool 01
+0x354  | 852   | 80   | Chalk 01
+0x355  | 853   | 80   | Chalk 02
+0x356  | 854   | 80   | Charcoal 01
+0x357  | 855   | 80   | Charcoal 02
+0x358  | 856   | 80   | Compass 01
+0x359  | 857   | 80   | Compass 02
+0x35A  | 858   | 80   | Cotton Thrd 04
+0x35B  | 859   | 80   | Cotton Thrd 05
+0x35C  | 860   | 80   | Cotton Thrd 06
+0x35D  | 861   | 80   | Cotton Thrd 07
+0x35E  | 862   | 80   | Cotton Thrd 08
+0x35F  | 863   | 80   | Calipers 01
+0x360  | 864   | 184  | Cuttlery Kni 01
+0x361  | 865   | 184  | Cuttlery Kni 02
+0x362  | 866   | 184  | Cuttlery Frk 01
+0x363  | 867   | 184  | Cuttlery Frk 02
+0x364  | 868   | 80   | Cuttlery Spn 01
+0x365  | 869   | 80   | Cuttlery Spn 02
+0x366  | 870   | 80   | Cuttlery Spn 03
+0x367  | 871   | 80   | Cuttlery Spn 04
+0x368  | 872   | 80   | Cuttlery Spn 05
+0x369  | 873   | 80   | Cuttlery Spn 06
+0x36A  | 874   | 80   | Cuttlery Spn 07
+0x36B  | 875   | 80   | Cuttlery Spn 08
+0x36C  | 876   | 80   | Cuttlery Spn 09
+0x36D  | 877   | 80   | Dog Collar 01
+0x36E  | 878   | 184  | Rake 01
+0x36F  | 879   | 80   | Game Pc Knght 01
+0x370  | 880   | 80   | Game Pc Knght 02
+0x371  | 881   | 80   | Game Pc King 01
+0x372  | 882   | 80   | Game Pc King 02
+0x373  | 883   | 80   | Game Pc Pes 01
+0x374  | 884   | 80   | Game Pc Pes 02
+0x375  | 885   | 80   | Goblet Iron A01
+0x376  | 886   | 80   | Goblet Iron A02
+0x377  | 887   | 80   | Goblet Iron A03
+0x378  | 888   | 80   | Goblet Iron A04
+0x379  | 889   | 80   | Goblet Iron A05
+0x37A  | 890   | 636  | Glasses 01
+0x37B  | 891   | 184  | Meat Hook 01
+0x37C  | 892   | 184  | Laundry Dolly 01
+0x37D  | 893   | 184  | Round Knife 01
+0x37E  | 894   | 184  | LeaTl01
+0x37F  | 895   | 184  | LeaTl02
+0x380  | 896   | 184  | LeaTl03
+0x381  | 897   | 184  | Mallet Proc 01
+0x382  | 898   | 184  | Mallet 02
+0x383  | 899   | 184  | Mason's Chsel 01
+0x384  | 900   | 184  | Mason's Chsel 02
+0x385  | 901   | 184  | Pick Axe 2H
+0x386  | 902   | 184  | Mdical Tl Srg 02
+0x387  | 903   | 80   | Mdical Tl Srg 01
+0x388  | 904   | 184  | Mdical Tl Srg 03
+0x389  | 905   | 80   | Mortar 01
+0x38A  | 906   | 80   | Mortar 02
+0x38B  | 907   | 80   | Muzzle 01
+0x38C  | 908   | 80   | Paintbrush 01
+0x38D  | 909   | 184  | Pan large 02
+0x38E  | 910   | 112  | Pouch Av 01
+0x38F  | 911   | 112  | Pouch Av 02
+0x390  | 912   | 80   | Clothes peg 01
+0x391  | 913   | 80   | Clothes peg 02
+0x392  | 914   | 80   | Reed Pen 01
+0x393  | 915   | 80   | Reed Pen 02
+0x394  | 916   | 80   | Reed Pen 03
+0x395  | 917   | 184  | Pestle 01
+0x396  | 918   | 184  | Pestle 02
+0x397  | 919   | 112  | Pill Box01
+0x398  | 920   | 112  | Pill Box02
+0x399  | 921   | 112  | Pill Box03
+0x39A  | 922   | 80   | pipe 10 A
+0x39B  | 923   | 80   | pipe 10 B
+0x39C  | 924   | 80   | pipe 11 A
+0x39D  | 925   | 80   | pipe 11 B
+0x39E  | 926   | 80   | pipe 12 A
+0x39F  | 927   | 80   | pipe 12 B
+0x3A0  | 928   | 80   | pipe 13 A
+0x3A1  | 929   | 80   | pipe 13 B
+0x3A2  | 930   | 80   | pipe 14A
+0x3A3  | 931   | 80   | pipe 14B
+0x3A4  | 932   | 112  | Pouch Mo A
+0x3A5  | 933   | 112  | Pouch Mo AB
+0x3A6  | 934   | 112  | Pouch Mo B
+0x3A7  | 935   | 112  | Pouch Mo BB
+0x3A8  | 936   | 80   | Retort 01
+0x3A9  | 937   | 80   | Retort 02
+0x3AA  | 938   | 80   | Retort 03
+0x3AB  | 939   | 80   | Rope 01
+0x3AC  | 940   | 80   | Seal 01
+0x3AD  | 941   | 80   | Seal 02
+0x3AE  | 942   | 80   | Seal 03
+0x3AF  | 943   | 80   | Slate 01
+0x3B0  | 944   | 80   | Slate 02
+0x3B1  | 945   | 80   | Soap 01
+0x3B2  | 946   | 80   | Soap 02
+0x3B3  | 947   | 80   | Soap 03
+0x3B4  | 948   | 80   | Spice holder 01
+0x3B5  | 949   | 80   | Spice holder 02
+0x3B6  | 950   | 80   | String 01
+0x3B7  | 951   | 80   | String 02
+0x3B8  | 952   | 184  | Billhook 1H A1
+0x3B9  | 953   | 184  | Glaive A
+0x3BA  | 954   | 184  | Sickle PA01
+0x3BB  | 955   | 80   | Tankard Iron A01
+0x3BC  | 956   | 80   | Tankard Iron A02
+0x3BD  | 957   | 80   | Tankard Iron A03
+0x3BE  | 958   | 80   | Tankard Iron A04
+0x3BF  | 959   | 80   | Tankard Iron A05
+0x3C0  | 960   | 80   | Tankard Iron A06
+0x3C1  | 961   | 184  | Trowel 01
+0x3C2  | 962   | 80   | Wax Tablet 01
+0x3C3  | 963   | 80   | Wool 01
+0x3C4  | 964   | 80   | Wool 02
+0x3C5  | 965   | 80   | Wool 03
+0x3C6  | 966   | 80   | Wool 04
+0x3C7  | 967   | 80   | T Bott Sealed 01
+0x3C8  | 968   | 80   | T Bott Sealed 02
+0x3C9  | 969   | 80   | T Bott Sealed 03
+0x3CA  | 970   | 80   | Prvisions Sck 01
+0x3CB  | 971   | 80   | Prvisions Sck 02
+0x3CC  | 972   | 80   | Prvisions Pot 01
+0x3CD  | 973   | 248  | Timber Gthr/Prep
+0x3CE  | 974   | 360  | Cpntry tools/mts
+0x3CF  | 975   | 216  | Clothes Crftsman
+0x3D0  | 976   | 312  | BlkSmts Tools/Mt
+0x3D1  | 977   | 744  | Scribe
+0x3D2  | 978   | 296  | Seed Bank
+0x3D3  | 979   | 488  | Apoth Prep/Mats
+0x3D4  | 980   | 408  | Tailr Tools/Mats
+0x3D5  | 981   | 264  | Laundry
+0x3D6  | 982   | 424  | Tavern
+0x3D7  | 983   | 584  | Canteen
+0x3D8  | 984   | 184  | Cleaner
+0x3D9  | 985   | 360  | Surgeon's Tools
+0x3DA  | 986   | 80   | Scoop02
+0x3DB  | 987   | 216  | Mason's tools
+0x3DC  | 988   | 216  | Student
+0x3DD  | 989   | 280  | Cartographer
+0x3DE  | 990   | 80   | Bowl wood 01a
+0x3DF  | 991   | 80   | WhetStone 01
+0x3E0  | 992   | 80   | Bowl wood 01b
+0x3E1  | 993   | 80   | Bowl wood 01c
+0x3E2  | 994   | 80   | Bowl wood 02A
+0x3E3  | 995   | 80   | Bowl wood 02B
+0x3E4  | 996   | 312  | Cook
+0x3E5  | 997   | 1368 | Civ LC Personal
+0x3E6  | 998   | 664  | Civ MC Personal
+0x3E7  | 999   | 184  | Pan Medium 01
+0x3E8  | 1000  | 184  | Pan Small 01
+0x3E9  | 1001  | 184  | WoodAxe 2h 01
+0x3EA  | 1002  | 184  | Ladel Apoth 01
+0x3EB  | 1003  | 80   | Apth Aperatus 01
+0x3EC  | 1004  | 80   | Apth Aperatus 02
+0x3ED  | 1005  | 80   | Apth Aperatus 03
+0x3EE  | 1006  | 184  | Pestle
+0x3EF  | 1007  | 80   | Mdical Syringe
+0x3F0  | 1008  | 184  | Mason's Hmmer 01
+0x3F1  | 1009  | 184  | Mdical Tl Srg 04
+0x3F2  | 1010  | 184  | Mdical Tl Srg 05
+0x3F3  | 1011  | 296  | Artist
+0x3F4  | 1012  | 80   | Quill Pen 01
+0x3F5  | 1013  | 80   | Quill Pen 02
+0x3F6  | 1014  | 80   | Quill Pen 03
+0x3F7  | 1015  | 80   | Quill Pen 04
+0x3F8  | 1016  | 80   | Quill Pen 05
+0x3F9  | 1017  | 80   | Quill Pen 06
+0x3FA  | 1018  | 80   | Quill Pen 07
+0x3FB  | 1019  | 80   | Iron Ingot
+0x3FC  | 1020  | 80   | Copper Ingot
+0x3FD  | 1021  | 80   | Brass Ingot
+0x3FE  | 1022  | 184  | CandleHold5
+0x3FF  | 1023  | 80   | Mdical Tray
+0x400  | 1024  | 80   | Cer Bottle 04
+0x401  | 1025  | 184  | Hair Brush 01
+0x402  | 1026  | 80   | Glass Bowl 01
+0x403  | 1027  | 80   | Apth Aperatus 04
+0x404  | 1028  | 80   | Apth Aperatus 05
+0x405  | 1029  | 80   | Apth Aperatus 06
+0x406  | 1030  | 80   | Apth Aperatus 07
+0x407  | 1031  | 80   | Apth Aperatus 08
+0x408  | 1032  | 312  | Apthecary Lab
+0x409  | 1033  | 168  | Pan Lid 01
+0x40A  | 1034  | 80   | Nail 01
+0x40B  | 1035  | 80   | Nail 02
+0x40C  | 1036  | 80   | Nail 03
+0x40D  | 1037  | 80   | Inkpot B01
+0x40E  | 1038  | 80   | Cobbler Tool 02
+0x40F  | 1039  | 80   | Cobbler Tool 03
+0x410  | 1040  | 80   | Cobbler Tool 04
+0x411  | 1041  | 184  | CaneWlk01
+0x412  | 1042  | 184  | CaneWlk02
+0x413  | 1043  | 148  | USwrA Lamp 1
+0x414  | 1044  | 148  | USwrA Lamp 2
+0x415  | 1045  | 112  | Chest Rusty A01
+0x416  | 1046  | 108  | USw Door A01
+0x417  | 1047  | 456  | Clothes Tier 02
+0x418  | 1048  | 168  | Clothes Tier 03
+0x419  | 1049  | 80   | Shackles 02 C
+0x41A  | 1050  | 80   | Shackles 02 D
+0x41B  | 1051  | 80   | Shackles 02 E
+0x41C  | 1052  | 184  | Shackles 02 A
+0x41D  | 1053  | 184  | Shackles 02 B
+0x41E  | 1054  | 80   | Journal 01
+0x41F  | 1055  | 184  | Maul Rusty A1
+0x420  | 1056  | 184  | PickAxe Rusty A1
+0x421  | 1057  | 184  | MetalBar rusty A
+0x422  | 1058  | 184  | MetalBar rusty B
+0x423  | 1059  | 184  | MetalBar rusty C
+0x424  | 1060  | 184  | Mallet Rusty A1
+0x425  | 1061  | 184  | Mallet Rusty A2
+0x426  | 1062  | 184  | Mallet Rusty B1
+0x427  | 1063  | 184  | Mallet Rusty B2
+0x428  | 1064  | 184  | Mallet Rusty B3
+0x429  | 1065  | 184  | Chisel Rusty A1
+0x42A  | 1066  | 184  | Chisel Rusty A2
+0x42B  | 1067  | 184  | Chisel Rusty A3
+0x42C  | 1068  | 184  | Chisel Rusty A4
+0x42D  | 1069  | 184  | Pickaxe Rusty B1tm
+0x42E  | 1070  | 184  | Pickaxe Rusty B2tm
+0x42F  | 1071  | 184  | Rake rusty A1
+0x430  | 1072  | 184  | Shovel rusty A1
+0x431  | 1073  | 184  | Shovel rusty A2
+0x432  | 1074  | 184  | Scraper rusty A2
+0x433  | 1075  | 184  | Swrd Self Sharp
+0x434  | 1076  | 120  | Map
+0x435  | 1077  | 80   | Gem Amethyst
+0x436  | 1078  | 80   | Gem Diamond
+0x437  | 1079  | 80   | Gem Emerald
+0x438  | 1080  | 80   | Gem Ruby
+0x439  | 1081  | 80   | Gem Sapphire
+0x43A  | 1082  | 80   | Gem Topaz
+0x43B  | 1083  | 112  | Pouch Spice A
+0x43C  | 1084  | 636  | Wood Crown
+0x43D  | 1085  | 184  | Sword Wood
+0x43E  | 1086  | 112  | Spice Box A01
+0x43F  | 1087  | 112  | Spice Box A02
+0x440  | 1088  | 112  | Spice Box A03
+0x441  | 1089  | 112  | Spice Box A03
+0x442  | 1090  | 112  | Pouch Spice B
+0x443  | 1091  | 112  | Pouch Spice C
+0x444  | 1092  | 80   | Alch Stand B01
+0x445  | 1093  | 80   | Bottle Med A1
+0x446  | 1094  | 80   | Bottle Med A2
+0x447  | 1095  | 80   | Bottle Med A3
+0x448  | 1096  | 80   | Bottle Med A4
+0x449  | 1097  | 80   | Demon Skull A01
+0x44A  | 1098  | 80   | Scales Wod A01
+0x44B  | 1099  | 184  | Flail A
+0x44C  | 1100  | 184  | Sword Proctor A
+0x44D  | 1101  | 148  | Diviner's Deck
+0x44E  | 1102  | 108  | USw Gate A1
+0x44F  | 1103  | 108  | USw Gate A2
+0x450  | 1104  | 80   | Bowl Ceramic 01
+0x451  | 1105  | 80   | Bowl Ceramic 02
+0x452  | 1106  | 80   | Dish Ceramic 03
+0x453  | 1107  | 80   | Dish Ceramic 04
+0x454  | 1108  | 80   | Dish Ceramic 05
+0x455  | 1109  | 80   | Dish Ceramic 06
+0x456  | 1110  | 80   | Bottle 04 Red
+0x457  | 1111  | 80   | Dish Glass 01
+0x458  | 1112  | 80   | Bowl Glass 04
+0x459  | 1113  | 80   | Sack Target 01
+0x45A  | 1114  | 80   | Sack Target 02
+0x45B  | 1115  | 80   | Clay Lump 01
+0x45C  | 1116  | 80   | Ball Ceramic 01
+0x45D  | 1117  | 80   | Ball Ceramic 02
+0x45E  | 1118  | 80   | Ball Ceramic 03
+0x45F  | 1119  | 80   | Cushion 01
+0x460  | 1120  | 80   | Cushion 02
+0x461  | 1121  | 80   | Cushion 03
+0x462  | 1122  | 80   | Cushion 04
+0x463  | 1123  | 80   | Cushion 05
+0x464  | 1124  | 80   | Cushion 06
+0x465  | 1125  | 80   | Cushion 07
+0x466  | 1126  | 80   | Cushion 08
+0x467  | 1127  | 80   | Cushion 09
+0x468  | 1128  | 80   | Cushion 10
+0x469  | 1129  | 112  | Wicker Box 01
+0x46A  | 1130  | 112  | Wicker Box 02
+0x46B  | 1131  | 112  | Bundle 01
+0x46C  | 1132  | 112  | Bundle 02
+0x46D  | 1133  | 112  | Bundle 04
+0x46E  | 1134  | 112  | Bundle 05
+0x46F  | 1135  | 112  | Drawers UB7 01A
+0x470  | 1136  | 112  | Drawers UB7 02A
+0x471  | 1137  | 80   | Vase Glass 01
+0x472  | 1138  | 80   | Bottle 04 Red
+0x473  | 1139  | 80   | Jar Conserve 01
+0x474  | 1140  | 80   | Jar Conserve 02
+0x475  | 1141  | 112  | Cabinet UB7 01A
+0x476  | 1142  | 112  | Desk UB7 01A
+0x477  | 1143  | 112  | Cabinet UB7 02A
+0x478  | 1144  | 80   | Slate Mrkt 01
+0x479  | 1145  | 80   | Slate Mrkt 02
+0x47A  | 1146  | 80   | Slate Mrkt 03
+0x47B  | 1147  | 108  | Door UB7 01
+0x47C  | 1148  | 112  | Bundle 03
+0x47D  | 1149  | 112  | Bundle 06
+0x47E  | 1150  | 112  | Cabinet MtOb A01
+0x47F  | 1151  | 112  | Cabinet MtOb A03
+0x480  | 1152  | 112  | Cabinet MtOb A02
+0x481  | 1153  | 112  | Desk MtOb A01
+0x482  | 1154  | 112  | Trunk MtOB A01
+0x483  | 1155  | 108  | Gate UB07 A01
+0x484  | 1156  | 108  | UB7 DoorDB A01
+0x485  | 1157  | 148  | Elixir P1
+0x486  | 1158  | 108  | UB6 Gate Brass B
+0x487  | 1159  | 184  | Sword GSF 01
+0x488  | 1160  | 112  | Satchel A 01
+0x489  | 1161  | 636  | Belt Clt A
+0x48A  | 1162  | 636  | Belt Ltr C
+0x48B  | 1163  | 636  | Belt Ltr D
+0x48C  | 1164  | 148  | Repair Sphere
+0x48D  | 1165  | 636  | PltArmour TrnD
+0x48E  | 1166  | 184  | Longsword A1
+0x48F  | 1167  | 636  | Helm Tourney D
+0x490  | 1168  | 636  | Gauntlet Trn D
+0x491  | 1169  | 636  | Leggings Trn D
+0x492  | 1170  | 636  | PltArmour TrnC
+0x493  | 1171  | 636  | Helm Tourney C
+0x494  | 1172  | 636  | Leggings Trn C
+0x495  | 1173  | 636  | Gauntlet Trn C
+0x496  | 1174  | 636  | PltArmour TrnA
+0x497  | 1175  | 636  | Helm Tourney A
+0x498  | 1176  | 636  | Leggings Trn A
+0x499  | 1177  | 636  | Gauntlet Trn A
+0x49A  | 1178  | 636  | Helm Tourney B
+0x49B  | 1179  | 636  | PltArmour TrnB
+0x49C  | 1180  | 636  | Gauntlet Trn B
+0x49D  | 1181  | 636  | Leggings Trn B
+0x49E  | 1182  | 636  | Cuirass Brg A
+0x49F  | 1183  | 636  | Brig Arm Harness
+0x4A0  | 1184  | 636  | Leggings Brg A1
+0x4A1  | 1185  | 636  | Gauntlet Plt B
+0x4A2  | 1186  | 636  | Helm Bascnt B
+0x4A3  | 1187  | 636  | Helm Leather A
+0x4A4  | 1188  | 636  | LtrArmour A1
+0x4A5  | 1189  | 636  | Ltr Gauntlets A
+0x4A6  | 1190  | 636  | Leggings Ltr A1
+0x4A7  | 1191  | 108  | UB6 Door U01
+0x4A8  | 1192  | 108  | Door MtOb U01
+0x4A9  | 1193  | 112  | CabinetW UBB A1
+0x4AA  | 1194  | 112  | DrawerW UBB A1
+0x4AB  | 1195  | 112  | DrawerW UBB A2
+0x4AC  | 1196  | 112  | DrawerW UBB A3
+0x4AD  | 1197  | 112  | DrawerW UBB B1
+0x4AE  | 1198  | 112  | Wicker Box 03
+0x4AF  | 1199  | 112  | Cabinet T5 WL05
+0x4B0  | 1200  | 112  | DrawerLW UBB A1
+0x4B1  | 1201  | 112  | Back Pack 02A
+0x4B2  | 1202  | 112  | Back Pack 02B
+0x4B3  | 1203  | 112  | Back Pack 02C
+0x4B4  | 1204  | 112  | Back Pack 03A
+0x4B5  | 1205  | 112  | Back Pack 03B
+0x4B6  | 1206  | 112  | Back Pack 04A
+0x4B7  | 1207  | 112  | Back Pack 05C
+0x4B8  | 1208  | 80   | Stone Painted 01
+0x4B9  | 1209  | 80   | Stone Painted 02
+0x4BA  | 1210  | 80   | Collar Key
+0x4BB  | 1211  | 80   | Cushion 11
+0x4BC  | 1212  | 80   | Cushion 12
+0x4BD  | 1213  | 80   | Cushion 13
+0x4BE  | 1214  | 184  | Broom B
+0x4BF  | 1215  | 80   | Cushion 14
+0x4C0  | 1216  | 80   | Cushion 15
+0x4C1  | 1217  | 80   | Cushion 16
+0x4C2  | 1218  | 184  | Broom C
+0x4C3  | 1219  | 184  | Brush A
+0x4C4  | 1220  | 112  | uw1_Apoth Shelv
+0x4C5  | 1221  | 80   | Slate H Labs 01
+0x4C6  | 1222  | 80   | Slate H Labs 02
+0x4C7  | 1223  | 80   | Slate H Labs 03
+0x4C8  | 1224  | 80   | Slate H Labs 04
+0x4C9  | 1225  | 148  | Key F01
+0x4CA  | 1226  | 80   | Playing Card 01A
+0x4CB  | 1227  | 80   | Playing Card 01B
+0x4CC  | 1228  | 80   | Playing Card 01C
+0x4CD  | 1229  | 80   | Playing Card 01D
+0x4CE  | 1230  | 80   | Playing Card 01E
+0x4CF  | 1231  | 80   | Playing Card 01F
+0x4D0  | 1232  | 80   | Playing Card 01G
+0x4D1  | 1233  | 80   | Playing Card 01H
+0x4D2  | 1234  | 80   | Playing Card 01I
+0x4D3  | 1235  | 80   | Playing Card 01J
+0x4D4  | 1236  | 80   | Playing Card 01K
+0x4D5  | 1237  | 80   | Playing Card 01L
+0x4D6  | 1238  | 80   | PotBrass Small A
+0x4D7  | 1239  | 80   | PotBrass Med A
+0x4D8  | 1240  | 112  | Storage Drm A01
+0x4D9  | 1241  | 112  | Storage Drm A02
+0x4DA  | 1242  | 112  | Storage Drm A03
+0x4DB  | 1243  | 112  | Storage Drm B01
+0x4DC  | 1244  | 112  | Storage Drm B02
+0x4DD  | 1245  | 112  | Storage Drm B03
+0x4DE  | 1246  | 112  | Chest SB 01
+0x4DF  | 1247  | 80   | Playing Card 01M
+0x4E0  | 1248  | 80   | Playing Card 01N
+0x4E1  | 1249  | 80   | Playing Card 01O
+0x4E2  | 1250  | 80   | Playing Card 01P
+0x4E3  | 1251  | 80   | Portrait Sml 01
+0x4E4  | 1252  | 80   | Portrait Sml 02
+0x4E5  | 1253  | 80   | Portrait Sml 03
+0x4E6  | 1254  | 80   | Portrait Sml 04
+0x4E7  | 1255  | 80   | Portrait Sml 05
+0x4E8  | 1256  | 80   | Portrait Sml 06
+0x4E9  | 1257  | 80   | Portrait Sml 07
+0x4EA  | 1258  | 80   | Portrait Sml 08
+0x4EB  | 1259  | 80   | Portrait Sml 09
+0x4EC  | 1260  | 112  | Cabinet T5 A03
+0x4ED  | 1261  | 112  | Desk UB5 A02
+0x4EE  | 1262  | 80   | Vase GlassBlu A1
+0x4EF  | 1263  | 112  | UB5 Cabinet T3
+0x4F0  | 1264  | 108  | DoorSecretGalle
+0x4F1  | 1265  | 108  | UB6 Door U02
+0x4F2  | 1266  | 108  | Gate MtOB T1
+0x4F3  | 1267  | 112  | DrawerW UBB A4
+0x4F4  | 1268  | 80   | Game Piece ND 01
+0x4F5  | 1269  | 80   | Game Piece ND 02
+0x4F6  | 1270  | 80   | Game Piece ND 03
+0x4F7  | 1271  | 80   | Game Piece ND 04
+0x4F8  | 1272  | 80   | Game Piece ND 05
+0x4F9  | 1273  | 80   | Game Piece ND 06
+0x4FA  | 1274  | 80   | Game Piece ND 07
+0x4FB  | 1275  | 80   | Game Piece ND 08
+0x4FC  | 1276  | 80   | Cushion 17
+0x4FD  | 1277  | 80   | Cushion 18
+0x4FE  | 1278  | 80   | Cushion 19
+0x4FF  | 1279  | 80   | Cushion 20
+0x500  | 1280  | 80   | Cushion 21
+0x501  | 1281  | 80   | Cushion 22
+0x502  | 1282  | 80   | Cushion 23
+0x503  | 1283  | 80   | +Bottles & Jars
+0x504  | 1284  | 80   | Jar 02 Empty
+0x505  | 1285  | 80   | Bottle Wick 01A
+0x506  | 1286  | 80   | Bottle Wick 01B
+0x507  | 1287  | 80   | Bottle Wick 01C
+0x508  | 1288  | 80   | Bottle Wick 02A
+0x509  | 1289  | 80   | Bottle Wick 02B
+0x50A  | 1290  | 80   | Bottle Wick 02C
+0x50B  | 1291  | 80   | Cork Jar Lid 01
+0x50C  | 1292  | 112  | Safe Brass UBB A
+0x50D  | 1293  | 112  | DrawerW UBB C1
+0x50E  | 1294  | 108  | SecretShelf UBB
+0x50F  | 1295  | 112  | CabinetW UBB B1
+0x510  | 1296  | 80   | Scales_Brass A1
+0x511  | 1297  | 112  | CabinetW UBB C1
+0x512  | 1298  | 112  | DrawerW UBB C2
+0x513  | 1299  | 112  | DrawerW UBB C3
+0x514  | 1300  | 112  | DrawerW UBB C4
+0x515  | 1301  | 112  | Desk Brass A1
+0x516  | 1302  | 636  | UBMT Helm
+0x517  | 1303  | 636  | UBMT Cuirass
+0x518  | 1304  | 636  | UBMT Vambrace A
+0x519  | 1305  | 636  | UBMT Gauntlets
+0x51A  | 1306  | 636  | UBMT Cuisses
+0x51B  | 1307  | 636  | UBMT Boots Plt
+0x51C  | 1308  | 148  | Candle Lever A
+0x51D  | 1309  | 184  | Hand Mirror Bra
+0x51E  | 1310  | 80   | Cushion 24
+0x51F  | 1311  | 80   | Cushion 25
+0x520  | 1312  | 80   | Cushion 26
+0x521  | 1313  | 80   | Cushion 27
+0x522  | 1314  | 80   | Cushion 28
+0x523  | 1315  | 80   | Cushion 29
+0x524  | 1316  | 80   | Cushion 30
+0x525  | 1317  | 80   | Cushion 31
+0x526  | 1318  | 80   | Glass Flower 01
+0x527  | 1319  | 80   | Glass Flower 02
+0x528  | 1320  | 80   | Portrait Sml 10
+0x529  | 1321  | 80   | Portrait Sml 11
+0x52A  | 1322  | 80   | Portrait Sml 12
+0x52B  | 1323  | 80   | Portrait Sml 13
+0x52C  | 1324  | 80   | Clay Sculp 01
+0x52D  | 1325  | 80   | Clay Sculp 02
+0x52E  | 1326  | 80   | Clay Sculp 03
+0x52F  | 1327  | 112  | DrawerW UBB C5
+0x530  | 1328  | 80   | PotBrass Big A
+0x531  | 1329  | 80   | PotLidBrass M
+0x532  | 1330  | 80   | PotLidBrass L
+0x533  | 1331  | 80   | PotBrass Small B
+0x534  | 1332  | 636  | UW Helm Null A
+0x535  | 1333  | 112  | Drawer UAA A
+0x536  | 1334  | 112  | Workbench UAA A
+0x537  | 1335  | 80   | Urn Cat A01
+0x538  | 1336  | 80   | Urn Cat A02
+0x539  | 1337  | 80   | Urn Cat A03
+0x53A  | 1338  | 80   | Urn Cat A04
+0x53B  | 1339  | 80   | Urn Cat A05
+0x53C  | 1340  | 80   | Urn Cat A06
+0x53D  | 1341  | 80   | Urn Cat B01
+0x53E  | 1342  | 80   | Urn Cat B02
+0x53F  | 1343  | 80   | Urn Cat B03
+0x540  | 1344  | 80   | Urn Cat B04
+0x541  | 1345  | 80   | Urn Cat B05
+0x542  | 1346  | 80   | Urn Cat B06
+0x543  | 1347  | 80   | Portrait Sml 14
+0x544  | 1348  | 80   | Portrait Sml 15
+0x545  | 1349  | 80   | Portrait Sml 16
+0x546  | 1350  | 80   | Portrait Sml 17
+0x547  | 1351  | 80   | Portrait Sml 18
+0x548  | 1352  | 80   | Portrait Sml 19
+0x549  | 1353  | 636  | Leather Helm A
+0x54A  | 1354  | 636  | Leather Helm B
+0x54B  | 1355  | 636  | Leather Helm C
+0x54C  | 1356  | 636  | Leather Helm D
+0x54D  | 1357  | 636  | Leather Helm E
+0x54E  | 1358  | 636  | Leather Helm F
+0x54F  | 1359  | 636  | Gambeson BB
+0x550  | 1360  | 636  | Pourpoint A
+0x551  | 1361  | 636  | Coat BB
+0x552  | 1362  | 636  | Sabatons D
+0x553  | 1363  | 184  | Rod UBB
+0x554  | 1364  | 636  | Coat Proctor
+0x555  | 1365  | 80   | TeleporterUBB
+0x556  | 1366  | 80   | ResDevice
+0x557  | 1367  | 80   | PwrCrsLAdapterA
+0x558  | 1368  | 168  | GolemShield R01
+0x559  | 1369  | 184  | OA Poleaxe
+0x55A  | 1370  | 80   | Bowl Brass
+0x55B  | 1371  | 80   | Decanter Brs 01
+0x55C  | 1372  | 80   | Decanter Brs 02
+0x55D  | 1373  | 80   | Pot Brass 01
+0x55E  | 1374  | 80   | Candle Stick 01
+0x55F  | 1375  | 80   | Decanter Gls 01
+0x560  | 1376  | 80   | Decanter Gls 02
+0x561  | 1377  | 80   | Goblet Brass 01
+0x562  | 1378  | 80   | Goblet Brass 02
+0x563  | 1379  | 80   | Perfume Btle 01
+0x564  | 1380  | 80   | Perfume Btle 02
+0x565  | 1381  | 80   | Vase Brass 01
+0x566  | 1382  | 80   | Vase Glass 01
+0x567  | 1383  | 80   | Vase Glass 02
+0x568  | 1384  | 80   | Glass Goblet 01
+0x569  | 1385  | 80   | Glass Goblet 02
+0x56A  | 1386  | 80   | Glass Goblet 03
+0x56B  | 1387  | 80   | Perfume Btle 03
+0x56C  | 1388  | 80   | Perfume Btle 04
+0x56D  | 1389  | 80   | Brass Plate 01
+0x56E  | 1390  | 80   | Brass Plate 01
+0x56F  | 1391  | 80   | Urn Marble 01
+0x570  | 1392  | 80   | Urn Marble 02
+0x571  | 1393  | 80   | Urn Marble 03
+0x572  | 1394  | 80   | Urn Marble 04
+0x573  | 1395  | 80   | Urn Marble 05
+0x574  | 1396  | 80   | Urn Marble 06
+0x575  | 1397  | 80   | Urn Marble 07
+0x576  | 1398  | 80   | Urn Marble 08
+0x577  | 1399  | 80   | Urn Marble 09
+0x578  | 1400  | 80   | Urn Marble 10
+0x579  | 1401  | 80   | Urn Marble 11
+0x57A  | 1402  | 80   | Urn Marble 12
+0x57B  | 1403  | 108  | Gate_Gth_A01
+0x57C  | 1404  | 108  | Gate_Gth_B01
+0x57D  | 1405  | 108  | Gate_Gth_B02
+0x57E  | 1406  | 184  | Golem_Spear
+0x57F  | 1407  | 636  | AG Gauntlets
+0x580  | 1408  | 184  | OA Partisan
+0x581  | 1409  | 80   | Portal Ornate A
+0x582  | 1410  | 184  | Demonn Sword A01
+0x583  | 1411  | 184  | UWB Spear A
+0x584  | 1412  | 636  | UGA Armour B
+0x585  | 1413  | 636  | UGA Helm FB
+0x586  | 1414  | 108  | Gate_Gth_C01
+0x587  | 1415  | 178  | PedestalHand
+0x588  | 1416  | 636  | Bracelet Jwl01
+0x589  | 1417  | 636  | Bracelet Jwl02
+0x58A  | 1418  | 636  | Bracelet Jwl03
+0x58B  | 1419  | 636  | Bracelet Jwl04
+0x58C  | 1420  | 636  | Bracelet Jwl05
+0x58D  | 1421  | 636  | Necklace Spi
+0x58E  | 1422  | 112  | JewelBoxBrassA
