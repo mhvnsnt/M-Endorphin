@@ -1,0 +1,272 @@
+{
+ "date": "2026-12-20",
+ "stage_dir": "~/workspace/m-endorphin-modtools-pull-dec20",
+ "source_registry": "~/workspace/m-endorphin-modtools-pack-dec20/tools-registry/modtools_registry.json",
+ "route": "Direct legit GitHub release/source downloads only. No game dumps, no keys, no cracks.",
+ "tools": [
+  {
+   "tool": "PortIT",
+   "repo": "isMrSUL/PortIT",
+   "repo_url": "https://github.com/isMrSUL/PortIT",
+   "version": "v1.4.1",
+   "release_url": "https://github.com/isMrSUL/PortIT/releases/tag/v1.4.1",
+   "published_at": "2026-11-19T16:21:46Z",
+   "license": "MIT",
+   "license_file": "licenses/PortIT-MIT-LICENSE.txt",
+   "dir": "PortIT/v1.4.1",
+   "files": [
+    "PortIT-1.4.1-win-x64.zip",
+    "PortIT-1.4.1-win-x64.zip.sha256",
+    "PortIT-BigModel-DLL-1.4.1.zip",
+    "PortIT-BigModel-DLL-1.4.1.zip.sha256"
+   ],
+   "not_pulled": [],
+   "note": "All 4 release assets pulled. Windows x64 build; no Linux asset in release.",
+   "pulled_files": [
+    {
+     "file": "PortIT/v1.4.1/PortIT-1.4.1-win-x64.zip",
+     "bytes": 47607520,
+     "sha256": "b64c58e1ee78a82a4cc6059cd069ece0f8680f12b8a8f5a2e48ef517e3b79766",
+     "upstream_sha256": "b64c58e1ee78a82a4cc6059cd069ece0f8680f12b8a8f5a2e48ef517e3b79766",
+     "hash_status": "match-upstream",
+     "archive_entries": 243
+    },
+    {
+     "file": "PortIT/v1.4.1/PortIT-1.4.1-win-x64.zip.sha256",
+     "bytes": 92,
+     "sha256": "7df7102f8f798a8bea5dfd16fa5443146d53979868dc753c2389707f80df607a",
+     "upstream_sha256": "7df7102f8f798a8bea5dfd16fa5443146d53979868dc753c2389707f80df607a",
+     "hash_status": "match-upstream",
+     "archive_entries": null
+    },
+    {
+     "file": "PortIT/v1.4.1/PortIT-BigModel-DLL-1.4.1.zip",
+     "bytes": 82001,
+     "sha256": "b9860552009f18908fc1fa9f78d7b3f6b1a64f7108511ba3c4603c862768fe3a",
+     "upstream_sha256": "b9860552009f18908fc1fa9f78d7b3f6b1a64f7108511ba3c4603c862768fe3a",
+     "hash_status": "match-upstream",
+     "archive_entries": 4
+    },
+    {
+     "file": "PortIT/v1.4.1/PortIT-BigModel-DLL-1.4.1.zip.sha256",
+     "bytes": 97,
+     "sha256": "8beb375d7389aa761d862b79bdc71aac1da1bbf3fe6a447c584136e511f0b277",
+     "upstream_sha256": "8beb375d7389aa761d862b79bdc71aac1da1bbf3fe6a447c584136e511f0b277",
+     "hash_status": "match-upstream",
+     "archive_entries": null
+    }
+   ]
+  },
+  {
+   "tool": "CodeWalker",
+   "repo": "dexyfex/CodeWalker",
+   "repo_url": "https://github.com/dexyfex/CodeWalker",
+   "version": "source @ 485d56bec00262ed7fa472261cce7bbc6202b96e (master HEAD, 2025-04-11)",
+   "release_url": null,
+   "published_at": null,
+   "license": "NO LICENSE FILE in repo (GitHub license API 404, checked 2026-12-20) - all rights reserved by default; use/redistribution terms not granted in repo",
+   "license_file": null,
+   "dir": "CodeWalker/source-485d56bec002",
+   "files": [
+    "CodeWalker-485d56bec00262ed7fa472261cce7bbc6202b96e.tar.gz"
+   ],
+   "not_pulled": [],
+   "note": "FAILURE/NAMED GAP: repo has 0 GitHub releases and 0 tags, so no release binary exists to pull; pinned-commit source tarball pulled instead via GitHub API tarball endpoint. No binary build staged.",
+   "pulled_files": [
+    {
+     "file": "CodeWalker/source-485d56bec002/CodeWalker-485d56bec00262ed7fa472261cce7bbc6202b96e.tar.gz",
+     "bytes": 3312028,
+     "sha256": "63de4189b72103ef428325a589cca69ad1c7e65d986fd6f55e893ef90962dad9",
+     "upstream_sha256": null,
+     "hash_status": "no-upstream-digest",
+     "archive_entries": 768
+    }
+   ]
+  },
+  {
+   "tool": "OpenRAGE",
+   "repo": "Two-Play/openRAGE",
+   "repo_url": "https://github.com/Two-Play/openRAGE",
+   "version": "v0.9.0",
+   "release_url": "https://github.com/Two-Play/openRAGE/releases/tag/v0.9.0",
+   "published_at": "2026-12-16T05:50:20Z",
+   "license": "GPL-3.0 (LICENSE file text; GitHub SPDX detection NOASSERTION)",
+   "license_file": "licenses/OpenRAGE-GPL-3.0-LICENSE.txt",
+   "dir": "OpenRAGE/v0.9.0",
+   "files": [
+    "openrage-v0.9.0-linux-x86_64.tar.gz",
+    "openrage-v0.9.0-windows-x86_64.zip",
+    "SHA256SUMS.txt"
+   ],
+   "not_pulled": [
+    "openrage-v0.9.0-all-platforms.zip",
+    "openrage-v0.9.0-macos-arm64.tar.gz",
+    "openrage-v0.9.0-x86_64.AppImage",
+    "openrage-v0.9.0-x86_64.flatpak"
+   ],
+   "note": "Linux + Windows builds pulled; macOS/AppImage/flatpak/all-platforms variants not pulled (duplicate platform packaging).",
+   "pulled_files": [
+    {
+     "file": "OpenRAGE/v0.9.0/openrage-v0.9.0-linux-x86_64.tar.gz",
+     "bytes": 58386379,
+     "sha256": "8b7f05673bf765ce73a437170d7dba05167279dc1692b80eb6696834af63e941",
+     "upstream_sha256": "8b7f05673bf765ce73a437170d7dba05167279dc1692b80eb6696834af63e941",
+     "hash_status": "match-upstream",
+     "archive_entries": 37
+    },
+    {
+     "file": "OpenRAGE/v0.9.0/openrage-v0.9.0-windows-x86_64.zip",
+     "bytes": 48326973,
+     "sha256": "c140543135d9628201ab36e72415bdf2a4dd5b03e81d565f5cfa8270848d344e",
+     "upstream_sha256": "c140543135d9628201ab36e72415bdf2a4dd5b03e81d565f5cfa8270848d344e",
+     "hash_status": "match-upstream",
+     "archive_entries": 34
+    },
+    {
+     "file": "OpenRAGE/v0.9.0/SHA256SUMS.txt",
+     "bytes": 599,
+     "sha256": "4753c9b34378c4d2c29f8abc56e91b9b0c3f36da93e5e12afec4a6586ca39cd9",
+     "upstream_sha256": "4753c9b34378c4d2c29f8abc56e91b9b0c3f36da93e5e12afec4a6586ca39cd9",
+     "hash_status": "match-upstream",
+     "archive_entries": null
+    }
+   ]
+  },
+  {
+   "tool": "FrostyToolsuite",
+   "repo": "CadeEvs/FrostyToolsuite",
+   "repo_url": "https://github.com/CadeEvs/FrostyToolsuite",
+   "version": "v1.0.6.3",
+   "release_url": "https://github.com/CadeEvs/FrostyToolsuite/releases/tag/v1.0.6.3",
+   "published_at": "2023-09-29T11:45:15Z",
+   "license": "GPL-3.0",
+   "license_file": "licenses/FrostyToolsuite-GPL-3.0-LICENSE.txt",
+   "dir": "FrostyToolsuite/v1.0.6.3",
+   "files": [
+    "FrostyEditor.zip",
+    "FrostyModManager.zip"
+   ],
+   "not_pulled": [],
+   "note": "Both release assets pulled. Upstream publishes no asset digests for this 2023 release; hashes below are locally computed only.",
+   "pulled_files": [
+    {
+     "file": "FrostyToolsuite/v1.0.6.3/FrostyEditor.zip",
+     "bytes": 95709035,
+     "sha256": "6eca779aac4a150f1c46934c0455522269a1820b6d3e0b8727c13a81ca9106f8",
+     "upstream_sha256": null,
+     "hash_status": "no-upstream-digest",
+     "archive_entries": 122
+    },
+    {
+     "file": "FrostyToolsuite/v1.0.6.3/FrostyModManager.zip",
+     "bytes": 83316582,
+     "sha256": "c7cf94239bcfeb9203330debe7c68c8a02c07bb24df44dde8d69ace934c69b19",
+     "upstream_sha256": null,
+     "hash_status": "no-upstream-digest",
+     "archive_entries": 55
+    }
+   ]
+  },
+  {
+   "tool": "FMT (Frostbite Modding Tool)",
+   "repo": "FMTDev/FMT.Releases",
+   "repo_url": "https://github.com/FMTDev/FMT.Releases",
+   "version": "FMT-26.10.9654.14105 (latest non-prerelease)",
+   "release_url": "https://github.com/FMTDev/FMT.Releases/releases/tag/FMT-26.10.9654.14105",
+   "published_at": "2026-06-07T15:39:47Z",
+   "license": "NO LICENSE FILE in FMT.Releases repo (GitHub license API 404, checked 2026-12-20); terms not stated in release repo",
+   "license_file": null,
+   "dir": "FMT/FMT-26.10.9654.14105",
+   "files": [
+    "FMT-26.10.9654.14105.zip"
+   ],
+   "not_pulled": [
+    "FMT-27.0.9848.38303.zip (newer, flagged prerelease, 2026-12-18)"
+   ],
+   "note": "Latest stable pulled; newer prerelease FMT-27.0.9848.38303 exists and was not pulled.",
+   "pulled_files": [
+    {
+     "file": "FMT/FMT-26.10.9654.14105/FMT-26.10.9654.14105.zip",
+     "bytes": 261062429,
+     "sha256": "715ee3c38bf0faa77069a6332e672e7b3bc2bd245f4fbf80dd6296cf9cf52051",
+     "upstream_sha256": "715ee3c38bf0faa77069a6332e672e7b3bc2bd245f4fbf80dd6296cf9cf52051",
+     "hash_status": "match-upstream",
+     "archive_entries": 132
+    }
+   ]
+  },
+  {
+   "tool": "AuroraForge",
+   "repo": "davegranlet/AuroraForge-Stable",
+   "repo_url": "https://github.com/davegranlet/AuroraForge-Stable",
+   "version": "v3.9.14",
+   "release_url": "https://github.com/davegranlet/AuroraForge-Stable/releases/tag/v3.9.14",
+   "published_at": "2026-12-17T02:43:06Z",
+   "license": "GPL-3.0-or-later per sibling source repo davegranlet/AuroraForge-Source LICENSE (SPDX-License-Identifier: GPL-3.0-or-later, Copyright VikingStudios / Dave Granlet); AuroraForge-Stable release repo itself has no LICENSE file",
+   "license_file": "licenses/AuroraForge-Source-GPL-3.0-or-later-LICENSE.txt",
+   "dir": "AuroraForge/v3.9.14",
+   "files": [
+    "AuroraForge-3.9.14-Linux-x64.tar.gz",
+    "AuroraForge-Setup-3.9.14-x64.exe",
+    "AuroraForge-Setup-3.9.14-x64.exe.blockmap",
+    "latest.yml",
+    "SHA256SUMS-3.9.14.txt"
+   ],
+   "not_pulled": [],
+   "note": "All 5 release assets pulled (Linux tarball + Windows installer + updater metadata).",
+   "pulled_files": [
+    {
+     "file": "AuroraForge/v3.9.14/AuroraForge-3.9.14-Linux-x64.tar.gz",
+     "bytes": 365308201,
+     "sha256": "98a5121a6dc0c423f87c2280956e8744ece03794f893f880ffcbca24162ef010",
+     "upstream_sha256": "98a5121a6dc0c423f87c2280956e8744ece03794f893f880ffcbca24162ef010",
+     "hash_status": "match-upstream",
+     "archive_entries": 1155
+    },
+    {
+     "file": "AuroraForge/v3.9.14/AuroraForge-Setup-3.9.14-x64.exe",
+     "bytes": 303908808,
+     "sha256": "3ea836eb51643087eab15083125b576528994637f2f9bf24774265aee90a72b4",
+     "upstream_sha256": "3ea836eb51643087eab15083125b576528994637f2f9bf24774265aee90a72b4",
+     "hash_status": "match-upstream",
+     "archive_entries": null
+    },
+    {
+     "file": "AuroraForge/v3.9.14/AuroraForge-Setup-3.9.14-x64.exe.blockmap",
+     "bytes": 318878,
+     "sha256": "b85e822180dcb65af26cbd819e907cabdca8b16adf525b084a0a8b7ecc8e0903",
+     "upstream_sha256": "b85e822180dcb65af26cbd819e907cabdca8b16adf525b084a0a8b7ecc8e0903",
+     "hash_status": "match-upstream",
+     "archive_entries": null
+    },
+    {
+     "file": "AuroraForge/v3.9.14/latest.yml",
+     "bytes": 362,
+     "sha256": "83e2319e9d67b33883e2269df8cd6fee7a6587058cdd1a8284aefd1b16200592",
+     "upstream_sha256": "83e2319e9d67b33883e2269df8cd6fee7a6587058cdd1a8284aefd1b16200592",
+     "hash_status": "match-upstream",
+     "archive_entries": null
+    },
+    {
+     "file": "AuroraForge/v3.9.14/SHA256SUMS-3.9.14.txt",
+     "bytes": 386,
+     "sha256": "de25eacb67c271037a2c526842e88c1a8b44d6574bce86261342fec0b4a97d9e",
+     "upstream_sha256": "de25eacb67c271037a2c526842e88c1a8b44d6574bce86261342fec0b4a97d9e",
+     "hash_status": "match-upstream",
+     "archive_entries": null
+    }
+   ]
+  }
+ ],
+ "counts": {
+  "tools_named": 6,
+  "tools_pulled": 6,
+  "release_binary_tools": 5,
+  "source_only_tools": 1,
+  "files_pulled": 16,
+  "bytes_pulled": 1267340370,
+  "hash_match_upstream": 13,
+  "hash_no_upstream_digest": 3,
+  "hash_mismatches": 0
+ }
+}

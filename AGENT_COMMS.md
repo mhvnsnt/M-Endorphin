@@ -505,3 +505,16 @@ Verbatim owner: "I own a lot of games physical copy so you gotta get
 them from Archive or modding communities or internet because I don't
 have any way to get the disc to you because I don't have a PC... I
 really only be telling you to go get games that I own."
+
+## Dec 20, 2026 pull wave results
+Archive legit free: 9 files 175,146,252B (MDickie Remix Career free,
+Sumo freeware x2, Sumotori demo, Jolt MIT snapshot, MuJoCo Apache,
+PyBullet zlib). Modtools pulled: 6/6 tools, 16 files, 1,267,340,370B,
+13 upstream hash matches (PortIT MIT, OpenRAGE/Frosty/AuroraForge GPL,
+CodeWalker source no license, FMT no license). Named queue ALL FOUND in
+held bf03 banks: SCM1 33902, Pedigree5 22602, Avalanche 56221/56520,
+Spear 33965, 53 entries, hashes verified; bf03 covers 6,564/7,224
+file-known, true gap 588. Exanima game NOT free/open (Bare Mettle
+$14.99, EULA); community mods/tools staged only (Hearth MIT, ExanimaLAN
+GPLv3, exanima-mods CC BY-NC-SA reference). Binaries/banks stay staged
+local, manifests landed; no pirated dumps.
