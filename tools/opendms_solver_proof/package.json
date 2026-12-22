@@ -1,0 +1,11 @@
+{
+  "name": "m-endorphin-opendms-solver-proof",
+  "private": true,
+  "type": "module",
+  "description": "Standalone proof of the OpenDMS solver spine at vendor/opendms/package.json version ranges. No vendor code.",
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.14.0",
+    "@mujoco/mujoco": "^3.16.0",
+    "jolt-physics": "^1.1.0"
+  }
+}

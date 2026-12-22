@@ -1,0 +1,18 @@
+; M-Endorphin lane 2 equivalent proof project (authored in-repo, no vendor code).
+; Matches vendored PhySim project settings read from mhvnsnt/M-Endorphin
+; vendor/physim/project.godot: config_version=5, features 4.6 Forward Plus,
+; physics 3d/physics_engine="Jolt Physics", default damp 0.
+config_version=5
+
+[application]
+
+config/name="MEndorphinGodotPhysimProof"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.6", "Forward Plus")
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+3d/default_linear_damp=0.0
+3d/default_angular_damp=0.0
+common/physics_ticks_per_second=60

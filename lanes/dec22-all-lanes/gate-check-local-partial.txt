@@ -1,0 +1,77 @@
+PASS  entry:playable/index.html  
+PASS  script:playable/index.html->../private-engine/vendor_bridge.js  
+PASS  script:playable/index.html->../private-engine/mechanics.js  
+FAIL  script:playable/index.html->guides.js  
+PASS  entry:playable3d/index.html  
+PASS  script:playable3d/index.html->../private-engine/vendor_bridge.js  
+PASS  script:playable3d/index.html->../private-engine/mechanics.js  
+FAIL  script:playable3d/index.html->vendor/three.global.js  
+FAIL  script:playable3d/index.html->guides.js  
+FAIL  script:playable3d/index.html->guides_wave1.js  
+FAIL  script:playable3d/index.html->guides_rope.js  
+FAIL  script:playable3d/index.html->guides_bulk_wave1.js  
+FAIL  script:playable3d/index.html->guides_wholebank_boots_strikes_part1.js  
+FAIL  script:playable3d/index.html->guides_wholebank_boots_strikes_part2.js  
+FAIL  script:playable3d/index.html->guides_wholebank_clotheslines_lariats.js  
+FAIL  script:playable3d/index.html->guides_wholebank_grapples_throws_part1.js  
+FAIL  script:playable3d/index.html->guides_wholebank_grapples_throws_part2.js  
+FAIL  script:playable3d/index.html->guides_wholebank_grapples_throws_part3.js  
+FAIL  script:playable3d/index.html->guides_wholebank_grapples_throws_part4.js  
+FAIL  script:playable3d/index.html->guides_wholebank_grapples_throws_part5.js  
+FAIL  script:playable3d/index.html->guides_wholebank_other.js  
+FAIL  script:playable3d/index.html->guides_wholebank_reversals.js  
+FAIL  script:playable3d/index.html->guides_wholebank_spears.js  
+FAIL  script:playable3d/index.html->guides_wholebank_springboard_rope.js  
+FAIL  script:playable3d/index.html->guides_wholebank_submissions.js  
+FAIL  script:playable3d/index.html->guides_verified_wave_part1.js  
+FAIL  script:playable3d/index.html->guides_verified_wave_part2.js  
+FAIL  script:playable3d/index.html->guides_verified_wave_part3.js  
+FAIL  script:playable3d/index.html->guides_verified_wave_part4.js  
+FAIL  script:playable3d/index.html->guides_verified_wave_part5.js  
+FAIL  script:playable3d/index.html->guides_verified_wave_part6.js  
+FAIL  script:playable3d/index.html->guides_verified_wave_part7.js  
+FAIL  script:playable3d/index.html->guides_verified_wave_part8.js  
+FAIL  script:playable3d/index.html->guides_verified_wave_part9.js  
+FAIL  script:playable3d/index.html->guides_verified_wave_part10.js  
+FAIL  script:playable3d/index.html->guides_verified_wave_part11.js  
+FAIL  script:playable3d/index.html->guides_verified_wave_part12.js  
+FAIL  entry:playable3d/demo.html  
+FAIL  entry:prototype/index.html  
+PASS  registry-wiring:no-orphans  0 registry files, orphans=[]
+FAIL  registry-wiring:no-dangling  ['guides.js', 'guides_wholebank_boots_strikes_part2.js', 'guides_verified_wave_part7.js', 'guides_wave1.js', 'guides_wholebank_reversals.js', 'guides_wholebank_spears.js', 'guides_verified_wave_part6.js', 'guides_wholebank_grapples_throws_part2.js', 'guides_verified_wave_part2.js', 'guides_verified_wave_part3.js', 'guides_wholebank_grapples_throws_part5.js', 'guides_wholebank_grapples_throws_part3.js', 'guides_verified_wave_part9.js', 'guides_verified_wave_part5.js', 'guides_verified_wave_part8.js', 'guides_verified_wave_part12.js', 'guides_wholebank_other.js', 'guides_wholebank_grapples_throws_part1.js', 'guides_wholebank_boots_strikes_part1.js', 'guides_rope.js', 'guides_verified_wave_part1.js', 'guides_wholebank_clotheslines_lariats.js', 'guides_bulk_wave1.js', 'guides_wholebank_springboard_rope.js', 'guides_verified_wave_part4.js', 'guides_verified_wave_part11.js', 'guides_verified_wave_part10.js', 'guides_wholebank_grapples_throws_part4.js', 'guides_wholebank_submissions.js']
+      census TOTAL move_id entries (with dupes): 0
+FAIL  census:nonempty  total=0
+PASS  adapter:manifest-exists  
+PASS  adapter:file:guides_proven.json  
+PASS  adapter:sha256:guides_proven.json  
+PASS  adapter:file:fxmanifest.lua  
+PASS  adapter:sha256:fxmanifest.lua  
+PASS  adapter:file:client.lua  
+FAIL  adapter:sha256:client.lua  
+PASS  adapter:file:PRIVATE_VENDOR.json  
+PASS  adapter:sha256:PRIVATE_VENDOR.json  
+PASS  adapter:guide:spear4  Spear 4 motion_42596 frames=34 finite=True pelvis=True
+PASS  adapter:guide:rev938  Reversal - Running Spear to Opp on Apron / Spear opp on Apron motion_938 frames=67 finite=True pelvis=True
+FAIL  license:vendor-manifest-exists  
+PASS  private:registry-exists  
+PASS  private:basis-declared  
+PASS  private:component:opendms  MIT
+PASS  private:component:reendorphin  MIT
+PASS  private:component:physim  GPL-3.0-or-later
+PASS  private:component:phoria  GPL-3.0
+PASS  private:component:torille  GPL-3.0
+PASS  private:bridge-exists  
+PASS  private:wired:playable/index.html  
+PASS  private:wired:playable3d/index.html  
+PASS  private:adapter-provenance  
+PASS  working:mechanics-exists  
+PASS  working:mechanics-driven:playable/index.html  
+PASS  working:mechanics-driven:playable3d/index.html  
+PASS  working:proof-tool:tools/mechanics_proof.js  
+PASS  working:proof-tool:tools/fivem_harness.py  
+PASS  working:proof-tool:tools/rapier_proof.js  
+PASS  working:fivem-bone-driving  
+
+37 hard failures, 0 warnings
+FAILED: script:playable/index.html->guides.js, script:playable3d/index.html->vendor/three.global.js, script:playable3d/index.html->guides.js, script:playable3d/index.html->guides_wave1.js, script:playable3d/index.html->guides_rope.js, script:playable3d/index.html->guides_bulk_wave1.js, script:playable3d/index.html->guides_wholebank_boots_strikes_part1.js, script:playable3d/index.html->guides_wholebank_boots_strikes_part2.js, script:playable3d/index.html->guides_wholebank_clotheslines_lariats.js, script:playable3d/index.html->guides_wholebank_grapples_throws_part1.js, script:playable3d/index.html->guides_wholebank_grapples_throws_part2.js, script:playable3d/index.html->guides_wholebank_grapples_throws_part3.js, script:playable3d/index.html->guides_wholebank_grapples_throws_part4.js, script:playable3d/index.html->guides_wholebank_grapples_throws_part5.js, script:playable3d/index.html->guides_wholebank_other.js, script:playable3d/index.html->guides_wholebank_reversals.js, script:playable3d/index.html->guides_wholebank_spears.js, script:playable3d/index.html->guides_wholebank_springboard_rope.js, script:playable3d/index.html->guides_wholebank_submissions.js, script:playable3d/index.html->guides_verified_wave_part1.js, script:playable3d/index.html->guides_verified_wave_part2.js, script:playable3d/index.html->guides_verified_wave_part3.js, script:playable3d/index.html->guides_verified_wave_part4.js, script:playable3d/index.html->guides_verified_wave_part5.js, script:playable3d/index.html->guides_verified_wave_part6.js, script:playable3d/index.html->guides_verified_wave_part7.js, script:playable3d/index.html->guides_verified_wave_part8.js, script:playable3d/index.html->guides_verified_wave_part9.js, script:playable3d/index.html->guides_verified_wave_part10.js, script:playable3d/index.html->guides_verified_wave_part11.js, script:playable3d/index.html->guides_verified_wave_part12.js, entry:playable3d/demo.html, entry:prototype/index.html, registry-wiring:no-dangling, census:nonempty, adapter:sha256:client.lua, license:vendor-manifest-exists
+exit=1

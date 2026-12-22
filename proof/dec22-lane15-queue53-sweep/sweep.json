@@ -1,0 +1,197 @@
+{
+  "lane": "lane1 visual proof sweep",
+  "date": "2026-12-22",
+  "source_head": "e87c7e1809258eea3a782b56bbd6ae98cc454fc6",
+  "queue53": {
+    "decoded": "53/53",
+    "landed_guides": 24,
+    "pass_set": 21,
+    "pair_pass": 12,
+    "single_pass": 9,
+    "pair_fail_quarantined_dec21": 3,
+    "lane1_proven_with_frames": 0,
+    "lane1_quarantined": 21,
+    "slots": [
+      {
+        "slot": "queue53-pair-pass-01",
+        "verdict": "FAIL/QUARANTINE",
+        "reason": "identity + frame data not in local partial copy; GitHub read scope stopped on HTTP 429 (2026-12-22); docs/dec21/queue53 not fetched",
+        "frame_data": null
+      },
+      {
+        "slot": "queue53-pair-pass-02",
+        "verdict": "FAIL/QUARANTINE",
+        "reason": "identity + frame data not in local partial copy; GitHub read scope stopped on HTTP 429 (2026-12-22); docs/dec21/queue53 not fetched",
+        "frame_data": null
+      },
+      {
+        "slot": "queue53-pair-pass-03",
+        "verdict": "FAIL/QUARANTINE",
+        "reason": "identity + frame data not in local partial copy; GitHub read scope stopped on HTTP 429 (2026-12-22); docs/dec21/queue53 not fetched",
+        "frame_data": null
+      },
+      {
+        "slot": "queue53-pair-pass-04",
+        "verdict": "FAIL/QUARANTINE",
+        "reason": "identity + frame data not in local partial copy; GitHub read scope stopped on HTTP 429 (2026-12-22); docs/dec21/queue53 not fetched",
+        "frame_data": null
+      },
+      {
+        "slot": "queue53-pair-pass-05",
+        "verdict": "FAIL/QUARANTINE",
+        "reason": "identity + frame data not in local partial copy; GitHub read scope stopped on HTTP 429 (2026-12-22); docs/dec21/queue53 not fetched",
+        "frame_data": null
+      },
+      {
+        "slot": "queue53-pair-pass-06",
+        "verdict": "FAIL/QUARANTINE",
+        "reason": "identity + frame data not in local partial copy; GitHub read scope stopped on HTTP 429 (2026-12-22); docs/dec21/queue53 not fetched",
+        "frame_data": null
+      },
+      {
+        "slot": "queue53-pair-pass-07",
+        "verdict": "FAIL/QUARANTINE",
+        "reason": "identity + frame data not in local partial copy; GitHub read scope stopped on HTTP 429 (2026-12-22); docs/dec21/queue53 not fetched",
+        "frame_data": null
+      },
+      {
+        "slot": "queue53-pair-pass-08",
+        "verdict": "FAIL/QUARANTINE",
+        "reason": "identity + frame data not in local partial copy; GitHub read scope stopped on HTTP 429 (2026-12-22); docs/dec21/queue53 not fetched",
+        "frame_data": null
+      },
+      {
+        "slot": "queue53-pair-pass-09",
+        "verdict": "FAIL/QUARANTINE",
+        "reason": "identity + frame data not in local partial copy; GitHub read scope stopped on HTTP 429 (2026-12-22); docs/dec21/queue53 not fetched",
+        "frame_data": null
+      },
+      {
+        "slot": "queue53-pair-pass-10",
+        "verdict": "FAIL/QUARANTINE",
+        "reason": "identity + frame data not in local partial copy; GitHub read scope stopped on HTTP 429 (2026-12-22); docs/dec21/queue53 not fetched",
+        "frame_data": null
+      },
+      {
+        "slot": "queue53-pair-pass-11",
+        "verdict": "FAIL/QUARANTINE",
+        "reason": "identity + frame data not in local partial copy; GitHub read scope stopped on HTTP 429 (2026-12-22); docs/dec21/queue53 not fetched",
+        "frame_data": null
+      },
+      {
+        "slot": "queue53-pair-pass-12",
+        "verdict": "FAIL/QUARANTINE",
+        "reason": "identity + frame data not in local partial copy; GitHub read scope stopped on HTTP 429 (2026-12-22); docs/dec21/queue53 not fetched",
+        "frame_data": null
+      },
+      {
+        "slot": "queue53-single-pass-01",
+        "verdict": "FAIL/QUARANTINE",
+        "reason": "identity + frame data not in local partial copy; GitHub read scope stopped on HTTP 429 (2026-12-22); docs/dec21/queue53 not fetched",
+        "frame_data": null
+      },
+      {
+        "slot": "queue53-single-pass-02",
+        "verdict": "FAIL/QUARANTINE",
+        "reason": "identity + frame data not in local partial copy; GitHub read scope stopped on HTTP 429 (2026-12-22); docs/dec21/queue53 not fetched",
+        "frame_data": null
+      },
+      {
+        "slot": "queue53-single-pass-03",
+        "verdict": "FAIL/QUARANTINE",
+        "reason": "identity + frame data not in local partial copy; GitHub read scope stopped on HTTP 429 (2026-12-22); docs/dec21/queue53 not fetched",
+        "frame_data": null
+      },
+      {
+        "slot": "queue53-single-pass-04",
+        "verdict": "FAIL/QUARANTINE",
+        "reason": "identity + frame data not in local partial copy; GitHub read scope stopped on HTTP 429 (2026-12-22); docs/dec21/queue53 not fetched",
+        "frame_data": null
+      },
+      {
+        "slot": "queue53-single-pass-05",
+        "verdict": "FAIL/QUARANTINE",
+        "reason": "identity + frame data not in local partial copy; GitHub read scope stopped on HTTP 429 (2026-12-22); docs/dec21/queue53 not fetched",
+        "frame_data": null
+      },
+      {
+        "slot": "queue53-single-pass-06",
+        "verdict": "FAIL/QUARANTINE",
+        "reason": "identity + frame data not in local partial copy; GitHub read scope stopped on HTTP 429 (2026-12-22); docs/dec21/queue53 not fetched",
+        "frame_data": null
+      },
+      {
+        "slot": "queue53-single-pass-07",
+        "verdict": "FAIL/QUARANTINE",
+        "reason": "identity + frame data not in local partial copy; GitHub read scope stopped on HTTP 429 (2026-12-22); docs/dec21/queue53 not fetched",
+        "frame_data": null
+      },
+      {
+        "slot": "queue53-single-pass-08",
+        "verdict": "FAIL/QUARANTINE",
+        "reason": "identity + frame data not in local partial copy; GitHub read scope stopped on HTTP 429 (2026-12-22); docs/dec21/queue53 not fetched",
+        "frame_data": null
+      },
+      {
+        "slot": "queue53-single-pass-09",
+        "verdict": "FAIL/QUARANTINE",
+        "reason": "identity + frame data not in local partial copy; GitHub read scope stopped on HTTP 429 (2026-12-22); docs/dec21/queue53 not fetched",
+        "frame_data": null
+      }
+    ]
+  },
+  "frame_backed_local": [
+    {
+      "key": "rev938",
+      "name": "Reversal - Running Spear to Opp on Apron / Spear opp on Apron",
+      "move_id": "motion_938",
+      "frames": 67,
+      "duration_s": 4.4,
+      "min_pelvis_sep_m": 0.417,
+      "contact_dist_m": 0.045,
+      "max_joint_speed_m_s": 27.14,
+      "max_speed_warn": true,
+      "checks": {
+        "frames>=10": true,
+        "duration>0": true,
+        "t_monotonic": true,
+        "all_joints_finite": true,
+        "pelvis_y_sane": true,
+        "embedded_gate_pass": true,
+        "contact_proximity": true
+      },
+      "verdict": "PASS",
+      "frame_data": "local guides_proven.json (real frames)",
+      "artifact": "proof/dec22-lane15-queue53-sweep/rev938-contact.svg"
+    },
+    {
+      "key": "spear4",
+      "name": "Spear 4",
+      "move_id": "motion_42596",
+      "frames": 34,
+      "duration_s": 2.2,
+      "min_pelvis_sep_m": 0.219,
+      "contact_dist_m": 0.044,
+      "max_joint_speed_m_s": 12.13,
+      "max_speed_warn": false,
+      "checks": {
+        "frames>=10": true,
+        "duration>0": true,
+        "t_monotonic": true,
+        "all_joints_finite": true,
+        "pelvis_y_sane": true,
+        "embedded_gate_pass": true,
+        "contact_proximity": true
+      },
+      "verdict": "PASS",
+      "frame_data": "local guides_proven.json (real frames)",
+      "artifact": "proof/dec22-lane15-queue53-sweep/spear4-contact.svg"
+    }
+  ],
+  "denominators": {
+    "queue53_pass_set_proven": "0/21",
+    "local_frame_backed_proven": "2/2"
+  },
+  "github": "429 on docs/dec21/queue53/guides listing after 1 successful directory read; GitHub scope stopped per lane instructions",
+  "signature": "\u2014 Muse Cape (lane1/5 visual-proof+adapter)"
+}

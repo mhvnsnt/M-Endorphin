@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="640">
+<rect width="1600" height="640" fill="#1c1212"/>
+<text x="20" y="32" fill="#fff" font-family="monospace" font-size="18">Queue53 pass set (21) — FAIL / QUARANTINE: no frame data held locally</text>
+<text x="20" y="56" fill="#ffb84d" font-family="monospace" font-size="13">Identities + frames live in docs/dec21/queue53 on main; GitHub reads stopped on HTTP 429 this session. No skeletons drawn — nothing faked.</text>
+<text x="20" y="92" fill="#f88" font-family="monospace" font-size="14">✗ queue53-pair-pass-01  [pair PASS (Dec21)]  identity unresolved locally, frame data unavailable → QUARANTINE</text>
+<text x="20" y="116" fill="#f88" font-family="monospace" font-size="14">✗ queue53-pair-pass-02  [pair PASS (Dec21)]  identity unresolved locally, frame data unavailable → QUARANTINE</text>
+<text x="20" y="140" fill="#f88" font-family="monospace" font-size="14">✗ queue53-pair-pass-03  [pair PASS (Dec21)]  identity unresolved locally, frame data unavailable → QUARANTINE</text>
+<text x="20" y="164" fill="#f88" font-family="monospace" font-size="14">✗ queue53-pair-pass-04  [pair PASS (Dec21)]  identity unresolved locally, frame data unavailable → QUARANTINE</text>
+<text x="20" y="188" fill="#f88" font-family="monospace" font-size="14">✗ queue53-pair-pass-05  [pair PASS (Dec21)]  identity unresolved locally, frame data unavailable → QUARANTINE</text>
+<text x="20" y="212" fill="#f88" font-family="monospace" font-size="14">✗ queue53-pair-pass-06  [pair PASS (Dec21)]  identity unresolved locally, frame data unavailable → QUARANTINE</text>
+<text x="20" y="236" fill="#f88" font-family="monospace" font-size="14">✗ queue53-pair-pass-07  [pair PASS (Dec21)]  identity unresolved locally, frame data unavailable → QUARANTINE</text>
+<text x="20" y="260" fill="#f88" font-family="monospace" font-size="14">✗ queue53-pair-pass-08  [pair PASS (Dec21)]  identity unresolved locally, frame data unavailable → QUARANTINE</text>
+<text x="20" y="284" fill="#f88" font-family="monospace" font-size="14">✗ queue53-pair-pass-09  [pair PASS (Dec21)]  identity unresolved locally, frame data unavailable → QUARANTINE</text>
+<text x="20" y="308" fill="#f88" font-family="monospace" font-size="14">✗ queue53-pair-pass-10  [pair PASS (Dec21)]  identity unresolved locally, frame data unavailable → QUARANTINE</text>
+<text x="20" y="332" fill="#f88" font-family="monospace" font-size="14">✗ queue53-pair-pass-11  [pair PASS (Dec21)]  identity unresolved locally, frame data unavailable → QUARANTINE</text>
+<text x="20" y="356" fill="#f88" font-family="monospace" font-size="14">✗ queue53-pair-pass-12  [pair PASS (Dec21)]  identity unresolved locally, frame data unavailable → QUARANTINE</text>
+<text x="20" y="380" fill="#f88" font-family="monospace" font-size="14">✗ queue53-single-pass-01  [single PASS (Dec21)]  identity unresolved locally, frame data unavailable → QUARANTINE</text>
+<text x="20" y="404" fill="#f88" font-family="monospace" font-size="14">✗ queue53-single-pass-02  [single PASS (Dec21)]  identity unresolved locally, frame data unavailable → QUARANTINE</text>
+<text x="20" y="428" fill="#f88" font-family="monospace" font-size="14">✗ queue53-single-pass-03  [single PASS (Dec21)]  identity unresolved locally, frame data unavailable → QUARANTINE</text>
+<text x="20" y="452" fill="#f88" font-family="monospace" font-size="14">✗ queue53-single-pass-04  [single PASS (Dec21)]  identity unresolved locally, frame data unavailable → QUARANTINE</text>
+<text x="20" y="476" fill="#f88" font-family="monospace" font-size="14">✗ queue53-single-pass-05  [single PASS (Dec21)]  identity unresolved locally, frame data unavailable → QUARANTINE</text>
+<text x="20" y="500" fill="#f88" font-family="monospace" font-size="14">✗ queue53-single-pass-06  [single PASS (Dec21)]  identity unresolved locally, frame data unavailable → QUARANTINE</text>
+<text x="20" y="524" fill="#f88" font-family="monospace" font-size="14">✗ queue53-single-pass-07  [single PASS (Dec21)]  identity unresolved locally, frame data unavailable → QUARANTINE</text>
+<text x="20" y="548" fill="#f88" font-family="monospace" font-size="14">✗ queue53-single-pass-08  [single PASS (Dec21)]  identity unresolved locally, frame data unavailable → QUARANTINE</text>
+<text x="20" y="572" fill="#f88" font-family="monospace" font-size="14">✗ queue53-single-pass-09  [single PASS (Dec21)]  identity unresolved locally, frame data unavailable → QUARANTINE</text>
+<text x="20" y="622" fill="#888" font-family="monospace" font-size="12">— Muse Cape (lane1/5 visual-proof+adapter)</text></svg>

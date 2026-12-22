@@ -1,0 +1,9 @@
+v24.22.1
+10.9.4
+PASS rapier@0.14.0 contactStep=27 atk=[4.3297,0.1585,0] def=[4.7264,0.1585,0] defDx=4.2264
+PASS mujoco@3.17.0 contactStep=27 atk=[2.2528,0.1593,0] def=[4.2123,0.1593,0] defDx=3.7123
+PASS jolt@1.1.2 contactStep=27 atk=[4.9671,0.1441,0] def=[5.2647,0.14,0] defDx=4.7647
+PASS rapier-ragdoll15@0.14.0 contactStep=25 atk=[0.6445,0.1587,0.0868] def=[1.8502,0.1588,-0.0392] defDx=1.3502
+RESULT [{"solver":"rapier","pkg":"@dimforge/rapier3d-compat","version":"0.14.0","steps":240,"contactStep":27,"atk":[4.3297,0.1585,0],"def":[4.7264,0.1585,0],"defDx":4.2264,"pass":true},{"solver":"mujoco","pkg":"@mujoco/mujoco","version":"3.17.0","steps":240,"contactStep":27,"atk":[2.2528,0.1593,0],"def":[4.2123,0.1593,0],"defDx":3.7123,"pass":true},{"solver":"jolt","pkg":"jolt-physics","version":"1.1.2","steps":240,"contactStep":27,"atk":[4.9671,0.1441,0],"def":[5.2647,0.14,0],"defDx":4.7647,"pass":true},{"solver":"rapier-ragdoll15","pkg":"@dimforge/rapier3d-compat","version":"0.14.0","steps":240,"contactStep":25,"atk":[0.6445,0.1587,0.0868],"def":[1.8502,0.1588,-0.0392],"defDx":1.3502,"pass":true}]
+SOLVER PROOF: 4/4 PASS
+exit=0
