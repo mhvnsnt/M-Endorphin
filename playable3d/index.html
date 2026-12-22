@@ -71,6 +71,8 @@ color:#fff;text-shadow:0 2px 12px #000,0 0 22px #2f7bff}
 <script>/* Dec 17 2026 owner verdict: old ?demo=1 was ~90% hand-tooled.
    Demo now lives in demo.html (real guides only, no pose functions). */
 if(new URLSearchParams(location.search).has('demo'))location.replace('demo.html');</script>
+<script src="../private-engine/vendor_bridge.js"></script>
+<script src="../private-engine/mechanics.js"></script>
 <script src="vendor/three.global.js"></script>
 <script src="guides.js"></script>
 <script src="guides_wave1.js"></script>
@@ -113,6 +115,7 @@ const THREE=window.THREE;
    apron-knee reversal = motion 938 opponent REVERSAL branch guide
    (owner-identified; never presented as the spear itself).
    Other moves: prototype pose targets + physics outcomes. */
+const MECH=window.MEndorphinMechanics.createEngine({environment:'atmosphere'});window.__mechStats=MECH.stats;
 const JOINTS=['pelvis','chest','head','shL','elL','haL','shR','elR','haR','hipL','kneeL','footL','hipR','kneeR','footR'];
 const STAND={pelvis:[0,0,0],chest:[0,.5,0],head:[.01,.8,0],shL:[0,.44,.21],elL:[-.02,.16,.26],haL:[.04,-.1,.27],
 shR:[0,.44,-.21],elR:[-.02,.16,-.26],haR:[.04,-.1,-.27],hipL:[0,-.06,.11],kneeL:[.01,-.5,.12],footL:[.05,-.92,.12],
@@ -765,7 +768,7 @@ function step(dt){simT+=dt;if(!winner)matchT+=dt;
  updateGuide(dt);
  updateFighter(P,dt);updateFighter(C,dt);
  const sub=4,h=dt/sub;
- for(let i=0;i<sub;i++){for(const f of[P,C]){f.body.motors(h);f.body.integrate(h)}
+ for(let i=0;i<sub;i++){for(const f of[P,C]){MECH.preIntegrate(f.body,h,f.state,MASS);f.body.motors(h);f.body.integrate(h)}
    for(let k=0;k<3;k++){P.body.solve();C.body.solve()}
    collide(P.body,C.body,h);
    P.body.ground(h);C.body.ground(h)}
@@ -1065,4 +1068,4 @@ window.__state=()=>({t:simT,demoT,player:{hp:P.hp,state:P.state,root:P.root,pelv
  phys:{impactJ:PHYS.impactJ,peakJ:PHYS.peakJ,P:P.body.diag(),C:C.body.diag()},
  matrixResults:window.__matrixResults||[],lastSpear:window.__lastSpear||null,
  winner:winner?winner.name:null});
-</script><script src="../private-engine/vendor_bridge.js"></script></body></html>
+</script></body></html>
