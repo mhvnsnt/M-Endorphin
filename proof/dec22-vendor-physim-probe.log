@@ -1,0 +1,21 @@
+Godot Engine v4.6.stable.official.89cea1439 - https://godotengine.org
+
+SCRIPT ERROR: Parse Error: Could not find type "ONNXLoader" in the current scope.
+          at: GDScript::reload (res://Globals/MLManager.gd:34)
+SCRIPT ERROR: Parse Error: Identifier "ONNXLoader" not declared in the current scope.
+          at: GDScript::reload (res://Globals/MLManager.gd:48)
+ERROR: Failed to load script "res://Globals/MLManager.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript.cpp:2907)
+ERROR: Failed to instantiate an autoload, script 'res://Globals/MLManager.gd' does not inherit from 'Node'.
+   at: start (main/main.cpp:4407)
+PROBE floor_loaded=true ragdoll_loaded=true
+PROBE bodies=15
+PROBE body Physical Bone spine y0=4.14
+PROBE body Physical Bone spine_003 y0=4.534
+PROBE body Physical Bone spine_004 y0=4.892
+PROBE body Physical Bone upper_arm_L y0=4.622
+PROBE body Physical Bone forearm_L y0=4.43
+PROBE simulator=true
+PROBE frames=240 finite=15/15
+PROBE y_min=0.061 y_median=0.129 y_max=0.393
+PROBE gravity=9.8 engine=Jolt Physics

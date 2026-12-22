@@ -572,23 +572,18 @@ OpenDMS npm reachable, ReEndorphin hard-blocked legit LE binary,
 Phoria->Rapier WASM port, ToriLLE native-Linux Toribash exists but
 RAM/GUI -> env reimplemented in mechanics.js. Percentages: adapters
 still 0/4 live-proven until FiveM server run.
-## Dec 22, 2026 — lanes 1+5 queue53 sweep + FiveM expansion (claim + landing, coordinator pushes)
 
-Lane1: queue53 pass set (21 = 12 pair PASS + 9 singles PASS) swept
-local-only after GitHub reads stopped on HTTP 429 (docs/dec21/queue53
-identities/frames not fetched): 0/21 proven with frame data, all 21
-FAIL/QUARANTINE by slot, nothing faked. Frame-backed local guides
-spear4 (motion_42596) + rev938 (motion_938) PASS explicit gates, contact
-SVGs in proof/dec22-lane15-queue53-sweep/ (rev938 max joint speed
-27.14m/s WARN). playable3d/proven_lane15.js registers proven-only +
-quarantine slots; index.html +1 script tag. Lane5: FiveM pack v0.2.0,
-+0 guides (queue53 frames unavailable), manifest hashes recomputed
-(stale client.lua hash fixed), tools/fivem_harness.py adapted 13/13 PASS
-simulated. Live-proven still 0/4; percentages do not move. Unblock:
-re-fetch docs/dec21/queue53 after rate limit, re-sweep, expand on PASS.
+## 2026-12-22 — Lane A vendor execution CLAIMED + DONE (PhySim + OpenDMS)
 
-— Muse Cape (lane1/5 visual-proof+adapter)
+Claim: lanes/dec22-vendor-exec/, private-engine/vendor-registry.json blocker
+fields, proof/dec22-vendor-*.log. No push by this lane; coordinator batches.
 
-## Dec 22, 2026 — next lanes claim + landing (visual/Godot/OpenDMS/CI/adapter)
-Lane1 queue53 frame proof 0/21 (GitHub 429, identities/frames unfetched, quarantined named); local proven 2/2 PASS contact SVGs. Lane2 Godot 4.6 Jolt equivalent proof PASS x3 (vendor PhySim not executed, approval pending). Lane3 OpenDMS solver spine rapier/mujoco/jolt 4/4 PASS (studio vendor build approval pending). Lane4 CI workflow verified/fixed, push 403 workflows permission, browser upload required; gate local partial 35/72, stale adapter hash fixed by lane5 manifest v0.2.0. Lane5 adapter +0 guides, harness 13/13, live 0/4.
-— Muse Cape (M Endorphin coordinator)
+PhySim in Godot 4.6.0 headless: import exit 0, main scene 600 frames exit 0;
+ragdoll probe 15 bodies/240 frames finite 15/15 settled y 0.061–0.393 (Jolt).
+ML autoload FAILS as shipped (ONNXLoader addon absent, MLManager.gd:34/48);
+vendor floor CSG has no collision (ragdoll falls to y≈−74 without probe ground).
+OpenDMS: npm install 28 pkgs/13s, vite build 49 modules/17.26s exit 0
+(dist 66MB); Rapier solver proof 15 bodies/240 steps finite 15/15, y 0.119–0.319.
+Full numbers: lanes/dec22-vendor-exec/README.md.
+
+— Muse Cape (lane A vendor)

@@ -1,0 +1,3 @@
+SOLVER rapier bodies=15 steps=240 finite=15/15
+SOLVER y0_first=3 y_min=0.119 y_median=0.119 y_max=0.319
+SOLVER sleeping=1/15

@@ -1,0 +1,763 @@
+{
+ "thresholds": {
+  "max_joint_speed_mps": 20.0,
+  "contact_max_m": 0.45,
+  "pelvis_y_range": [
+   -0.5,
+   3.5
+  ],
+  "min_joint_y": -0.5
+ },
+ "guides": [
+  {
+   "key": "motion_22602_000_202A7A0B_6B006E02",
+   "kind": "pair",
+   "name": "Pedigree 5 (+6 other CAM names, same motion)",
+   "suffix": "000",
+   "frames": 674,
+   "duration_s": 22.4167,
+   "dt_median_s": 0.0333,
+   "finite": true,
+   "joints_15": true,
+   "pelvis_every_frame": true,
+   "t_increasing": true,
+   "max_joint_speed_mps": 11.02,
+   "max_joint_speed_at": [
+    404,
+    "d",
+    "haR"
+   ],
+   "p99_joint_speed_mps": 3.67,
+   "pelvis_y_range": {
+    "a": [
+     0.926,
+     2.071
+    ],
+    "d": [
+     0.829,
+     2.658
+    ]
+   },
+   "min_joint_y": 0.037,
+   "contact": {
+    "min_m": 0.0739,
+    "frame": 145,
+    "pair": "haL->head",
+    "t": 4.8333,
+    "frames_le_0.45m": 409
+   },
+   "verdict": "PASS",
+   "fails": []
+  },
+  {
+   "key": "motion_22602_010_202DE00B_6AFCE802",
+   "kind": "pair",
+   "name": "Pedigree 5 (+6 other CAM names, same motion)",
+   "suffix": "010",
+   "frames": 581,
+   "duration_s": 19.3333,
+   "dt_median_s": 0.0333,
+   "finite": true,
+   "joints_15": true,
+   "pelvis_every_frame": true,
+   "t_increasing": true,
+   "max_joint_speed_mps": 16.08,
+   "max_joint_speed_at": [
+    352,
+    "d",
+    "haL"
+   ],
+   "p99_joint_speed_mps": 4.5,
+   "pelvis_y_range": {
+    "a": [
+     0.754,
+     1.979
+    ],
+    "d": [
+     0.853,
+     2.718
+    ]
+   },
+   "min_joint_y": 0.018,
+   "contact": {
+    "min_m": 0.0393,
+    "frame": 186,
+    "pair": "haR->head",
+    "t": 6.2,
+    "frames_le_0.45m": 426
+   },
+   "verdict": "PASS",
+   "fails": []
+  },
+  {
+   "key": "motion_22602_020_2023EE0B_6B077A02",
+   "kind": "pair",
+   "name": "Pedigree 5 (+6 other CAM names, same motion)",
+   "suffix": "020",
+   "frames": 929,
+   "duration_s": 30.9333,
+   "dt_median_s": 0.0333,
+   "finite": true,
+   "joints_15": true,
+   "pelvis_every_frame": true,
+   "t_increasing": true,
+   "max_joint_speed_mps": 9.78,
+   "max_joint_speed_at": [
+    606,
+    "d",
+    "footR"
+   ],
+   "p99_joint_speed_mps": 3.95,
+   "pelvis_y_range": {
+    "a": [
+     0.688,
+     2.513
+    ],
+    "d": [
+     0.859,
+     2.787
+    ]
+   },
+   "min_joint_y": 0.027,
+   "contact": {
+    "min_m": 0.0503,
+    "frame": 541,
+    "pair": "kneeR->elL",
+    "t": 18.0333,
+    "frames_le_0.45m": 734
+   },
+   "verdict": "PASS",
+   "fails": []
+  },
+  {
+   "key": "motion_22602_030_2026F40B_6B03F402",
+   "kind": "pair",
+   "name": "Pedigree 5 (+6 other CAM names, same motion)",
+   "suffix": "030",
+   "frames": 929,
+   "duration_s": 30.9333,
+   "dt_median_s": 0.0333,
+   "finite": true,
+   "joints_15": true,
+   "pelvis_every_frame": true,
+   "t_increasing": true,
+   "max_joint_speed_mps": 7.67,
+   "max_joint_speed_at": [
+    226,
+    "a",
+    "haR"
+   ],
+   "p99_joint_speed_mps": 3.69,
+   "pelvis_y_range": {
+    "a": [
+     0.737,
+     2.565
+    ],
+    "d": [
+     0.856,
+     2.539
+    ]
+   },
+   "min_joint_y": 0.028,
+   "contact": {
+    "min_m": 0.0273,
+    "frame": 337,
+    "pair": "haL->head",
+    "t": 11.2333,
+    "frames_le_0.45m": 588
+   },
+   "verdict": "PASS",
+   "fails": []
+  },
+  {
+   "key": "motion_22602_040_2037F20B_6B0E0602",
+   "kind": "pair",
+   "name": "Pedigree 5 (+6 other CAM names, same motion)",
+   "suffix": "040",
+   "frames": 673,
+   "duration_s": 22.4,
+   "dt_median_s": 0.0333,
+   "finite": true,
+   "joints_15": true,
+   "pelvis_every_frame": true,
+   "t_increasing": true,
+   "max_joint_speed_mps": 8.29,
+   "max_joint_speed_at": [
+    77,
+    "a",
+    "haR"
+   ],
+   "p99_joint_speed_mps": 4.13,
+   "pelvis_y_range": {
+    "a": [
+     0.771,
+     2.479
+    ],
+    "d": [
+     0.838,
+     2.446
+    ]
+   },
+   "min_joint_y": 0.023,
+   "contact": {
+    "min_m": 0.0429,
+    "frame": 344,
+    "pair": "haR->shL",
+    "t": 11.4667,
+    "frames_le_0.45m": 430
+   },
+   "verdict": "PASS",
+   "fails": []
+  },
+  {
+   "key": "motion_22602_050_203B780B_6B0A8002",
+   "kind": "pair",
+   "name": "Pedigree 5 (+6 other CAM names, same motion)",
+   "suffix": "050",
+   "frames": 596,
+   "duration_s": 19.8333,
+   "dt_median_s": 0.0333,
+   "finite": true,
+   "joints_15": true,
+   "pelvis_every_frame": true,
+   "t_increasing": true,
+   "max_joint_speed_mps": 9.81,
+   "max_joint_speed_at": [
+    393,
+    "d",
+    "haL"
+   ],
+   "p99_joint_speed_mps": 4.41,
+   "pelvis_y_range": {
+    "a": [
+     0.827,
+     2.079
+    ],
+    "d": [
+     0.853,
+     3.098
+    ]
+   },
+   "min_joint_y": 0.016,
+   "contact": {
+    "min_m": 0.0095,
+    "frame": 333,
+    "pair": "haR->kneeR",
+    "t": 11.1,
+    "frames_le_0.45m": 359
+   },
+   "verdict": "PASS",
+   "fails": []
+  },
+  {
+   "key": "motion_22602_060_2031660B_6B14F202",
+   "kind": "pair",
+   "name": "Pedigree 5 (+6 other CAM names, same motion)",
+   "suffix": "060",
+   "frames": 533,
+   "duration_s": 17.7167,
+   "dt_median_s": 0.0333,
+   "finite": true,
+   "joints_15": true,
+   "pelvis_every_frame": true,
+   "t_increasing": true,
+   "max_joint_speed_mps": 7.83,
+   "max_joint_speed_at": [
+    381,
+    "d",
+    "haL"
+   ],
+   "p99_joint_speed_mps": 4.24,
+   "pelvis_y_range": {
+    "a": [
+     0.791,
+     2.019
+    ],
+    "d": [
+     0.856,
+     2.439
+    ]
+   },
+   "min_joint_y": 0.026,
+   "contact": {
+    "min_m": 0.0631,
+    "frame": 284,
+    "pair": "haL->elR",
+    "t": 9.4667,
+    "frames_le_0.45m": 423
+   },
+   "verdict": "PASS",
+   "fails": []
+  },
+  {
+   "key": "motion_33902_010_2C1D15CA_E14E0DD3",
+   "kind": "pair",
+   "name": "Sweet Chin Music 1",
+   "suffix": "010",
+   "frames": 84,
+   "duration_s": 2.75,
+   "dt_median_s": 0.0333,
+   "finite": true,
+   "joints_15": true,
+   "pelvis_every_frame": true,
+   "t_increasing": true,
+   "max_joint_speed_mps": 11.71,
+   "max_joint_speed_at": [
+    10,
+    "a",
+    "haR"
+   ],
+   "p99_joint_speed_mps": 8.0,
+   "pelvis_y_range": {
+    "a": [
+     0.885,
+     1.081
+    ],
+    "d": [
+     0.063,
+     0.984
+    ]
+   },
+   "min_joint_y": -0.06,
+   "contact": {
+    "min_m": 0.0723,
+    "frame": 12,
+    "pair": "footR->haR",
+    "t": 0.4,
+    "frames_le_0.45m": 38
+   },
+   "verdict": "PASS",
+   "fails": []
+  },
+  {
+   "key": "motion_33902_090_2C3825CA_E1329DD3",
+   "kind": "pair",
+   "name": "Sweet Chin Music 1",
+   "suffix": "090",
+   "frames": 50,
+   "duration_s": 1.6167,
+   "dt_median_s": 0.0333,
+   "finite": true,
+   "joints_15": true,
+   "pelvis_every_frame": true,
+   "t_increasing": true,
+   "max_joint_speed_mps": 12.36,
+   "max_joint_speed_at": [
+    1,
+    "a",
+    "footR"
+   ],
+   "p99_joint_speed_mps": 7.72,
+   "pelvis_y_range": {
+    "a": [
+     0.749,
+     1.068
+    ],
+    "d": [
+     0.676,
+     0.954
+    ]
+   },
+   "min_joint_y": 0.009,
+   "contact": {
+    "min_m": 0.2744,
+    "frame": 1,
+    "pair": "footR->head",
+    "t": 0.0333,
+    "frames_le_0.45m": 5
+   },
+   "verdict": "PASS",
+   "fails": []
+  },
+  {
+   "key": "motion_33965_010_B18F3489_1120DC81",
+   "kind": "pair",
+   "name": "Spear / Spear 17",
+   "suffix": "010",
+   "frames": 166,
+   "duration_s": 5.5,
+   "dt_median_s": 0.0333,
+   "finite": true,
+   "joints_15": true,
+   "pelvis_every_frame": true,
+   "t_increasing": true,
+   "max_joint_speed_mps": 13.92,
+   "max_joint_speed_at": [
+    18,
+    "d",
+    "haL"
+   ],
+   "p99_joint_speed_mps": 7.16,
+   "pelvis_y_range": {
+    "a": [
+     0.406,
+     1.242
+    ],
+    "d": [
+     0.061,
+     1.021
+    ]
+   },
+   "min_joint_y": -0.077,
+   "contact": {
+    "min_m": 0.0349,
+    "frame": 132,
+    "pair": "footR->haL",
+    "t": 4.4,
+    "frames_le_0.45m": 57
+   },
+   "verdict": "PASS",
+   "fails": []
+  },
+  {
+   "key": "motion_33965_080_B1A6BE89_1108F281",
+   "kind": "pair",
+   "name": "Spear / Spear 17",
+   "suffix": "080",
+   "frames": 49,
+   "duration_s": 1.5833,
+   "dt_median_s": 0.0333,
+   "finite": true,
+   "joints_15": true,
+   "pelvis_every_frame": true,
+   "t_increasing": true,
+   "max_joint_speed_mps": 6.92,
+   "max_joint_speed_at": [
+    6,
+    "a",
+    "haL"
+   ],
+   "p99_joint_speed_mps": 4.97,
+   "pelvis_y_range": {
+    "a": [
+     0.271,
+     0.527
+    ],
+    "d": [
+     0.045,
+     0.22
+    ]
+   },
+   "min_joint_y": -0.076,
+   "contact": {
+    "min_m": 0.0541,
+    "frame": 10,
+    "pair": "hipL->elL",
+    "t": 0.3333,
+    "frames_le_0.45m": 49
+   },
+   "verdict": "PASS",
+   "fails": []
+  },
+  {
+   "key": "motion_56520_000_37D4A8CC_82AABCC3",
+   "kind": "pair",
+   "name": "Avalanche Pedigree 2",
+   "suffix": "000",
+   "frames": 641,
+   "duration_s": 21.3333,
+   "dt_median_s": 0.0333,
+   "finite": true,
+   "joints_15": true,
+   "pelvis_every_frame": true,
+   "t_increasing": true,
+   "max_joint_speed_mps": 14.1,
+   "max_joint_speed_at": [
+    14,
+    "a",
+    "elR"
+   ],
+   "p99_joint_speed_mps": 6.09,
+   "pelvis_y_range": {
+    "a": [
+     0.051,
+     2.191
+    ],
+    "d": [
+     0.048,
+     1.85
+    ]
+   },
+   "min_joint_y": -0.085,
+   "contact": {
+    "min_m": 0.0437,
+    "frame": 31,
+    "pair": "haL->haR",
+    "t": 1.0333,
+    "frames_le_0.45m": 311
+   },
+   "verdict": "PASS",
+   "fails": []
+  },
+  {
+   "key": "motion_33902_000_2C209BCA_single",
+   "kind": "single",
+   "name": "Sweet Chin Music 1",
+   "suffix": "000",
+   "frames": 320,
+   "duration_s": 10.6333,
+   "dt_median_s": 0.0333,
+   "finite": true,
+   "joints_15": true,
+   "pelvis_every_frame": true,
+   "t_increasing": true,
+   "max_joint_speed_mps": 8.43,
+   "max_joint_speed_at": [
+    30,
+    "a",
+    "haR"
+   ],
+   "p99_joint_speed_mps": 4.08,
+   "pelvis_y_range": {
+    "a": [
+     0.789,
+     1.131
+    ]
+   },
+   "min_joint_y": 0.022,
+   "contact": null,
+   "verdict": "PASS",
+   "fails": []
+  },
+  {
+   "key": "motion_33902_001_2C209ACA_single",
+   "kind": "single",
+   "name": "Sweet Chin Music 1",
+   "suffix": "001",
+   "frames": 17,
+   "duration_s": 0.5167,
+   "dt_median_s": 0.0333,
+   "finite": true,
+   "joints_15": true,
+   "pelvis_every_frame": true,
+   "t_increasing": true,
+   "max_joint_speed_mps": 3.87,
+   "max_joint_speed_at": [
+    16,
+    "a",
+    "haL"
+   ],
+   "p99_joint_speed_mps": 3.6,
+   "pelvis_y_range": {
+    "a": [
+     0.788,
+     1.066
+    ]
+   },
+   "min_joint_y": 0.043,
+   "contact": null,
+   "verdict": "PASS",
+   "fails": []
+  },
+  {
+   "key": "motion_33902_002_2C2099CA_single",
+   "kind": "single",
+   "name": "Sweet Chin Music 1",
+   "suffix": "002",
+   "frames": 25,
+   "duration_s": 0.7833,
+   "dt_median_s": 0.0333,
+   "finite": true,
+   "joints_15": true,
+   "pelvis_every_frame": true,
+   "t_increasing": true,
+   "max_joint_speed_mps": 7.57,
+   "max_joint_speed_at": [
+    6,
+    "a",
+    "footL"
+   ],
+   "p99_joint_speed_mps": 5.24,
+   "pelvis_y_range": {
+    "a": [
+     0.797,
+     0.985
+    ]
+   },
+   "min_joint_y": 0.041,
+   "contact": null,
+   "verdict": "PASS",
+   "fails": []
+  },
+  {
+   "key": "motion_33902_005_2C209ECA_single",
+   "kind": "single",
+   "name": "Sweet Chin Music 1",
+   "suffix": "005",
+   "frames": 96,
+   "duration_s": 3.1667,
+   "dt_median_s": 0.0333,
+   "finite": true,
+   "joints_15": true,
+   "pelvis_every_frame": true,
+   "t_increasing": true,
+   "max_joint_speed_mps": 13.31,
+   "max_joint_speed_at": [
+    14,
+    "a",
+    "haR"
+   ],
+   "p99_joint_speed_mps": 8.77,
+   "pelvis_y_range": {
+    "a": [
+     0.791,
+     1.089
+    ]
+   },
+   "min_joint_y": 0.03,
+   "contact": null,
+   "verdict": "PASS",
+   "fails": []
+  },
+  {
+   "key": "motion_33902_006_2C209DCA_single",
+   "kind": "single",
+   "name": "Sweet Chin Music 1",
+   "suffix": "006",
+   "frames": 116,
+   "duration_s": 3.8333,
+   "dt_median_s": 0.0333,
+   "finite": true,
+   "joints_15": true,
+   "pelvis_every_frame": true,
+   "t_increasing": true,
+   "max_joint_speed_mps": 11.3,
+   "max_joint_speed_at": [
+    31,
+    "a",
+    "haR"
+   ],
+   "p99_joint_speed_mps": 7.38,
+   "pelvis_y_range": {
+    "a": [
+     0.806,
+     1.076
+    ]
+   },
+   "min_joint_y": 0.024,
+   "contact": null,
+   "verdict": "PASS",
+   "fails": []
+  },
+  {
+   "key": "motion_33965_000_B18BAE89_single",
+   "kind": "single",
+   "name": "Spear / Spear 17",
+   "suffix": "000",
+   "frames": 119,
+   "duration_s": 3.9333,
+   "dt_median_s": 0.0333,
+   "finite": true,
+   "joints_15": true,
+   "pelvis_every_frame": true,
+   "t_increasing": true,
+   "max_joint_speed_mps": 3.3,
+   "max_joint_speed_at": [
+    14,
+    "a",
+    "haL"
+   ],
+   "p99_joint_speed_mps": 2.64,
+   "pelvis_y_range": {
+    "a": [
+     0.732,
+     1.016
+    ]
+   },
+   "min_joint_y": 0.022,
+   "contact": null,
+   "verdict": "PASS",
+   "fails": []
+  },
+  {
+   "key": "motion_33965_001_B18BAF89_single",
+   "kind": "single",
+   "name": "Spear / Spear 17",
+   "suffix": "001",
+   "frames": 140,
+   "duration_s": 4.6333,
+   "dt_median_s": 0.0333,
+   "finite": true,
+   "joints_15": true,
+   "pelvis_every_frame": true,
+   "t_increasing": true,
+   "max_joint_speed_mps": 2.28,
+   "max_joint_speed_at": [
+    42,
+    "a",
+    "footR"
+   ],
+   "p99_joint_speed_mps": 1.24,
+   "pelvis_y_range": {
+    "a": [
+     0.726,
+     0.914
+    ]
+   },
+   "min_joint_y": 0.019,
+   "contact": null,
+   "verdict": "PASS",
+   "fails": []
+  },
+  {
+   "key": "motion_33965_002_B18BAC89_single",
+   "kind": "single",
+   "name": "Spear / Spear 17",
+   "suffix": "002",
+   "frames": 64,
+   "duration_s": 2.1,
+   "dt_median_s": 0.0333,
+   "finite": true,
+   "joints_15": true,
+   "pelvis_every_frame": true,
+   "t_increasing": true,
+   "max_joint_speed_mps": 2.24,
+   "max_joint_speed_at": [
+    19,
+    "a",
+    "haR"
+   ],
+   "p99_joint_speed_mps": 1.82,
+   "pelvis_y_range": {
+    "a": [
+     0.732,
+     1.024
+    ]
+   },
+   "min_joint_y": 0.023,
+   "contact": null,
+   "verdict": "PASS",
+   "fails": []
+  },
+  {
+   "key": "motion_33965_005_B18BB389_single",
+   "kind": "single",
+   "name": "Spear / Spear 17",
+   "suffix": "005",
+   "frames": 145,
+   "duration_s": 4.8,
+   "dt_median_s": 0.0333,
+   "finite": true,
+   "joints_15": true,
+   "pelvis_every_frame": true,
+   "t_increasing": true,
+   "max_joint_speed_mps": 17.68,
+   "max_joint_speed_at": [
+    25,
+    "a",
+    "footL"
+   ],
+   "p99_joint_speed_mps": 9.67,
+   "pelvis_y_range": {
+    "a": [
+     0.085,
+     1.242
+    ]
+   },
+   "min_joint_y": -0.057,
+   "contact": null,
+   "verdict": "PASS",
+   "fails": []
+  }
+ ]
+}
