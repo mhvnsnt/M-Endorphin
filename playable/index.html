@@ -56,6 +56,8 @@ border-radius:10px;padding:11px 2px;cursor:pointer}#btns button:active{backgroun
  &nbsp;<b>L</b> spear &nbsp;<b>I</b> clothesline &nbsp;<b>O</b> dive / Swanton off ropes &nbsp;<b>R</b> reversal
  &nbsp;<b>B</b> bail &nbsp;<b>T</b> reset match
 </div>
+<script src="../private-engine/vendor_bridge.js"></script>
+<script src="../private-engine/mechanics.js"></script>
 <script src="guides.js"></script>
 <script>
 'use strict';
@@ -65,6 +67,7 @@ border-radius:10px;padding:11px 2px;cursor:pointer}#btns button:active{backgroun
    apron-knee reversal = motion 938 opponent REVERSAL branch guide
    (owner-identified; never presented as the spear itself).
    Other moves: prototype pose targets + physics outcomes. */
+const MECH=window.MEndorphinMechanics.createEngine({environment:'atmosphere'});window.__mechStats=MECH.stats;
 const JOINTS=['pelvis','chest','head','shL','elL','haL','shR','elR','haR','hipL','kneeL','footL','hipR','kneeR','footR'];
 const STAND={pelvis:[0,0,0],chest:[0,.5,0],head:[.01,.8,0],shL:[0,.44,.21],elL:[-.02,.16,.26],haL:[.04,-.1,.27],
 shR:[0,.44,-.21],elR:[-.02,.16,-.26],haR:[.04,-.1,-.27],hipL:[0,-.06,.11],kneeL:[.01,-.5,.12],footL:[.05,-.92,.12],
@@ -383,9 +386,7 @@ function updateFighter(f,dt){const o=f.opp;f.t+=dt;
 function updateGuide(dt){if(!guideMove)return;const gm=guideMove;gm.t+=dt;
  const fr=guideFrame(gm.g,gm.t),u=clamp(gm.t/gm.dur,0,1);
  const atkT=placeGuide(fr.a,gm.origin,gm.angle),defT=placeGuide(fr.d,gm.origin,gm.angle);
- let sa,sd;
- if(gm.kind==='spear4'){sa=gm.t<.15?.62:gm.t<.7?.34:.52;sd=gm.t<.15?.5:gm.t<.9?.16:.3}
- else{sa=gm.t<.4?.55:.4;sd=.78}
+ const _gs=MECH.guideStiffness(gm.kind,u);let sa=_gs.atk,sd=_gs.def;
  gm.atk.body.targets=atkT;gm.def.body.targets=defT;
  for(const j of JOINTS){gm.atk.body.motorK[j]=sa;gm.def.body.motorK[j]=sd}
  gm.atk.stiff=sa;gm.def.stiff=sd;
@@ -458,7 +459,7 @@ function step(dt){simT+=dt;if(!winner)matchT+=dt;
  updateGuide(dt);
  updateFighter(P,dt);updateFighter(C,dt);
  const sub=4,h=dt/sub;
- for(let i=0;i<sub;i++){for(const f of[P,C]){f.body.motors(h);f.body.integrate(h)}
+ for(let i=0;i<sub;i++){for(const f of[P,C]){MECH.preIntegrate(f.body,h,f.state,MASS);f.body.motors(h);f.body.integrate(h)}
    for(let k=0;k<3;k++){P.body.solve();C.body.solve()}
    collide(P.body,C.body,h,i===0);
    P.body.ground();C.body.ground()}
@@ -570,4 +571,4 @@ window.__step=n=>{for(let i=0;i<n;i++){step(1/60);step(1/60)}render()};
 window.__state=()=>({t:simT,demoT,player:{hp:P.hp,state:P.state,root:P.root,pelvisY:P.body.p.pelvis[1]},
  cpu:{hp:C.hp,state:C.state,root:C.root,pelvisY:C.body.p.pelvis[1]},
  guide:guideMove?guideMove.kind:null,winner:winner?winner.name:null});
-</script><script src="../private-engine/vendor_bridge.js"></script></body></html>
+</script></body></html>

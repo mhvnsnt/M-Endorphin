@@ -557,3 +557,18 @@ playable3d, adapter PRIVATE_VENDOR.json provenance, LICENSE_BOUNDARY
 rewritten to private-use basis with provenance retained, gate_check
 section 6. Native blockers named honestly (Godot/Windows/Wine/
 Delirium .so/Endorphin LE binary absent). Percentages do not move.
+
+## Dec 22, 2026 — everything-working claim + landing (owner: all of it working in game)
+Claimed + landed same session, no prior claim for these lanes:
+private-engine/mechanics.js drives playable+playable3d every substep
+(PhySim env/bone params, ToriLLE joint torque by state, OpenDMS solver
+select rapier/verlet-fallback labelled); tools/mechanics_proof.js 9/9;
+FiveM client.lua bone-driving PlayGuide + tools/fivem_harness.py 5/5
+(simulated, live server owed); tools/rapier_proof.js PASS with
+@dimforge/rapier3d-compat 0.21.0 (spear collision contact step 26);
+proof/dec22-working-{spear4,rev938}-contact.png eye-checked.
+Blockers: Godot 4 ~66MiB free (version-match PhySim project first),
+OpenDMS npm reachable, ReEndorphin hard-blocked legit LE binary,
+Phoria->Rapier WASM port, ToriLLE native-Linux Toribash exists but
+RAM/GUI -> env reimplemented in mechanics.js. Percentages: adapters
+still 0/4 live-proven until FiveM server run.

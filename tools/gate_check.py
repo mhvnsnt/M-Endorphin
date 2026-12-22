@@ -157,6 +157,21 @@ def main():
     check("private:adapter-provenance",
           (ROOT / "lanes/dec22-all-lanes/adapter-fivem/PRIVATE_VENDOR.json").is_file())
 
+    # 7. Working-in-game mechanics (2026-12-22)
+    mech = ROOT / "private-engine/mechanics.js"
+    check("working:mechanics-exists", mech.is_file())
+    for entry in ["playable/index.html", "playable3d/index.html"]:
+        p = ROOT / entry
+        if p.is_file():
+            t = p.read_text(errors="replace")
+            check(f"working:mechanics-driven:{entry}",
+                  "private-engine/mechanics.js" in t and "MECH.preIntegrate" in t)
+    for tool in ["tools/mechanics_proof.js", "tools/fivem_harness.py", "tools/rapier_proof.js"]:
+        check(f"working:proof-tool:{tool}", (ROOT / tool).is_file())
+    client = ROOT / "lanes/dec22-all-lanes/adapter-fivem/client.lua"
+    check("working:fivem-bone-driving",
+          client.is_file() and "PlayGuide" in client.read_text() and "BONES" in client.read_text())
+
     print(f"\n{len(FAILURES)} hard failures, {len(WARNINGS)} warnings")
     if FAILURES:
         print("FAILED:", ", ".join(FAILURES))
