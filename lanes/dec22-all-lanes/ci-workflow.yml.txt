@@ -1,0 +1,12 @@
+name: m-endorphin-gates
+on: [push, pull_request]
+jobs:
+  gates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run M-Endorphin gate checks
+        run: python3 tools/gate_check.py
