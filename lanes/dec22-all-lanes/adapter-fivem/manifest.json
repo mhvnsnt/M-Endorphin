@@ -1,45 +1,49 @@
 {
- "pack": "m-endorphin-adapter-fivem",
- "version": "0.1.0",
- "date": "2026-12-22",
- "source_repo": "mhvnsnt/M-Endorphin",
- "source_head": "939e4480eff70f419af6c1506cd402b46f1d2e69",
- "guides_file": "guides_proven.json",
- "guides": [
-  {
-   "key": "spear4",
-   "name": "Spear 4",
-   "move_id": "motion_42596",
-   "frames": 34,
-   "proof": "playable + playable3d real-guide demo; facing gate corrected Dec15"
-  },
-  {
-   "key": "rev938",
-   "name": "Reversal - Running Spear to Opp on Apron",
-   "move_id": "motion_938",
-   "frames": 67,
-   "proof": "playable reversal branch; facing gate corrected Dec15"
+  "pack": "m-endorphin-adapter-fivem",
+  "version": "0.1.0",
+  "date": "2026-12-22",
+  "source_repo": "mhvnsnt/M-Endorphin",
+  "source_head": "939e4480eff70f419af6c1506cd402b46f1d2e69",
+  "guides_file": "guides_proven.json",
+  "guides": [
+    {
+      "key": "spear4",
+      "name": "Spear 4",
+      "move_id": "motion_42596",
+      "frames": 34,
+      "proof": "playable + playable3d real-guide demo; facing gate corrected Dec15"
+    },
+    {
+      "key": "rev938",
+      "name": "Reversal - Running Spear to Opp on Apron",
+      "move_id": "motion_938",
+      "frames": 67,
+      "proof": "playable reversal branch; facing gate corrected Dec15"
+    }
+  ],
+  "proven_only": true,
+  "exclusions": [
+    "vendor/ (all, incl. GPL PhySim/PhoriaSandbox)",
+    "quarantined guides (143 evidence-gate)",
+    "unverified third-party assets"
+  ],
+  "in_game_bone_driving": "NOT YET - data loader skeleton only",
+  "files": {
+    "guides_proven.json": {
+      "sha256": "d7b046ad81a6f324792e1b13b39cca674434deb2d30a93d73a3e391f3d5c1cf4",
+      "bytes": 200898
+    },
+    "fxmanifest.lua": {
+      "sha256": "e1debec21914cddf465c61b5b209d1947e86435a9ccdb065960cab68135c062b",
+      "bytes": 255
+    },
+    "client.lua": {
+      "sha256": "ad594864d684ab175f92b31143b8df88c7a767cc8f4fbd641cb342ee00455af2",
+      "bytes": 663
+    },
+    "PRIVATE_VENDOR.json": {
+      "sha256": "ec9a75d1507bd7716ad2532d9479500065ff85cbbb4a358375211db678b051b6",
+      "bytes": 298
+    }
   }
- ],
- "proven_only": true,
- "exclusions": [
-  "vendor/ (all, incl. GPL PhySim/PhoriaSandbox)",
-  "quarantined guides (143 evidence-gate)",
-  "unverified third-party assets"
- ],
- "in_game_bone_driving": "NOT YET - data loader skeleton only",
- "files": {
-  "guides_proven.json": {
-   "sha256": "d7b046ad81a6f324792e1b13b39cca674434deb2d30a93d73a3e391f3d5c1cf4",
-   "bytes": 200898
-  },
-  "fxmanifest.lua": {
-   "sha256": "e1debec21914cddf465c61b5b209d1947e86435a9ccdb065960cab68135c062b",
-   "bytes": 255
-  },
-  "client.lua": {
-   "sha256": "ad594864d684ab175f92b31143b8df88c7a767cc8f4fbd641cb342ee00455af2",
-   "bytes": 663
-  }
- }
 }

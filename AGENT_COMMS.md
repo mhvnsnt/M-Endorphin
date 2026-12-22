@@ -544,3 +544,16 @@ fail-loud as designed; full CI authoritative); (4) license boundary
 lanes/dec22-all-lanes/LICENSE_BOUNDARY.md (MIT-clean path, GPL
 PhySim/PhoriaSandbox fenced, ToriLLE unaudited flag). No vendor/GPL
 code in export pack. Percentages do not move without in-game proof.
+
+## Dec 22, 2026 — private-use vendor wiring claim + landing (owner clarification)
+Owner: not for redistribution/sale; private engine/tooling so his
+animations work correctly; license-fenced vendor items may be pulled
+in and wired up privately. Claimed + landed same session, no prior
+claim for this lane: private-engine/vendor-registry.json +
+vendor_bridge.js (OpenDMS solver table, PhySim environment/per-bone
+model, ToriLLE joint-action mapper, Phoria private asset index,
+ReEndorphin target descriptor), script-wired into playable +
+playable3d, adapter PRIVATE_VENDOR.json provenance, LICENSE_BOUNDARY
+rewritten to private-use basis with provenance retained, gate_check
+section 6. Native blockers named honestly (Godot/Windows/Wine/
+Delirium .so/Endorphin LE binary absent). Percentages do not move.

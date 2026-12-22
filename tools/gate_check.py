@@ -98,8 +98,10 @@ def main():
             if ok and "sha256" in meta:
                 digest = hashlib.sha256(fp.read_bytes()).hexdigest()
                 check(f"adapter:sha256:{rel}", digest == meta["sha256"])
-            if "vendor/" in rel or rel.startswith("vendor"):
-                check(f"adapter:no-vendor-path:{rel}", False)
+            # private-use basis (2026-12-22): vendor provenance allowed,
+            # PRIVATE_VENDOR.json required below; no asset copies in pack
+            if rel.startswith("vendor/") and not rel.endswith(".json"):
+                check(f"adapter:no-vendor-asset-copy:{rel}", False)
         guides_file = pack / manifest.get("guides_file", "guides_proven.json")
         if guides_file.is_file():
             guides = json.loads(guides_file.read_text())
@@ -134,6 +136,26 @@ def main():
                 if "GPL" in proj.get("license", ""):
                     check(f"license:gpl-named:{key}",
                           proj.get("name", key) in text)
+
+    # 6. Private-use vendor wiring
+    reg = ROOT / "private-engine/vendor-registry.json"
+    check("private:registry-exists", reg.is_file())
+    if reg.is_file():
+        data = json.loads(reg.read_text())
+        check("private:basis-declared", "PRIVATE USE" in data.get("basis", ""))
+        for comp in data.get("components", []):
+            check(f"private:component:{comp.get('id')}",
+                  bool(comp.get("license")) and bool(comp.get("path")),
+                  comp.get("license", "MISSING"))
+    bridge = ROOT / "private-engine/vendor_bridge.js"
+    check("private:bridge-exists", bridge.is_file())
+    for entry in ["playable/index.html", "playable3d/index.html"]:
+        p = ROOT / entry
+        if p.is_file():
+            check(f"private:wired:{entry}",
+                  "private-engine/vendor_bridge.js" in p.read_text(errors="replace"))
+    check("private:adapter-provenance",
+          (ROOT / "lanes/dec22-all-lanes/adapter-fivem/PRIVATE_VENDOR.json").is_file())
 
     print(f"\n{len(FAILURES)} hard failures, {len(WARNINGS)} warnings")
     if FAILURES:
