@@ -530,3 +530,17 @@ proprietary Endorphin LE installer, third-party modtools/archive
 binaries manifests landed, realmodels owner-removal not landed),
 docs/VERBATIM_LOG_2026-12-21.md. Verified duplicates/caches swept
 after origin verification.
+
+## Dec 22, 2026 — all-lanes claim + landing (owner: build all lanes)
+Claimed + landed same session, no prior claim for these lanes in this
+log: (1) playable coverage proof lanes/dec22-all-lanes/COVERAGE.md
+(registry 2479, evidence 2336/143, 28/28 registry files wired,
+playable match 2 real guides, fresh visual proof not re-run);
+(2) Adapter #1 FiveM data pack lanes/dec22-all-lanes/adapter-fivem
+(proven Spear4+rev938 only, manifest+SHA256, bone driving NOT YET,
+adapters 0/4 in-game proven); (3) tools/gate_check.py + CI workflow
+(local subset: adapter/license 14/14 PASS, missing-file gates
+fail-loud as designed; full CI authoritative); (4) license boundary
+lanes/dec22-all-lanes/LICENSE_BOUNDARY.md (MIT-clean path, GPL
+PhySim/PhoriaSandbox fenced, ToriLLE unaudited flag). No vendor/GPL
+code in export pack. Percentages do not move without in-game proof.
