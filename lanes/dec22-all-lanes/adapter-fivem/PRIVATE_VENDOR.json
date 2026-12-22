@@ -1,0 +1,12 @@
+{
+  "basis": "private use only, no redistribution/sale",
+  "bridge": "private-engine/vendor_bridge.js",
+  "registry": "private-engine/vendor-registry.json",
+  "components": [
+    "opendms MIT",
+    "reendorphin MIT",
+    "physim GPL-3.0-or-later",
+    "phoria GPL-3.0",
+    "torille GPL-3.0"
+  ]
+}
