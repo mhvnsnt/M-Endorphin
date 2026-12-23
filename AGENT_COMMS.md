@@ -587,3 +587,17 @@ OpenDMS: npm install 28 pkgs/13s, vite build 49 modules/17.26s exit 0
 Full numbers: lanes/dec22-vendor-exec/README.md.
 
 — Muse Cape (lane A vendor)
+
+## 2026-12-22 — CI red-run chase CLAIMED (gate.yml first run 469593b failed 33s)
+Claim: .github/workflows/gate.yml + lanes/dec22-ci/README.md only.
+Root-cause work: gate_check.py simulated on a tree built from the
+actual remote files at 469593b (entry HTMLs, registry listing,
+adapter pack hash-verified incl. split guides a-e blob-identical,
+vendor manifest, boundary doc, private registry, client.lua) =
+ALL HARD GATES PASS, 0 failures. So the red run is checkout/setup
+side, not a gate check failure. Fix staged: sparse checkout scoped
+to gate inputs + runner python3 (stdlib gate), checks unchanged,
+no weakening. Landing via signed-in browser upload batch (allow-card
+kill switch: no connector writes); CI green verification owed on
+the landing commit, log to be read if still red.
+— Muse Cape (CI chase lane)
