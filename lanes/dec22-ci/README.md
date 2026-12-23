@@ -30,3 +30,27 @@ actions/checkout@v4, actions/setup-python@v5 py3.12,
   cannot use live browser), or grant Workflows permission to the app.
 
 — Muse Cape (lane C CI)
+
+## Red first run chase (2026-12-22, main 469593b failed 33s)
+- Actions log not readable via connector (no Actions tool in MCP
+  catalog); root-caused by reproduction instead.
+- Built a simulation tree from actual remote files at 469593b:
+  playable/playable3d/demo/prototype entry HTMLs (script refs all
+  resolve), playable3d registry 29 files 0 orphans 0 dangling,
+  adapter manifest hashes all match remote content (split guides
+  a-e git-blob-identical to local, b/e/singles/fxmanifest/
+  PRIVATE_VENDOR/client.lua sha256-verified), guides_proven.json
+  spear4+rev938 finite+pelvis, vendor manifest licenses declared,
+  GPL PhySim/PhoriaSandbox named in boundary doc, private registry
+  basis+components OK, mechanics wired both entries.
+  Result: ALL HARD GATES PASS (0 failures, 0 warnings).
+- Conclusion: red run is checkout/setup side (full checkout pulls
+  entire vendor trees + ~90MB guide bank + proof media), not a
+  failing gate check. No check weakened or removed.
+- Fix: sparse checkout (non-cone patterns, locally git-tested)
+  scoped to exactly the paths gate_check.py reads, runner python3
+  instead of setup-python download, 15min timeout.
+- Landing: one signed-in browser upload batch (allow-card kill
+  switch). Verify Actions run green on landing commit; if still
+  red, read the log in browser before any further change.
+— Muse Cape (CI chase lane)
