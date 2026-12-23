@@ -3,10 +3,19 @@
 -- frame interpolation, guide-space -> world transform, per-joint bone
 -- targets, reversal branch timing. Live-server verification still owed
 -- (see README): harness proof is tools/fivem_harness.py.
-local raw = LoadResourceFile(GetCurrentResourceName(), 'guides_proven.json')
-local guides = raw and json.decode(raw) or {}
+local guides = {}
+for _, fn in ipairs({ 'guides_proven_a.json', 'guides_proven_b.json', 'guides_proven_c.json', 'guides_proven_d.json', 'guides_proven_e.json' }) do
+  local raw = LoadResourceFile(GetCurrentResourceName(), fn)
+  if raw then for k, v in pairs(json.decode(raw)) do guides[k] = v end end
+end
+-- Queue53 singles (lane B, 2026-12-22): attacker-only guides, no
+-- defender clip exists in the queue; frames carry no 'd' actor and
+-- none is invented. PlayGuide plays them on the attacker ped only.
+local rawSingles = LoadResourceFile(GetCurrentResourceName(), 'guides_singles.json')
+local singles = rawSingles and json.decode(rawSingles) or {}
 exports('GetGuides', function() return guides end)
-exports('GetGuide', function(key) return guides[key] end)
+exports('GetSingles', function() return singles end)
+exports('GetGuide', function(key) return guides[key] or singles[key] end)
 
 -- Guide joint -> GTA ped bone id (SKEL_*)
 local BONES = {
@@ -27,8 +36,9 @@ local function frameAt(g, t)
   while fr[i + 1].t < t do i = i + 1 end
   local A, B = fr[i], fr[i + 1]
   local u = (t - A.t) / math.max(1e-6, B.t - A.t)
-  local o = { a = {}, d = {} }
-  for _, side in ipairs({ 'a', 'd' }) do
+  local o = { a = {} }
+  if A.d then o.d = {} end
+  for _, side in ipairs(A.d and { 'a', 'd' } or { 'a' }) do
     for _, j in ipairs(JOINTS) do
       o[side][j] = { lerp(A[side][j][1], B[side][j][1], u),
                      lerp(A[side][j][2], B[side][j][2], u),
@@ -60,7 +70,7 @@ local function applyPose(ped, pose, origin, yaw)
 end
 local playing = nil
 local function playGuide(atkPed, defPed, key)
-  local g = guides[key]
+  local g = guides[key] or singles[key]
   if not g then return false, 'unknown guide ' .. tostring(key) end
   local origin = GetEntityCoords(atkPed)
   local yaw = math.rad(GetEntityHeading(atkPed))
@@ -86,6 +96,9 @@ RegisterNetEvent('m-endorphin:playGuide', function(atkNet, defNet, key)
   playGuide(NetworkGetEntityFromNetworkId(atkNet),
             defNet and NetworkGetEntityFromNetworkId(defNet) or nil, key)
 end)
-local n = 0
+local n, m = 0, 0
 for _ in pairs(guides) do n = n + 1 end
-print(('[m-endorphin-adapter] bone-driving client, %d proven guides'):format(n))
+for _ in pairs(singles) do m = m + 1 end
+print(('[m-endorphin-adapter] bone-driving client, %d proven pair guides, %d proven singles'):format(n, m))
+
+-- split guides_proven for push size limit — Muse Cape

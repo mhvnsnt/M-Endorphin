@@ -3,7 +3,7 @@
   "version": "0.2.0",
   "date": "2026-12-22",
   "source_repo": "mhvnsnt/M-Endorphin",
-  "source_head": "e87c7e1809258eea3a782b56bbd6ae98cc454fc6",
+  "source_head": "939e4480eff70f419af6c1506cd402b46f1d2e69",
   "guides_file": "guides_proven.json",
   "guides": [
     {
@@ -11,47 +11,249 @@
       "name": "Spear 4",
       "move_id": "motion_42596",
       "frames": 34,
-      "proof": "lane1 sweep PASS 2026-12-22; proof/dec22-lane15-queue53-sweep/spear4-contact.svg"
+      "proof": "playable + playable3d real-guide demo; facing gate corrected Dec15"
     },
     {
       "key": "rev938",
       "name": "Reversal - Running Spear to Opp on Apron",
       "move_id": "motion_938",
       "frames": 67,
-      "proof": "lane1 sweep PASS 2026-12-22 (max joint speed 27.14m/s WARN); proof/dec22-lane15-queue53-sweep/rev938-contact.svg"
+      "proof": "playable reversal branch; facing gate corrected Dec15"
+    },
+    {
+      "key": "motion_22602_000_202A7A0B_6B006E02",
+      "name": "Pedigree 5 (+6 other CAM names, same motion)",
+      "move_id": "motion_22602",
+      "suffix": "000",
+      "frames": 674,
+      "proof": "queue53 gate PASS Dec21 + frame proof Dec22 (contact 0.0739m haL->head)"
+    },
+    {
+      "key": "motion_22602_010_202DE00B_6AFCE802",
+      "name": "Pedigree 5 (+6 other CAM names, same motion)",
+      "move_id": "motion_22602",
+      "suffix": "010",
+      "frames": 581,
+      "proof": "queue53 gate PASS Dec21 + frame proof Dec22 (contact 0.0393m haR->head)"
+    },
+    {
+      "key": "motion_22602_020_2023EE0B_6B077A02",
+      "name": "Pedigree 5 (+6 other CAM names, same motion)",
+      "move_id": "motion_22602",
+      "suffix": "020",
+      "frames": 929,
+      "proof": "queue53 gate PASS Dec21 + frame proof Dec22 (contact 0.0503m kneeR->elL)"
+    },
+    {
+      "key": "motion_22602_030_2026F40B_6B03F402",
+      "name": "Pedigree 5 (+6 other CAM names, same motion)",
+      "move_id": "motion_22602",
+      "suffix": "030",
+      "frames": 929,
+      "proof": "queue53 gate PASS Dec21 + frame proof Dec22 (contact 0.0273m haL->head)"
+    },
+    {
+      "key": "motion_22602_040_2037F20B_6B0E0602",
+      "name": "Pedigree 5 (+6 other CAM names, same motion)",
+      "move_id": "motion_22602",
+      "suffix": "040",
+      "frames": 673,
+      "proof": "queue53 gate PASS Dec21 + frame proof Dec22 (contact 0.0429m haR->shL)"
+    },
+    {
+      "key": "motion_22602_050_203B780B_6B0A8002",
+      "name": "Pedigree 5 (+6 other CAM names, same motion)",
+      "move_id": "motion_22602",
+      "suffix": "050",
+      "frames": 596,
+      "proof": "queue53 gate PASS Dec21 + frame proof Dec22 (contact 0.0095m haR->kneeR)"
+    },
+    {
+      "key": "motion_22602_060_2031660B_6B14F202",
+      "name": "Pedigree 5 (+6 other CAM names, same motion)",
+      "move_id": "motion_22602",
+      "suffix": "060",
+      "frames": 533,
+      "proof": "queue53 gate PASS Dec21 + frame proof Dec22 (contact 0.0631m haL->elR)"
+    },
+    {
+      "key": "motion_33902_010_2C1D15CA_E14E0DD3",
+      "name": "Sweet Chin Music 1",
+      "move_id": "motion_33902",
+      "suffix": "010",
+      "frames": 84,
+      "proof": "queue53 gate PASS Dec21 + frame proof Dec22 (contact 0.0723m footR->haR)"
+    },
+    {
+      "key": "motion_33902_090_2C3825CA_E1329DD3",
+      "name": "Sweet Chin Music 1",
+      "move_id": "motion_33902",
+      "suffix": "090",
+      "frames": 50,
+      "proof": "queue53 gate PASS Dec21 + frame proof Dec22 (contact 0.2744m footR->head)"
+    },
+    {
+      "key": "motion_33965_010_B18F3489_1120DC81",
+      "name": "Spear / Spear 17",
+      "move_id": "motion_33965",
+      "suffix": "010",
+      "frames": 166,
+      "proof": "queue53 gate PASS Dec21 + frame proof Dec22 (contact 0.0349m footR->haL)"
+    },
+    {
+      "key": "motion_33965_080_B1A6BE89_1108F281",
+      "name": "Spear / Spear 17",
+      "move_id": "motion_33965",
+      "suffix": "080",
+      "frames": 49,
+      "proof": "queue53 gate PASS Dec21 + frame proof Dec22 (contact 0.0541m hipL->elL)"
+    },
+    {
+      "key": "motion_56520_000_37D4A8CC_82AABCC3",
+      "name": "Avalanche Pedigree 2",
+      "move_id": "motion_56520",
+      "suffix": "000",
+      "frames": 641,
+      "proof": "queue53 gate PASS Dec21 + frame proof Dec22 (contact 0.0437m haL->haR)"
     }
   ],
   "proven_only": true,
-  "lane5_expansion": "+0 guides (queue53 frames unavailable; see README.md)",
-  "queue53_quarantined": 21,
-  "live_proven": "0/4",
   "exclusions": [
-    "vendor/ asset copies (provenance only, PRIVATE_VENDOR.json)",
-    "quarantined guides (143 evidence-gate; queue53 21 pending frame data; 3 queue53 pair FAIL Dec21)",
+    "vendor/ (all, incl. GPL PhySim/PhoriaSandbox)",
+    "quarantined guides (143 evidence-gate)",
+    "queue53 quarantined pairs: motion_33902_110_237A86CA_EA5D3CD3, motion_56221_000_EECD8B36_A4CB4F4D, motion_56520_080_37B998CC_82C5ACC3",
     "unverified third-party assets"
   ],
-  "in_game_bone_driving": "client.lua PlayGuide implemented; simulated harness only, live FiveM server run owed",
+  "in_game_bone_driving": "bone-driving client.lua (pairs + singles) + simulated harness tools/fivem_harness.py; live FiveM server run NOT YET - adapters remain 0/4 live-proven",
   "files": {
-    "guides_proven.json": {
-      "sha256": "d7b046ad81a6f324792e1b13b39cca674434deb2d30a93d73a3e391f3d5c1cf4",
-      "bytes": 200898
+    "guides_singles.json": {
+      "sha256": "c80a55c7cfee7f40b79e62cb102a216b4feccf271375dc7ea0851da1690ad1be",
+      "bytes": 465249
     },
     "fxmanifest.lua": {
-      "sha256": "ddac9c95b4959437f393087ff5c540e7c0cf5c218580d5a1031e987f32eddcd3",
-      "bytes": 297
+      "sha256": "3d012695896cce26211b176e3c64ea031d24d0aeab232159a767e1a286e41eb1",
+      "bytes": 418
     },
     "client.lua": {
-      "sha256": "ee2880e267086ac4fe5208e9cabe77369533d1f23ff0810fdb44998762b207fd",
-      "bytes": 3550
+      "sha256": "b9e2bac9b9570fc6f03fc4206d78aa3e87ab79cb84dce6c992e783badde79e42",
+      "bytes": 4335
     },
     "PRIVATE_VENDOR.json": {
       "sha256": "ec9a75d1507bd7716ad2532d9479500065ff85cbbb4a358375211db678b051b6",
       "bytes": 298
     },
-    "README.md": {
-      "sha256": "0ecd02b52178a7b5636d63e26a86577eb05fbcbc7e073efaeb58cf6d57dde4d5",
-      "bytes": 1197
+    "guides_proven_a.json": {
+      "sha256": "bb082b1207ee0e31a2cafc991b204e85fe2f931c01bed74f726c1efb42112e9c",
+      "bytes": 1160639
+    },
+    "guides_proven_b.json": {
+      "sha256": "b83cbe3a588eafe52050f528d2415692b3ff1da60c09101473412d996e061d29",
+      "bytes": 787454
+    },
+    "guides_proven_c.json": {
+      "sha256": "06337cd9696324bc73fe519e153929614f6f14f0286003054bda3480dcaba4da",
+      "bytes": 1359749
+    },
+    "guides_proven_d.json": {
+      "sha256": "71f91ab1204812637239b9c6f681e230ced0218c7dcb17013a3b6037d536f7d5",
+      "bytes": 1260544
+    },
+    "guides_proven_e.json": {
+      "sha256": "7b29a083f485ba7b2c1b1d8e9b31666b391e7dd08b1e673618edae2d3bacbb19",
+      "bytes": 548777
     }
   },
-  "signature": "\u2014 Muse Cape (lane1/5 visual-proof+adapter)"
+  "queue53_source": {
+    "path": "docs/dec21/queue53",
+    "ref": "6bba3347dbda77ef0f1e6c86e7ad3bc86126a54f",
+    "gate_pass": "21/24 (12 pairs + 9 singles)",
+    "quarantined_excluded": [
+      "motion_33902_110_237A86CA_EA5D3CD3",
+      "motion_56221_000_EECD8B36_A4CB4F4D",
+      "motion_56520_080_37B998CC_82C5ACC3"
+    ],
+    "frame_proof": "lanes/dec22-queue53/frame_proof.py"
+  },
+  "singles_file": "guides_singles.json",
+  "singles": [
+    {
+      "key": "motion_33902_000_2C209BCA_single",
+      "name": "Sweet Chin Music 1",
+      "move_id": "motion_33902",
+      "suffix": "000",
+      "frames": 320,
+      "proof": "queue53 gate PASS Dec21 + frame proof Dec22; attacker-only, no defender clip in queue, contact N/A"
+    },
+    {
+      "key": "motion_33902_001_2C209ACA_single",
+      "name": "Sweet Chin Music 1",
+      "move_id": "motion_33902",
+      "suffix": "001",
+      "frames": 17,
+      "proof": "queue53 gate PASS Dec21 + frame proof Dec22; attacker-only, no defender clip in queue, contact N/A"
+    },
+    {
+      "key": "motion_33902_002_2C2099CA_single",
+      "name": "Sweet Chin Music 1",
+      "move_id": "motion_33902",
+      "suffix": "002",
+      "frames": 25,
+      "proof": "queue53 gate PASS Dec21 + frame proof Dec22; attacker-only, no defender clip in queue, contact N/A"
+    },
+    {
+      "key": "motion_33902_005_2C209ECA_single",
+      "name": "Sweet Chin Music 1",
+      "move_id": "motion_33902",
+      "suffix": "005",
+      "frames": 96,
+      "proof": "queue53 gate PASS Dec21 + frame proof Dec22; attacker-only, no defender clip in queue, contact N/A"
+    },
+    {
+      "key": "motion_33902_006_2C209DCA_single",
+      "name": "Sweet Chin Music 1",
+      "move_id": "motion_33902",
+      "suffix": "006",
+      "frames": 116,
+      "proof": "queue53 gate PASS Dec21 + frame proof Dec22; attacker-only, no defender clip in queue, contact N/A"
+    },
+    {
+      "key": "motion_33965_000_B18BAE89_single",
+      "name": "Spear / Spear 17",
+      "move_id": "motion_33965",
+      "suffix": "000",
+      "frames": 119,
+      "proof": "queue53 gate PASS Dec21 + frame proof Dec22; attacker-only, no defender clip in queue, contact N/A"
+    },
+    {
+      "key": "motion_33965_001_B18BAF89_single",
+      "name": "Spear / Spear 17",
+      "move_id": "motion_33965",
+      "suffix": "001",
+      "frames": 140,
+      "proof": "queue53 gate PASS Dec21 + frame proof Dec22; attacker-only, no defender clip in queue, contact N/A"
+    },
+    {
+      "key": "motion_33965_002_B18BAC89_single",
+      "name": "Spear / Spear 17",
+      "move_id": "motion_33965",
+      "suffix": "002",
+      "frames": 64,
+      "proof": "queue53 gate PASS Dec21 + frame proof Dec22; attacker-only, no defender clip in queue, contact N/A"
+    },
+    {
+      "key": "motion_33965_005_B18BB389_single",
+      "name": "Spear / Spear 17",
+      "move_id": "motion_33965",
+      "suffix": "005",
+      "frames": 145,
+      "proof": "queue53 gate PASS Dec21 + frame proof Dec22; attacker-only, no defender clip in queue, contact N/A"
+    }
+  ],
+  "guides_files": [
+    "guides_proven_a.json",
+    "guides_proven_b.json",
+    "guides_proven_c.json",
+    "guides_proven_d.json",
+    "guides_proven_e.json"
+  ]
 }
