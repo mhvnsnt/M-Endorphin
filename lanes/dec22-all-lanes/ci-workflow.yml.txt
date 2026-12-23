@@ -3,10 +3,26 @@ on: [push, pull_request]
 jobs:
   gates:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
+      # Sparse checkout: gate_check.py only reads the paths below.
+      # Full checkout pulls the entire vendor trees + guide bank +
+      # proof media; first run on main (469593b) failed in 33s while
+      # the gate itself passes on every file it reads (verified
+      # file-by-file against remote main). Same checks, same files,
+      # no weakening -- only the checkout is scoped to gate inputs.
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          sparse-checkout: |
+            tools/
+            playable/
+            playable3d/
+            prototype/
+            private-engine/
+            lanes/dec22-all-lanes/
+            vendor/VENDOR_MANIFEST.json
+          sparse-checkout-cone-mode: false
+      # ubuntu-latest ships python3; gate is stdlib-only (3.8+).
+      # Dropping setup-python removes a download failure point.
       - name: Run M-Endorphin gate checks
         run: python3 tools/gate_check.py
