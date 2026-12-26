@@ -1,0 +1,73 @@
+{
+  "manifest": "ENDORPHIN_INSTALLER_DEC25",
+  "landed": "2026-12-25",
+  "sign": "Muse Fringe",
+  "repo": "mhvnsnt/M-Endorphin",
+  "release": {
+    "tag": "endorphin-installer-2026-12-25",
+    "id": 498031546,
+    "published": true,
+    "url": "https://github.com/mhvnsnt/M-Endorphin/releases/tag/endorphin-installer-2026-12-25",
+    "assets_digest_verified": true,
+    "digest_bad": []
+  },
+  "owner_calls": [
+    {
+      "when": "2026-12-25 18:51 CST",
+      "verbatim": "Land the Endorphin .clips banks in the repo and keep the installer local only",
+      "status": "SUPERSEDED for the installer set by the 22:15 CST call below"
+    },
+    {
+      "when": "2026-12-25 22:15 CST",
+      "verbatim": "No everything from the No Man's Sky folder can go in except for the password and password screenshots and private key. Everything else can go in the endorphin installer, can go in as well.",
+      "status": "ACTIVE \u2014 installer set uploads to mhvnsnt/M-Endorphin, overriding the 18:51 local-only call"
+    },
+    {
+      "when": "2026-12-25 22:16 CST",
+      "verbatim": "and all that stuff you're putting into God molecule wired up. All the stuff that's going into mendorfin wire it up. Don't just have it sitting in there stubbed or unused or unwired.",
+      "status": "ACTIVE \u2014 this registry + tools/endorphin_installer.py consumer + gate are the wiring"
+    }
+  ],
+  "wiring": {
+    "registry": "vendor/third-party/endorphin-installer/registry.json",
+    "readme_install_route": "vendor/third-party/endorphin-installer/README.md",
+    "consumer": "tools/endorphin_installer.py",
+    "gate": "python3 tools/endorphin_installer.py gate <dir-with-the-3-assets> -> GATE PASS 3/3 hash-verified, registry parsed, loader enumerated (run pre-upload against held copies)",
+    "platform": "Windows 10/11 only; installer/dll cannot run on Linux VM, never executed, never claimed running"
+  },
+  "entries": [
+    {
+      "id": "endorphin-learning-edition-installer",
+      "what": "NaturalMotion Endorphin Learning Edition 2.7.1 installer (free Learning Edition; cannot export motion files)",
+      "version": "2.7.1",
+      "attribution": "NaturalMotion Endorphin Learning Edition \u2014 third-party vendor binary, labeled, not M-Endorphin code",
+      "source_path_held": "endorphin/downloads/installEndorphinLearningEdition2.7.1.exe",
+      "release_asset": "installEndorphinLearningEdition2.7.1.exe",
+      "bytes": 74016536,
+      "sha256": "b06b6105e58754248bf49d103d7196eef84dfbd6e1ae9841d82345ce62e5cdd5"
+    },
+    {
+      "id": "reendorphin-release-zip",
+      "what": "ReEndorphin (ReEndo) v2.7.3 release zip: native Vulkan viewport + runtime enhancements for Endorphin Learning Edition 2.7.1 (build 7332); leaves endorphin.exe untouched",
+      "version": "2.7.3",
+      "attribution": "endorphinwres/ReEndorphin (MIT) \u2014 https://github.com/endorphinwres/ReEndorphin; source vendored/pinned in vendor/README.md",
+      "source_path_held": "endorphin/downloads/ReEndorphin-Release-v2.7.3.zip",
+      "release_asset": "ReEndorphin-Release-v2.7.3.zip",
+      "bytes": 527584,
+      "sha256": "892843184d4e1d44ec1a78c9317a16f0d5c1a6a27dab28f325e323c94cbfb27c"
+    },
+    {
+      "id": "reendorphin-opengl32-dll",
+      "what": "ReEndorphin opengl32.dll drop-in (Vulkan viewport renderer + in-memory performance patch), standalone held copy",
+      "version": "2.7.3 (byte-identical to the dll inside ReEndorphin-Release-v2.7.3.zip)",
+      "attribution": "endorphinwres/ReEndorphin (MIT) \u2014 https://github.com/endorphinwres/ReEndorphin",
+      "source_path_held": "endorphin/reendorphin/opengl32.dll",
+      "release_asset": "opengl32.dll",
+      "bytes": 878592,
+      "sha256": "7ce0b7315b141b7fc30c1079bb07e1b08775ee1f97de06736fd2db00f06f80a6"
+    }
+  ],
+  "total_bytes": 75422712,
+  "secret_scan": "Pattern scan (GitHub/AWS token, private-key header, bearer, password=, api_key=; counts only, nothing executed): 0 hits in all 3 files.",
+  "procedural_bodies_rule": "Unchanged: no Bannon/Viper models in this set; installer/ReEndorphin only."
+}

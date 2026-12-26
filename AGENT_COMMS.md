@@ -637,3 +637,13 @@ Owner fresh post-gate plain yes Dec 25 20:36 CST verbatim: "Yes, copy out and la
   Secret scan 0 hits. Verified local copies swept after read-back.
 
 — Muse Fringe
+
+## Dec 25, 2026 — Endorphin installer set landed + wired (Lane D2, Muse Fringe)
+
+Owner Dec 25 22:15 CST verbatim: "No everything from the No Man's Sky folder can go in except for the password and password screenshots and private key. Everything else can go in the endorphin installer, can go in as well."
+This supersedes the Dec 25 18:51 CST call ("Land the Endorphin .clips banks in the repo and keep the installer local only") for the installer set.
+Owner Dec 25 22:16 CST verbatim: "and all that stuff you're putting into God molecule wired up. All the stuff that's going into mendorfin wire it up. Don't just have it sitting in there stubbed or unused or unwired."
+
+Landed: release `endorphin-installer-2026-12-25` (published, 3 assets, 75,422,712 B, digests verified bad=[]): installEndorphinLearningEdition2.7.1.exe 74,016,536 B sha256 b06b6105e58754248bf49d103d7196eef84dfbd6e1ae9841d82345ce62e5cdd5; ReEndorphin-Release-v2.7.3.zip 527,584 B sha256 892843184d4e1d44ec1a78c9317a16f0d5c1a6a27dab28f325e323c94cbfb27c; opengl32.dll 878,592 B sha256 7ce0b7315b141b7fc30c1079bb07e1b08775ee1f97de06736fd2db00f06f80a6 (byte-identical to dll inside zip).
+Wired, not stubbed: registry `vendor/third-party/endorphin-installer/registry.json` (what/source/version/hash pinned, owner calls verbatim), install route `vendor/third-party/endorphin-installer/README.md` (Learning Edition 2.7.1 build 7332 + ReEndorphin 2.7.3 pairing, opengl32 placement in bin next to endorphin.exe), consumer `tools/endorphin_installer.py` (list/verify/gate/install-plan), manifest `docs/ENDORPHIN_INSTALLER_DEC25_MANIFEST.json`. Gate PASS 3/3 hash-verified, registry parsed, loader enumerated, run pre-upload. Windows 10/11 only; installer/dll cannot run on the Linux VM, never executed, never claimed running. Secret pattern scan 0 hits all 3. Procedural-bodies rule unchanged. Local verified copies swept re-hashed after digest verification.
+— Muse Fringe

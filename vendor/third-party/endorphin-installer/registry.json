@@ -1,0 +1,62 @@
+{
+  "registry": "endorphin-installer",
+  "landed": "2026-12-25",
+  "lane": "Lane D2 Endorphin installer upload, repo-landing sweep Dec 25 — Muse Fringe",
+  "owner_calls": [
+    {"when": "2026-12-25 18:51 CST", "verbatim": "Land the Endorphin .clips banks in the repo and keep the installer local only", "status": "SUPERSEDED for the installer set by the 22:15 CST call below"},
+    {"when": "2026-12-25 22:15 CST", "verbatim": "No everything from the No Man's Sky folder can go in except for the password and password screenshots and private key. Everything else can go in the endorphin installer, can go in as well.", "status": "ACTIVE — installer set uploads to mhvnsnt/M-Endorphin, overriding the 18:51 local-only call"},
+    {"when": "2026-12-25 22:16 CST", "verbatim": "and all that stuff you're putting into God molecule wired up. All the stuff that's going into mendorfin wire it up. Don't just have it sitting in there stubbed or unused or unwired.", "status": "ACTIVE — this registry + tools/endorphin_installer.py consumer + gate are the wiring"}
+  ],
+  "release": {
+    "repo": "mhvnsnt/M-Endorphin",
+    "tag": "endorphin-installer-2026-12-25",
+    "route": "GitHub release assets (digest-verified); 74 MB binary stays out of git history, manifest/registry/consumer land on main"
+  },
+  "consumer": "tools/endorphin_installer.py",
+  "platform": "Windows 10/11 only. The installer and opengl32.dll cannot run on the Linux VM; nothing here claims they were run. Wiring is registry + hash-verify + documented install route, gated on this VM.",
+  "pairing": "NaturalMotion Endorphin Learning Edition 2.7.1 (build 7332) + ReEndorphin v2.7.3 (opengl32.dll drop-in). The standalone opengl32.dll held locally is byte-identical (same SHA256) to the opengl32.dll inside ReEndorphin-Release-v2.7.3.zip.",
+  "entries": [
+    {
+      "id": "endorphin-learning-edition-installer",
+      "what": "NaturalMotion Endorphin Learning Edition 2.7.1 installer (free Learning Edition; cannot export motion files)",
+      "version": "2.7.1",
+      "attribution": "NaturalMotion Endorphin Learning Edition — third-party vendor binary, labeled, not M-Endorphin code",
+      "source_path_held": "endorphin/downloads/installEndorphinLearningEdition2.7.1.exe",
+      "release_asset": "installEndorphinLearningEdition2.7.1.exe",
+      "bytes": 74016536,
+      "sha256": "b06b6105e58754248bf49d103d7196eef84dfbd6e1ae9841d82345ce62e5cdd5",
+      "install_route": "Windows: run the installer; default install folder C:\\Program Files (x86)\\NaturalMotion\\endorphin Learning Edition 2.7.1\\ with endorphin.exe in its bin subfolder."
+    },
+    {
+      "id": "reendorphin-release-zip",
+      "what": "ReEndorphin (ReEndo) v2.7.3 release zip: native Vulkan viewport + runtime enhancements for Endorphin Learning Edition 2.7.1 (build 7332); leaves endorphin.exe untouched",
+      "version": "2.7.3",
+      "attribution": "endorphinwres/ReEndorphin (MIT) — https://github.com/endorphinwres/ReEndorphin; source vendored/pinned in vendor/README.md",
+      "source_path_held": "endorphin/downloads/ReEndorphin-Release-v2.7.3.zip",
+      "release_asset": "ReEndorphin-Release-v2.7.3.zip",
+      "bytes": 527584,
+      "sha256": "892843184d4e1d44ec1a78c9317a16f0d5c1a6a27dab28f325e323c94cbfb27c",
+      "zip_contents": [
+        {"name": "INSTALL.txt", "bytes": 1366, "sha256": "453ee3f25043aba67304aa9b17b7a639b0d1b2d33b826ce4df2b5f31136e035a"},
+        {"name": "opengl32.dll", "bytes": 878592, "sha256": "7ce0b7315b141b7fc30c1079bb07e1b08775ee1f97de06736fd2db00f06f80a6"},
+        {"name": "ReEndo_GettingStarted.html", "bytes": 12600, "sha256": "4ceb5a8d2d46a3974d7db454dd33b7bcbee4afca291a1b8c94c802fdb5c8eab7"},
+        {"name": "ReEndo_Logo.png", "bytes": 11630, "sha256": "b52c357f9242e7904912c88ebfb604d04a44f707695926cf183a2fdc0e69f514"},
+        {"name": "ReEndo.ico", "bytes": 64161, "sha256": "f04d1a4b0b5a7440631212d8f9294869c53c0c9c3134fbad5903e2484204f5d6"}
+      ],
+      "install_route": "Windows 10/11 + Vulkan 1.1+ GPU driver: extract the zip and place ALL 4 files (opengl32.dll, ReEndo_GettingStarted.html, ReEndo_Logo.png, ReEndo.ico) directly into the Endorphin bin folder next to endorphin.exe, then launch endorphin.exe normally. Uninstall = delete those 4 files. (Per INSTALL.txt inside the zip, hash-pinned above.)"
+    },
+    {
+      "id": "reendorphin-opengl32-dll",
+      "what": "ReEndorphin opengl32.dll drop-in (Vulkan viewport renderer + in-memory performance patch), standalone held copy",
+      "version": "2.7.3 (byte-identical to the dll inside ReEndorphin-Release-v2.7.3.zip)",
+      "attribution": "endorphinwres/ReEndorphin (MIT) — https://github.com/endorphinwres/ReEndorphin",
+      "source_path_held": "endorphin/reendorphin/opengl32.dll",
+      "release_asset": "opengl32.dll",
+      "bytes": 878592,
+      "sha256": "7ce0b7315b141b7fc30c1079bb07e1b08775ee1f97de06736fd2db00f06f80a6",
+      "install_route": "Place in the Endorphin Learning Edition 2.7.1 bin folder directly next to endorphin.exe (with the other 3 ReEndo files from the zip). Never modifies endorphin.exe on disk."
+    }
+  ],
+  "secret_scan": "Pattern scan (GitHub/AWS token, private-key header, bearer, password=, api_key=; counts only, nothing executed): 0 hits in all 3 files.",
+  "procedural_bodies_rule": "Unchanged: no Bannon/Viper models in this set; installer/ReEndorphin only."
+}
