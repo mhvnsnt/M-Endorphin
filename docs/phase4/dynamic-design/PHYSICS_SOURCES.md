@@ -155,3 +155,19 @@ EA UFC) never redistributed in repo — owner's held copies, parameters
 and behaviour records are what land. Closed-source mechanics are
 re-implemented from held/observable material; no cracked binaries, no
 pirated dumps, no licensing-check tampering.
+
+## Exanima community packs — physics reference (appended Dec 25, 2026, Muse Fringe)
+
+Owner Dec 25 23:35 CST verbatim: "Yes, copy out and land all three: Bannon residuals, Exanima + fnv_helper, and the 115 clean No Man's Sky files, wired and gated"
+Third-party vendor packs landed labeled at `vendor/third-party/exanima/`
+(registry: `vendor/third-party/exanima/registry.json`; consumer:
+`tools/exanima_physics_refs.py`; manifest:
+`docs/ENDORPHIN_EXANIMA_FNV_DEC25_MANIFEST.json`). Contribution is
+reference only for physics-driven melee (weapon/body momentum, balance
+loss, stagger-to-fall, torso/guard aiming, swing progress per physics
+tick): cmfyanon12/Hearth_Loader MIT SDK/hook structure;
+OL39m2/ExanimaLAN GPLv3 combat-sync approach (copyleft if code copied,
+game assets NOT covered); gnalvesteffer/exanima-mods CC BY-NC-SA 4.0
+NONCOMMERCIAL reference only. The Exanima game itself is proprietary
+(Bare Mettle Entertainment, paid) — no game code/assets/animations/
+physics values are held or wired here.

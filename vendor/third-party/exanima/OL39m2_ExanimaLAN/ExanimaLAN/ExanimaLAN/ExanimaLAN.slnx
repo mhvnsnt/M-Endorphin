@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ExanimaLAN/ExanimaLAN.vcxproj" Id="1a9f5df5-e55c-4d53-81e5-d54f45c0459b" />
+</Solution>

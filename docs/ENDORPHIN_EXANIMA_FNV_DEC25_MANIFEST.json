@@ -1,0 +1,715 @@
+{
+  "manifest": "ENDORPHIN_EXANIMA_FNV_DEC25",
+  "landed": "2026-12-25",
+  "sign": "Muse Fringe",
+  "owner_verbatim_2335_cst": "Yes, copy out and land all three: Bannon residuals, Exanima + fnv_helper, and the 115 clean No Man's Sky files, wired and gated",
+  "owner_wiring_2216_cst": "and all that stuff you're putting into God molecule wired up. All the stuff that's going into mendorfin wire it up. Don't just have it sitting in there stubbed or unused or unwired.",
+  "repo": "mhvnsnt/M-Endorphin",
+  "route": "in-repo additions-only main (small set 1,085,220 B vendor+fnv; installer precedent release only for 74MB binary)",
+  "sets": {
+    "exanima_files": 88,
+    "exanima_bytes": 1069108,
+    "fnv_helper_bytes": 16112
+  },
+  "packs": [
+    {
+      "id": "cmfyanon12_Hearth_Loader",
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader",
+      "upstream": "https://github.com/cmfyanon12/Hearth_Loader",
+      "upstream_head": "dbf4ac1e6219aae419a9cbe6c820f35c106e0d35",
+      "license": "MIT, Copyright (c) 2026 ColtonDev",
+      "license_file": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/LICENSE",
+      "files": 30,
+      "physics_role": "REFERENCE (MIT): mod-loader SDK/AddressLibrary structure, hook points and per-tick swing/aim observation pattern for physics-driven melee reference. No Exanima game code/assets/values.",
+      "commercial": "MIT terms with notice preserved"
+    },
+    {
+      "id": "OL39m2_ExanimaLAN",
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN",
+      "upstream": "https://github.com/OL39m2/ExanimaLAN",
+      "upstream_head": "9ed6c172df42a1c72467b39f794819e18eaded7f",
+      "license": "GPLv3 (game assets explicitly NOT covered)",
+      "license_file": "vendor/third-party/exanima/OL39m2_ExanimaLAN/LICENSE",
+      "files": 33,
+      "physics_role": "REFERENCE ONLY (GPLv3 copyleft if code copied): combat/motion sync approach, weapon/body momentum, balance loss, stagger-to-fall observation. No code copied into M-Endorphin runtime; no game assets.",
+      "commercial": "GPLv3 terms; verbatim source conveyance with license/notices intact"
+    },
+    {
+      "id": "gnalvesteffer_exanima-mods",
+      "path": "vendor/third-party/exanima/gnalvesteffer_exanima-mods",
+      "upstream": "https://github.com/gnalvesteffer/exanima-mods",
+      "upstream_head": "010aa5da987bd0b993b25973fc1ec5a792d442ba",
+      "license": "CC BY-NC-SA 4.0",
+      "license_file": "vendor/third-party/exanima/gnalvesteffer_exanima-mods/LICENSE.txt",
+      "files": 24,
+      "physics_role": "NONCOMMERCIAL REFERENCE ONLY: community mod/reverse-engineering notes on character state. Never wire into anything commercial; attribution + ShareAlike.",
+      "commercial": "NONCOMMERCIAL ONLY (CC BY-NC-SA 4.0) \u2014 labeled exact, do not use commercially"
+    }
+  ],
+  "secret_scan_hits": {},
+  "wiring": {
+    "physics_registry": "docs/phase4/dynamic-design/PHYSICS_SOURCES.md Exanima section -> vendor/third-party/exanima/registry.json -> tools/exanima_physics_refs.py",
+    "fnv_label_pipeline": "vendor/third-party/fnv_helper/fnv_helper -> tools/fnv_label_pipeline.py + docs/dec19/labelad/fnv_recover.py, source docs/dec19/labelad/fnv_helper.c"
+  },
+  "files": [
+    {
+      "path": "tools/exanima_physics_refs.py",
+      "source": "generated Dec 25 lane",
+      "bytes": 2548,
+      "sha256": "4738481dc6e66e4a537cb5460b7a34de6d0769d620eb5c36c1bc2ec03497af8d",
+      "mode": "100755"
+    },
+    {
+      "path": "tools/fnv_label_pipeline.py",
+      "source": "generated Dec 25 lane",
+      "bytes": 2114,
+      "sha256": "5e31e8bc1214a31a6134e1db91e0096e29303cc7612fa08dd0c8fab713ab80cd",
+      "mode": "100755"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/.gitignore",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/.gitignore",
+      "bytes": 236,
+      "sha256": "b84f9939a49a99aca38d043b6b57bf5896bb8959dc540b0417cdd0400aedb17f",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/.gitattributes",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/.gitattributes",
+      "bytes": 24,
+      "sha256": "4ad119a133b19f29fd04f2f4a93d4e1c4dc5342896e43dce444912ac4c685552",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/ExanimaLAN/ExanimaLAN.slnx",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/ExanimaLAN/ExanimaLAN.slnx",
+      "bytes": 218,
+      "sha256": "4a374d652ddc810d07b410fe1613ab68aeb2c918f60ffe4f3cf5e01240153326",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/ExanimaLAN/ExanimaLAN/ExanimaLAN.vcxproj",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/ExanimaLAN/ExanimaLAN/ExanimaLAN.vcxproj",
+      "bytes": 7871,
+      "sha256": "33a5d538766892808eb40d053706d7bdb7b9335d1551988646b2ebd1ac30ebac",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/ExanimaLAN/ExanimaLAN/ExanimaLAN.vcxproj.filters",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/ExanimaLAN/ExanimaLAN/ExanimaLAN.vcxproj.filters",
+      "bytes": 1746,
+      "sha256": "2a31396b3b75ab6dcbddd903fc5b24170d1c5c036fda4c6e605c3b02d55b0d7a",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/LICENSE",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/LICENSE",
+      "bytes": 36792,
+      "sha256": "823fe88176bf2d71b43587a0a6e91ac122159d1a2a4880f47533ce727ddd21bc",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/README.md",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/README.md",
+      "bytes": 12037,
+      "sha256": "585c249a7c1ffe1eac04b0a84f406c8f70c076a22646eb7076371a568b84b81e",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/client_name.txt",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/client_name.txt",
+      "bytes": 5,
+      "sha256": "a1134912484ad575b17183c4937eade57139e39f2edb24a09a63a07540311367",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/gear.ini",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/gear.ini",
+      "bytes": 508,
+      "sha256": "d4bc512054970552e6d4fa8f1a50af2ee563de0462e72a0a1afc5d67303bc909",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/host_name.txt",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/host_name.txt",
+      "bytes": 6,
+      "sha256": "4865ca69df248a6625533a69016995fe1b5a28bda66ad52feddade08d4e7bdcd",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/ip.txt",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/ip.txt",
+      "bytes": 4,
+      "sha256": "4740ae6347b0172c01254ff55bae5aff5199f4446e7f6d643d40185b3f475145",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/items_dump.txt",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/items_dump.txt",
+      "bytes": 54160,
+      "sha256": "111cea0e62a51685e89eb50b1138c9b1e94979e2c4c226ce8b6f66535a27c045",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/main.cpp",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/main.cpp",
+      "bytes": 52905,
+      "sha256": "300cec2827af8a9cbef65d0f415cfd694cda303d7badf4692baac462d76df56f",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/mh/LICENSE.txt",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/mh/LICENSE.txt",
+      "bytes": 4365,
+      "sha256": "d5c2224982b0b95a16b098a561335fa93f3eaf4d0aa964b7843edb986df78dc8",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/mh/README.md",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/mh/README.md",
+      "bytes": 4665,
+      "sha256": "e26659120c32b46c391c83cfc8c50f733409ad687e3374b809a9ac609309886d",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/mh/include/MinHook.h",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/mh/include/MinHook.h",
+      "bytes": 7529,
+      "sha256": "e34bbf7b855c842694f6e3dd78e2d280e99ed9732501e3dc1532a8626a8db8e5",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/mh/src/buffer.c",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/mh/src/buffer.c",
+      "bytes": 9827,
+      "sha256": "75a789eb718bd5ed2de039ccd330736a31d0a2d14e43d8e15e6cd2332432482d",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/mh/src/buffer.h",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/mh/src/buffer.h",
+      "bytes": 1820,
+      "sha256": "9769702bd625249e59a19ede05c84365fcc7707e1fa0e5df08df42227cee13e3",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/mh/src/hde/hde32.c",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/mh/src/hde/hde32.c",
+      "bytes": 16710,
+      "sha256": "7749d5720abd98f3e2cbe7b17d02ecd9215f66917e8d9bd0af8a32b58a7e3657",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/mh/src/hde/hde32.h",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/mh/src/hde/hde32.h",
+      "bytes": 2450,
+      "sha256": "5132de5be8ac7a9d054420f5caef0fb01437faa892f03b3cdc77f795973bf15a",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/mh/src/hde/hde64.c",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/mh/src/hde/hde64.c",
+      "bytes": 18759,
+      "sha256": "35a6596188905a85d21d7d928bbb636e146dadd10c372762486a1c8541d0641d",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/mh/src/hde/hde64.h",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/mh/src/hde/hde64.h",
+      "bytes": 2637,
+      "sha256": "84063581e7e2f15262b789283669ecc0984f6497dd40c44ab7abdd7b90776249",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/mh/src/hde/pstdint.h",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/mh/src/hde/pstdint.h",
+      "bytes": 1662,
+      "sha256": "604d1cdf45c5a95bc9cf1bbf39ca05ef83013541101d34971c5cd7577e3d5247",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/mh/src/hde/table32.h",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/mh/src/hde/table32.h",
+      "bytes": 3508,
+      "sha256": "a8a59b03cbb2cdbd7dc3c1cd7a95c4b46faf2fc3d195f8540654c7e3565e3f2f",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/mh/src/hde/table64.h",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/mh/src/hde/table64.h",
+      "bytes": 3577,
+      "sha256": "7b4d49f3733cbf9fb93e678cb6a408c6897bc9fcb33b94740eaded928617a4c1",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/mh/src/hook.c",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/mh/src/hook.c",
+      "bytes": 26645,
+      "sha256": "3060d3c42f03a2f11324cbee95d853071757ed0fe4b1bc9eb5f0d8fc9e346a37",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/mh/src/trampoline.c",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/mh/src/trampoline.c",
+      "bytes": 10902,
+      "sha256": "aee88d109365cbbd91184f9bfb06be529ff7954bd6536b5a4a017cd178427831",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/mh/src/trampoline.h",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/mh/src/trampoline.h",
+      "bytes": 3795,
+      "sha256": "27426751dde36cdd8346469e61cdcca47950b1056a69f21cc63f4b41743faf6a",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/offs.h",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/offs.h",
+      "bytes": 5246,
+      "sha256": "791e6cfca61dbd1984c97aefd380454b498281d48d9a46d612751b52060a4eff",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/races_dump.txt",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/races_dump.txt",
+      "bytes": 774,
+      "sha256": "63690a9199b44f4fda62cacdc4cddc5807d38956a12c4f7d0765f75bd020ae58",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/ExanimaLAN/winmm_fwd.h",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/ExanimaLAN/winmm_fwd.h",
+      "bytes": 21376,
+      "sha256": "27fa8770f95364f92d44adf71f030eb454a003b5b4921e340524febb6dd2a779",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/LICENSE",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/LICENSE",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN/README.md",
+      "source": "m-endorphin-exanima-dec20/vendor/OL39m2_ExanimaLAN/README.md",
+      "bytes": 12318,
+      "sha256": "c3d80c235ab4efbc8695fe963d7b9fe4c466adb2dd68f4fccec46a29d2cd0dc4",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/README.md",
+      "source": "generated Dec 25 lane",
+      "bytes": 1478,
+      "sha256": "2f969ba8449816ac9ede3eb54425d84c149b1a356187f7119e066aa86f7eb835",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/SOURCE-README-dec20.md",
+      "source": "m-endorphin-exanima-dec20/README.md",
+      "bytes": 4292,
+      "sha256": "6620bc530100dd52646a0da17d036a681d79f2fd3db5ee3cd48544935b93aee8",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/.gitattributes",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/.gitattributes",
+      "bytes": 74,
+      "sha256": "de2a53af7701b9415c733b8006fbb2807af768299e30df40a5b7aa6ae1dc3020",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/.gitignore",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/.gitignore",
+      "bytes": 73,
+      "sha256": "6d09bf6c5e628626f240a73ea59e7bdb4e73cc8eb28692c2dd9beedb47109492",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/AddressLibrary/EX-00602000-F12F27F3.txt",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/AddressLibrary/EX-00602000-F12F27F3.txt",
+      "bytes": 9402,
+      "sha256": "c60b31157d9d0637cdc233490511d61775af68c7c09ce2f14b381260254d97da",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/AddressLibrary/recipes.txt",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/AddressLibrary/recipes.txt",
+      "bytes": 37956,
+      "sha256": "757af6b5dc811c64ddc53dd538610c5388936530fb18328a1878f1e36f901546",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/LICENSE",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/LICENSE",
+      "bytes": 1066,
+      "sha256": "31d51b595e54399e847e2fbf8d0087a68ef9d1a3e3e83b15452279f9ff3cfc6b",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/README.md",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/README.md",
+      "bytes": 8727,
+      "sha256": "4b1b62d23bbb64fb998d4b3e5b516102bc04ca671f5b3e72a9e6aeb703b20b4c",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/build.sh",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/build.sh",
+      "bytes": 2856,
+      "sha256": "16b982cb370be4ce6436cb8410d892359d1087c36d6378a45425c183d4e4e484",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/docs/HOOKS.md",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/docs/HOOKS.md",
+      "bytes": 14258,
+      "sha256": "e552d7034d00fd93154d2b286dbaedaca8810e2b15681adc715a4334461eb105",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/docs/HearthLoader-README.txt",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/docs/HearthLoader-README.txt",
+      "bytes": 9111,
+      "sha256": "eef5e0ed3b4052a83457673dee9c1379782b64c5c9a349ae2f6538ae15ee75e9",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/sdk/Hearth-Modding-Guide.txt",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/sdk/Hearth-Modding-Guide.txt",
+      "bytes": 21937,
+      "sha256": "ab9c32702d09a11b99efc4a0e8fd9da5aff4b5e7bba1db13be92f3e6e639200d",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/sdk/example/HelloHearth.c",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/sdk/example/HelloHearth.c",
+      "bytes": 9312,
+      "sha256": "a6b96ddddf7746d1d7b61fc2cc1cd92781b90a9dec798b99c7340c873b12929e",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/sdk/example/HelloHearth.hearth.ini",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/sdk/example/HelloHearth.hearth.ini",
+      "bytes": 104,
+      "sha256": "a3ad86a83dabce7d211c8f5aa16e5581694a9e79ce9d53a63b4c7571448129ba",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/sdk/hearth_sdk.h",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/sdk/hearth_sdk.h",
+      "bytes": 25726,
+      "sha256": "eb52959bfb96b99f7f60c96a1097835c1663a66a2919100ea999c1ed8d1092c0",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/src/addrlib.c",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/src/addrlib.c",
+      "bytes": 25005,
+      "sha256": "0a95811d5aae4b3be4c6813b2bfdb930b559cf665b05bd1c860da3d20009f444",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/src/assets.c",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/src/assets.c",
+      "bytes": 6240,
+      "sha256": "bc4ed175f06c87b551391d6a62099c163b17f1de76c3a56e3e9167e2043f57a4",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/src/build.sh",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/src/build.sh",
+      "bytes": 715,
+      "sha256": "a22a1ad96f922fce630d84b5db401e74a26cacc75fdae35975d7cad340506663",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/src/content.c",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/src/content.c",
+      "bytes": 38333,
+      "sha256": "f2e604de75d07901a61ca7f9921115aea9b698174db7621030cb3547b8be2151",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/src/core.c",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/src/core.c",
+      "bytes": 18626,
+      "sha256": "d0532c7e1a110939e65eb9a671b3e6a59a4831c3ff7a3896b9e2dd678373cc76",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/src/core.h",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/src/core.h",
+      "bytes": 5883,
+      "sha256": "f7eaaeee30be13c90f222b2804f02930bd65d2cd3e1bb8843ee763dd0c897cdc",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/src/hooks.c",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/src/hooks.c",
+      "bytes": 47791,
+      "sha256": "51bb3201b70f2a9d88bd123c236be766910d2f3219e03848e350eab4a64f539e",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/src/keys.c",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/src/keys.c",
+      "bytes": 5257,
+      "sha256": "61144e71d07f4bcaa45357e4d49d3f76403be36715750dc5a4a6decdd91e3777",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/src/overlay.c",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/src/overlay.c",
+      "bytes": 164885,
+      "sha256": "e88b14aec8bb1aa31810916a960ddde0ed3f7b30b9b8ef945d9714811529e8de",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/src/settings.c",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/src/settings.c",
+      "bytes": 10210,
+      "sha256": "36c275e02f9f4f52e3be6d7b764f5f8fd5bb02bfd7ecb394a390110d93409a5c",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/src/ui.c",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/src/ui.c",
+      "bytes": 26340,
+      "sha256": "3e9b3191dcbf3a723d6854e104d54d238f793c9a88b8f75c49a7337c6327168e",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/src/winmm.def",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/src/winmm.def",
+      "bytes": 4681,
+      "sha256": "44fcb7a57841f46a5f4b488795f6dde207e81dd5b7d09afdd757a11cc39e3319",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/src/winmm_names.h",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/src/winmm_names.h",
+      "bytes": 3801,
+      "sha256": "7b3c5772cc9330413b6110c67b65146c389552feb61ad1dd488c8be4a3b5d81e",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/src/winmm_proxy.c",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/src/winmm_proxy.c",
+      "bytes": 5697,
+      "sha256": "9f872e25e271baa6b01af87dc05594126a574143e0eb7409d4151f72d5c8a06c",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/src/winmm_stubs.S",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/src/winmm_stubs.S",
+      "bytes": 9896,
+      "sha256": "88674302d412b66eea7dcfd282b6351b3a71e63137f2ed1c42de251ea3f7b325",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/tests/hooks_test.c",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/tests/hooks_test.c",
+      "bytes": 27261,
+      "sha256": "ef02dfdab143902bf532c958393b8e831deb89e5b7400d719cc558a30d4f9041",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/tests/run_hook_tests.sh",
+      "source": "m-endorphin-exanima-dec20/vendor/cmfyanon12_Hearth_Loader/tests/run_hook_tests.sh",
+      "bytes": 772,
+      "sha256": "50db6b122f6354362e690f4b285f412666f48d37bd9451aa471c17627bedb12c",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/gnalvesteffer_exanima-mods/.gitignore",
+      "source": "m-endorphin-exanima-dec20/vendor/gnalvesteffer_exanima-mods/.gitignore",
+      "bytes": 6861,
+      "sha256": "b34b34a88a05d4b11d05cb731275e4a8ea03c8ac63e2e3e1b4c52a033e5835b6",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/gnalvesteffer_exanima-mods/LICENSE.txt",
+      "source": "m-endorphin-exanima-dec20/vendor/gnalvesteffer_exanima-mods/LICENSE.txt",
+      "bytes": 15741,
+      "sha256": "de3f45150a524274d77ac701304c6fd544af23ad7c8b56fc43cff851663019a1",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/gnalvesteffer_exanima-mods/README.md",
+      "source": "m-endorphin-exanima-dec20/vendor/gnalvesteffer_exanima-mods/README.md",
+      "bytes": 45,
+      "sha256": "82f3a60a48043750f901038af3b4e0eedd8a2f0b84c985e4813eba91137c1528",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/gnalvesteffer_exanima-mods/reverse-engineering/Exanima.CT",
+      "source": "m-endorphin-exanima-dec20/vendor/gnalvesteffer_exanima-mods/reverse-engineering/Exanima.CT",
+      "bytes": 107965,
+      "sha256": "93c80e6181bd8b51644c05b674c6fde3d554dab972435ae003f4523b48820631",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/gnalvesteffer_exanima-mods/reverse-engineering/ReClass.rcnet",
+      "source": "m-endorphin-exanima-dec20/vendor/gnalvesteffer_exanima-mods/reverse-engineering/ReClass.rcnet",
+      "bytes": 2171,
+      "sha256": "984088c2fc3ff195d811c2361d41206b7844f5993adb058ec5d1ffdc08323946",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/gnalvesteffer_exanima-mods/src/XorberaxMod/Character.cpp",
+      "source": "m-endorphin-exanima-dec20/vendor/gnalvesteffer_exanima-mods/src/XorberaxMod/Character.cpp",
+      "bytes": 40,
+      "sha256": "f8ae7f5f360d68871b75966ac6e79fb9cb41257e6a32eceecc05fd2800463f51",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/gnalvesteffer_exanima-mods/src/XorberaxMod/Character.h",
+      "source": "m-endorphin-exanima-dec20/vendor/gnalvesteffer_exanima-mods/src/XorberaxMod/Character.h",
+      "bytes": 1203,
+      "sha256": "5608ad25e688ee56dbd6c3c5c91c3df1fb72b4a8134d6c714ba36b317a023d0a",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/gnalvesteffer_exanima-mods/src/XorberaxMod/CharacterState.h",
+      "source": "m-endorphin-exanima-dec20/vendor/gnalvesteffer_exanima-mods/src/XorberaxMod/CharacterState.h",
+      "bytes": 98,
+      "sha256": "ddf1c100b370addf61ed5c31da184ed86e36176702b0cc65832451077806d36c",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/gnalvesteffer_exanima-mods/src/XorberaxMod/ContainerItem.cpp",
+      "source": "m-endorphin-exanima-dec20/vendor/gnalvesteffer_exanima-mods/src/XorberaxMod/ContainerItem.cpp",
+      "bytes": 44,
+      "sha256": "a581a608fb82d3efc137f4cbadfca863301bbb2d4b0eed085eeb3459eb8db687",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/gnalvesteffer_exanima-mods/src/XorberaxMod/ContainerItem.h",
+      "source": "m-endorphin-exanima-dec20/vendor/gnalvesteffer_exanima-mods/src/XorberaxMod/ContainerItem.h",
+      "bytes": 593,
+      "sha256": "7951d27d52b097dd02e7f7e1504e2c176b06fa58796951d0ed5358438a7ee036",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/gnalvesteffer_exanima-mods/src/XorberaxMod/FacialHairAndWavyness.h",
+      "source": "m-endorphin-exanima-dec20/vendor/gnalvesteffer_exanima-mods/src/XorberaxMod/FacialHairAndWavyness.h",
+      "bytes": 322,
+      "sha256": "90f11f80a9ff3a174221bee2a13514c155f6b2492930f7c3f09e424449685a78",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/gnalvesteffer_exanima-mods/src/XorberaxMod/ItemRepository.cpp",
+      "source": "m-endorphin-exanima-dec20/vendor/gnalvesteffer_exanima-mods/src/XorberaxMod/ItemRepository.cpp",
+      "bytes": 8329,
+      "sha256": "578a9c3eee7a1887fb38e34ec43ff6c1578001ce4e92ea2da99576ea486b6b1f",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/gnalvesteffer_exanima-mods/src/XorberaxMod/ItemRepository.h",
+      "source": "m-endorphin-exanima-dec20/vendor/gnalvesteffer_exanima-mods/src/XorberaxMod/ItemRepository.h",
+      "bytes": 114,
+      "sha256": "869dd7e0cd0f3a8a6967cee14c94db58835a7dc7b14978a34b6027733e7b1f3f",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/gnalvesteffer_exanima-mods/src/XorberaxMod/Tools.cpp",
+      "source": "m-endorphin-exanima-dec20/vendor/gnalvesteffer_exanima-mods/src/XorberaxMod/Tools.cpp",
+      "bytes": 863,
+      "sha256": "c6e4b902093031d604cbcb775cbd739711f9ee55dc1ce6c4ee111b0c61260052",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/gnalvesteffer_exanima-mods/src/XorberaxMod/Tools.h",
+      "source": "m-endorphin-exanima-dec20/vendor/gnalvesteffer_exanima-mods/src/XorberaxMod/Tools.h",
+      "bytes": 163,
+      "sha256": "fc4cfca5210dd5bafc478e1c460da7b5badf6e44b3b3173e6ee18ef0ffe58d99",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/gnalvesteffer_exanima-mods/src/XorberaxMod/XorberaxMod.cpp",
+      "source": "m-endorphin-exanima-dec20/vendor/gnalvesteffer_exanima-mods/src/XorberaxMod/XorberaxMod.cpp",
+      "bytes": 3317,
+      "sha256": "b7e58c7be29a3acc0841809ea166c4b93d0c9e9bee1098da9dc597843b75112a",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/gnalvesteffer_exanima-mods/src/XorberaxMod/XorberaxMod.h",
+      "source": "m-endorphin-exanima-dec20/vendor/gnalvesteffer_exanima-mods/src/XorberaxMod/XorberaxMod.h",
+      "bytes": 63,
+      "sha256": "ab400d6d923d6283b98188fb840f9cdffeb65762fbc46fb14a880541167fde3f",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/gnalvesteffer_exanima-mods/src/XorberaxMod/XorberaxMod.sln",
+      "source": "m-endorphin-exanima-dec20/vendor/gnalvesteffer_exanima-mods/src/XorberaxMod/XorberaxMod.sln",
+      "bytes": 1411,
+      "sha256": "148276d5985a3014348ca0371f7fcd5fb8a1f9521693b70718cca5afac5d9ae0",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/gnalvesteffer_exanima-mods/src/XorberaxMod/XorberaxMod.vcxproj",
+      "source": "m-endorphin-exanima-dec20/vendor/gnalvesteffer_exanima-mods/src/XorberaxMod/XorberaxMod.vcxproj",
+      "bytes": 8920,
+      "sha256": "78d19af8ba1d734aa4279a7da38d2d760ec7a8a2c30473175553bb17632dddb7",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/gnalvesteffer_exanima-mods/src/XorberaxMod/XorberaxMod.vcxproj.filters",
+      "source": "m-endorphin-exanima-dec20/vendor/gnalvesteffer_exanima-mods/src/XorberaxMod/XorberaxMod.vcxproj.filters",
+      "bytes": 2607,
+      "sha256": "0822953c6ab1e9b373b87aac3d1b50bab51baecc23ba211533d94f37ba38be72",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/gnalvesteffer_exanima-mods/src/XorberaxMod/dllmain.cpp",
+      "source": "m-endorphin-exanima-dec20/vendor/gnalvesteffer_exanima-mods/src/XorberaxMod/dllmain.cpp",
+      "bytes": 693,
+      "sha256": "77f8cdaf7510cd4e69771dc17defb79bc21d36a92ab0afda7cbc509a989117b0",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/gnalvesteffer_exanima-mods/src/XorberaxMod/framework.h",
+      "source": "m-endorphin-exanima-dec20/vendor/gnalvesteffer_exanima-mods/src/XorberaxMod/framework.h",
+      "bytes": 169,
+      "sha256": "7221102813fa27d6822f462c80b3bb3b05d1491caff8f4eea7ad489a6394d3d8",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/gnalvesteffer_exanima-mods/src/XorberaxMod/pch.cpp",
+      "source": "m-endorphin-exanima-dec20/vendor/gnalvesteffer_exanima-mods/src/XorberaxMod/pch.cpp",
+      "bytes": 186,
+      "sha256": "b20ad711fa06e3ef62f8e3c626e13b3bdc69cff08c60c8b358f38b09e16c99ef",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/gnalvesteffer_exanima-mods/src/XorberaxMod/pch.h",
+      "source": "m-endorphin-exanima-dec20/vendor/gnalvesteffer_exanima-mods/src/XorberaxMod/pch.h",
+      "bytes": 677,
+      "sha256": "25de4a25d010b0f5e573873a51b7455fd53a7242e3e2f0eaa9c48d03686f4c78",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/exanima/registry.json",
+      "source": "generated Dec 25 lane",
+      "bytes": 4413,
+      "sha256": "0c296198ddc9ac5f8b62157fe894b86f2dd9d1a49238b3df4d7d7d81655aae4d",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/fnv_helper/README.md",
+      "source": "generated Dec 25 lane",
+      "bytes": 1055,
+      "sha256": "0cb023383c0d77fde22a76b97a3fbf3d517379c90fe2cccfb03d6f29a3c9b041",
+      "mode": "100644"
+    },
+    {
+      "path": "vendor/third-party/fnv_helper/fnv_helper",
+      "source": "m-endorphin-labelad-dec19/fnv_helper",
+      "bytes": 16112,
+      "sha256": "c530c9f30180a60b575243be4d8c6706fc0a1ad78b27a8f0269d63e6886ea6c7",
+      "mode": "100755"
+    }
+  ],
+  "files_note": "Per-file SHA256/size/source/mode for vendor+fnv+generated wiring files; this manifest itself and AGENT_COMMS.md/PHYSICS_SOURCES.md appends are verified by blob hash read-back in lane report."
+}

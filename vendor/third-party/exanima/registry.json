@@ -1,0 +1,68 @@
+{
+  "registry": "exanima-vendor",
+  "landed": "2026-12-25",
+  "sign": "Muse Fringe",
+  "owner_calls": [
+    {
+      "when": "2026-12-25 22:14 CST",
+      "verbatim": "Upload other people's stuff into my repos too"
+    },
+    {
+      "when": "2026-12-25 22:16 CST",
+      "verbatim": "and all that stuff you're putting into God molecule wired up. All the stuff that's going into mendorfin wire it up. Don't just have it sitting in there stubbed or unused or unwired."
+    },
+    {
+      "when": "2026-12-25 23:35 CST",
+      "verbatim": "Yes, copy out and land all three: Bannon residuals, Exanima + fnv_helper, and the 115 clean No Man's Sky files, wired and gated"
+    }
+  ],
+  "what": "Third-party Exanima community mod/tool vendor packs, labeled, NOT owner work, NOT the Exanima game (proprietary Bare Mettle Entertainment, paid; no game code/assets/animations/physics values in this set). Source audit note: vendor/third-party/exanima/SOURCE-README-dec20.md (byte-exact Dec 20 README).",
+  "consumer": "tools/exanima_physics_refs.py",
+  "physics_registry_mapping": "docs/phase4/dynamic-design/PHYSICS_SOURCES.md (Exanima section appended Dec 25) -> this registry -> packs below; consumer tools/exanima_physics_refs.py list/verify/gate resolves every pack path, license file and manifest hash.",
+  "nested_git": "Nested .git internals NOT uploaded; upstream URL/HEAD pinned per pack below.",
+  "packs": [
+    {
+      "id": "cmfyanon12_Hearth_Loader",
+      "path": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader",
+      "upstream": "https://github.com/cmfyanon12/Hearth_Loader",
+      "upstream_head": "dbf4ac1e6219aae419a9cbe6c820f35c106e0d35",
+      "license": "MIT, Copyright (c) 2026 ColtonDev",
+      "license_file": "vendor/third-party/exanima/cmfyanon12_Hearth_Loader/LICENSE",
+      "files": 30,
+      "physics_role": "REFERENCE (MIT): mod-loader SDK/AddressLibrary structure, hook points and per-tick swing/aim observation pattern for physics-driven melee reference. No Exanima game code/assets/values.",
+      "commercial": "MIT terms with notice preserved"
+    },
+    {
+      "id": "OL39m2_ExanimaLAN",
+      "path": "vendor/third-party/exanima/OL39m2_ExanimaLAN",
+      "upstream": "https://github.com/OL39m2/ExanimaLAN",
+      "upstream_head": "9ed6c172df42a1c72467b39f794819e18eaded7f",
+      "license": "GPLv3 (game assets explicitly NOT covered)",
+      "license_file": "vendor/third-party/exanima/OL39m2_ExanimaLAN/LICENSE",
+      "files": 33,
+      "physics_role": "REFERENCE ONLY (GPLv3 copyleft if code copied): combat/motion sync approach, weapon/body momentum, balance loss, stagger-to-fall observation. No code copied into M-Endorphin runtime; no game assets.",
+      "commercial": "GPLv3 terms; verbatim source conveyance with license/notices intact"
+    },
+    {
+      "id": "gnalvesteffer_exanima-mods",
+      "path": "vendor/third-party/exanima/gnalvesteffer_exanima-mods",
+      "upstream": "https://github.com/gnalvesteffer/exanima-mods",
+      "upstream_head": "010aa5da987bd0b993b25973fc1ec5a792d442ba",
+      "license": "CC BY-NC-SA 4.0",
+      "license_file": "vendor/third-party/exanima/gnalvesteffer_exanima-mods/LICENSE.txt",
+      "files": 24,
+      "physics_role": "NONCOMMERCIAL REFERENCE ONLY: community mod/reverse-engineering notes on character state. Never wire into anything commercial; attribution + ShareAlike.",
+      "commercial": "NONCOMMERCIAL ONLY (CC BY-NC-SA 4.0) \u2014 labeled exact, do not use commercially"
+    }
+  ],
+  "fnv_helper": {
+    "path": "vendor/third-party/fnv_helper/fnv_helper",
+    "bytes": 16112,
+    "sha256": "c530c9f30180a60b575243be4d8c6706fc0a1ad78b27a8f0269d63e6886ea6c7",
+    "source_on_main": "docs/dec19/labelad/fnv_helper.c",
+    "label_pipeline_consumer": "docs/dec19/labelad/fnv_recover.py (historically invoked the helper as /tmp/fnv) + tools/fnv_label_pipeline.py (resolves this pinned path)",
+    "what": "Compiled FNV-1a-64 clip-name candidate helper (ELF x86-64, GCC Ubuntu 13.3.0 strings; format %05d%c%03d / %016llx matches fnv_helper.c on main). No separate license beside the held binary; source is in-repo. Gate hash-verifies and resolves it; binary is not executed by the gate."
+  },
+  "secret_scan": "Pattern scan (GitHub/AWS token, private-key header, bearer, password=, api_key=; counts only): see manifest secret_scan_hits.",
+  "procedural_bodies_rule": "Unchanged: no Bannon/Viper models in this set."
+}
