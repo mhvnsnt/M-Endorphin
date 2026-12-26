@@ -1,0 +1,49 @@
+diff -ru /home/hatch/workspace/m-endorphin-phase2/vendor-stage/vendor/opendms/src/dms/aiStuntDirector.js opendms/src/dms/aiStuntDirector.js
+--- /home/hatch/workspace/m-endorphin-phase2/vendor-stage/vendor/opendms/src/dms/aiStuntDirector.js	2026-12-15 16:03:58.673222539 +0000
++++ opendms/src/dms/aiStuntDirector.js	2026-12-15 19:22:16.533844022 +0000
+@@ -669,7 +669,13 @@
+         color: '#f97316'
+       });
+ 
+-      // Actor 2 Tackle Charge (Reactive Event-Driven Proximity Trigger & 2-Way Contact Grab)
++      // Actor 2 Tackle Charge (fixed-frame launch at startFrame & 2-Way Contact Grab).
++      // Local patch (M-Endorphin phase 3, see PATCHES.md): was triggerType
++      // 'proximity' threshold 1.25m, but 'tackle-runup' staging puts the
++      // actors 3.0m apart and no layer approaches, so it could never fire.
++      // No locomotion/approach behaviour exists in OpenDMS to close the gap;
++      // the tackle dive impulse itself covers the 3.0m. Proximity remains
++      // available in the inspector for scenes staged inside the threshold.
+       plan.layers.push({
+         actorId: 'actor-2',
+         name: 'Tackle & Wrap Takedown',
+@@ -682,8 +688,7 @@
+         intensity: 1.1 * forceMultiplier,
+         speed: 1.1,
+         color: '#dc2626',
+-        triggerType: 'proximity',
+-        triggerThreshold: 1.25,
++        triggerType: 'frame',
+         triggerTarget: 'actor-1',
+         grabTarget: 'actor-1',
+         grabBodyPart: 'Pelvis',
+@@ -722,7 +727,7 @@
+         triggerThreshold: 35.0
+       });
+ 
+-      explanations.push(`🏈 **Reactive Tackle Stunt**: Staged Actor 2 in tackle run-up. Both actors start in compliant Natural Standing Balance. Actor 2 initiates dynamic proximity-triggered tackle with 2-way pelvic grab coupling, triggering Actor 1 impact recoil and automatic loss-of-balance CatchFall reflex.`);
++      explanations.push(`🏈 **Reactive Tackle Stunt**: Staged Actor 2 in tackle run-up. Both actors start in compliant Natural Standing Balance. Actor 2 initiates the frame-triggered diving tackle at its start frame with 2-way pelvic grab coupling, triggering Actor 1 impact recoil and automatic loss-of-balance CatchFall reflex.`);
+     }
+ 
+     // CHEST SHOVE / PUNCH STUNT
+diff -ru /home/hatch/workspace/m-endorphin-phase2/vendor-stage/vendor/opendms/src/dms/timeline.js opendms/src/dms/timeline.js
+--- /home/hatch/workspace/m-endorphin-phase2/vendor-stage/vendor/opendms/src/dms/timeline.js	2026-12-15 16:03:58.676656344 +0000
++++ opendms/src/dms/timeline.js	2026-12-15 19:22:16.524844022 +0000
+@@ -2546,7 +2546,7 @@
+       }
+ 
+       if (this.propsManager && typeof this.propsManager.updateFluids === 'function') {
+-        this.propsManager.updateFluids(f / this.fps);
++        this.propsManager.updateFluids(this.currentFrame / this.fps);
+       }
+       if (data.props && this.propsManager && this.propsManager.props) {
+         for (const p of this.propsManager.props) {

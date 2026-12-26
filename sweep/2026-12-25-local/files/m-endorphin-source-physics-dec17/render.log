@@ -1,0 +1,347 @@
+guides loaded 9
+beats 12
+beat 0 M-ENDORPHIN — PHYSICS ON SOURCE-EXACT frames so far 78
+beat 1 2K26 OKLAHOMA STAMPEDE — BASELINE frames so far 292
+beat 2 2K26 OKLAHOMA STAMPEDE — FAST + ANGLED ENTRY frames so far 513
+beat 3 2K26 OKLAHOMA STAMPEDE — HEAVY + TORQUE frames so far 729
+beat 4 2K26 OKLAHOMA STAMPEDE — TIRED BOTH frames so far 990
+beat 5 HANGMAN'S NECKBREAKER 4 — BASELINE frames so far 1173
+beat 6 HANGMAN'S NECKBREAKER 4 — FAST + ANGLED ENTRY frames so far 1363
+beat 7 HANGMAN'S NECKBREAKER 4 — HEAVY + TORQUE frames so far 1548
+beat 8 HANGMAN'S NECKBREAKER 4 — TIRED BOTH frames so far 1778
+beat 9 FACEBUSTER 2 — BASELINE frames so far 1942
+beat 10 FACEBUSTER 2 — FAST + ANGLED ENTRY frames so far 2114
+beat 11 FACEBUSTER 2 — HEAVY + TORQUE frames so far 2281
+beat 12 FACEBUSTER 2 — TIRED BOTH frames so far 2493
+[
+ {
+  "i": 0,
+  "card": "M-ENDORPHIN \u2014 PHYSICS ON SOURCE-EXACT"
+ },
+ {
+  "i": 1,
+  "label": "2K26 OKLAHOMA STAMPEDE \u2014 BASELINE",
+  "name": "2K26 Oklahoma Stampede",
+  "move_id": "motion_50476",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 687.7,
+  "defDisp": 0.98,
+  "defEndY": 0.08,
+  "defEnd": [
+   1.53,
+   0.08,
+   -0.08
+  ],
+  "atkEnd": [
+   0.02,
+   0.92,
+   0.11
+  ]
+ },
+ {
+  "i": 2,
+  "label": "2K26 OKLAHOMA STAMPEDE \u2014 FAST + ANGLED ENTRY",
+  "name": "2K26 Oklahoma Stampede",
+  "move_id": "motion_50476",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "MID-DYNAMIC",
+  "speed": 7.4,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.45,
+  "carry": 0.25,
+  "deflect": 0,
+  "contactJ": 251.2,
+  "defDisp": 1.2,
+  "defEndY": 0.07,
+  "defEnd": [
+   1.75,
+   0.07,
+   0.04
+  ],
+  "atkEnd": [
+   0.02,
+   0.92,
+   0.11
+  ]
+ },
+ {
+  "i": 3,
+  "label": "2K26 OKLAHOMA STAMPEDE \u2014 HEAVY + TORQUE",
+  "name": "2K26 Oklahoma Stampede",
+  "move_id": "motion_50476",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "LOOSE-DYNAMIC",
+  "speed": 4.2,
+  "atkKg": 122,
+  "defKg": 78,
+  "mf": 1.1,
+  "carry": 0.06,
+  "deflect": 0,
+  "contactJ": 164.2,
+  "defDisp": 1.04,
+  "defEndY": 0.07,
+  "defEnd": [
+   1.58,
+   0.07,
+   -0.1
+  ],
+  "atkEnd": [
+   0.02,
+   0.92,
+   0.11
+  ]
+ },
+ {
+  "i": 4,
+  "label": "2K26 OKLAHOMA STAMPEDE \u2014 TIRED BOTH",
+  "name": "2K26 Oklahoma Stampede",
+  "move_id": "motion_50476",
+  "stiffA": "MID-DYNAMIC",
+  "stiffD": "RAGDOLL-DYNAMIC",
+  "speed": 3.4,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 0.47,
+  "carry": -0.29,
+  "deflect": 0.16,
+  "contactJ": 103.6,
+  "defDisp": 0.71,
+  "defEndY": 0.07,
+  "defEnd": [
+   1.24,
+   0.07,
+   -0.14
+  ],
+  "atkEnd": [
+   -0.14,
+   0.91,
+   0.11
+  ]
+ },
+ {
+  "i": 5,
+  "label": "HANGMAN'S NECKBREAKER 4 \u2014 BASELINE",
+  "name": "Hangman's Neckbreaker 4",
+  "move_id": "motion_50672",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 66.8,
+  "defDisp": 0.1,
+  "defEndY": 0.08,
+  "defEnd": [
+   0.55,
+   0.08,
+   0.1
+  ],
+  "atkEnd": [
+   -0.93,
+   0.93,
+   0.15
+  ]
+ },
+ {
+  "i": 6,
+  "label": "HANGMAN'S NECKBREAKER 4 \u2014 FAST + ANGLED ENTRY",
+  "name": "Hangman's Neckbreaker 4",
+  "move_id": "motion_50672",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "MID-DYNAMIC",
+  "speed": 7.4,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.45,
+  "carry": 0.25,
+  "deflect": 0,
+  "contactJ": 28.3,
+  "defDisp": 0.31,
+  "defEndY": 0.07,
+  "defEnd": [
+   0.77,
+   0.07,
+   0.22
+  ],
+  "atkEnd": [
+   -0.93,
+   0.93,
+   0.15
+  ]
+ },
+ {
+  "i": 7,
+  "label": "HANGMAN'S NECKBREAKER 4 \u2014 HEAVY + TORQUE",
+  "name": "Hangman's Neckbreaker 4",
+  "move_id": "motion_50672",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "LOOSE-DYNAMIC",
+  "speed": 4.2,
+  "atkKg": 122,
+  "defKg": 78,
+  "mf": 1.1,
+  "carry": 0.06,
+  "deflect": 0,
+  "contactJ": 10.9,
+  "defDisp": 0.1,
+  "defEndY": 0.07,
+  "defEnd": [
+   0.6,
+   0.07,
+   0.08
+  ],
+  "atkEnd": [
+   -0.93,
+   0.93,
+   0.15
+  ]
+ },
+ {
+  "i": 8,
+  "label": "HANGMAN'S NECKBREAKER 4 \u2014 TIRED BOTH",
+  "name": "Hangman's Neckbreaker 4",
+  "move_id": "motion_50672",
+  "stiffA": "MID-DYNAMIC",
+  "stiffD": "RAGDOLL-DYNAMIC",
+  "speed": 3.4,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 0.47,
+  "carry": -0.29,
+  "deflect": 0.16,
+  "contactJ": 8.1,
+  "defDisp": 0.29,
+  "defEndY": 0.07,
+  "defEnd": [
+   0.26,
+   0.07,
+   0.04
+  ],
+  "atkEnd": [
+   -1.09,
+   0.92,
+   0.15
+  ]
+ },
+ {
+  "i": 9,
+  "label": "FACEBUSTER 2 \u2014 BASELINE",
+  "name": "Facebuster 2",
+  "move_id": "motion_50544",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 23.8,
+  "defDisp": 0.88,
+  "defEndY": 0.1,
+  "defEnd": [
+   -0.33,
+   0.1,
+   0.05
+  ],
+  "atkEnd": [
+   -0.23,
+   0.93,
+   0.94
+  ]
+ },
+ {
+  "i": 10,
+  "label": "FACEBUSTER 2 \u2014 FAST + ANGLED ENTRY",
+  "name": "Facebuster 2",
+  "move_id": "motion_50544",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "MID-DYNAMIC",
+  "speed": 7.4,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.45,
+  "carry": 0.25,
+  "deflect": 0,
+  "contactJ": 87.1,
+  "defDisp": 0.68,
+  "defEndY": 0.09,
+  "defEnd": [
+   -0.11,
+   0.09,
+   0.17
+  ],
+  "atkEnd": [
+   -0.23,
+   0.93,
+   0.94
+  ]
+ },
+ {
+  "i": 11,
+  "label": "FACEBUSTER 2 \u2014 HEAVY + TORQUE",
+  "name": "Facebuster 2",
+  "move_id": "motion_50544",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "LOOSE-DYNAMIC",
+  "speed": 4.2,
+  "atkKg": 122,
+  "defKg": 78,
+  "mf": 1.1,
+  "carry": 0.06,
+  "deflect": 0,
+  "contactJ": 23.7,
+  "defDisp": 0.82,
+  "defEndY": 0.07,
+  "defEnd": [
+   -0.27,
+   0.07,
+   0.03
+  ],
+  "atkEnd": [
+   -0.23,
+   0.93,
+   0.94
+  ]
+ },
+ {
+  "i": 12,
+  "label": "FACEBUSTER 2 \u2014 TIRED BOTH",
+  "name": "Facebuster 2",
+  "move_id": "motion_50544",
+  "stiffA": "MID-DYNAMIC",
+  "stiffD": "RAGDOLL-DYNAMIC",
+  "speed": 3.4,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 0.47,
+  "carry": -0.29,
+  "deflect": 0.16,
+  "contactJ": 0.5,
+  "defDisp": 1.16,
+  "defEndY": 0.07,
+  "defEnd": [
+   -0.61,
+   0.07,
+   -0.01
+  ],
+  "atkEnd": [
+   -0.4,
+   0.92,
+   0.94
+  ]
+ }
+]
+TOTAL frames 2493 dur 83.1
+PEN {'max_before': 0.12889010666339135, 'max_after': 0, 'frames': 2151}

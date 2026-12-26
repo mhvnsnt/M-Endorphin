@@ -1,0 +1,130 @@
+[
+ {
+  "name": "Dropkick 11",
+  "before": "FAIL blocked",
+  "detail": "FACING GATE FAIL \u2014 render blocked: Dropkick 11 BEFORE: ['opponent face0 129.4deg >90 (facing away)', 'between-facings collapsed 5.6deg vs raw source 179.7deg']"
+ },
+ {
+  "title": "Dropkick 11 AFTER",
+  "sep0": 1.373,
+  "face0": [
+   24.7,
+   25.0
+  ],
+  "between": 179.7,
+  "verdict": "PASS",
+  "fails": []
+ },
+ {
+  "name": "Snapmare & Hesitation Dropkick 1",
+  "before": "FAIL blocked",
+  "detail": "FACING GATE FAIL \u2014 render blocked: Snapmare & Hesitation Dropkick 1 BEFORE: ['opponent face0 143.1deg >90 (facing away)', 'between-facings collapsed 7.1deg vs raw source 172.9deg']"
+ },
+ {
+  "title": "Snapmare & Hesitation Dropkick 1 AFTER",
+  "sep0": 1.322,
+  "face0": [
+   43.9,
+   36.9
+  ],
+  "between": 172.9,
+  "verdict": "PASS",
+  "fails": []
+ },
+ {
+  "name": "Corner Front Breaker - Right Elbow to Head",
+  "before": "FAIL blocked",
+  "detail": "FACING GATE FAIL \u2014 render blocked: Corner Front Breaker - Right Elbow to Head BEFORE: ['opponent face0 161.6deg >90 (facing away)', 'between-facings collapsed 10.3deg vs raw source 154.8deg']"
+ },
+ {
+  "title": "Corner Front Breaker - Right Elbow to Head AFTER",
+  "sep0": 1.041,
+  "face0": [
+   28.7,
+   3.5
+  ],
+  "between": 154.8,
+  "verdict": "PASS",
+  "fails": []
+ },
+ {
+  "name": "Float-Over Snap Suplex",
+  "before": "FAIL blocked",
+  "detail": "FACING GATE FAIL \u2014 render blocked: Float-Over Snap Suplex BEFORE: ['opponent face0 137.0deg >90 (facing away)', 'between-facings collapsed 0.0deg vs raw source 180.0deg']"
+ },
+ {
+  "title": "Float-Over Snap Suplex AFTER",
+  "sep0": 1.592,
+  "face0": [
+   37.3,
+   37.3
+  ],
+  "between": 180.0,
+  "verdict": "PASS",
+  "fails": []
+ },
+ {
+  "name": "Front Facelock X-Factor ",
+  "before": "FAIL blocked",
+  "detail": "FACING GATE FAIL \u2014 render blocked: Front Facelock X-Factor  BEFORE: ['between-facings collapsed 11.6deg vs raw source 152.6deg']"
+ },
+ {
+  "title": "Front Facelock X-Factor  AFTER",
+  "sep0": 1.361,
+  "face0": [
+   8.9,
+   36.3
+  ],
+  "between": 152.6,
+  "verdict": "PASS",
+  "fails": []
+ },
+ {
+  "name": "Body Slam & Splash - Reversal",
+  "before": "FAIL blocked",
+  "detail": "FACING GATE FAIL \u2014 render blocked: Body Slam & Splash - Reversal BEFORE: ['opponent face0 139.5deg >90 (facing away)', 'between-facings collapsed 0.0deg vs raw source 180.0deg']"
+ },
+ {
+  "title": "Body Slam & Splash - Reversal AFTER",
+  "sep0": 1.151,
+  "face0": [
+   40.5,
+   40.5
+  ],
+  "between": 180.0,
+  "verdict": "PASS",
+  "fails": []
+ },
+ {
+  "name": "Finn Comeback 1",
+  "before": "FAIL blocked",
+  "detail": "FACING GATE FAIL \u2014 render blocked: Finn Comeback 1 BEFORE: ['opponent face0 138.0deg >90 (facing away)', 'between-facings collapsed 15.6deg vs raw source 164.4deg']"
+ },
+ {
+  "title": "Finn Comeback 1 AFTER",
+  "sep0": 1.692,
+  "face0": [
+   57.6,
+   42.0
+  ],
+  "between": 164.4,
+  "verdict": "PASS",
+  "fails": []
+ },
+ {
+  "name": "Cemetery Drive ",
+  "before": "FAIL blocked",
+  "detail": "FACING GATE FAIL \u2014 render blocked: Cemetery Drive  BEFORE: ['opponent face0 131.5deg >90 (facing away)', 'between-facings collapsed 0.0deg vs raw source 180.0deg']"
+ },
+ {
+  "title": "Cemetery Drive  AFTER",
+  "sep0": 1.282,
+  "face0": [
+   31.8,
+   31.8
+  ],
+  "between": 180.0,
+  "verdict": "PASS",
+  "fails": []
+ }
+]

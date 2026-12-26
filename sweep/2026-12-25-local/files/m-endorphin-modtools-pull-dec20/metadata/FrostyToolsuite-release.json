@@ -1,0 +1,31 @@
+{
+ "tag_name": "v1.0.6.3",
+ "name": "Frosty Toolsuite 1.0.6.3",
+ "html_url": "https://github.com/CadeEvs/FrostyToolsuite/releases/tag/v1.0.6.3",
+ "published_at": "2023-09-29T11:45:15Z",
+ "created_at": "2023-09-29T09:05:28Z",
+ "prerelease": false,
+ "draft": false,
+ "target_commitish": "1.0.6.3",
+ "repo": "CadeEvs/FrostyToolsuite",
+ "assets": [
+  {
+   "name": "FrostyEditor.zip",
+   "size": 95709035,
+   "digest": null,
+   "browser_download_url": "https://github.com/CadeEvs/FrostyToolsuite/releases/download/v1.0.6.3/FrostyEditor.zip",
+   "download_count": 347762,
+   "created_at": "2023-09-29T11:12:11Z",
+   "updated_at": "2023-09-29T11:14:15Z"
+  },
+  {
+   "name": "FrostyModManager.zip",
+   "size": 83316582,
+   "digest": null,
+   "browser_download_url": "https://github.com/CadeEvs/FrostyToolsuite/releases/download/v1.0.6.3/FrostyModManager.zip",
+   "download_count": 2069661,
+   "created_at": "2023-09-29T11:12:07Z",
+   "updated_at": "2023-09-29T11:14:01Z"
+  }
+ ]
+}

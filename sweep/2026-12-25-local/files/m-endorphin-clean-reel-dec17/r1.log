@@ -1,0 +1,151 @@
+guides loaded 2480
+beats 10
+beat 0 M-ENDORPHIN — CLEAN ANIMATIONS frames so far 78
+beat 1 HIP TOSS 1 frames so far 194
+beat 2 SCOOP SLAM 7 frames so far 370
+beat 3 ROCKET KICK 1 frames so far 516
+beat 4 CLOTHESLINE 18 frames so far 658
+beat 5 SAMOAN SPIKE 1 frames so far 806
+[
+ {
+  "i": 0,
+  "card": "M-ENDORPHIN \u2014 CLEAN ANIMATIONS"
+ },
+ {
+  "i": 1,
+  "label": "HIP TOSS 1",
+  "name": "Hip Toss 1",
+  "move_id": "motion_50254",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 43.6,
+  "defDisp": 2.54,
+  "defEndY": 0.1,
+  "defEnd": [
+   3.06,
+   0.1,
+   0.36
+  ],
+  "atkEnd": [
+   -0.19,
+   0.93,
+   0.57
+  ]
+ },
+ {
+  "i": 2,
+  "label": "SCOOP SLAM 7",
+  "name": "Scoop Slam 7",
+  "move_id": "motion_50024",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 123.5,
+  "defDisp": 1.0,
+  "defEndY": 0.06,
+  "defEnd": [
+   -0.15,
+   0.06,
+   -0.72
+  ],
+  "atkEnd": [
+   0.69,
+   1.01,
+   -0.2
+  ]
+ },
+ {
+  "i": 3,
+  "label": "ROCKET KICK 1",
+  "name": "Rocket Kick 1",
+  "move_id": "motion_33029",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 413.5,
+  "defDisp": 0.93,
+  "defEndY": 0.08,
+  "defEnd": [
+   -0.38,
+   0.08,
+   -0.03
+  ],
+  "atkEnd": [
+   -0.62,
+   1.0,
+   0.78
+  ]
+ },
+ {
+  "i": 4,
+  "label": "CLOTHESLINE 18",
+  "name": "Clothesline 18",
+  "move_id": "motion_42602",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 92.5,
+  "defDisp": 0.3,
+  "defEndY": 0.07,
+  "defEnd": [
+   0.76,
+   0.07,
+   0.21
+  ],
+  "atkEnd": [
+   1.83,
+   0.96,
+   -0.69
+  ]
+ },
+ {
+  "i": 5,
+  "label": "SAMOAN SPIKE 1",
+  "name": "Samoan Spike 1",
+  "move_id": "motion_50023",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 249.8,
+  "defDisp": 0.25,
+  "defEndY": 0.08,
+  "defEnd": [
+   0.41,
+   0.08,
+   0.21
+  ],
+  "atkEnd": [
+   -0.23,
+   1.0,
+   0.56
+  ]
+ }
+]
+TOTAL frames 806 dur 26.866666666666667
+PEN {'max_before': 0.2812228062645676, 'max_after': 0, 'frames': 643}

@@ -1,0 +1,16 @@
+b64c58e1ee78a82a4cc6059cd069ece0f8680f12b8a8f5a2e48ef517e3b79766  PortIT/v1.4.1/PortIT-1.4.1-win-x64.zip
+7df7102f8f798a8bea5dfd16fa5443146d53979868dc753c2389707f80df607a  PortIT/v1.4.1/PortIT-1.4.1-win-x64.zip.sha256
+b9860552009f18908fc1fa9f78d7b3f6b1a64f7108511ba3c4603c862768fe3a  PortIT/v1.4.1/PortIT-BigModel-DLL-1.4.1.zip
+8beb375d7389aa761d862b79bdc71aac1da1bbf3fe6a447c584136e511f0b277  PortIT/v1.4.1/PortIT-BigModel-DLL-1.4.1.zip.sha256
+63de4189b72103ef428325a589cca69ad1c7e65d986fd6f55e893ef90962dad9  CodeWalker/source-485d56bec002/CodeWalker-485d56bec00262ed7fa472261cce7bbc6202b96e.tar.gz
+8b7f05673bf765ce73a437170d7dba05167279dc1692b80eb6696834af63e941  OpenRAGE/v0.9.0/openrage-v0.9.0-linux-x86_64.tar.gz
+c140543135d9628201ab36e72415bdf2a4dd5b03e81d565f5cfa8270848d344e  OpenRAGE/v0.9.0/openrage-v0.9.0-windows-x86_64.zip
+4753c9b34378c4d2c29f8abc56e91b9b0c3f36da93e5e12afec4a6586ca39cd9  OpenRAGE/v0.9.0/SHA256SUMS.txt
+6eca779aac4a150f1c46934c0455522269a1820b6d3e0b8727c13a81ca9106f8  FrostyToolsuite/v1.0.6.3/FrostyEditor.zip
+c7cf94239bcfeb9203330debe7c68c8a02c07bb24df44dde8d69ace934c69b19  FrostyToolsuite/v1.0.6.3/FrostyModManager.zip
+715ee3c38bf0faa77069a6332e672e7b3bc2bd245f4fbf80dd6296cf9cf52051  FMT/FMT-26.10.9654.14105/FMT-26.10.9654.14105.zip
+98a5121a6dc0c423f87c2280956e8744ece03794f893f880ffcbca24162ef010  AuroraForge/v3.9.14/AuroraForge-3.9.14-Linux-x64.tar.gz
+3ea836eb51643087eab15083125b576528994637f2f9bf24774265aee90a72b4  AuroraForge/v3.9.14/AuroraForge-Setup-3.9.14-x64.exe
+b85e822180dcb65af26cbd819e907cabdca8b16adf525b084a0a8b7ecc8e0903  AuroraForge/v3.9.14/AuroraForge-Setup-3.9.14-x64.exe.blockmap
+83e2319e9d67b33883e2269df8cd6fee7a6587058cdd1a8284aefd1b16200592  AuroraForge/v3.9.14/latest.yml
+de25eacb67c271037a2c526842e88c1a8b44d6574bce86261342fec0b4a97d9e  AuroraForge/v3.9.14/SHA256SUMS-3.9.14.txt

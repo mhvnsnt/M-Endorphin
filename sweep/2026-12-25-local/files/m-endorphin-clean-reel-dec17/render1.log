@@ -1,0 +1,179 @@
+guides loaded 2480
+beats 12
+beat 0 M-ENDORPHIN — CLEAN ANIMATIONS frames so far 78
+beat 1 TOMBSTONE PILEDRIVER 5 frames so far 206
+beat 2 DUDEBUSTER frames so far 360
+beat 3 ROCKET KICK 1 frames so far 506
+beat 4 FALLAWAY MOONSAULT SLAM frames so far 611
+beat 5 GERMAN SUPLEX 8 frames so far 716
+beat 6 ROCK BOTTOM 1 frames so far 817
+[
+ {
+  "i": 0,
+  "card": "M-ENDORPHIN \u2014 CLEAN ANIMATIONS"
+ },
+ {
+  "i": 1,
+  "label": "TOMBSTONE PILEDRIVER 5",
+  "name": "Tombstone Piledriver 5",
+  "move_id": "motion_50791",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 1382.7,
+  "defDisp": 0.05,
+  "defEndY": 0.07,
+  "defEnd": [
+   0.52,
+   0.07,
+   -0.04
+  ],
+  "atkEnd": [
+   0.1,
+   0.26,
+   0.06
+  ]
+ },
+ {
+  "i": 2,
+  "label": "DUDEBUSTER",
+  "name": "Dudebuster",
+  "move_id": "motion_50654",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 835.0,
+  "defDisp": 0.03,
+  "defEndY": 0.08,
+  "defEnd": [
+   0.55,
+   0.08,
+   -0.03
+  ],
+  "atkEnd": [
+   0.95,
+   0.93,
+   0.33
+  ]
+ },
+ {
+  "i": 3,
+  "label": "ROCKET KICK 1",
+  "name": "Rocket Kick 1",
+  "move_id": "motion_33029",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 413.5,
+  "defDisp": 0.93,
+  "defEndY": 0.08,
+  "defEnd": [
+   -0.38,
+   0.08,
+   -0.03
+  ],
+  "atkEnd": [
+   -0.62,
+   1.0,
+   0.78
+  ]
+ },
+ {
+  "i": 4,
+  "label": "FALLAWAY MOONSAULT SLAM",
+  "name": "Fallaway Moonsault Slam",
+  "move_id": "motion_42593",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 508.9,
+  "defDisp": 0.08,
+  "defEndY": 0.96,
+  "defEnd": [
+   0.57,
+   0.96,
+   -0.08
+  ],
+  "atkEnd": [
+   0.59,
+   0.76,
+   0.48
+  ]
+ },
+ {
+  "i": 5,
+  "label": "GERMAN SUPLEX 8",
+  "name": "German Suplex 8",
+  "move_id": "motion_50913",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 1821.9,
+  "defDisp": 0.01,
+  "defEndY": 0.68,
+  "defEnd": [
+   0.54,
+   0.68,
+   -0.0
+  ],
+  "atkEnd": [
+   0.59,
+   0.6,
+   0.52
+  ]
+ },
+ {
+  "i": 6,
+  "label": "ROCK BOTTOM 1",
+  "name": "Rock Bottom 1",
+  "move_id": "motion_50695",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 482.7,
+  "defDisp": 0.64,
+  "defEndY": 0.76,
+  "defEnd": [
+   0.39,
+   0.76,
+   -0.62
+  ],
+  "atkEnd": [
+   0.88,
+   0.95,
+   0.25
+  ]
+ }
+]
+TOTAL frames 817 dur 27.233333333333334
+PEN {'max_before': 0.30781437794848504, 'max_after': 0, 'frames': 637}

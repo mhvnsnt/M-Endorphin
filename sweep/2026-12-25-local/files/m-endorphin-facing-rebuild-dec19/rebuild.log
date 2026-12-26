@@ -1,0 +1,20 @@
+paired 1450
+ok 1450 err 0 []
+verdict Counter({'PASS_RECORDED_UNTOUCHED': 906, 'PASS_REBUILT': 520, 'QUARANTINED': 24})
+recorded pass 906 recorded fail 544
+recorded fail reasons Counter({'facing_between_dev': 497, 'trajectory_reversed': 337, 'facing_def_away': 237, 'facing_atk_away': 159, 'no_contact': 58, 'coincident_start': 16, 'pelvis_sustained': 4})
+chosen formulation Counter({'raw_exact_overlay': 853, 'jopp_def_translation_only': 192, 'jopp_atk_translation_only': 144, 'exactvec_def_translation': 119, 'jopp_def_at_atk': 74, 'exactvec_atk_translation': 68})
+rebuilt from->to Counter({('jopp_def_at_atk', 'jopp_def_translation_only'): 179, ('jopp_def_at_atk', 'jopp_atk_translation_only'): 139, ('jopp_def_at_atk', 'exactvec_def_translation'): 115, ('jopp_def_at_atk', 'exactvec_atk_translation'): 66, ('raw_exact_overlay', 'jopp_def_translation_only'): 6, ('jopp_atk_at_def', 'jopp_def_translation_only'): 5, ('raw_exact_overlay', 'jopp_atk_translation_only'): 3, ('raw_exact_overlay', 'exactvec_def_translation'): 3, ('jopp_def_at_atk', 'raw_exact_overlay'): 1, ('jopp_atk_at_def', 'exactvec_def_translation'): 1, ('jopp_atk_at_def', 'raw_exact_overlay'): 1, ('raw_exact_overlay', 'jopp_def_at_atk'): 1})
+quarantined 24 best-form fails Counter({'coincident_start': 10, 'no_contact': 9, 'pelvis_sustained': 4, 'facing_def_away': 2, 'facing_atk_away': 2})
+quarantine combos [(('no_contact',), 9), (('coincident_start',), 8), (('pelvis_sustained',), 2), (('coincident_start', 'pelvis_sustained'), 2), (('facing_def_away',), 1), (('facing_atk_away',), 1), (('facing_atk_away', 'facing_def_away'), 1)]
+306-set size 306 verdicts Counter({'PASS_REBUILT': 240, 'PASS_RECORDED_UNTOUCHED': 56, 'QUARANTINED': 10})
+306 raw_between<=120 (source side/behind evidence) 69 >120 237
+306 recorded fails Counter({'facing_between_dev': 238, 'facing_def_away': 237, 'trajectory_reversed': 173, 'no_contact': 30, 'facing_atk_away': 1})
+DROP KICK motion_50583_3EB55F8E_1FA3FB74 PASS_REBUILT rec jopp_def_at_atk ['facing_between_dev', 'facing_def_away'] chosen exactvec_def_translation raw_between 179.7
+  raw_exact_overlay face0 [None, None] between 179.7 dev 0.0 contact 0.0 pelvis->pelvis traj 0.0 ['coincident_start']
+  jopp_def_at_atk face0 [45.0, 129.4] between 5.6 dev 174.1 contact 0.008 kneeR->chest traj None ['facing_between_dev', 'facing_def_away']
+  jopp_def_translation_only face0 [45.0, 45.3] between 179.7 dev 0.0 contact 0.12 haL->haL traj 0.0 []
+  exactvec_def_translation face0 [24.7, 25.0] between 179.7 dev 0.0 contact 0.108 footR->haR traj 0.0 []
+  jopp_atk_at_def face0 [34.5, 139.9] between 5.6 dev 174.1 contact 0.054 hipR->shR traj 174.7 ['facing_between_dev', 'facing_def_away', 'trajectory_reversed']
+  jopp_atk_translation_only face0 [140.2, 139.9] between 179.7 dev 0.0 contact 0.043 shR->haR traj None ['facing_atk_away', 'facing_def_away']
+  exactvec_atk_translation face0 [150.0, 149.7] between 179.7 dev 0.0 contact 0.053 haR->chest traj None ['facing_atk_away', 'facing_def_away']

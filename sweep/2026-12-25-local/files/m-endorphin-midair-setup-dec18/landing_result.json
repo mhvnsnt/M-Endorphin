@@ -1,0 +1,26 @@
+{
+ "base": "8f7c3c31ce6e4a9c92c466711276438f40813f83",
+ "commit": "ee67b9fd3a75dbc36d30e998bc50840ac0adba54",
+ "files": [
+  "AGENT_COMMS.md",
+  "docs/SETUP_GATE.md",
+  "docs/VERBATIM_LOG_2026-12-18.md",
+  "docs/dec18/midair-setup/AUDIT.md",
+  "docs/dec18/midair-setup/build_corrected.py",
+  "docs/dec18/midair-setup/contact-sheet.jpg",
+  "docs/dec18/midair-setup/corrected36_report.json",
+  "docs/dec18/midair-setup/guides_setup_corrected36.js",
+  "docs/dec18/midair-setup/m-endorphin-midair-yaw-dropkick-setup.mp4",
+  "docs/dec18/midair-setup/render_reel.py",
+  "docs/dec18/midair-yaw/RESEARCH.md",
+  "docs/dec18/midair-yaw/beats.json",
+  "docs/dec18/midair-yaw/beats.npz",
+  "docs/dec18/midair-yaw/build_midair.py",
+  "docs/dec18/midair-yaw/gate_results.json",
+  "docs/dec18/setup-audit/AUDIT.md",
+  "docs/dec18/setup-audit/classify_setup.py",
+  "docs/dec18/setup-audit/setup_audit.csv",
+  "docs/dec18/setup-audit/setup_audit.json",
+  "docs/dec18/setup-audit/setup_audit.py"
+ ]
+}

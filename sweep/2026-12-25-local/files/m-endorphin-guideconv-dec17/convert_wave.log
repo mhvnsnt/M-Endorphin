@@ -1,0 +1,30 @@
+verified 4829 overlap_existing696 634 unavailable 2 inputs 4193
+sources Counter({'fetched:Bannon-game': 2443, 'local-manifest': 1215, 'fetched:Bannon': 535})
+FK equivalence vs guide_lib.pose_at: max diff 4.96e-05 m
+unconvertible 7: [('786C9D5858DAF16B', "KeyError: 'J_Root' (raw tracks=2)"), ('4EE92E785975F54E', "KeyError: 'J_Root' (raw tracks=3)"), ('E531BA18001D3D7E', "KeyError: 'J_Root' (raw tracks=3)"), ('08BCA5437557AEA1', "KeyError: 'J_Root' (raw tracks=6)"), ('08BCA4437557ACEE', "KeyError: 'J_Root' (raw tracks=6)"), ('3EA676198867CBD7', "KeyError: 'J_Root' (raw tracks=12)"), ('940DA7B320C4CDEE', "KeyError: 'J_Root' (raw tracks=3)")]
+converted 4186 clips, 866 motions, with J_Opponent 1391 (5s)
+registry entries 2565 dup-vs-696 keys 0 (57s)
+guides PASS exported 1784 bytes 91734486
+{
+ "clips_in": 4186,
+ "clips_in_by_source": {
+  "fetched:Bannon-game": 2436,
+  "local-manifest": 1215,
+  "fetched:Bannon": 535
+ },
+ "totals": {
+  "checked": 2565,
+  "pass": 1784,
+  "flagged": 781,
+  "pairs": 1621,
+  "pairs_pass": 1139,
+  "singles": 944,
+  "singles_pass": 645,
+  "motions": 866,
+  "clips": 4186
+ },
+ "guides_exported_pass": 1784,
+ "guides_pass_named": 1532
+}
+batch8 {'total': 36, 'both_clips_converted': 36, 'paired_in_registry': 34, 'paired_pass': 30}
+done 266s

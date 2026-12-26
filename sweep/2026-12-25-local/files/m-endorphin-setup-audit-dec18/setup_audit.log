@@ -1,0 +1,3 @@
+paired entries 1450 total registry 2479 (1029 singles not paired-audited)
+done 1450 errors 0 []
+opp presence Counter({('as_is_own_root', False, False): 831, ('defender_at_attacker_j_opponent_frame0_yaw', True, True): 573, ('as_is_own_root', True, True): 17, ('as_is_shared_space_no_j_opponent', False, False): 10, ('defender_at_attacker_j_opponent_frame0_yaw_rotated', True, True): 8, ('attacker_at_defender_j_opponent_frame0_yaw_rotated', True, True): 4, ('atk_at_def_jopp_per_frame_rootfix', True, True): 2, ('def_at_atk_jopp_per_frame_rootfix', True, True): 2, ('attacker_at_defender_j_opponent_frame0_yaw_rotated', False, True): 1, ('as_is_own_root', False, True): 1, ('defender_at_attacker_j_opponent_frame0_yaw', True, False): 1})

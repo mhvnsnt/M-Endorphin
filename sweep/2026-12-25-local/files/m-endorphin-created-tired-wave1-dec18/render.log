@@ -1,0 +1,14 @@
+picks [('grapple_front', 'German Suplex 8', 'delayed_getup'), ('strike_stand', 'Rocket Kick 1', 'both_down_layout'), ('corner', 'Belly-to-Belly Suplex 3', 'pin_cover'), ('ground', 'Victory Roll Jumping Foot Stomp 2 ', 'collapse_stay_down'), ('dive', 'Corkscrew Axe Kick', 'collapse_stay_down'), ('carry', 'GTK', 'both_down_layout')]
+triggered [('Gutwrench Suplex 4', -88.9), ('Go Home Driver', 55.7), ('End of Days 1', 54.1), ('Spear 11', -41.4), ('Running Hip Attack 3', -38.1)]
+GERMAN SUPLEX 8 — FRESH (SOURCE core, 201f) frames 130
+GERMAN SUPLEX 8 — CREATED TIRED (not source) frames 130
+ROCKET KICK 1 — FRESH (SOURCE core, 214f) frames 135
+ROCKET KICK 1 — CREATED TIRED (not source) frames 135
+BELLY-TO-BELLY SUPLEX 3 — FRESH (SOURCE core, 323f) frames 171
+BELLY-TO-BELLY SUPLEX 3 — CREATED TIRED (not source) frames 171
+VICTORY ROLL JUMPING FOOT STOMP 2  — FRESH (SOURCE core, 306f) frames 165
+VICTORY ROLL JUMPING FOOT STOMP 2  — CREATED TIRED (not source) frames 165
+CORKSCREW AXE KICK — FRESH (SOURCE core, 263f) frames 151
+CORKSCREW AXE KICK — CREATED TIRED (not source) frames 151
+GTK — FRESH (SOURCE core, 431f) frames 207
+GTK — CREATED TIRED (not source) frames 207

@@ -1,0 +1,19 @@
+{
+ "shas": {
+  "Bannon-game": "a0604779cb69a295483f9b3c1e8f8701719781e7",
+  "Bannon": "bb9b2f830dec05c4a50540605e280d264e4f46a1"
+ },
+ "jobs": 3352,
+ "bad": [
+  "/home/hatch/workspace/m-endorphin-guideconv-dec17/fetch/Bannon-game/assets/moves/2k26/clips-animit/08BCA4437557ACEE.json.jgz",
+  "/home/hatch/workspace/m-endorphin-guideconv-dec17/fetch/Bannon-game/assets/moves/2k26/clips-animit/08BCA5437557AEA1.json.jgz",
+  "/home/hatch/workspace/m-endorphin-guideconv-dec17/fetch/Bannon-game/assets/moves/2k26/clips-animit/4EE92E785975F54E.json.jgz",
+  "/home/hatch/workspace/m-endorphin-guideconv-dec17/fetch/Bannon-game/assets/moves/2k26/clips-animit/786C9D5858DAF16B.json.jgz",
+  "/home/hatch/workspace/m-endorphin-guideconv-dec17/fetch/Bannon-game/assets/moves/2k26/clips-animit/940DA7B320C4CDEE.json.jgz",
+  "/home/hatch/workspace/m-endorphin-guideconv-dec17/fetch/Bannon-game/assets/moves/2k26/clips-animit/E531BA18001D3D7E.json.jgz"
+ ],
+ "missing_both_repos": [
+  "CA29F55F110644E0",
+  "CA48895F11203DEB"
+ ]
+}

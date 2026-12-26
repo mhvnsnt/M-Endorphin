@@ -1,0 +1,32 @@
+ReEndorphin (ReEndo) - Native Vulkan Viewport & Runtime Enhancements
+For NaturalMotion Endorphin Learning Edition 2.7.1 (build 7332)
+====================================================================
+
+REQUIREMENTS
+- Windows 10 or Windows 11
+- Vulkan 1.1+ capable GPU driver (standard NVIDIA / AMD / Intel drivers)
+- Endorphin Learning Edition 2.7.1 (build 7332)
+
+HOW TO INSTALL
+1. Extract all files from ReEndorphin-Release.zip.
+2. Find your Endorphin installation folder and open its "bin" subfolder
+   (the folder containing endorphin.exe):
+     - Default location:
+       C:\Program Files (x86)\NaturalMotion\endorphin Learning Edition 2.7.1\bin\
+     - Quick tip: Right-click your Endorphin desktop/Start Menu shortcut
+       and click "Open file location" to jump straight to the bin folder.
+3. Place ALL 4 files from this zip directly into that "bin" folder
+   (right next to endorphin.exe, NOT the parent folder):
+     - opengl32.dll
+     - ReEndo_GettingStarted.html
+     - ReEndo_Logo.png
+     - ReEndo.ico
+4. Launch endorphin.exe normally.
+
+Nothing modifies endorphin.exe on disk, and no extra runtimes or codecs are needed.
+
+HOW TO UNINSTALL
+Delete opengl32.dll, ReEndo_GettingStarted.html, ReEndo_Logo.png, and ReEndo.ico
+from your Endorphin "bin" folder.
+
+Source & updates: https://github.com/endorphinwres/ReEndorphin

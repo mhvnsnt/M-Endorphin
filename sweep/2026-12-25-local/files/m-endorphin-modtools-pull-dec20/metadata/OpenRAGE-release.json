@@ -1,0 +1,76 @@
+{
+ "tag_name": "v0.9.0",
+ "name": "OpenRAGE v0.9.0",
+ "html_url": "https://github.com/Two-Play/openRAGE/releases/tag/v0.9.0",
+ "published_at": "2026-12-16T05:50:20Z",
+ "created_at": "2026-12-16T05:22:29Z",
+ "prerelease": false,
+ "draft": false,
+ "target_commitish": "develop",
+ "repo": "Two-Play/openRAGE",
+ "assets": [
+  {
+   "name": "openrage-v0.9.0-all-platforms.zip",
+   "size": 157543536,
+   "digest": "sha256:fd71492bb0808ea410e4818c1b0be7a867cee32694b63bda2e2594b87c9efde5",
+   "browser_download_url": "https://github.com/Two-Play/openRAGE/releases/download/v0.9.0/openrage-v0.9.0-all-platforms.zip",
+   "download_count": 103,
+   "created_at": "2026-12-16T05:51:27Z",
+   "updated_at": "2026-12-16T05:51:33Z"
+  },
+  {
+   "name": "openrage-v0.9.0-linux-x86_64.tar.gz",
+   "size": 58386379,
+   "digest": "sha256:8b7f05673bf765ce73a437170d7dba05167279dc1692b80eb6696834af63e941",
+   "browser_download_url": "https://github.com/Two-Play/openRAGE/releases/download/v0.9.0/openrage-v0.9.0-linux-x86_64.tar.gz",
+   "download_count": 189,
+   "created_at": "2026-12-16T05:50:17Z",
+   "updated_at": "2026-12-16T05:50:20Z"
+  },
+  {
+   "name": "openrage-v0.9.0-macos-arm64.tar.gz",
+   "size": 50565391,
+   "digest": "sha256:1a6c6ad790c59c51bce4a4c5f4573ddd4690286059318f8bf14354f8a0d750b7",
+   "browser_download_url": "https://github.com/Two-Play/openRAGE/releases/download/v0.9.0/openrage-v0.9.0-macos-arm64.tar.gz",
+   "download_count": 45,
+   "created_at": "2026-12-16T05:50:17Z",
+   "updated_at": "2026-12-16T05:50:20Z"
+  },
+  {
+   "name": "openrage-v0.9.0-windows-x86_64.zip",
+   "size": 48326973,
+   "digest": "sha256:c140543135d9628201ab36e72415bdf2a4dd5b03e81d565f5cfa8270848d344e",
+   "browser_download_url": "https://github.com/Two-Play/openRAGE/releases/download/v0.9.0/openrage-v0.9.0-windows-x86_64.zip",
+   "download_count": 1132,
+   "created_at": "2026-12-16T05:50:17Z",
+   "updated_at": "2026-12-16T05:50:20Z"
+  },
+  {
+   "name": "openrage-v0.9.0-x86_64.AppImage",
+   "size": 52525560,
+   "digest": "sha256:21f0b2c0ee9971b84c4e9e4bf899179b3e529da3380a1870b30be249cc79e69d",
+   "browser_download_url": "https://github.com/Two-Play/openRAGE/releases/download/v0.9.0/openrage-v0.9.0-x86_64.AppImage",
+   "download_count": 60,
+   "created_at": "2026-12-16T05:50:17Z",
+   "updated_at": "2026-12-16T05:50:20Z"
+  },
+  {
+   "name": "openrage-v0.9.0-x86_64.flatpak",
+   "size": 38651088,
+   "digest": "sha256:929d90ce613ce0b7e86679788b50343b67dd94ba7cd6e830e8ca623e327a6ddd",
+   "browser_download_url": "https://github.com/Two-Play/openRAGE/releases/download/v0.9.0/openrage-v0.9.0-x86_64.flatpak",
+   "download_count": 27,
+   "created_at": "2026-12-16T05:50:18Z",
+   "updated_at": "2026-12-16T05:50:20Z"
+  },
+  {
+   "name": "SHA256SUMS.txt",
+   "size": 599,
+   "digest": "sha256:4753c9b34378c4d2c29f8abc56e91b9b0c3f36da93e5e12afec4a6586ca39cd9",
+   "browser_download_url": "https://github.com/Two-Play/openRAGE/releases/download/v0.9.0/SHA256SUMS.txt",
+   "download_count": 223,
+   "created_at": "2026-12-16T05:51:27Z",
+   "updated_at": "2026-12-16T05:51:28Z"
+  }
+ ]
+}

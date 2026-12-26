@@ -1,0 +1,174 @@
+guides loaded 2480
+beats 12
+beat 7 HIP TOSS 1 frames so far 933
+beat 8 CLOTHESLINE 18 frames so far 1075
+beat 9 STONE COLD STUNNER 1 frames so far 1215
+beat 10 GTS 2 frames so far 1349
+beat 11 CHOKESLAM 11 2 frames so far 1498
+beat 12 RUNNING FOREARM SMASH 3 frames so far 1622
+[
+ {
+  "i": 7,
+  "label": "HIP TOSS 1",
+  "name": "Hip Toss 1",
+  "move_id": "motion_50254",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 43.6,
+  "defDisp": 2.54,
+  "defEndY": 0.1,
+  "defEnd": [
+   3.06,
+   0.1,
+   0.36
+  ],
+  "atkEnd": [
+   -0.19,
+   0.93,
+   0.57
+  ]
+ },
+ {
+  "i": 8,
+  "label": "CLOTHESLINE 18",
+  "name": "Clothesline 18",
+  "move_id": "motion_42602",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 92.5,
+  "defDisp": 0.3,
+  "defEndY": 0.07,
+  "defEnd": [
+   0.76,
+   0.07,
+   0.21
+  ],
+  "atkEnd": [
+   1.83,
+   0.96,
+   -0.69
+  ]
+ },
+ {
+  "i": 9,
+  "label": "STONE COLD STUNNER 1",
+  "name": "Stone Cold Stunner 1",
+  "move_id": "motion_50598",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 722.9,
+  "defDisp": 0.84,
+  "defEndY": 0.93,
+  "defEnd": [
+   -0.01,
+   0.93,
+   0.63
+  ],
+  "atkEnd": [
+   0.23,
+   0.08,
+   0.93
+  ]
+ },
+ {
+  "i": 10,
+  "label": "GTS 2",
+  "name": "GTS 2",
+  "move_id": "motion_50725",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 404.7,
+  "defDisp": 0.54,
+  "defEndY": 0.1,
+  "defEnd": [
+   0.06,
+   0.1,
+   -0.23
+  ],
+  "atkEnd": [
+   1.42,
+   0.21,
+   -0.01
+  ]
+ },
+ {
+  "i": 11,
+  "label": "CHOKESLAM 11 2",
+  "name": "Chokeslam 11 2",
+  "move_id": "motion_50619",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 511.7,
+  "defDisp": 0.01,
+  "defEndY": 0.07,
+  "defEnd": [
+   0.55,
+   0.07,
+   -0.01
+  ],
+  "atkEnd": [
+   1.0,
+   1.01,
+   -0.6
+  ]
+ },
+ {
+  "i": 12,
+  "label": "RUNNING FOREARM SMASH 3",
+  "name": "Running Forearm Smash 3",
+  "move_id": "motion_42583",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 809.0,
+  "defDisp": 1.4,
+  "defEndY": 0.93,
+  "defEnd": [
+   1.31,
+   0.93,
+   -1.18
+  ],
+  "atkEnd": [
+   1.3,
+   0.93,
+   -0.6
+  ]
+ }
+]
+TOTAL frames 1622 dur 54.06666666666667
+PEN {'max_before': 0.31940929141901536, 'max_after': 0, 'frames': 703}

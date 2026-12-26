@@ -1,0 +1,29 @@
+
+7-Zip 23.01 (x64) : Copyright (c) 1999-2023 Igor Pavlov : 2023-06-20
+ 64-bit locale=C.UTF-8 Threads:4 OPEN_MAX:4096
+
+Scanning the drive for archives:
+1 file, 74016536 bytes (71 MiB)
+
+Listing archive: downloads/installEndorphinLearningEdition2.7.1.exe
+
+--
+Path = downloads/installEndorphinLearningEdition2.7.1.exe
+Type = bzip2
+ERRORS:
+There are data after the end of archive
+Offset = 52228
+Physical Size = 73651971
+Tail Size = 312337
+Streams = 1
+Blocks = 219
+
+   Date      Time    Attr         Size   Compressed  Name
+------------------- ----- ------------ ------------  ------------------------
+                    .....    114762633     73651971  installEndorphinLearningEdition2.7.1
+------------------- ----- ------------ ------------  ------------------------
+                             114762633     73651971  1 files
+
+Warnings: 1
+
+Errors: 1

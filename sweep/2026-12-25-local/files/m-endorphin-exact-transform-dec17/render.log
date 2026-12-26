@@ -1,0 +1,291 @@
+guides loaded 2480
+beats 10
+beat 0 M-ENDORPHIN — EXACT PAIRED TRANSFORM frames so far 78
+beat 1 SCOOP SLAM 7 frames so far 254
+beat 2 SCOOP SLAM 2 frames so far 388
+beat 3 MONSTER PLEX 1 frames so far 567
+beat 4 SPEAR 4 frames so far 682
+beat 5 CLOTHESLINE 14 frames so far 804
+beat 6 CLOTHESLINE 18 frames so far 946
+beat 7 SNAPMARE & BIG BOOT frames so far 1058
+beat 8 RUNNING LARIAT frames so far 1212
+beat 9 TERMINATING KNEE SMASH frames so far 1365
+beat 10 JUMPING DDT 2 frames so far 1507
+[
+ {
+  "i": 0,
+  "card": "M-ENDORPHIN \u2014 EXACT PAIRED TRANSFORM"
+ },
+ {
+  "i": 1,
+  "label": "SCOOP SLAM 7",
+  "name": "Scoop Slam 7",
+  "move_id": "motion_50024",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 778.1,
+  "defDisp": 1.0,
+  "defEndY": 0.06,
+  "defEnd": [
+   0.13,
+   0.06,
+   -0.91
+  ],
+  "atkEnd": [
+   0.66,
+   1.01,
+   0.22
+  ]
+ },
+ {
+  "i": 2,
+  "label": "SCOOP SLAM 2",
+  "name": "Scoop Slam 2",
+  "move_id": "motion_50549",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 191.5,
+  "defDisp": 0.3,
+  "defEndY": 0.07,
+  "defEnd": [
+   0.25,
+   0.07,
+   -0.03
+  ],
+  "atkEnd": [
+   -0.75,
+   0.96,
+   -0.17
+  ]
+ },
+ {
+  "i": 3,
+  "label": "MONSTER PLEX 1",
+  "name": "Monster Plex 1",
+  "move_id": "motion_50226",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 793.7,
+  "defDisp": 1.67,
+  "defEndY": 0.07,
+  "defEnd": [
+   2.22,
+   0.07,
+   -0.13
+  ],
+  "atkEnd": [
+   0.64,
+   1.01,
+   -0.6
+  ]
+ },
+ {
+  "i": 4,
+  "label": "SPEAR 4",
+  "name": "Spear 4",
+  "move_id": "motion_42596",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 1038.8,
+  "defDisp": 0.97,
+  "defEndY": 0.07,
+  "defEnd": [
+   -0.31,
+   0.07,
+   -0.43
+  ],
+  "atkEnd": [
+   -0.2,
+   0.96,
+   -0.23
+  ]
+ },
+ {
+  "i": 5,
+  "label": "CLOTHESLINE 14",
+  "name": "Clothesline 14",
+  "move_id": "motion_42556",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 57.0,
+  "defDisp": 0.36,
+  "defEndY": 0.07,
+  "defEnd": [
+   0.19,
+   0.07,
+   0.02
+  ],
+  "atkEnd": [
+   2.16,
+   0.96,
+   -0.45
+  ]
+ },
+ {
+  "i": 6,
+  "label": "CLOTHESLINE 18",
+  "name": "Clothesline 18",
+  "move_id": "motion_42602",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 92.5,
+  "defDisp": 0.3,
+  "defEndY": 0.07,
+  "defEnd": [
+   0.76,
+   0.07,
+   0.21
+  ],
+  "atkEnd": [
+   1.83,
+   0.96,
+   -0.69
+  ]
+ },
+ {
+  "i": 7,
+  "label": "SNAPMARE & BIG BOOT",
+  "name": "Snapmare & Big Boot",
+  "move_id": "motion_33005",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 535.7,
+  "defDisp": 1.58,
+  "defEndY": 0.1,
+  "defEnd": [
+   2.13,
+   0.1,
+   0.01
+  ],
+  "atkEnd": [
+   0.2,
+   0.89,
+   0.06
+  ]
+ },
+ {
+  "i": 8,
+  "label": "RUNNING LARIAT",
+  "name": "Running Lariat",
+  "move_id": "motion_42670",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 202.6,
+  "defDisp": 0.21,
+  "defEndY": 0.07,
+  "defEnd": [
+   0.54,
+   0.07,
+   -0.21
+  ],
+  "atkEnd": [
+   1.01,
+   1.01,
+   -1.13
+  ]
+ },
+ {
+  "i": 9,
+  "label": "TERMINATING KNEE SMASH",
+  "name": "Terminating Knee Smash",
+  "move_id": "motion_50732",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 1465.2,
+  "defDisp": 0.78,
+  "defEndY": 0.07,
+  "defEnd": [
+   -0.14,
+   0.07,
+   0.36
+  ],
+  "atkEnd": [
+   -0.17,
+   0.96,
+   0.61
+  ]
+ },
+ {
+  "i": 10,
+  "label": "JUMPING DDT 2",
+  "name": "Jumping DDT 2",
+  "move_id": "motion_50555",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 1159.4,
+  "defDisp": 0.75,
+  "defEndY": 0.08,
+  "defEnd": [
+   1.12,
+   0.08,
+   -0.49
+  ],
+  "atkEnd": [
+   -0.16,
+   0.93,
+   -0.7
+  ]
+ }
+]
+TOTAL frames 1507 dur 50.233333333333334
+PEN {'max_before': 0.39511107927985034, 'max_after': 0, 'frames': 1259}

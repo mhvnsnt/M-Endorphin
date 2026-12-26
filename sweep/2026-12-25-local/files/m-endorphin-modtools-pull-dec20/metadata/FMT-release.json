@@ -1,0 +1,22 @@
+{
+ "tag_name": "FMT-26.10.9654.14105",
+ "name": "FMT-26.10.9654.14105",
+ "html_url": "https://github.com/FMTDev/FMT.Releases/releases/tag/FMT-26.10.9654.14105",
+ "published_at": "2026-06-07T15:39:47Z",
+ "created_at": "2026-04-10T10:47:59Z",
+ "prerelease": false,
+ "draft": false,
+ "target_commitish": "main",
+ "repo": "FMTDev/FMT.Releases",
+ "assets": [
+  {
+   "name": "FMT-26.10.9654.14105.zip",
+   "size": 261062429,
+   "digest": "sha256:715ee3c38bf0faa77069a6332e672e7b3bc2bd245f4fbf80dd6296cf9cf52051",
+   "browser_download_url": "https://github.com/FMTDev/FMT.Releases/releases/download/FMT-26.10.9654.14105/FMT-26.10.9654.14105.zip",
+   "download_count": 9542,
+   "created_at": "2026-06-07T07:52:38Z",
+   "updated_at": "2026-06-07T07:52:49Z"
+  }
+ ]
+}

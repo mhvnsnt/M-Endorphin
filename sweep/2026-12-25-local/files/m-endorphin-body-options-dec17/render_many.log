@@ -1,0 +1,619 @@
+guides loaded 2480
+beats 24
+beat 0 M-ENDORPHIN — MANY ANIMATIONS, ONE BODY frames so far 78
+beat 1 RKO 2 frames so far 213
+beat 2 TOMBSTONE PILEDRIVER 5 frames so far 341
+beat 3 SCOOP SLAM 7 frames so far 506
+beat 4 EXPLODER SUPLEX 2 frames so far 671
+beat 5 GORILLA PRESS SLAM 3 frames so far 836
+beat 6 DUDEBUSTER frames so far 990
+beat 7 BLUE THUNDER BOMB frames so far 1155
+beat 8 FAITHBREAKER 1 frames so far 1262
+beat 9 BIG BOOT 10 frames so far 1389
+beat 10 SHOTGUN DROPKICK 5 frames so far 1554
+beat 11 ROCKET KICK 1 frames so far 1700
+beat 12 AXE KICK 2 frames so far 1865
+beat 13 FLASHING ELBOW 1 frames so far 1990
+beat 14 KINSHASA 1 frames so far 2142
+beat 15 SAMOAN SPIKE 1 frames so far 2290
+beat 16 TRIPLE CLOTHESLINES frames so far 2455
+beat 17 KNEELING ARMBAR TAKEDOWN frames so far 2620
+beat 18 POWERBOMB / BOSTON CRAB frames so far 2764
+beat 19 BUTTERFLY LOCK 1 frames so far 2929
+beat 20 PUNCH REVERSAL - HOGAN frames so far 3059
+beat 21 SLINGSHOT SINGLE LEG DROPKICK frames so far 3196
+beat 22 IYO SKY ROPE CLIMB 2 frames so far 3308
+beat 23 FALLAWAY MOONSAULT SLAM frames so far 3413
+beat 24 FRONT SLAM 2 frames so far 3578
+[
+ {
+  "i": 0,
+  "card": "M-ENDORPHIN \u2014 MANY ANIMATIONS, ONE BODY"
+ },
+ {
+  "i": 1,
+  "label": "RKO 2",
+  "name": "RKO 2",
+  "move_id": "motion_50670",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "MID-DYNAMIC",
+  "speed": 4.6,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 0.9,
+  "carry": -0.05,
+  "deflect": 0,
+  "contactJ": 39.8,
+  "defDisp": 0.77,
+  "defEndY": 0.08,
+  "defEnd": [
+   -0.12,
+   0.08,
+   0.39
+  ],
+  "atkEnd": [
+   0.79,
+   0.94,
+   -0.38
+  ]
+ },
+ {
+  "i": 2,
+  "label": "TOMBSTONE PILEDRIVER 5",
+  "name": "Tombstone Piledriver 5",
+  "move_id": "motion_50791",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "MID-DYNAMIC",
+  "speed": 4.6,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 0.9,
+  "carry": -0.05,
+  "deflect": 0,
+  "contactJ": 610.0,
+  "defDisp": 0.09,
+  "defEndY": 0.06,
+  "defEnd": [
+   0.5,
+   0.06,
+   -0.08
+  ],
+  "atkEnd": [
+   0.1,
+   0.28,
+   0.05
+  ]
+ },
+ {
+  "i": 3,
+  "label": "SCOOP SLAM 7",
+  "name": "Scoop Slam 7",
+  "move_id": "motion_50024",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "MID-DYNAMIC",
+  "speed": 4.6,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 0.9,
+  "carry": -0.05,
+  "deflect": 0,
+  "contactJ": 37.8,
+  "defDisp": 1.05,
+  "defEndY": 0.07,
+  "defEnd": [
+   -0.21,
+   0.07,
+   -0.72
+  ],
+  "atkEnd": [
+   0.68,
+   1.01,
+   -0.18
+  ]
+ },
+ {
+  "i": 4,
+  "label": "EXPLODER SUPLEX 2",
+  "name": "Exploder Suplex 2",
+  "move_id": "motion_50432",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "MID-DYNAMIC",
+  "speed": 4.6,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 0.9,
+  "carry": -0.05,
+  "deflect": 0,
+  "contactJ": 103.1,
+  "defDisp": 1.13,
+  "defEndY": 0.92,
+  "defEnd": [
+   -0.24,
+   0.92,
+   0.81
+  ],
+  "atkEnd": [
+   -4.21,
+   0.1,
+   -0.19
+  ]
+ },
+ {
+  "i": 5,
+  "label": "GORILLA PRESS SLAM 3",
+  "name": "Gorilla Press Slam 3",
+  "move_id": "motion_50435",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "MID-DYNAMIC",
+  "speed": 4.6,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 0.9,
+  "carry": -0.05,
+  "deflect": 0,
+  "contactJ": 0,
+  "defDisp": 0.49,
+  "defEndY": 0.07,
+  "defEnd": [
+   0.85,
+   0.07,
+   0.39
+  ],
+  "atkEnd": [
+   -1.0,
+   1.01,
+   1.3
+  ]
+ },
+ {
+  "i": 6,
+  "label": "DUDEBUSTER",
+  "name": "Dudebuster",
+  "move_id": "motion_50654",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "MID-DYNAMIC",
+  "speed": 4.6,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 0.9,
+  "carry": -0.05,
+  "deflect": 0,
+  "contactJ": 296.0,
+  "defDisp": 0.07,
+  "defEndY": 0.07,
+  "defEnd": [
+   0.49,
+   0.07,
+   -0.03
+  ],
+  "atkEnd": [
+   0.95,
+   0.93,
+   0.33
+  ]
+ },
+ {
+  "i": 7,
+  "label": "BLUE THUNDER BOMB",
+  "name": "Blue Thunder Bomb",
+  "move_id": "motion_50653",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "MID-DYNAMIC",
+  "speed": 4.6,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 0.9,
+  "carry": -0.05,
+  "deflect": 0,
+  "contactJ": 753.3,
+  "defDisp": 0.64,
+  "defEndY": 0.09,
+  "defEnd": [
+   0.55,
+   0.09,
+   0.64
+  ],
+  "atkEnd": [
+   0.1,
+   0.73,
+   0.19
+  ]
+ },
+ {
+  "i": 8,
+  "label": "FAITHBREAKER 1",
+  "name": "Faithbreaker 1",
+  "move_id": "motion_50844",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "MID-DYNAMIC",
+  "speed": 4.6,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 0.9,
+  "carry": -0.05,
+  "deflect": 0,
+  "contactJ": 311.5,
+  "defDisp": 0.91,
+  "defEndY": 0.38,
+  "defEnd": [
+   1.32,
+   0.38,
+   -0.5
+  ],
+  "atkEnd": [
+   -0.35,
+   0.1,
+   0.05
+  ]
+ },
+ {
+  "i": 9,
+  "label": "BIG BOOT 10",
+  "name": "Big Boot 10",
+  "move_id": "motion_42569",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "MID-DYNAMIC",
+  "speed": 4.6,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 0.9,
+  "carry": -0.05,
+  "deflect": 0,
+  "contactJ": 249.1,
+  "defDisp": 1.54,
+  "defEndY": 0.08,
+  "defEnd": [
+   -0.5,
+   0.08,
+   1.13
+  ],
+  "atkEnd": [
+   1.22,
+   0.96,
+   1.37
+  ]
+ },
+ {
+  "i": 10,
+  "label": "SHOTGUN DROPKICK 5",
+  "name": "Shotgun Dropkick 5",
+  "move_id": "motion_42615",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "MID-DYNAMIC",
+  "speed": 4.6,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 0.9,
+  "carry": -0.05,
+  "deflect": 0,
+  "contactJ": 0,
+  "defDisp": null,
+  "defEndY": null,
+  "defEnd": null,
+  "atkEnd": null
+ },
+ {
+  "i": 11,
+  "label": "ROCKET KICK 1",
+  "name": "Rocket Kick 1",
+  "move_id": "motion_33029",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "MID-DYNAMIC",
+  "speed": 4.6,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 0.9,
+  "carry": -0.05,
+  "deflect": 0,
+  "contactJ": 294.7,
+  "defDisp": 0.98,
+  "defEndY": 0.07,
+  "defEnd": [
+   -0.43,
+   0.07,
+   -0.03
+  ],
+  "atkEnd": [
+   -0.62,
+   1.0,
+   0.78
+  ]
+ },
+ {
+  "i": 12,
+  "label": "AXE KICK 2",
+  "name": "Axe Kick 2",
+  "move_id": "motion_33030",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "MID-DYNAMIC",
+  "speed": 4.6,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 0.9,
+  "carry": -0.05,
+  "deflect": 0,
+  "contactJ": 213.2,
+  "defDisp": 0.96,
+  "defEndY": 0.09,
+  "defEnd": [
+   0.73,
+   0.09,
+   0.94
+  ],
+  "atkEnd": [
+   0.25,
+   1.0,
+   -0.97
+  ]
+ },
+ {
+  "i": 13,
+  "label": "FLASHING ELBOW 1",
+  "name": "Flashing Elbow 1",
+  "move_id": "motion_33402",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "MID-DYNAMIC",
+  "speed": 4.6,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 0.9,
+  "carry": -0.05,
+  "deflect": 0,
+  "contactJ": 0,
+  "defDisp": null,
+  "defEndY": null,
+  "defEnd": null,
+  "atkEnd": null
+ },
+ {
+  "i": 14,
+  "label": "KINSHASA 1",
+  "name": "Kinshasa 1",
+  "move_id": "motion_33025",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "MID-DYNAMIC",
+  "speed": 4.6,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 0.9,
+  "carry": -0.05,
+  "deflect": 0,
+  "contactJ": 6.3,
+  "defDisp": 1.33,
+  "defEndY": 0.3,
+  "defEnd": [
+   -0.77,
+   0.3,
+   -0.19
+  ],
+  "atkEnd": [
+   1.49,
+   0.1,
+   -0.59
+  ]
+ },
+ {
+  "i": 15,
+  "label": "SAMOAN SPIKE 1",
+  "name": "Samoan Spike 1",
+  "move_id": "motion_50023",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "MID-DYNAMIC",
+  "speed": 4.6,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 0.9,
+  "carry": -0.05,
+  "deflect": 0,
+  "contactJ": 122.4,
+  "defDisp": 0.29,
+  "defEndY": 0.07,
+  "defEnd": [
+   0.35,
+   0.07,
+   0.21
+  ],
+  "atkEnd": [
+   -0.23,
+   1.0,
+   0.56
+  ]
+ },
+ {
+  "i": 16,
+  "label": "TRIPLE CLOTHESLINES",
+  "name": "Triple Clotheslines",
+  "move_id": "motion_50723",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "MID-DYNAMIC",
+  "speed": 4.6,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 0.9,
+  "carry": -0.05,
+  "deflect": 0,
+  "contactJ": 387.5,
+  "defDisp": 0.44,
+  "defEndY": 0.94,
+  "defEnd": [
+   0.77,
+   0.94,
+   0.37
+  ],
+  "atkEnd": [
+   -0.49,
+   0.94,
+   0.47
+  ]
+ },
+ {
+  "i": 17,
+  "label": "KNEELING ARMBAR TAKEDOWN",
+  "name": "Kneeling Armbar Takedown",
+  "move_id": "motion_50806",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "MID-DYNAMIC",
+  "speed": 4.6,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 0.9,
+  "carry": -0.05,
+  "deflect": 0,
+  "contactJ": 0,
+  "defDisp": null,
+  "defEndY": null,
+  "defEnd": null,
+  "atkEnd": null
+ },
+ {
+  "i": 18,
+  "label": "POWERBOMB / BOSTON CRAB",
+  "name": "Powerbomb / Boston Crab",
+  "move_id": "motion_50854",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "MID-DYNAMIC",
+  "speed": 4.6,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 0.9,
+  "carry": -0.05,
+  "deflect": 0,
+  "contactJ": 333.4,
+  "defDisp": 1.17,
+  "defEndY": 0.09,
+  "defEnd": [
+   0.06,
+   0.09,
+   -1.06
+  ],
+  "atkEnd": [
+   1.05,
+   0.58,
+   0.3
+  ]
+ },
+ {
+  "i": 19,
+  "label": "BUTTERFLY LOCK 1",
+  "name": "Butterfly Lock 1",
+  "move_id": "motion_50277",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "MID-DYNAMIC",
+  "speed": 4.6,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 0.9,
+  "carry": -0.05,
+  "deflect": 0,
+  "contactJ": 0,
+  "defDisp": null,
+  "defEndY": null,
+  "defEnd": null,
+  "atkEnd": null
+ },
+ {
+  "i": 20,
+  "label": "PUNCH REVERSAL - HOGAN",
+  "name": "Punch reversal - Hogan",
+  "move_id": "motion_40",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "MID-DYNAMIC",
+  "speed": 4.6,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 0.9,
+  "carry": -0.05,
+  "deflect": 0,
+  "contactJ": 0,
+  "defDisp": null,
+  "defEndY": null,
+  "defEnd": null,
+  "atkEnd": null
+ },
+ {
+  "i": 21,
+  "label": "SLINGSHOT SINGLE LEG DROPKICK",
+  "name": "Slingshot Single Leg Dropkick",
+  "move_id": "motion_42565",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "MID-DYNAMIC",
+  "speed": 4.6,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 0.9,
+  "carry": -0.05,
+  "deflect": 0,
+  "contactJ": 0,
+  "defDisp": null,
+  "defEndY": null,
+  "defEnd": null,
+  "atkEnd": null
+ },
+ {
+  "i": 22,
+  "label": "IYO SKY ROPE CLIMB 2",
+  "name": "IYO SKY Rope Climb 2",
+  "move_id": "motion_154",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "MID-DYNAMIC",
+  "speed": 4.6,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 0.9,
+  "carry": -0.05,
+  "deflect": 0,
+  "contactJ": 0,
+  "defDisp": null,
+  "defEndY": null,
+  "defEnd": null,
+  "atkEnd": null
+ },
+ {
+  "i": 23,
+  "label": "FALLAWAY MOONSAULT SLAM",
+  "name": "Fallaway Moonsault Slam",
+  "move_id": "motion_42593",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "MID-DYNAMIC",
+  "speed": 4.6,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 0.9,
+  "carry": -0.05,
+  "deflect": 0,
+  "contactJ": 92.5,
+  "defDisp": 0.08,
+  "defEndY": 0.94,
+  "defEnd": [
+   0.52,
+   0.94,
+   -0.08
+  ],
+  "atkEnd": [
+   0.59,
+   0.76,
+   0.48
+  ]
+ },
+ {
+  "i": 24,
+  "label": "FRONT SLAM 2",
+  "name": "Front Slam 2",
+  "move_id": "motion_50845",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "MID-DYNAMIC",
+  "speed": 4.6,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 0.9,
+  "carry": -0.05,
+  "deflect": 0,
+  "contactJ": 0,
+  "defDisp": null,
+  "defEndY": null,
+  "defEnd": null,
+  "atkEnd": null
+ }
+]
+TOTAL frames 3578 dur 119.26666666666667
+PEN {'max_before': 0.2751310359681362, 'max_after': 0, 'frames': 2064}

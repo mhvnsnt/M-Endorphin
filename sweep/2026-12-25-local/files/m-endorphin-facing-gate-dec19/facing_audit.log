@@ -1,0 +1,14 @@
+paired 596
+ok 596 err 0 []
+jopp entries 596
+recorded atk n 434 face0>90 172 >65 178 median 47.0
+recorded def n 434 face0>90 253 >65 260 median 129.8
+recorded contact_median med 0.5 contact_min>0.35 52
+corrected atk n 416 face0>90 168 >65 174 median 40.2
+corrected def n 416 face0>90 165 >65 170 median 40.0
+corrected contact_median med 0.47 contact_min>0.35 125
+trans_place atk n 425 face0>90 176 >65 181 median 47.4
+trans_place def n 425 face0>90 177 >65 181 median 49.2
+trans_place contact_median med 0.454 contact_min>0.35 127
+ALL recorded atk n 434 >90 172 >65 178
+ALL recorded def n 434 >90 253 >65 260

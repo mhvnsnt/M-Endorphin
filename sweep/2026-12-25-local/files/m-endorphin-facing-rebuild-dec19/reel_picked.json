@@ -1,0 +1,50 @@
+[
+ {
+  "family": "Dropkick 11 owner defect",
+  "key": "motion_50583_3EB55F8E_1FA3FB74",
+  "name": "Dropkick 11",
+  "chosen": "exactvec_def_translation"
+ },
+ {
+  "family": "Dropkick",
+  "key": "motion_50962_B8A92FC5_583C43BF",
+  "name": "Snapmare & Hesitation Dropkick 1",
+  "chosen": "jopp_def_translation_only"
+ },
+ {
+  "family": "strike/kick",
+  "key": "motion_132_3DE78AB6_48A34ED0",
+  "name": "Corner Front Breaker - Right Elbow to Head",
+  "chosen": "jopp_def_translation_only"
+ },
+ {
+  "family": "slam/throw",
+  "key": "motion_50682_3B8148E1_DBE894E9",
+  "name": "Float-Over Snap Suplex",
+  "chosen": "exactvec_def_translation"
+ },
+ {
+  "family": "grapple/lock",
+  "key": "motion_50567_0A5168D4_AAEF34DC",
+  "name": "Front Facelock X-Factor ",
+  "chosen": "jopp_def_translation_only"
+ },
+ {
+  "family": "springboard/aerial",
+  "key": "motion_50539_B0F857E6_12440BDE",
+  "name": "Body Slam & Splash - Reversal",
+  "chosen": "jopp_def_translation_only"
+ },
+ {
+  "family": "reversal/comeback",
+  "key": "motion_42561_C7B18AC4_290AB4BC",
+  "name": "Finn Comeback 1",
+  "chosen": "jopp_def_translation_only"
+ },
+ {
+  "family": "rebuilt",
+  "key": "motion_50472_E40ED4EF_99A01907",
+  "name": "Cemetery Drive ",
+  "chosen": "exactvec_def_translation"
+ }
+]

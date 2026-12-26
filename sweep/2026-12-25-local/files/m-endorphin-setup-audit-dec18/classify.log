@@ -1,0 +1,556 @@
+{
+ "paired_audited": 1450,
+ "total_registry": 2479,
+ "singles_not_paired": 1029,
+ "verdict_counts": {
+  "CLEAN": 1386,
+  "BROKEN_FIXABLE": 36,
+  "UNRESOLVED": 28
+ },
+ "class_counts": {
+  "clean_raw_shared_space_no_jopp": 832,
+  "clean_recorded_jopp": 539,
+  "clean_raw_despite_jopp_present_alt_not_better": 15,
+  "broken_jopp_yaw_double_applied_translation_only_fixes": 26,
+  "broken_wrong_jopp_direction_alt_direction_fixes": 6,
+  "unresolved_no_contact_gt035": 24,
+  "broken_unused_jopp_placement": 3,
+  "unresolved_pelvis_sustained_lt010_12f": 2,
+  "broken_recorded_jopp_raw_shared_space_fixes": 1,
+  "unresolved_coincident_start_sep0_lt005": 1,
+  "unresolved_coincident_start_sep0_lt005+pelvis_sustained_lt010_12f": 1
+ },
+ "mode_opp_counts": {
+  "('as_is_own_root', False, False)": 831,
+  "('as_is_own_root', False, True)": 1,
+  "('as_is_own_root', True, True)": 17,
+  "('as_is_shared_space_no_j_opponent', False, False)": 10,
+  "('atk_at_def_jopp_per_frame_rootfix', True, True)": 2,
+  "('attacker_at_defender_j_opponent_frame0_yaw_rotated', False, True)": 1,
+  "('attacker_at_defender_j_opponent_frame0_yaw_rotated', True, True)": 4,
+  "('def_at_atk_jopp_per_frame_rootfix', True, True)": 2,
+  "('defender_at_attacker_j_opponent_frame0_yaw', True, False)": 1,
+  "('defender_at_attacker_j_opponent_frame0_yaw', True, True)": 573,
+  "('defender_at_attacker_j_opponent_frame0_yaw_rotated', True, True)": 8
+ },
+ "formulation_aggregates": {
+  "raw_exact_overlay": {
+   "n": 1450,
+   "sep0_lt005": 387,
+   "contact_gt035": 6,
+   "pelvis_sustained": 220,
+   "contact_min_median": 0.04,
+   "sep0_median": 0.547,
+   "face0_both_gt65": 8
+  },
+  "recorded_current": {
+   "n": 1450,
+   "sep0_lt005": 3,
+   "contact_gt035": 58,
+   "pelvis_sustained": 4,
+   "contact_min_median": 0.061,
+   "sep0_median": 1.058,
+   "face0_both_gt65": 24
+  },
+  "jopp_def_at_atk": {
+   "n": 607,
+   "sep0_lt005": 0,
+   "contact_gt035": 52,
+   "pelvis_sustained": 1,
+   "contact_min_median": 0.055,
+   "sep0_median": 1.124,
+   "face0_both_gt65": 16
+  },
+  "jopp_atk_at_def": {
+   "n": 608,
+   "sep0_lt005": 0,
+   "contact_gt035": 58,
+   "pelvis_sustained": 2,
+   "contact_min_median": 0.057,
+   "sep0_median": 1.125,
+   "face0_both_gt65": 17
+  },
+  "jopp_def_translation_only": {
+   "n": 607,
+   "sep0_lt005": 0,
+   "contact_gt035": 128,
+   "pelvis_sustained": 2,
+   "contact_min_median": 0.065,
+   "sep0_median": 1.137,
+   "face0_both_gt65": 150
+  },
+  "anim_origin_translation": {
+   "n": 1450,
+   "sep0_lt005": 837,
+   "contact_gt035": 0,
+   "pelvis_sustained": 618,
+   "contact_min_median": 0.015,
+   "sep0_median": 0.036,
+   "face0_both_gt65": 0
+  },
+  "rot180_def_own_on_recorded": {
+   "n": 1450,
+   "sep0_lt005": 3,
+   "contact_gt035": 252,
+   "pelvis_sustained": 16,
+   "contact_min_median": 0.063,
+   "sep0_median": 1.058,
+   "face0_both_gt65": 234
+  }
+ },
+ "both_jopp_entries": 606,
+ "both_jopp_contact_delta_median": 0.0,
+ "both_jopp_contact_delta_p90": 0.062,
+ "warn_counts": {
+  "close_pelvis_brief_or_mild": 41,
+  "face0_both_gt65": 24,
+  "close_start_sep0_005_030": 3
+ },
+ "clean_contact_gate_stats": {
+  "contact_min": {
+   "p5": 0.015,
+   "p50": 0.059,
+   "p90": 0.14,
+   "p95": 0.21,
+   "p99": 0.284
+  },
+  "contact_median": {
+   "p5": 0.103,
+   "p50": 0.29,
+   "p90": 1.087,
+   "p95": 1.477,
+   "p99": 2.56
+  },
+  "contact_pelvis_sep": {
+   "p5": 0.356,
+   "p50": 0.78,
+   "p90": 1.176,
+   "p95": 1.279,
+   "p99": 1.523
+  },
+  "sep0": {
+   "p5": 0.406,
+   "p50": 1.054,
+   "p90": 1.488,
+   "p95": 1.652,
+   "p99": 2.97
+  },
+  "pelvis_sep_min": {
+   "p5": 0.232,
+   "p50": 0.553,
+   "p90": 0.942,
+   "p95": 1.037,
+   "p99": 1.224
+  },
+  "contact_rel_fwd": {
+   "p5": -0.629,
+   "p50": 0.402,
+   "p95": 1.069
+  },
+  "contact_rel_abs_lat": {
+   "p50": 0.253,
+   "p90": 0.746,
+   "p95": 0.909,
+   "p99": 1.22
+  }
+ }
+}
+BROKEN_FIXABLE broken_jopp_yaw_double_applied_translation_only_fixes | Arm Wringer/Kick Combo motion_50804_07F364A2_A85AB0AA defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.2 pelvis_min 0.914 lt010 0 contact 0.443 haL->hipR fix jopp_def_translation_only {'raw_exact_overlay': (0.001, 0.001, 0.001), 'recorded_current': (1.2, 0.443, 0.914), 'jopp_def_at_atk': (1.2, 0.443, 0.914), 'jopp_def_translation_only': (1.2, 0.045, 0.492), 'jopp_atk_at_def': (1.201, 0.526, 1.051), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (1.2, 0.017, 0.462)}
+BROKEN_FIXABLE broken_wrong_jopp_direction_alt_direction_fixes | Scoop Slam/Leg Drop motion_50847_47AAC727_9219850F defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 0.933 pelvis_min 0.922 lt010 0 contact 0.439 elR->hipR fix jopp_atk_at_def {'raw_exact_overlay': (0.051, 0.043, 0.043), 'recorded_current': (0.933, 0.439, 0.922), 'jopp_def_at_atk': (0.933, 0.439, 0.922), 'jopp_def_translation_only': (0.933, 0.082, 0.926), 'jopp_atk_at_def': (0.933, 0.14, 0.932), 'anim_origin_translation': (0.051, 0.043, 0.043), 'rot180_def_own_on_recorded': (0.933, 0.086, 0.93)}
+BROKEN_FIXABLE broken_jopp_yaw_double_applied_translation_only_fixes | Scoop Slam/Leg Drop motion_50847_47AAC827_9219840F defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.334 pelvis_min 1.293 lt010 0 contact 0.387 footL->footR fix jopp_def_translation_only {'raw_exact_overlay': (0.0, 0.0, 0.0), 'recorded_current': (1.334, 0.387, 1.293), 'jopp_def_at_atk': (1.334, 0.387, 1.293), 'jopp_def_translation_only': (1.334, 0.033, 0.49), 'jopp_atk_at_def': (1.334, 0.412, 1.246), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (1.334, 0.016, 0.409)}
+BROKEN_FIXABLE broken_wrong_jopp_direction_alt_direction_fixes | Scoop Slam/Leg Drop motion_50847_47AAC927_9219870F defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 0.933 pelvis_min 0.919 lt010 0 contact 0.468 elR->hipR fix jopp_atk_at_def {'raw_exact_overlay': (0.051, 0.051, 0.051), 'recorded_current': (0.933, 0.468, 0.919), 'jopp_def_at_atk': (0.933, 0.468, 0.919), 'jopp_def_translation_only': (0.933, 0.099, 0.932), 'jopp_atk_at_def': (0.933, 0.031, 0.53), 'anim_origin_translation': (0.051, 0.051, 0.051), 'rot180_def_own_on_recorded': (0.933, 0.038, 0.549)}
+UNRESOLVED unresolved_no_contact_gt035 | Full Nelson Slam 2 motion_50973_E83A8F70_DD7ECB56 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.695 pelvis_min 1.682 lt010 0 contact 0.536 footR->elR fix None {'raw_exact_overlay': (0.0, 0.0, 0.0), 'recorded_current': (1.695, 0.536, 1.682), 'jopp_def_at_atk': (1.695, 0.536, 1.682), 'jopp_def_translation_only': (1.695, 0.907, 1.695), 'jopp_atk_at_def': (1.695, 0.536, 1.682), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (1.695, 0.907, 1.695)}
+UNRESOLVED unresolved_no_contact_gt035 | Afterglow Combo motion_50987_D31AF1FF_DD69B619 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.238 pelvis_min 1.113 lt010 0 contact 0.359 haL->footR fix None {'raw_exact_overlay': (0.009, 0.009, 0.009), 'recorded_current': (1.238, 0.359, 1.113), 'jopp_def_at_atk': (1.238, 0.359, 1.113), 'jopp_def_translation_only': (1.238, 0.468, 1.129), 'jopp_atk_at_def': (1.238, 0.359, 1.113), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (1.238, 0.468, 1.129)}
+BROKEN_FIXABLE broken_jopp_yaw_double_applied_translation_only_fixes | Weight Detection Shove, roll to Prone motion_224_08EC83F2_BE1691FB defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.071 pelvis_min 0.646 lt010 0 contact 0.415 head->elR fix jopp_def_translation_only {'raw_exact_overlay': (0.0, 0.0, 0.0), 'recorded_current': (1.071, 0.415, 0.646), 'jopp_def_at_atk': (1.071, 0.415, 0.646), 'jopp_def_translation_only': (1.071, 0.02, 0.118), 'jopp_atk_at_def': (1.071, 0.415, 0.646), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (1.071, 0.02, 0.118)}
+BROKEN_FIXABLE broken_jopp_yaw_double_applied_translation_only_fixes | Weight Detection Shove, roll to Prone motion_224_08EC84F2_BE1690FB defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.189 pelvis_min 0.696 lt010 0 contact 0.351 head->haR fix jopp_def_translation_only {'raw_exact_overlay': (0.001, 0.001, 0.001), 'recorded_current': (1.189, 0.351, 0.696), 'jopp_def_at_atk': (1.189, 0.351, 0.696), 'jopp_def_translation_only': (1.189, 0.016, 0.143), 'jopp_atk_at_def': (1.189, 0.351, 0.696), 'anim_origin_translation': (0.001, 0.001, 0.001), 'rot180_def_own_on_recorded': (1.189, 0.016, 0.143)}
+BROKEN_FIXABLE broken_wrong_jopp_direction_alt_direction_fixes | Triple Hip Attack motion_33004_FA62CD49_1907B164 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.414 pelvis_min 0.939 lt010 0 contact 0.428 footR->footR fix jopp_atk_at_def {'raw_exact_overlay': (0.006, 0.006, 0.006), 'recorded_current': (1.414, 0.428, 0.939), 'jopp_def_at_atk': (1.414, 0.428, 0.939), 'jopp_def_translation_only': (1.414, 0.078, 0.757), 'jopp_atk_at_def': (1.414, 0.35, 0.977), 'anim_origin_translation': (0.006, 0.006, 0.006), 'rot180_def_own_on_recorded': (1.414, 0.021, 0.704)}
+UNRESOLVED unresolved_no_contact_gt035 | Marti-Knees motion_33013_B92C38B4_834310CC as_is_own_root oppA/D False False sep0 0.733 pelvis_min 0.727 lt010 0 contact 0.367 footR->hipR fix None {'raw_exact_overlay': (0.733, 0.367, 0.727), 'recorded_current': (0.733, 0.367, 0.727), 'anim_origin_translation': (0.668, 0.349, 0.668), 'rot180_def_own_on_recorded': (0.733, 0.118, 0.621)}
+BROKEN_FIXABLE broken_jopp_yaw_double_applied_translation_only_fixes | Running Knee Lift/Lariat Combo motion_33021_E601746F_86018668 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.248 pelvis_min 1.248 lt010 0 contact 0.664 haL->chest fix jopp_def_translation_only {'raw_exact_overlay': (0.0, 0.0, 0.0), 'recorded_current': (1.248, 0.664, 1.248), 'jopp_def_at_atk': (1.248, 0.664, 1.248), 'jopp_def_translation_only': (1.248, 0.04, 0.986), 'jopp_atk_at_def': (1.248, 0.682, 1.248), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (1.248, 0.044, 1.001)}
+UNRESOLVED unresolved_no_contact_gt035 | Forearm/Basement Haymaker motion_33042_167C92AA_167C91AA defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.501 pelvis_min 1.48 lt010 0 contact 0.783 footR->haL fix None {'raw_exact_overlay': (0.0, 0.0, 0.0), 'recorded_current': (1.501, 0.783, 1.48), 'jopp_def_at_atk': (1.501, 0.783, 1.48), 'jopp_def_translation_only': (1.501, 0.904, 1.49), 'jopp_atk_at_def': (1.496, 0.78, 1.484), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (1.501, 0.331, 1.477)}
+UNRESOLVED unresolved_no_contact_gt035 | Forearm/Basement Haymaker motion_33042_CBAD89B3_CBAD88B3 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.496 pelvis_min 1.496 lt010 0 contact 0.95 haL->elL fix None {'raw_exact_overlay': (0.0, 0.0, 0.0), 'recorded_current': (1.496, 0.95, 1.496), 'jopp_def_at_atk': (1.496, 0.95, 1.496), 'jopp_def_translation_only': (1.496, 0.817, 1.31), 'jopp_atk_at_def': (1.501, 0.956, 1.501), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (1.496, 0.042, 0.393)}
+BROKEN_FIXABLE broken_unused_jopp_placement | Reigns' Island Combo motion_33060_E8FFDD03_89A4350B as_is_own_root oppA/D True True sep0 0.341 pelvis_min 0.035 lt010 17 contact 0.017 kneeR->kneeR fix jopp_def_at_atk {'raw_exact_overlay': (0.341, 0.017, 0.035), 'recorded_current': (0.341, 0.017, 0.035), 'jopp_def_at_atk': (1.412, 0.235, 0.99), 'jopp_def_translation_only': (1.412, 0.053, 0.739), 'jopp_atk_at_def': (1.506, 0.301, 0.862), 'anim_origin_translation': (0.337, 0.017, 0.07), 'rot180_def_own_on_recorded': (0.341, 0.022, 0.187)}
+BROKEN_FIXABLE broken_jopp_yaw_double_applied_translation_only_fixes | Finn Comeback 2 motion_42562_02A63ED3_F86BFEB9 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 2.468 pelvis_min 1.635 lt010 0 contact 0.635 footR->haL fix jopp_def_translation_only {'raw_exact_overlay': (0.28, 0.034, 0.089), 'recorded_current': (2.468, 0.635, 1.635), 'jopp_def_at_atk': (2.468, 0.635, 1.635), 'jopp_def_translation_only': (2.468, 0.077, 1.453), 'jopp_atk_at_def': (2.468, 1.45, 2.27), 'anim_origin_translation': (0.28, 0.034, 0.089), 'rot180_def_own_on_recorded': (2.468, 0.013, 0.209)}
+UNRESOLVED unresolved_no_contact_gt035 | Finn Comeback 2 motion_42562_02A9C4D3_F86898B9 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 2.063 pelvis_min 1.918 lt010 0 contact 1.053 haL->elL fix None {'raw_exact_overlay': (0.205, 0.071, 0.111), 'recorded_current': (2.063, 1.053, 1.918), 'jopp_def_at_atk': (2.063, 1.053, 1.918), 'jopp_def_translation_only': (2.063, 0.563, 1.463), 'jopp_atk_at_def': (2.063, 1.428, 2.032), 'anim_origin_translation': (0.205, 0.071, 0.111), 'rot180_def_own_on_recorded': (2.063, 0.041, 0.447)}
+BROKEN_FIXABLE broken_jopp_yaw_double_applied_translation_only_fixes | Finn Comeback 2 motion_42562_02A9C7D3_F86C01B9 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 2.066 pelvis_min 1.601 lt010 0 contact 0.896 footL->footR fix jopp_def_translation_only {'raw_exact_overlay': (0.232, 0.076, 0.105), 'recorded_current': (2.066, 0.896, 1.601), 'jopp_def_at_atk': (2.066, 0.896, 1.601), 'jopp_def_translation_only': (2.066, 0.242, 0.69), 'jopp_atk_at_def': (2.463, 1.704, 2.447), 'anim_origin_translation': (0.232, 0.076, 0.105), 'rot180_def_own_on_recorded': (2.066, 0.019, 0.384)}
+UNRESOLVED unresolved_no_contact_gt035 | Finn Comeback 2 motion_42562_F86895B9_02A643D3 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 2.068 pelvis_min 2.016 lt010 0 contact 1.427 elR->elR fix None {'raw_exact_overlay': (0.253, 0.07, 0.07), 'recorded_current': (2.068, 1.427, 2.016), 'jopp_def_at_atk': (2.068, 1.427, 2.016), 'jopp_def_translation_only': (2.068, 0.862, 1.681), 'jopp_atk_at_def': (2.465, 0.842, 1.688), 'anim_origin_translation': (0.253, 0.07, 0.07), 'rot180_def_own_on_recorded': (2.068, 0.049, 0.147)}
+UNRESOLVED unresolved_no_contact_gt035 | Jumping Knee Strike 4 motion_42584_83597C27_4EECD43F defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.104 pelvis_min 1.104 lt010 0 contact 0.469 haL->kneeR fix None {'raw_exact_overlay': (0.972, 0.087, 0.943), 'recorded_current': (1.104, 0.469, 1.104), 'jopp_def_at_atk': (1.104, 0.469, 1.104), 'jopp_def_translation_only': (1.403, 0.637, 1.403), 'jopp_atk_at_def': (1.104, 0.354, 1.104), 'anim_origin_translation': (0.972, 0.086, 0.943), 'rot180_def_own_on_recorded': (1.104, 0.775, 1.104)}
+UNRESOLVED unresolved_pelvis_sustained_lt010_12f | Generic Comeback 1 motion_42595_C3002A9D_C3002B9D as_is_own_root oppA/D False False sep0 0.958 pelvis_min 0.0 lt010 90 contact 0.0 pelvis->pelvis fix None {'raw_exact_overlay': (0.958, 0.0, 0.0), 'recorded_current': (0.958, 0.0, 0.0), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (0.958, 0.958, 0.958)}
+UNRESOLVED unresolved_no_contact_gt035 | Kitchen Sink 3 motion_42608_BA5D2A87_6F8E2290 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 0.991 pelvis_min 0.991 lt010 0 contact 0.64 footR->kneeL fix None {'raw_exact_overlay': (0.016, 0.016, 0.016), 'recorded_current': (0.991, 0.64, 0.991), 'jopp_def_at_atk': (0.991, 0.64, 0.991), 'jopp_def_translation_only': (0.991, 0.587, 0.991), 'jopp_atk_at_def': (0.991, 0.64, 0.991), 'anim_origin_translation': (0.016, 0.016, 0.016), 'rot180_def_own_on_recorded': (0.991, 0.587, 0.991)}
+UNRESOLVED unresolved_no_contact_gt035 | Chokeslam 2 motion_50378_6C8115E8_227EDA00 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.1 pelvis_min 0.866 lt010 0 contact 0.358 elR->kneeL fix None {'raw_exact_overlay': (0.004, 0.004, 0.004), 'recorded_current': (1.1, 0.358, 0.866), 'jopp_def_at_atk': (1.1, 0.358, 0.866), 'jopp_def_translation_only': (1.1, 0.567, 1.099), 'jopp_atk_at_def': (1.1, 0.358, 0.866), 'anim_origin_translation': (0.004, 0.004, 0.004), 'rot180_def_own_on_recorded': (1.1, 0.567, 1.099)}
+BROKEN_FIXABLE broken_jopp_yaw_double_applied_translation_only_fixes | Pumphandle Powerslam 1 motion_50428_666FD289_B2250E71 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.485 pelvis_min 0.972 lt010 0 contact 0.462 elR->chest fix jopp_def_translation_only {'raw_exact_overlay': (0.0, 0.0, 0.0), 'recorded_current': (1.485, 0.462, 0.972), 'jopp_def_at_atk': (1.485, 0.462, 0.972), 'jopp_def_translation_only': (1.485, 0.025, 0.414), 'jopp_atk_at_def': (1.485, 0.462, 0.972), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (1.485, 0.025, 0.414)}
+BROKEN_FIXABLE broken_jopp_yaw_double_applied_translation_only_fixes | Cactus Driver motion_50436_0D281B26_D77BFF3E defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 0.868 pelvis_min 0.868 lt010 0 contact 0.401 haR->chest fix jopp_def_translation_only {'raw_exact_overlay': (0.004, 0.004, 0.004), 'recorded_current': (0.868, 0.401, 0.868), 'jopp_def_at_atk': (0.868, 0.401, 0.868), 'jopp_def_translation_only': (0.868, 0.024, 0.609), 'jopp_atk_at_def': (0.868, 0.401, 0.868), 'anim_origin_translation': (0.004, 0.004, 0.004), 'rot180_def_own_on_recorded': (0.868, 0.024, 0.609)}
+UNRESOLVED unresolved_no_contact_gt035 | Perfect Knee Lift motion_50438_0EFBB7F3_C425A3FC defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.219 pelvis_min 1.062 lt010 0 contact 0.476 chest->elL fix None {'raw_exact_overlay': (0.0, 0.0, 0.0), 'recorded_current': (1.219, 0.476, 1.062), 'jopp_def_at_atk': (1.219, 0.476, 1.062), 'jopp_def_translation_only': (1.219, 0.404, 1.146), 'jopp_atk_at_def': (1.219, 0.464, 1.062), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (1.219, 0.37, 1.154)}
+BROKEN_FIXABLE broken_jopp_yaw_double_applied_translation_only_fixes | Cemetery Drive  motion_50472_99A01807_E40ED5EF defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 0.658 pelvis_min 0.651 lt010 0 contact 0.377 pelvis->elR fix jopp_def_translation_only {'raw_exact_overlay': (0.269, 0.067, 0.262), 'recorded_current': (0.658, 0.377, 0.651), 'jopp_def_at_atk': (0.658, 0.377, 0.651), 'jopp_def_translation_only': (0.658, 0.145, 0.651), 'jopp_atk_at_def': (0.658, 0.377, 0.651), 'anim_origin_translation': (0.269, 0.067, 0.262), 'rot180_def_own_on_recorded': (0.658, 0.145, 0.651)}
+BROKEN_FIXABLE broken_jopp_yaw_double_applied_translation_only_fixes | Back Stabber 3  motion_50490_61CAB351_806F976C defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.411 pelvis_min 1.044 lt010 0 contact 0.36 footL->footR fix jopp_def_translation_only {'raw_exact_overlay': (0.0, 0.0, 0.0), 'recorded_current': (1.411, 0.36, 1.044), 'jopp_def_at_atk': (1.411, 0.36, 1.044), 'jopp_def_translation_only': (1.411, 0.057, 0.526), 'jopp_atk_at_def': (1.411, 0.36, 1.044), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (1.411, 0.057, 0.526)}
+UNRESOLVED unresolved_no_contact_gt035 | Roundhouse Kick 2 motion_50512_BE966E45_096C623C defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.392 pelvis_min 0.928 lt010 0 contact 0.412 shR->footR fix None {'raw_exact_overlay': (0.047, 0.004, 0.004), 'recorded_current': (1.392, 0.412, 0.928), 'jopp_def_at_atk': (1.392, 0.412, 0.928), 'jopp_def_translation_only': (1.392, 0.599, 1.226), 'jopp_atk_at_def': (1.392, 0.412, 0.928), 'anim_origin_translation': (0.047, 0.004, 0.004), 'rot180_def_own_on_recorded': (1.392, 0.599, 1.226)}
+BROKEN_FIXABLE broken_jopp_yaw_double_applied_translation_only_fixes | Facelock Knee Smash motion_50518_FCD2D155_F2170D3A defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.483 pelvis_min 1.025 lt010 0 contact 0.476 haR->chest fix jopp_def_translation_only {'raw_exact_overlay': (0.0, 0.0, 0.0), 'recorded_current': (1.483, 0.476, 1.025), 'jopp_def_at_atk': (1.483, 0.476, 1.025), 'jopp_def_translation_only': (1.483, 0.06, 0.693), 'jopp_atk_at_def': (1.483, 0.476, 1.025), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (1.483, 0.06, 0.693)}
+BROKEN_FIXABLE broken_wrong_jopp_direction_alt_direction_fixes | Headbutt 15 motion_50529_2166110D_6BD4CCF6 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.383 pelvis_min 1.011 lt010 0 contact 0.38 haR->head fix jopp_atk_at_def {'raw_exact_overlay': (0.0, 0.0, 0.0), 'recorded_current': (1.383, 0.38, 1.011), 'jopp_def_at_atk': (1.383, 0.38, 1.011), 'jopp_def_translation_only': (1.383, 0.065, 0.845), 'jopp_atk_at_def': (1.383, 0.294, 1.009), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (1.383, 0.045, 0.925)}
+BROKEN_FIXABLE broken_jopp_yaw_double_applied_translation_only_fixes | Elbow Breaker motion_50537_090B183C_1359DC56 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.297 pelvis_min 0.919 lt010 0 contact 0.351 kneeL->footR fix jopp_def_translation_only {'raw_exact_overlay': (0.0, 0.0, 0.0), 'recorded_current': (1.297, 0.351, 0.919), 'jopp_def_at_atk': (1.297, 0.351, 0.919), 'jopp_def_translation_only': (1.297, 0.04, 0.434), 'jopp_atk_at_def': (1.297, 0.351, 0.919), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (1.297, 0.04, 0.434)}
+BROKEN_FIXABLE broken_jopp_yaw_double_applied_translation_only_fixes | Fallaway Slam 3 motion_50550_88767B01_7E27B6E7 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.483 pelvis_min 1.032 lt010 0 contact 0.529 haR->chest fix jopp_def_translation_only {'raw_exact_overlay': (0.0, 0.0, 0.0), 'recorded_current': (1.483, 0.529, 1.032), 'jopp_def_at_atk': (1.483, 0.529, 1.032), 'jopp_def_translation_only': (1.483, 0.069, 0.406), 'jopp_atk_at_def': (1.483, 0.529, 1.032), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (1.483, 0.069, 0.406)}
+BROKEN_FIXABLE broken_wrong_jopp_direction_alt_direction_fixes | Snap Suplex 5  motion_50562_7E77B102_1E0B24FB defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.149 pelvis_min 0.906 lt010 0 contact 0.443 haR->chest fix jopp_atk_at_def {'raw_exact_overlay': (0.0, 0.0, 0.0), 'recorded_current': (1.149, 0.443, 0.906), 'jopp_def_at_atk': (1.149, 0.443, 0.906), 'jopp_def_translation_only': (1.149, 0.04, 0.586), 'jopp_atk_at_def': (1.149, 0.297, 0.882), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (1.149, 0.023, 0.585)}
+BROKEN_FIXABLE broken_jopp_yaw_double_applied_translation_only_fixes | Wind-Up Punch motion_50610_E0A70F22_2B7D0319 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.182 pelvis_min 1.032 lt010 0 contact 0.535 haL->shR fix jopp_def_translation_only {'raw_exact_overlay': (0.0, 0.0, 0.0), 'recorded_current': (1.182, 0.535, 1.032), 'jopp_def_at_atk': (1.182, 0.535, 1.032), 'jopp_def_translation_only': (1.182, 0.063, 1.077), 'jopp_atk_at_def': (1.182, 0.582, 0.963), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (1.182, 0.067, 1.066)}
+UNRESOLVED unresolved_no_contact_gt035 | Snatch & Release Back Suplex motion_50628_70FD593C_26276545 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 2.321 pelvis_min 0.977 lt010 0 contact 0.55 footL->footL fix None {'raw_exact_overlay': (0.049, 0.041, 0.049), 'recorded_current': (2.321, 0.55, 0.977), 'jopp_def_at_atk': (2.321, 0.55, 0.977), 'jopp_def_translation_only': (2.321, 1.443, 2.321), 'jopp_atk_at_def': (2.321, 0.55, 0.977), 'anim_origin_translation': (0.049, 0.041, 0.049), 'rot180_def_own_on_recorded': (2.321, 1.443, 2.321)}
+BROKEN_FIXABLE broken_jopp_yaw_double_applied_translation_only_fixes | Spinning Powerbomb 1 motion_50659_435CA4AC_E3C3F0B4 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.053 pelvis_min 0.862 lt010 0 contact 0.407 footL->head fix jopp_def_translation_only {'raw_exact_overlay': (0.081, 0.023, 0.081), 'recorded_current': (1.053, 0.407, 0.862), 'jopp_def_at_atk': (1.053, 0.407, 0.862), 'jopp_def_translation_only': (1.053, 0.018, 0.406), 'jopp_atk_at_def': (1.053, 0.407, 0.862), 'anim_origin_translation': (0.081, 0.023, 0.081), 'rot180_def_own_on_recorded': (1.053, 0.018, 0.406)}
+BROKEN_FIXABLE broken_jopp_yaw_double_applied_translation_only_fixes | Sit-Out Piledriver 6 motion_50666_A5D2284B_872D4431 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.288 pelvis_min 0.98 lt010 0 contact 0.363 haL->hipR fix jopp_def_translation_only {'raw_exact_overlay': (0.0, 0.0, 0.0), 'recorded_current': (1.288, 0.363, 0.98), 'jopp_def_at_atk': (1.288, 0.363, 0.98), 'jopp_def_translation_only': (1.288, 0.067, 0.604), 'jopp_atk_at_def': (1.288, 0.382, 0.982), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (1.288, 0.063, 0.621)}
+UNRESOLVED unresolved_no_contact_gt035 | Fisherman Driver 2 motion_50683_F5D03FCF_553273C7 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 0.996 pelvis_min 0.977 lt010 0 contact 0.767 hipL->haR fix None {'raw_exact_overlay': (0.044, 0.014, 0.032), 'recorded_current': (0.996, 0.767, 0.977), 'jopp_def_at_atk': (0.996, 0.767, 0.977), 'jopp_def_translation_only': (0.996, 0.798, 0.975), 'jopp_atk_at_def': (0.996, 0.826, 0.967), 'anim_origin_translation': (0.044, 0.014, 0.032), 'rot180_def_own_on_recorded': (0.996, 0.307, 0.836)}
+BROKEN_FIXABLE broken_jopp_yaw_double_applied_translation_only_fixes | Tree Slam motion_50702_8ACD29D2_EC18DDC9 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 0.948 pelvis_min 0.948 lt010 0 contact 0.516 hipR->haL fix jopp_def_translation_only {'raw_exact_overlay': (0.0, 0.0, 0.0), 'recorded_current': (0.948, 0.516, 0.948), 'jopp_def_at_atk': (0.948, 0.516, 0.948), 'jopp_def_translation_only': (0.948, 0.076, 0.948), 'jopp_atk_at_def': (0.948, 0.514, 0.948), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (0.948, 0.069, 0.939)}
+BROKEN_FIXABLE broken_jopp_yaw_double_applied_translation_only_fixes | Riptide 2 motion_50711_B7A510EE_580C5CF6 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.278 pelvis_min 1.126 lt010 0 contact 0.39 haR->haR fix jopp_def_translation_only {'raw_exact_overlay': (0.0, 0.0, 0.0), 'recorded_current': (1.278, 0.39, 1.126), 'jopp_def_at_atk': (1.278, 0.39, 1.126), 'jopp_def_translation_only': (1.278, 0.032, 0.372), 'jopp_atk_at_def': (1.278, 0.39, 1.126), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (1.278, 0.032, 0.372)}
+BROKEN_FIXABLE broken_jopp_yaw_double_applied_translation_only_fixes | Short-Arm Lariat 2 lariat_motion50577_8F69C829 attacker_at_defender_j_opponent_frame0_yaw_rotated oppA/D True True sep0 1.049 pelvis_min 1.025 lt010 0 contact 0.52 haR->elL fix jopp_def_translation_only {'raw_exact_overlay': (0.045, 0.014, 0.021), 'recorded_current': (1.049, 0.52, 1.025), 'jopp_def_at_atk': (1.05, 0.55, 1.033), 'jopp_def_translation_only': (1.05, 0.277, 1.05), 'jopp_atk_at_def': (1.049, 0.52, 1.025), 'anim_origin_translation': (0.045, 0.015, 0.022), 'rot180_def_own_on_recorded': (1.049, 0.357, 1.049)}
+BROKEN_FIXABLE broken_recorded_jopp_raw_shared_space_fixes | Punch reversal - Hogan / Reversal - Venom Strike Payback - Left / Reversal - Venom Strike Payback - Right / Reversal - gutkick - humberto carillo / Reversal - punch - keith lee / Reversal - punch - trent seven reversal_motion40_5D8F5946 attacker_at_defender_j_opponent_frame0_yaw_rotated oppA/D False True sep0 2.428 pelvis_min 2.428 lt010 0 contact 1.534 haL->head fix raw_exact_overlay {'raw_exact_overlay': (1.051, 0.041, 0.503), 'recorded_current': (2.428, 1.534, 2.428), 'jopp_atk_at_def': (2.428, 1.534, 2.428), 'anim_origin_translation': (0.019, 0.017, 0.019), 'rot180_def_own_on_recorded': (2.428, 0.724, 1.85)}
+BROKEN_FIXABLE broken_jopp_yaw_double_applied_translation_only_fixes | Low Blow 1 motion_50523_2CD7B36C_CC9ABB66 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.32 pelvis_min 0.976 lt010 0 contact 0.391 hipL->haL fix jopp_def_translation_only {'raw_exact_overlay': (0.0, 0.0, 0.0), 'recorded_current': (1.32, 0.391, 0.976), 'jopp_def_at_atk': (1.32, 0.391, 0.976), 'jopp_def_translation_only': (1.32, 0.028, 0.385), 'jopp_atk_at_def': (1.32, 0.391, 0.976), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (1.32, 0.028, 0.385)}
+BROKEN_FIXABLE broken_jopp_yaw_double_applied_translation_only_fixes | Shoot Kicks & Roundhouse 2 motion_50617_AAE2B2EF_6073F707 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.286 pelvis_min 1.141 lt010 0 contact 0.364 kneeR->footR fix jopp_def_translation_only {'raw_exact_overlay': (0.0, 0.0, 0.0), 'recorded_current': (1.286, 0.364, 1.141), 'jopp_def_at_atk': (1.286, 0.364, 1.141), 'jopp_def_translation_only': (1.286, 0.093, 0.704), 'jopp_atk_at_def': (1.286, 0.364, 1.141), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (1.286, 0.093, 0.704)}
+UNRESOLVED unresolved_no_contact_gt035 | Waist Lock Grab & Lockup (2k22) motion_100_80C04059_7050E359 as_is_own_root oppA/D False False sep0 1.451 pelvis_min 1.283 lt010 0 contact 0.716 footL->haR fix None {'raw_exact_overlay': (1.451, 0.716, 1.283), 'recorded_current': (1.451, 0.716, 1.283), 'anim_origin_translation': (0.004, 0.002, 0.003), 'rot180_def_own_on_recorded': (1.451, 0.862, 1.451)}
+UNRESOLVED unresolved_coincident_start_sep0_lt005 | Waist Lock Grab & Lockup (2k22) motion_100_80C04159_80CA3759 as_is_own_root oppA/D False False sep0 0.032 pelvis_min 0.032 lt010 5 contact 0.027 hipL->hipL fix None {'raw_exact_overlay': (0.032, 0.027, 0.032), 'recorded_current': (0.032, 0.027, 0.032), 'anim_origin_translation': (0.028, 0.025, 0.028), 'rot180_def_own_on_recorded': (0.032, 0.026, 0.032)}
+BROKEN_FIXABLE broken_unused_jopp_placement | Waist Lock Grab & Lockup (2k22) motion_100_89E06D59_D8FFCD51 as_is_own_root oppA/D True True sep0 0.0 pelvis_min 0.0 lt010 4 contact 0.0 pelvis->pelvis fix jopp_def_at_atk {'raw_exact_overlay': (0.0, 0.0, 0.0), 'recorded_current': (0.0, 0.0, 0.0), 'jopp_def_at_atk': (1.3, 0.154, 0.502), 'jopp_def_translation_only': (1.3, 0.154, 0.502), 'jopp_atk_at_def': (1.3, 0.154, 0.502), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (0.0, 0.0, 0.0)}
+UNRESOLVED unresolved_no_contact_gt035 | Waist Lock Grab & Lockup (2k22) motion_100_89E06E59_D8FFCC51 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.465 pelvis_min 1.461 lt010 0 contact 0.636 footR->footL fix None {'raw_exact_overlay': (0.0, 0.0, 0.0), 'recorded_current': (1.465, 0.636, 1.461), 'jopp_def_at_atk': (1.465, 0.636, 1.461), 'jopp_def_translation_only': (1.465, 0.507, 1.009), 'jopp_atk_at_def': (1.465, 0.636, 1.461), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (1.465, 0.507, 1.009)}
+UNRESOLVED unresolved_no_contact_gt035 | Waist Lock Grab & Lockup (2k22) motion_100_E204E951_E215E351 as_is_own_root oppA/D False False sep0 1.392 pelvis_min 1.236 lt010 0 contact 0.539 footR->footL fix None {'raw_exact_overlay': (1.392, 0.539, 1.236), 'recorded_current': (1.392, 0.539, 1.236), 'anim_origin_translation': (0.056, 0.028, 0.056), 'rot180_def_own_on_recorded': (1.392, 0.705, 1.392)}
+UNRESOLVED unresolved_no_contact_gt035 | Waist Lock Grab & Lockup (2k22) motion_100_E204EA51_CFE98C51 as_is_own_root oppA/D False False sep0 1.066 pelvis_min 1.066 lt010 0 contact 0.442 footR->footL fix None {'raw_exact_overlay': (1.066, 0.442, 1.066), 'recorded_current': (1.066, 0.442, 1.066), 'anim_origin_translation': (0.003, 0.001, 0.003), 'rot180_def_own_on_recorded': (1.066, 0.017, 0.716)}
+UNRESOLVED unresolved_coincident_start_sep0_lt005+pelvis_sustained_lt010_12f | Waist Lock Grab & Lockup (2k22) motion_100_E215E551_E215E751 as_is_own_root oppA/D False False sep0 0.0 pelvis_min 0.0 lt010 46 contact 0.0 pelvis->pelvis fix None {'raw_exact_overlay': (0.0, 0.0, 0.0), 'recorded_current': (0.0, 0.0, 0.0), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (0.0, 0.0, 0.0)}
+UNRESOLVED unresolved_no_contact_gt035 | Waist Lock Grab & Lockup (2k22) motion_100_F2F31060_F2F30F60 as_is_own_root oppA/D False False sep0 0.986 pelvis_min 0.984 lt010 0 contact 0.503 haL->chest fix None {'raw_exact_overlay': (0.986, 0.503, 0.984), 'recorded_current': (0.986, 0.503, 0.984), 'anim_origin_translation': (0.15, 0.013, 0.106), 'rot180_def_own_on_recorded': (0.986, 0.09, 0.986)}
+UNRESOLVED unresolved_pelvis_sustained_lt010_12f | Prone (Upper) Grab motion_131_21418566_6C17995D as_is_own_root oppA/D False False sep0 0.872 pelvis_min 0.064 lt010 37 contact 0.027 shR->kneeR fix None {'raw_exact_overlay': (0.872, 0.027, 0.064), 'recorded_current': (0.872, 0.027, 0.064), 'anim_origin_translation': (0.872, 0.024, 0.05), 'rot180_def_own_on_recorded': (0.872, 0.017, 0.168)}
+UNRESOLVED unresolved_no_contact_gt035 | Prone (Upper) Grab motion_131_63015E5D_29EB2066 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.545 pelvis_min 1.35 lt010 0 contact 0.556 elR->footR fix None {'raw_exact_overlay': (0.553, 0.024, 0.265), 'recorded_current': (1.545, 0.556, 1.35), 'jopp_def_at_atk': (1.545, 0.556, 1.35), 'jopp_def_translation_only': (1.545, 0.556, 1.35), 'jopp_atk_at_def': (1.545, 0.556, 1.35), 'anim_origin_translation': (0.553, 0.024, 0.265), 'rot180_def_own_on_recorded': (1.545, 0.333, 1.205)}
+UNRESOLVED unresolved_no_contact_gt035 | Drag to Table Lean motion_843_4632C95D_91E80745 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 0.798 pelvis_min 0.798 lt010 0 contact 0.549 footL->footL fix None {'raw_exact_overlay': (0.038, 0.038, 0.038), 'recorded_current': (0.798, 0.549, 0.798), 'jopp_def_at_atk': (0.798, 0.549, 0.798), 'jopp_def_translation_only': (0.798, 0.549, 0.798), 'jopp_atk_at_def': (0.798, 0.549, 0.798), 'anim_origin_translation': (0.038, 0.038, 0.038), 'rot180_def_own_on_recorded': (0.798, 0.061, 0.344)}
+BROKEN_FIXABLE broken_jopp_yaw_double_applied_translation_only_fixes | Crowning Glory 1 motion_50276_55C395B2_F556A9AC defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.153 pelvis_min 1.001 lt010 0 contact 0.504 haL->chest fix jopp_def_translation_only {'raw_exact_overlay': (0.0, 0.0, 0.0), 'recorded_current': (1.153, 0.504, 1.001), 'jopp_def_at_atk': (1.153, 0.504, 1.001), 'jopp_def_translation_only': (1.153, 0.042, 0.974), 'jopp_atk_at_def': (1.153, 0.411, 0.962), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (1.153, 0.038, 0.973)}
+BROKEN_FIXABLE broken_jopp_yaw_double_applied_translation_only_fixes | Crowning Glory 2 motion_50281_54D156F8_20D83B10 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.268 pelvis_min 0.985 lt010 0 contact 0.352 elR->elR fix jopp_def_translation_only {'raw_exact_overlay': (0.0, 0.0, 0.0), 'recorded_current': (1.268, 0.352, 0.985), 'jopp_def_at_atk': (1.268, 0.352, 0.985), 'jopp_def_translation_only': (1.268, 0.06, 0.796), 'jopp_atk_at_def': (1.268, 0.348, 0.992), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (1.268, 0.062, 0.772)}
+BROKEN_FIXABLE broken_jopp_yaw_double_applied_translation_only_fixes | Standing Shiranui 2 motion_50504_6448EB45_AF1EDF3C defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.428 pelvis_min 1.195 lt010 0 contact 0.64 haL->shL fix jopp_def_translation_only {'raw_exact_overlay': (0.0, 0.0, 0.0), 'recorded_current': (1.428, 0.64, 1.195), 'jopp_def_at_atk': (1.428, 0.64, 1.195), 'jopp_def_translation_only': (1.428, 0.034, 0.611), 'jopp_atk_at_def': (1.428, 0.64, 1.195), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (1.428, 0.034, 0.611)}
+BROKEN_FIXABLE broken_wrong_jopp_direction_alt_direction_fixes | Tombstone Piledriver 5 motion_50791_516E73F0_9C4487E7 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.265 pelvis_min 1.253 lt010 0 contact 0.395 elL->footL fix jopp_atk_at_def {'raw_exact_overlay': (0.0, 0.0, 0.0), 'recorded_current': (1.265, 0.395, 1.253), 'jopp_def_at_atk': (1.265, 0.395, 1.253), 'jopp_def_translation_only': (1.265, 1.067, 1.257), 'jopp_atk_at_def': (1.265, 0.201, 1.25), 'anim_origin_translation': (0.0, 0.0, 0.0), 'rot180_def_own_on_recorded': (1.265, 1.03, 1.257)}
+BROKEN_FIXABLE broken_jopp_yaw_double_applied_translation_only_fixes | Bankrupt motion_50803_B98D6B7C_85944F94 defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 1.173 pelvis_min 1.026 lt010 0 contact 0.353 haR->hipL fix jopp_def_translation_only {'raw_exact_overlay': (0.01, 0.007, 0.01), 'recorded_current': (1.173, 0.353, 1.026), 'jopp_def_at_atk': (1.173, 0.353, 1.026), 'jopp_def_translation_only': (1.173, 0.031, 0.597), 'jopp_atk_at_def': (1.173, 0.353, 1.026), 'anim_origin_translation': (0.01, 0.007, 0.01), 'rot180_def_own_on_recorded': (1.173, 0.031, 0.597)}
+BROKEN_FIXABLE broken_unused_jopp_placement | Reversal - punch - trent seven motion_40_5D95DF46_5D994A46 as_is_own_root oppA/D False True sep0 0.845 pelvis_min 0.799 lt010 0 contact 0.381 haL->head fix jopp_atk_at_def {'raw_exact_overlay': (0.845, 0.381, 0.799), 'recorded_current': (0.845, 0.381, 0.799), 'jopp_atk_at_def': (2.222, 0.084, 1.369), 'anim_origin_translation': (0.057, 0.028, 0.037), 'rot180_def_own_on_recorded': (0.845, 0.041, 0.308)}
+UNRESOLVED unresolved_no_contact_gt035 | Drag Lean on Ropes motion_842_21922DA2_2BE77DBC defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 0.798 pelvis_min 0.7 lt010 0 contact 0.484 footR->footR fix None {'raw_exact_overlay': (0.038, 0.036, 0.037), 'recorded_current': (0.798, 0.484, 0.7), 'jopp_def_at_atk': (0.798, 0.484, 0.7), 'jopp_def_translation_only': (0.798, 0.484, 0.7), 'jopp_atk_at_def': (0.798, 0.484, 0.7), 'anim_origin_translation': (0.038, 0.036, 0.037), 'rot180_def_own_on_recorded': (0.798, 0.07, 0.798)}
+UNRESOLVED unresolved_no_contact_gt035 | Drag Lean on Ropes motion_842_2195B4A2_2BE476BC defender_at_attacker_j_opponent_frame0_yaw oppA/D True True sep0 0.798 pelvis_min 0.798 lt010 0 contact 0.404 elL->chest fix None {'raw_exact_overlay': (0.038, 0.038, 0.038), 'recorded_current': (0.798, 0.404, 0.798), 'jopp_def_at_atk': (0.798, 0.404, 0.798), 'jopp_def_translation_only': (0.798, 0.404, 0.798), 'jopp_atk_at_def': (0.798, 0.404, 0.798), 'anim_origin_translation': (0.038, 0.038, 0.038), 'rot180_def_own_on_recorded': (0.798, 0.097, 0.661)}
+UNRESOLVED unresolved_no_contact_gt035 | Drag Lean on Ropes motion_842_2195B8A2_2BE479BC defender_at_attacker_j_opponent_frame0_yaw oppA/D True False sep0 0.798 pelvis_min 0.798 lt010 0 contact 0.403 elL->chest fix None {'raw_exact_overlay': (0.038, 0.036, 0.036), 'recorded_current': (0.798, 0.403, 0.798), 'jopp_def_at_atk': (0.798, 0.403, 0.798), 'jopp_def_translation_only': (0.798, 0.403, 0.798), 'anim_origin_translation': (0.038, 0.036, 0.036), 'rot180_def_own_on_recorded': (0.798, 0.098, 0.543)}
+DROPKICK11 {
+ "key": "motion_50583_3EB55F8E_1FA3FB74",
+ "name": "Dropkick 11",
+ "mode": "defender_at_attacker_j_opponent_frame0_yaw",
+ "frames": 207,
+ "source_clips": {
+  "a": "3EB55F8EF1C64013",
+  "d": "1FA3FB741881EF60"
+ },
+ "recorded_formulation": "jopp_def_at_atk",
+ "opp_a_present": true,
+ "opp_d_present": true,
+ "opp_a_source": "guideconv_cache",
+ "opp_d_source": "guideconv_cache",
+ "verdict": "CLEAN",
+ "class": "clean_recorded_jopp",
+ "current_broken": [],
+ "current_warn": [
+  "close_pelvis_brief_or_mild"
+ ],
+ "fixing_formulation": null,
+ "triage_evidence_fails": [
+  "pelvis_penetration"
+ ],
+ "formulations": {
+  "raw_exact_overlay": {
+   "sep0": 0.0,
+   "sep0_xz": 0.0,
+   "pelvis_sep_min": 0.0,
+   "pelvis_sep_min_frame": 0,
+   "pelvis_y_at_sep_min": [
+    0.971,
+    0.971
+   ],
+   "frames_pelvis_lt018": 7,
+   "frames_pelvis_lt010": 4,
+   "contact_min": 0.0,
+   "contact_median": 0.287,
+   "contact_frame": 0,
+   "contact_pair": "pelvis->pelvis",
+   "contact_rel_pelvis": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "contact_rel_pelvis_fwd_lat": [
+    0.0,
+    0.0
+   ],
+   "contact_pelvis_sep": 0.0,
+   "face0": [
+    null,
+    null
+   ],
+   "pelvis_y0": [
+    0.971,
+    0.971
+   ],
+   "pelvis0_a": [
+    -0.0,
+    0.971,
+    0.0
+   ],
+   "pelvis0_d": [
+    -0.0,
+    0.971,
+    0.0
+   ]
+  },
+  "recorded_current": {
+   "sep0": 1.373,
+   "sep0_xz": 1.373,
+   "pelvis_sep_min": 0.099,
+   "pelvis_sep_min_frame": 129,
+   "pelvis_y_at_sep_min": [
+    0.14,
+    0.148
+   ],
+   "frames_pelvis_lt018": 12,
+   "frames_pelvis_lt010": 2,
+   "contact_min": 0.008,
+   "contact_median": 0.183,
+   "contact_frame": 151,
+   "contact_pair": "kneeR->chest",
+   "contact_rel_pelvis": [
+    0.2,
+    -0.496,
+    0.397
+   ],
+   "contact_rel_pelvis_fwd_lat": [
+    0.129,
+    0.426
+   ],
+   "contact_pelvis_sep": 0.666,
+   "face0": [
+    45.0,
+    129.4
+   ],
+   "pelvis_y0": [
+    0.971,
+    0.971
+   ],
+   "pelvis0_a": [
+    -0.0,
+    0.971,
+    0.0
+   ],
+   "pelvis0_d": [
+    1.351,
+    0.971,
+    -0.242
+   ]
+  },
+  "jopp_def_at_atk": {
+   "sep0": 1.373,
+   "sep0_xz": 1.373,
+   "pelvis_sep_min": 0.099,
+   "pelvis_sep_min_frame": 129,
+   "pelvis_y_at_sep_min": [
+    0.14,
+    0.148
+   ],
+   "frames_pelvis_lt018": 12,
+   "frames_pelvis_lt010": 2,
+   "contact_min": 0.008,
+   "contact_median": 0.183,
+   "contact_frame": 151,
+   "contact_pair": "kneeR->chest",
+   "contact_rel_pelvis": [
+    0.2,
+    -0.496,
+    0.397
+   ],
+   "contact_rel_pelvis_fwd_lat": [
+    0.129,
+    0.426
+   ],
+   "contact_pelvis_sep": 0.666,
+   "face0": [
+    45.0,
+    129.4
+   ],
+   "pelvis_y0": [
+    0.971,
+    0.971
+   ],
+   "pelvis0_a": [
+    -0.0,
+    0.971,
+    0.0
+   ],
+   "pelvis0_d": [
+    1.351,
+    0.971,
+    -0.242
+   ]
+  },
+  "jopp_def_translation_only": {
+   "sep0": 1.373,
+   "sep0_xz": 1.373,
+   "pelvis_sep_min": 0.925,
+   "pelvis_sep_min_frame": 23,
+   "pelvis_y_at_sep_min": [
+    0.92,
+    0.971
+   ],
+   "frames_pelvis_lt018": 0,
+   "frames_pelvis_lt010": 0,
+   "contact_min": 0.12,
+   "contact_median": 0.452,
+   "contact_frame": 5,
+   "contact_pair": "haL->haL",
+   "contact_rel_pelvis": [
+    1.215,
+    0.012,
+    -0.237
+   ],
+   "contact_rel_pelvis_fwd_lat": [
+    1.0,
+    -0.729
+   ],
+   "contact_pelvis_sep": 1.238,
+   "face0": [
+    45.0,
+    45.3
+   ],
+   "pelvis_y0": [
+    0.971,
+    0.971
+   ],
+   "pelvis0_a": [
+    -0.0,
+    0.971,
+    0.0
+   ],
+   "pelvis0_d": [
+    1.351,
+    0.971,
+    -0.242
+   ]
+  },
+  "jopp_atk_at_def": {
+   "sep0": 1.373,
+   "sep0_xz": 1.373,
+   "pelvis_sep_min": 0.337,
+   "pelvis_sep_min_frame": 125,
+   "pelvis_y_at_sep_min": [
+    0.087,
+    0.079
+   ],
+   "frames_pelvis_lt018": 0,
+   "frames_pelvis_lt010": 0,
+   "contact_min": 0.054,
+   "contact_median": 0.251,
+   "contact_frame": 117,
+   "contact_pair": "hipR->shR",
+   "contact_rel_pelvis": [
+    -0.347,
+    -0.052,
+    -0.251
+   ],
+   "contact_rel_pelvis_fwd_lat": [
+    -0.426,
+    -0.047
+   ],
+   "contact_pelvis_sep": 0.432,
+   "face0": [
+    34.5,
+    139.9
+   ],
+   "pelvis_y0": [
+    0.971,
+    0.971
+   ],
+   "pelvis0_a": [
+    1.368,
+    0.971,
+    -0.118
+   ],
+   "pelvis0_d": [
+    -0.0,
+    0.971,
+    0.0
+   ]
+  },
+  "anim_origin_translation": {
+   "sep0": 0.0,
+   "sep0_xz": 0.0,
+   "pelvis_sep_min": 0.0,
+   "pelvis_sep_min_frame": 0,
+   "pelvis_y_at_sep_min": [
+    0.971,
+    0.971
+   ],
+   "frames_pelvis_lt018": 7,
+   "frames_pelvis_lt010": 4,
+   "contact_min": 0.0,
+   "contact_median": 0.287,
+   "contact_frame": 0,
+   "contact_pair": "pelvis->pelvis",
+   "contact_rel_pelvis": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "contact_rel_pelvis_fwd_lat": [
+    0.0,
+    0.0
+   ],
+   "contact_pelvis_sep": 0.0,
+   "face0": [
+    null,
+    null
+   ],
+   "pelvis_y0": [
+    0.971,
+    0.971
+   ],
+   "pelvis0_a": [
+    -0.0,
+    0.971,
+    0.0
+   ],
+   "pelvis0_d": [
+    0.0,
+    0.971,
+    0.0
+   ]
+  },
+  "rot180_def_own_on_recorded": {
+   "sep0": 1.373,
+   "sep0_xz": 1.373,
+   "pelvis_sep_min": 0.93,
+   "pelvis_sep_min_frame": 23,
+   "pelvis_y_at_sep_min": [
+    0.92,
+    0.971
+   ],
+   "frames_pelvis_lt018": 0,
+   "frames_pelvis_lt010": 0,
+   "contact_min": 0.124,
+   "contact_median": 0.478,
+   "contact_frame": 10,
+   "contact_pair": "haL->haL",
+   "contact_rel_pelvis": [
+    1.102,
+    0.018,
+    -0.24
+   ],
+   "contact_rel_pelvis_fwd_lat": [
+    0.992,
+    -0.537
+   ],
+   "contact_pelvis_sep": 1.128,
+   "face0": [
+    45.0,
+    50.6
+   ],
+   "pelvis_y0": [
+    0.971,
+    0.971
+   ],
+   "pelvis0_a": [
+    -0.0,
+    0.971,
+    0.0
+   ],
+   "pelvis0_d": [
+    1.351,
+    0.971,
+    -0.242
+   ]
+  }
+ }
+}

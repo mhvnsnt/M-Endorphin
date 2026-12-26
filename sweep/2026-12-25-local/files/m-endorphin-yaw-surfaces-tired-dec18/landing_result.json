@@ -1,0 +1,27 @@
+{
+ "base": "54b5ba804c1d0c45ebd17833fd1b6b990a088fa5",
+ "commit": "9c5875075a0ff4ddfd6a2fb3ad1a20c1a0182117",
+ "files": [
+  "AGENT_COMMS.md",
+  "docs/VERBATIM_LOG_2026-12-18.md",
+  "docs/YAW_SURFACE_GATE.md",
+  "docs/dec18/yaw-surfaces-tired/AUDIT.md",
+  "docs/dec18/yaw-surfaces-tired/RESEARCH.md",
+  "docs/dec18/yaw-surfaces-tired/SURFACES_INVENTORY.md",
+  "docs/dec18/yaw-surfaces-tired/YAW_SURFACE_GATE.md",
+  "docs/dec18/yaw-surfaces-tired/audio_events.json",
+  "docs/dec18/yaw-surfaces-tired/beats.json",
+  "docs/dec18/yaw-surfaces-tired/build_beats.py",
+  "docs/dec18/yaw-surfaces-tired/contact-sheet.jpg",
+  "docs/dec18/yaw-surfaces-tired/extract_source_tired.py",
+  "docs/dec18/yaw-surfaces-tired/gate_results.json",
+  "docs/dec18/yaw-surfaces-tired/m-endorphin-source-tired.mp4",
+  "docs/dec18/yaw-surfaces-tired/m-endorphin-yaw-surfaces-tired.mp4",
+  "docs/dec18/yaw-surfaces-tired/render_reel.py",
+  "docs/dec18/yaw-surfaces-tired/render_source_tired.py",
+  "docs/dec18/yaw-surfaces-tired/source-tired-contact.jpg",
+  "docs/dec18/yaw-surfaces-tired/source_tired.json",
+  "docs/dec18/yaw-surfaces-tired/tired_census_by_family.json",
+  "docs/dec18/yaw-surfaces-tired/yaw_physics.py"
+ ]
+}

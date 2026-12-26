@@ -1,0 +1,42 @@
+picked [('Dropkick 11 owner defect', 'Dropkick 11', 'exactvec_def_translation'), ('Dropkick', 'Snapmare & Hesitation Dropkick 1', 'jopp_def_translation_only'), ('strike/kick', 'Corner Front Breaker - Right Elbow to Head', 'jopp_def_translation_only'), ('slam/throw', 'Float-Over Snap Suplex', 'exactvec_def_translation'), ('grapple/lock', 'Front Facelock X-Factor ', 'jopp_def_translation_only'), ('springboard/aerial', 'Body Slam & Splash - Reversal', 'jopp_def_translation_only'), ('reversal/comeback', 'Finn Comeback 1', 'jopp_def_translation_only'), ('rebuilt', 'Cemetery Drive ', 'exactvec_def_translation')]
+FACING GATE FAIL Dropkick 11 BEFORE face0 [45.0, 129.4] between 5.6 ['opponent face0 129.4deg >90 (facing away)', 'between-facings collapsed 5.6deg vs raw source 179.7deg']
+gate blocks BEFORE as expected: Dropkick 11
+FACING GATE PASS Dropkick 11 AFTER face0 [24.7, 25.0] between 179.7 
+Dropkick 11 — BEFORE (gate FAIL) 139
+Dropkick 11 — AFTER REBUILT (gate PASS) 139
+FACING GATE FAIL Snapmare & Hesitation Dropkick 1 BEFORE face0 [43.9, 143.1] between 7.1 ['opponent face0 143.1deg >90 (facing away)', 'between-facings collapsed 7.1deg vs raw source 172.9deg']
+gate blocks BEFORE as expected: Snapmare & Hesitation Dropkick 1
+FACING GATE PASS Snapmare & Hesitation Dropkick 1 AFTER face0 [43.9, 36.9] between 172.9 
+Snapmare & Hesitation Dropkick 1 — BEFORE (gate FAIL) 230
+Snapmare & Hesitation Dropkick 1 — AFTER REBUILT (gate PASS) 230
+FACING GATE FAIL Corner Front Breaker - Right Elbow to Head BEFORE face0 [28.7, 161.6] between 10.3 ['opponent face0 161.6deg >90 (facing away)', 'between-facings collapsed 10.3deg vs raw source 154.8deg']
+gate blocks BEFORE as expected: Corner Front Breaker - Right Elbow to Head
+FACING GATE PASS Corner Front Breaker - Right Elbow to Head AFTER face0 [28.7, 3.5] between 154.8 
+Corner Front Breaker - Right Elbow to Head — BEFORE (gate FAIL) 217
+Corner Front Breaker - Right Elbow to Head — AFTER REBUILT (gate PASS) 217
+FACING GATE FAIL Float-Over Snap Suplex BEFORE face0 [43.0, 137.0] between 0.0 ['opponent face0 137.0deg >90 (facing away)', 'between-facings collapsed 0.0deg vs raw source 180.0deg']
+gate blocks BEFORE as expected: Float-Over Snap Suplex
+FACING GATE PASS Float-Over Snap Suplex AFTER face0 [37.3, 37.3] between 180.0 
+Float-Over Snap Suplex — BEFORE (gate FAIL) 216
+Float-Over Snap Suplex — AFTER REBUILT (gate PASS) 216
+FACING GATE FAIL Front Facelock X-Factor  BEFORE face0 [9.8, 158.5] between 11.6 ['between-facings collapsed 11.6deg vs raw source 152.6deg']
+gate blocks BEFORE as expected: Front Facelock X-Factor 
+FACING GATE PASS Front Facelock X-Factor  AFTER face0 [8.9, 36.3] between 152.6 
+Front Facelock X-Factor  — BEFORE (gate FAIL) 132
+Front Facelock X-Factor  — AFTER REBUILT (gate PASS) 132
+FACING GATE FAIL Body Slam & Splash - Reversal BEFORE face0 [40.5, 139.5] between 0.0 ['opponent face0 139.5deg >90 (facing away)', 'between-facings collapsed 0.0deg vs raw source 180.0deg']
+gate blocks BEFORE as expected: Body Slam & Splash - Reversal
+FACING GATE PASS Body Slam & Splash - Reversal AFTER face0 [40.5, 40.5] between 180.0 
+Body Slam & Splash - Reversal — BEFORE (gate FAIL) 211
+Body Slam & Splash - Reversal — AFTER REBUILT (gate PASS) 211
+FACING GATE FAIL Finn Comeback 1 BEFORE face0 [57.6, 138.0] between 15.6 ['opponent face0 138.0deg >90 (facing away)', 'between-facings collapsed 15.6deg vs raw source 164.4deg']
+gate blocks BEFORE as expected: Finn Comeback 1
+FACING GATE PASS Finn Comeback 1 AFTER face0 [57.6, 42.0] between 164.4 
+Finn Comeback 1 — BEFORE (gate FAIL) 158
+Finn Comeback 1 — AFTER REBUILT (gate PASS) 158
+FACING GATE FAIL Cemetery Drive  BEFORE face0 [48.5, 131.5] between 0.0 ['opponent face0 131.5deg >90 (facing away)', 'between-facings collapsed 0.0deg vs raw source 180.0deg']
+gate blocks BEFORE as expected: Cemetery Drive 
+FACING GATE PASS Cemetery Drive  AFTER face0 [31.8, 31.8] between 180.0 
+Cemetery Drive  — BEFORE (gate FAIL) 316
+Cemetery Drive  — AFTER REBUILT (gate PASS) 316
+frames 3313 dur 110.43333333333334

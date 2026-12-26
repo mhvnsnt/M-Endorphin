@@ -1,0 +1,27 @@
+registry 2480 exact_before 582 heuristic 869 singles 1029
+0 clothesline_motion50723_2F14D2D6 exact_per_frame_root_yaw {'face0': [19.3, 5.7], 'contact_median_m': 0.261, 'contact_min_m': 0.026, 'sep0_m': 0.987, 'lift_frame': 56, 'lift_sep_m': 0.981, 'def_pelvis_y': [0.071, 1.006], 'atk_pelvis_y': [0.748, 1.022], 'landing_dot': 0.001, 'max_joint_speed_mps': 50.68, 'floor_min_y': -0.013, 'frames': 527}
+100 motion_103_9DCFBEA9_6969A2C1 exact_per_frame_root_yaw {'face0': [163.7, 15.4], 'contact_median_m': 0.292, 'contact_min_m': 0.022, 'sep0_m': 0.502, 'lift_frame': 80, 'lift_sep_m': 0.608, 'def_pelvis_y': [0.773, 1.024], 'atk_pelvis_y': [0.825, 1.088], 'landing_dot': 0.939, 'max_joint_speed_mps': 15.92, 'floor_min_y': 0.007, 'frames': 225}
+200 motion_1912_2DD48738_F9617150 exact_per_frame_root_yaw {'face0': [9.5, 166.0], 'contact_median_m': 0.207, 'contact_min_m': 0.022, 'sep0_m': 0.558, 'lift_frame': 72, 'lift_sep_m': 1.179, 'def_pelvis_y': [0.493, 1.087], 'atk_pelvis_y': [0.093, 1.009], 'landing_dot': 0.93, 'max_joint_speed_mps': 91.92, 'floor_min_y': -0.054, 'frames': 471}
+300 motion_33012_AF702E6D_E3D5CC55 exact_per_frame_root_yaw {'face0': [29.2, 7.7], 'contact_median_m': 0.459, 'contact_min_m': 0.023, 'sep0_m': 2.068, 'lift_frame': 21, 'lift_sep_m': 0.93, 'def_pelvis_y': [0.06, 0.51], 'atk_pelvis_y': [0.394, 1.016], 'landing_dot': -0.814, 'max_joint_speed_mps': 13.42, 'floor_min_y': -0.02, 'frames': 217}
+400 motion_42555_3F91DDF6_F48C55FF exact_per_frame_root_yaw {'face0': [46.1, 59.0], 'contact_median_m': 0.638, 'contact_min_m': 0.05, 'sep0_m': 2.994, 'lift_frame': 197, 'lift_sep_m': 1.263, 'def_pelvis_y': [0.832, 1.02], 'atk_pelvis_y': [0.753, 1.355], 'landing_dot': 0.971, 'max_joint_speed_mps': 18.96, 'floor_min_y': -0.01, 'frames': 259}
+500 motion_50486_16D81975_4B3DB55C exact_per_frame_root_yaw {'face0': [1.7, 3.5], 'contact_median_m': 0.444, 'contact_min_m': 0.036, 'sep0_m': 1.359, 'lift_frame': 245, 'lift_sep_m': 1.665, 'def_pelvis_y': [0.093, 1.442], 'atk_pelvis_y': [0.436, 1.159], 'landing_dot': 0.992, 'max_joint_speed_mps': 13.63, 'floor_min_y': -0.01, 'frames': 414}
+600 motion_50665_19246F24_B8B7E31E exact_per_frame_root_yaw {'face0': [14.9, 0.5], 'contact_median_m': 0.64, 'contact_min_m': 0.076, 'sep0_m': 1.201, 'lift_frame': 326, 'lift_sep_m': 2.501, 'def_pelvis_y': [0.061, 1.71], 'atk_pelvis_y': [0.08, 1.024], 'landing_dot': 0.684, 'max_joint_speed_mps': 160.77, 'floor_min_y': -0.045, 'frames': 601}
+700 motion_50833_37A99A06_835ED7EE exact_per_frame_root_yaw {'face0': [23.7, 45.1], 'contact_median_m': 0.077, 'contact_min_m': 0.066, 'sep0_m': 0.782, 'lift_frame': 127, 'lift_sep_m': 0.797, 'def_pelvis_y': [0.129, 0.16], 'atk_pelvis_y': [0.503, 0.507], 'landing_dot': 0.916, 'max_joint_speed_mps': 0.19, 'floor_min_y': 0.011, 'frames': 155}
+800 motion_50956_DD4C001A_7C004C22 exact_per_frame_root_yaw {'face0': [14.9, 21.6], 'contact_median_m': 0.358, 'contact_min_m': 0.01, 'sep0_m': 1.069, 'lift_frame': 159, 'lift_sep_m': 1.01, 'def_pelvis_y': [0.067, 1.273], 'atk_pelvis_y': [0.075, 1.01], 'landing_dot': -0.378, 'max_joint_speed_mps': 20.04, 'floor_min_y': -0.059, 'frames': 376}
+RESULTS Counter({'exact_rebuilt': 868, 'not_exact_missing_source': 1}) Counter({'exact_per_frame_root_yaw': 843, 'exact_j_opponent_frame0': 25}) clean 335
+{
+ "registry": 2480,
+ "exact_before": 582,
+ "heuristic_before": 869,
+ "singles": 1029,
+ "rebuilt_exact": 868,
+ "modes": {
+  "exact_per_frame_root_yaw": 843,
+  "exact_j_opponent_frame0": 25
+ },
+ "clean_gate_pass": 335,
+ "not_exact": 1,
+ "exact_after": 1450,
+ "heuristic_after": 1
+}
+wrote 868 guides

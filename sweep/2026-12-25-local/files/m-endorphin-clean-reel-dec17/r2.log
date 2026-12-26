@@ -1,0 +1,146 @@
+guides loaded 2480
+beats 10
+beat 6 SPINEBUSTER 15 frames so far 993
+beat 7 SNAPMARE & BIG BOOT frames so far 1105
+beat 8 RUNNING LARIAT frames so far 1259
+beat 9 619 frames so far 1384
+beat 10 HOGAN LEG DROP - REVERSAL frames so far 1488
+[
+ {
+  "i": 6,
+  "label": "SPINEBUSTER 15",
+  "name": "Spinebuster 15",
+  "move_id": "motion_50897",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 1004.3,
+  "defDisp": 0.82,
+  "defEndY": 0.08,
+  "defEnd": [
+   1.37,
+   0.08,
+   -0.08
+  ],
+  "atkEnd": [
+   0.85,
+   1.0,
+   -0.56
+  ]
+ },
+ {
+  "i": 7,
+  "label": "SNAPMARE & BIG BOOT",
+  "name": "Snapmare & Big Boot",
+  "move_id": "motion_33005",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 535.7,
+  "defDisp": 1.58,
+  "defEndY": 0.1,
+  "defEnd": [
+   2.13,
+   0.1,
+   0.01
+  ],
+  "atkEnd": [
+   0.2,
+   0.89,
+   0.06
+  ]
+ },
+ {
+  "i": 8,
+  "label": "RUNNING LARIAT",
+  "name": "Running Lariat",
+  "move_id": "motion_42670",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 202.6,
+  "defDisp": 0.21,
+  "defEndY": 0.07,
+  "defEnd": [
+   0.54,
+   0.07,
+   -0.21
+  ],
+  "atkEnd": [
+   1.01,
+   1.01,
+   -1.13
+  ]
+ },
+ {
+  "i": 9,
+  "label": "619",
+  "name": "619",
+  "move_id": "motion_33044",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 1421.4,
+  "defDisp": 1.79,
+  "defEndY": 0.23,
+  "defEnd": [
+   -1.19,
+   0.23,
+   0.44
+  ],
+  "atkEnd": [
+   -0.75,
+   0.92,
+   -1.37
+  ]
+ },
+ {
+  "i": 10,
+  "label": "HOGAN LEG DROP - REVERSAL",
+  "name": "Hogan Leg Drop - reversal",
+  "move_id": "motion_33002",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 211.1,
+  "defDisp": 0.1,
+  "defEndY": 0.09,
+  "defEnd": [
+   0.59,
+   0.09,
+   0.09
+  ],
+  "atkEnd": [
+   -0.29,
+   0.77,
+   -0.19
+  ]
+ }
+]
+TOTAL frames 1488 dur 49.6
+PEN {'max_before': 0.329572169723047, 'max_after': 0, 'frames': 597}

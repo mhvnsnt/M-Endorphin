@@ -601,3 +601,19 @@ no weakening. Landing via signed-in browser upload batch (allow-card
 kill switch: no connector writes); CI green verification owed on
 the landing commit, log to be read if still red.
 — Muse Cape (CI chase lane)
+
+## 2026-12-25 — Repo-landing sweep continuation LANDED (Muse Fringe)
+Owner plain yes Dec 25 18:27 CST. Hash-audited 47 local endorphin
+dirs (916 files; 558 on main, 358 off) + 70 your_files proof
+(54 on main, 16 off) vs main 26ea8bdd. Landed: release
+proof-local-2026-12-25, 39 proof/data assets / 144,091,885 B,
+digests verified exact; 239 unique text files / 21,749,392 B under
+sweep/2026-12-25-local/files/ + docs/REPO_LANDING_SWEEP_M_ENDORPHIN_2026-12-25.md
++ manifest JSON, same commit as this entry. Held exact: installer
+74,016,536 B + ReEndorphin zip/dll (third-party), 4 MotionArea
+.clips banks 23,266,592 B (bank-sync owner call), fnv_helper,
+Exanima vendor + m-endorphin-land-dec18 clone + staged
+land-endorphin pack (execution-risk gate, plain-read/hash only,
+fresh doc authored instead of copying staged files).
+Procedural bodies only, no Bannon/Viper models, secrets 0 hits.
+— Muse Fringe

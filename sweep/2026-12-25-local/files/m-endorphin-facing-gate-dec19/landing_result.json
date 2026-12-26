@@ -1,0 +1,17 @@
+{
+ "base": "ee67b9fd3a75dbc36d30e998bc50840ac0adba54",
+ "commit": "177790ca3fee8eecf06070cd5bf1652c39428e09",
+ "files": [
+  "AGENT_COMMS.md",
+  "docs/FACING_GATE.md",
+  "docs/VERBATIM_LOG_2026-12-18.md",
+  "docs/dec19/facing-gate/AUDIT.md",
+  "docs/dec19/facing-gate/contact-sheet.jpg",
+  "docs/dec19/facing-gate/facing_audit.json",
+  "docs/dec19/facing-gate/facing_audit.py",
+  "docs/dec19/facing-gate/facing_gate.py",
+  "docs/dec19/facing-gate/gate_results.json",
+  "docs/dec19/facing-gate/m-endorphin-facing-fixed.mp4",
+  "docs/dec19/facing-gate/render_corrected.py"
+ ]
+}

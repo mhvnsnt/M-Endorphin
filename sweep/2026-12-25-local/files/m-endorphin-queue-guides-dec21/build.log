@@ -1,0 +1,135 @@
+FK validation: {'clip': '2B43F4305C58E37F', 'zip': 'anim26_22_base.zip', 'frames': 259, 'max_abs_diff_m': 1.5937625899020702e-06}
+22602 22602a000 202A7A0B55BEF1BA frames 1346 tracks 26 body True opp None
+22602 22602a010 202DE00B55C1D4E3 frames 1161 tracks 26 body True opp None
+22602 22602a020 2023EE0B55B99828 frames 1857 tracks 26 body True opp None
+22602 22602b000 6B006E0262895FC9 frames 1346 tracks 26 body True opp None
+22602 22602a030 2026F40B55BBD831 frames 1857 tracks 26 body True opp None
+22602 22602a040 2037F20B55CA47FE frames 1351 tracks 26 body True opp None
+22602 UNKNOWN 3EC30923265FB105 frames 1857 tracks 3 body False opp None
+22602 22602a050 203B780B55CD6187 frames 1191 tracks 26 body True opp None
+22602 22602a060 2031660B55C4EE6C frames 1064 tracks 26 body True opp None
+22602 22602b010 6AFCE80262864640 frames 1161 tracks 26 body True opp None
+22602 22602b020 6B077A02628F92DB frames 1857 tracks 26 body True opp None
+22602 22602b030 6B03F402628C7952 frames 1857 tracks 26 body True opp None
+22602 UNKNOWN 885145C54FB41B2F frames 1161 tracks 3 body False opp None
+22602 22602b040 6B0E06026294EC6D frames 1345 tracks 26 body True opp None
+22602 22602b050 6B0A80026291D2E4 frames 1191 tracks 26 body True opp None
+22602 22602b060 6B14F202629AE91F frames 1064 tracks 26 body True opp None
+22602 UNKNOWN F8AEDBFA3BA4B880 frames 1346 tracks 3 body False opp None
+22602 UNKNOWN AEEA1F581221E566 frames 1857 tracks 3 body False opp None
+22602 UNKNOWN B709B74DFA1B6394 frames 1345 tracks 3 body False opp None
+22602 UNKNOWN 46E281190E58F8D3 frames 1191 tracks 3 body False opp None
+22602 UNKNOWN 181C379063E5B70A frames 1064 tracks 3 body False opp None
+22602 UNKNOWN EFE1BF6147C2A041 frames 1345 tracks 11 body False opp None
+22602 UNKNOWN A4CE3B6A3AC38F64 frames 1161 tracks 11 body False opp None
+22602 UNKNOWN 59BB1B732DC52873 frames 1857 tracks 11 body False opp None
+22602 UNKNOWN 0F819F7C217FC8EE frames 1857 tracks 11 body False opp None
+22602 UNKNOWN 838E7F408A90D1C5 frames 1345 tracks 11 body False opp None
+22602 UNKNOWN 387B7B497D929A68 frames 1191 tracks 11 body False opp None
+22602 UNKNOWN ED67FB5270939057 frames 1064 tracks 11 body False opp None
+33902 33902a001 2C209ACA5AB29F06 frames 32 tracks 26 body True opp None
+33902 33902b010 E14E0DD34DEB15D3 frames 166 tracks 26 body True opp None
+33902 33902b110 EA5D3CD35329468C frames 315 tracks 73 body True opp [0.005, -0.0, 1.375]
+33902 33902a000 2C209BCA5AB2A0B9 frames 639 tracks 26 body True opp None
+33902 33902a002 2C2099CA5AB29D53 frames 48 tracks 26 body True opp None
+33902 33902a010 2C1D15CA5AAF8730 frames 166 tracks 26 body True opp None
+33902 33902a090 2C3825CA5AC66A18 frames 116 tracks 26 body True opp None
+33902 33902b090 E1329DD34DD38FCB frames 98 tracks 26 body True opp None
+33902 33902a005 2C209ECA5AB2A5D2 frames 191 tracks 73 body True opp [0.0, -0.0, 2.46]
+33902 33902a006 2C209DCA5AB2A41F frames 231 tracks 73 body True opp [0.395, -0.0, 1.623]
+33902 33902a110 237A86CA55CD8537 frames 315 tracks 73 body True opp [0.005, -0.0, 1.375]
+33965 33965a000 B18BAE89BDC4E596 frames 237 tracks 73 body True opp None
+33965 33965a001 B18BAF89BDC4E749 frames 279 tracks 73 body True opp None
+33965 33965a002 B18BAC89BDC4E230 frames 127 tracks 73 body True opp None
+33965 33965a005 B18BB389BDC4EE15 frames 289 tracks 73 body True opp [0.189, 1.377, 3.29]
+33965 33965a010 B18F3489BDC7FF1F frames 331 tracks 73 body True opp [0.132, -0.0, 2.003]
+33965 33965a080 B1A6BE89BDDBC87E frames 96 tracks 73 body True opp [0.35, -0.0, 0.353]
+33965 33965b010 1120DC81672FE0BC frames 331 tracks 73 body True opp [0.132, -0.0, 2.003]
+33965 33965b080 1108F281671B743D frames 96 tracks 73 body True opp [0.497, -0.0, -0.007]
+56221 56221a000 EECD8B3600542074 frames 686 tracks 26 body True opp None
+56221 56221b000 A4CB4F4DC951A3C7 frames 676 tracks 26 body True opp None
+56520 56520a080 37B998CC88494E06 frames 350 tracks 73 body True opp [-0.078, -0.0, 0.9]
+56520 56520a000 37D4A8CC886030EE frames 1281 tracks 73 body True opp [-0.193, -0.0, 1.381]
+56520 56520b080 82C5ACC3954181E5 frames 350 tracks 73 body True opp [-0.058, -0.0, 0.901]
+56520 56520b000 82AABCC3952AD55D frames 1281 tracks 73 body True opp [0.009, -0.0, 1.394]
+PAIR motion_22602_000_202A7A0B_6B006E02 PASS_RAW_EXACT raw_exact_overlay [] sep0 0.842 contact 0.061 face0 [17.7, 138.8]
+PAIR motion_22602_010_202DE00B_6AFCE802 PASS_RAW_EXACT raw_exact_overlay [] sep0 0.873 contact 0.038 face0 [17.6, 138.6]
+PAIR motion_22602_020_2023EE0B_6B077A02 PASS_RAW_EXACT raw_exact_overlay [] sep0 0.756 contact 0.036 face0 [16.1, 138.7]
+PAIR motion_22602_030_2026F40B_6B03F402 PASS_RAW_EXACT raw_exact_overlay [] sep0 0.756 contact 0.027 face0 [16.1, 138.7]
+PAIR motion_22602_040_2037F20B_6B0E0602 PASS_RAW_EXACT raw_exact_overlay [] sep0 1.027 contact 0.039 face0 [37.0, 138.9]
+PAIR motion_22602_050_203B780B_6B0A8002 PASS_RAW_EXACT raw_exact_overlay [] sep0 0.873 contact 0.009 face0 [17.6, 138.6]
+PAIR motion_22602_060_2031660B_6B14F202 PASS_RAW_EXACT raw_exact_overlay [] sep0 0.96 contact 0.063 face0 [0.6, 138.7]
+PAIR motion_33902_010_2C1D15CA_E14E0DD3 PASS_RAW_EXACT raw_exact_overlay [] sep0 2.202 contact 0.072 face0 [104.8, 8.0]
+PAIR motion_33902_090_2C3825CA_E1329DD3 PASS_RAW_EXACT raw_exact_overlay [] sep0 1.549 contact 0.275 face0 [90.8, 10.1]
+PAIR motion_33902_110_237A86CA_EA5D3CD3 PASS_PLACED exactvec_def_translation [] sep0 1.375 contact 0.232 face0 [1.2, 11.9]
+PAIR motion_33965_010_B18F3489_1120DC81 PASS_PLACED exactvec_atk_translation [] sep0 2.007 contact 0.035 face0 [74.9, 69.0]
+PAIR motion_33965_080_B1A6BE89_1108F281 PASS_PLACED jopp_def_translation_only [] sep0 0.497 contact 0.028 face0 [137.1, 56.8]
+PAIR motion_56221_000_EECD8B36_A4CB4F4D PASS_RAW_EXACT raw_exact_overlay [] sep0 1.523 contact 0.058 face0 [5.0, 2.3]
+PAIR motion_56520_000_37D4A8CC_82AABCC3 PASS_PLACED jopp_def_translation_only [] sep0 1.394 contact 0.044 face0 [5.1, 31.9]
+PAIR motion_56520_080_37B998CC_82C5ACC3 PASS_PLACED jopp_def_translation_only [] sep0 0.903 contact 0.031 face0 [152.0, 100.1]
+SINGLE motion_33902_000_2C209BCA_single 33902a000 attacker frames 639
+SINGLE motion_33902_001_2C209ACA_single 33902a001 attacker frames 32
+SINGLE motion_33902_002_2C2099CA_single 33902a002 attacker frames 48
+SINGLE motion_33902_005_2C209ECA_single 33902a005 attacker frames 191
+SINGLE motion_33902_006_2C209DCA_single 33902a006 attacker frames 231
+SINGLE motion_33965_000_B18BAE89_single 33965a000 attacker frames 237
+SINGLE motion_33965_001_B18BAF89_single 33965a001 attacker frames 279
+SINGLE motion_33965_002_B18BAC89_single 33965a002 attacker frames 127
+SINGLE motion_33965_005_B18BB389_single 33965a005 attacker frames 289
+NONBODY 22602 0F819F7C217FC8EE tracks 11 frames 1857 group_candidates [{'suffix': '020', 'a_frames': 1857, 'b_frames': 1857, 'frame_delta': 0}, {'suffix': '030', 'a_frames': 1857, 'b_frames': 1857, 'frame_delta': 0}]
+NONBODY 22602 181C379063E5B70A tracks 3 frames 1064 group_candidates [{'suffix': '060', 'a_frames': 1064, 'b_frames': 1064, 'frame_delta': 0}]
+NONBODY 22602 387B7B497D929A68 tracks 11 frames 1191 group_candidates [{'suffix': '050', 'a_frames': 1191, 'b_frames': 1191, 'frame_delta': 0}]
+NONBODY 22602 3EC30923265FB105 tracks 3 frames 1857 group_candidates [{'suffix': '020', 'a_frames': 1857, 'b_frames': 1857, 'frame_delta': 0}, {'suffix': '030', 'a_frames': 1857, 'b_frames': 1857, 'frame_delta': 0}]
+NONBODY 22602 46E281190E58F8D3 tracks 3 frames 1191 group_candidates [{'suffix': '050', 'a_frames': 1191, 'b_frames': 1191, 'frame_delta': 0}]
+NONBODY 22602 59BB1B732DC52873 tracks 11 frames 1857 group_candidates [{'suffix': '020', 'a_frames': 1857, 'b_frames': 1857, 'frame_delta': 0}, {'suffix': '030', 'a_frames': 1857, 'b_frames': 1857, 'frame_delta': 0}]
+NONBODY 22602 838E7F408A90D1C5 tracks 11 frames 1345 group_candidates [{'suffix': '000', 'a_frames': 1346, 'b_frames': 1346, 'frame_delta': 1}, {'suffix': '040', 'a_frames': 1351, 'b_frames': 1345, 'frame_delta': 0}]
+NONBODY 22602 885145C54FB41B2F tracks 3 frames 1161 group_candidates [{'suffix': '010', 'a_frames': 1161, 'b_frames': 1161, 'frame_delta': 0}]
+NONBODY 22602 A4CE3B6A3AC38F64 tracks 11 frames 1161 group_candidates [{'suffix': '010', 'a_frames': 1161, 'b_frames': 1161, 'frame_delta': 0}]
+NONBODY 22602 AEEA1F581221E566 tracks 3 frames 1857 group_candidates [{'suffix': '020', 'a_frames': 1857, 'b_frames': 1857, 'frame_delta': 0}, {'suffix': '030', 'a_frames': 1857, 'b_frames': 1857, 'frame_delta': 0}]
+NONBODY 22602 B709B74DFA1B6394 tracks 3 frames 1345 group_candidates [{'suffix': '000', 'a_frames': 1346, 'b_frames': 1346, 'frame_delta': 1}, {'suffix': '040', 'a_frames': 1351, 'b_frames': 1345, 'frame_delta': 0}]
+NONBODY 22602 ED67FB5270939057 tracks 11 frames 1064 group_candidates [{'suffix': '060', 'a_frames': 1064, 'b_frames': 1064, 'frame_delta': 0}]
+NONBODY 22602 EFE1BF6147C2A041 tracks 11 frames 1345 group_candidates [{'suffix': '000', 'a_frames': 1346, 'b_frames': 1346, 'frame_delta': 1}, {'suffix': '040', 'a_frames': 1351, 'b_frames': 1345, 'frame_delta': 0}]
+NONBODY 22602 F8AEDBFA3BA4B880 tracks 3 frames 1346 group_candidates [{'suffix': '000', 'a_frames': 1346, 'b_frames': 1346, 'frame_delta': 0}, {'suffix': '040', 'a_frames': 1351, 'b_frames': 1345, 'frame_delta': 1}]
+{
+ "clips_total": 53,
+ "body_clips": 39,
+ "non_body_clips": 14,
+ "fnv_recovered": 39,
+ "pairs": 15,
+ "pairs_pass": 15,
+ "pairs_quarantined": 0,
+ "singles": 9,
+ "guides": 24,
+ "by_motion": {
+  "22602": {
+   "clips": 28,
+   "pairs": 7,
+   "singles": 0,
+   "non_body": 14
+  },
+  "33902": {
+   "clips": 11,
+   "pairs": 3,
+   "singles": 5,
+   "non_body": 0
+  },
+  "33965": {
+   "clips": 8,
+   "pairs": 2,
+   "singles": 4,
+   "non_body": 0
+  },
+  "56221": {
+   "clips": 2,
+   "pairs": 1,
+   "singles": 0,
+   "non_body": 0
+  },
+  "56520": {
+   "clips": 4,
+   "pairs": 2,
+   "singles": 0,
+   "non_body": 0
+  }
+ }
+}

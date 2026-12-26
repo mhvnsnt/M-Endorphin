@@ -1,0 +1,7 @@
+SKIP existing PortIT PortIT-1.4.1-win-x64.zip 47607520
+SKIP existing PortIT PortIT-1.4.1-win-x64.zip.sha256 92
+SKIP existing PortIT PortIT-BigModel-DLL-1.4.1.zip 82001
+SKIP existing PortIT PortIT-BigModel-DLL-1.4.1.zip.sha256 97
+SKIP existing OpenRAGE openrage-v0.9.0-linux-x86_64.tar.gz 58386379
+OK OpenRAGE v0.9.0 openrage-v0.9.0-windows-x86_64.zip size=48326973 secs=57.3 err=
+OK OpenRAGE v0.9.0 SHA256SUMS.txt size=599 secs=5.0 err=

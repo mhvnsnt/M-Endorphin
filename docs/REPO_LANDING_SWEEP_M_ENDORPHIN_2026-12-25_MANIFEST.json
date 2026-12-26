@@ -1,0 +1,2886 @@
+{
+ "signed": "Muse Fringe",
+ "date": "2026-12-25",
+ "repo": "mhvnsnt/M-Endorphin",
+ "main_before": "26ea8bdd582a80a4f58d70271387a929b7e4888b",
+ "owner_yes": "Dec 25 18:27 CST: Yes, push the staged Bannon/Endorphin/God/music/cartoon packs and work the flagged clones cleanly to main",
+ "audit": {
+  "local_dirs": 47,
+  "local_files": 916,
+  "local_bytes": 420203804,
+  "local_on_main_files": 558,
+  "local_on_main_bytes": 235591041,
+  "local_off_main_files": 358,
+  "local_off_main_bytes": 184612763,
+  "your_files_files": 70,
+  "your_files_bytes": 337239397,
+  "your_files_on_main_files": 54,
+  "your_files_on_main_bytes": 211262475,
+  "your_files_off_main_files": 16,
+  "your_files_off_main_bytes": 125976922
+ },
+ "text_landed_to_main": [
+  {
+   "source": "endorphin/ENDORPHIN_PERMISSION_ASK.md",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/ENDORPHIN_PERMISSION_ASK.md",
+   "size": 4475,
+   "sha256": "06f4d5a6db3ae1b61c264449d324e673dd03add5e1adb72b6f1d32375e0d37ea",
+   "git_blob": "e667b3a4018beda6d38f2956f1830517b3a2de43",
+   "aliases": [
+    "endorphin/ENDORPHIN_PERMISSION_ASK.md"
+   ]
+  },
+  {
+   "source": "endorphin/GITHUB_ENDORPHIN_CATALOG.md",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/GITHUB_ENDORPHIN_CATALOG.md",
+   "size": 1923,
+   "sha256": "fb4b0d0b5e3e16f044091f0d4f26486276a762271d104ec5659ca293b6501ea7",
+   "git_blob": "a555d84b2bdf4a7aa988c80f278577bcdd22bc46",
+   "aliases": [
+    "endorphin/GITHUB_ENDORPHIN_CATALOG.md"
+   ]
+  },
+  {
+   "source": "endorphin/ENDORPHIN_ACCESS.md",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/ENDORPHIN_ACCESS.md",
+   "size": 7306,
+   "sha256": "3098cdbc95b62c3afd52e5970326c794bfba864a343e4dea3302ce8ae9ea7717",
+   "git_blob": "a196d476f98cfb6431f50494b77233c6d0fcf957",
+   "aliases": [
+    "endorphin/ENDORPHIN_ACCESS.md"
+   ]
+  },
+  {
+   "source": "endorphin/logs/archive-metadata.json",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/logs/archive-metadata.json",
+   "size": 5320,
+   "sha256": "c78bf0edcf558a74e1ce4dcf7afb86df8e0d5c9b013948731b7c49e00ab33652",
+   "git_blob": "a8a295800402f667d62d9201012a970e6acab9c8",
+   "aliases": [
+    "endorphin/logs/archive-metadata.json"
+   ]
+  },
+  {
+   "source": "endorphin/logs/reendorphin-latest.json",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/logs/reendorphin-latest.json",
+   "size": 6378,
+   "sha256": "f8ad3d1d5794bc1a751680cdcfdb64b4aa0a2cc163782a7b52d083a7387a95b5",
+   "git_blob": "32e8b4eef69f17ee973d38f1bd4af06897e14140",
+   "aliases": [
+    "endorphin/logs/reendorphin-latest.json"
+   ]
+  },
+  {
+   "source": "endorphin/logs/installer-7z-list.txt",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/logs/installer-7z-list.txt",
+   "size": 849,
+   "sha256": "0cb5c465df8c1108f5d0fb2c0ec91843d5cf4818101ecd4560bb8fd416fe3b11",
+   "git_blob": "17c54e22e2c3dc989075433d91142e83fe632186",
+   "aliases": [
+    "endorphin/logs/installer-7z-list.txt"
+   ]
+  },
+  {
+   "source": "endorphin/logs/apt-innoextract.log",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/logs/apt-innoextract.log",
+   "size": 2581,
+   "sha256": "bfac36c51c074d53441b08b653a072a30dfa9bd2897214f89de0aa2850ed3949",
+   "git_blob": "24e283f0385badc230b59a1659ffb84d16c7a871",
+   "aliases": [
+    "endorphin/logs/apt-innoextract.log"
+   ]
+  },
+  {
+   "source": "endorphin/logs/installer-contents.txt",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/logs/installer-contents.txt",
+   "size": 27792,
+   "sha256": "6507cb7c652e030f7bfa10427b03597b3322b0860d0750315f070f6e0698b43b",
+   "git_blob": "67da68a4be123d49b70e39794d8031be22c76c17",
+   "aliases": [
+    "endorphin/logs/installer-contents.txt"
+   ]
+  },
+  {
+   "source": "endorphin/logs/innoextract-check.log",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/logs/innoextract-check.log",
+   "size": 182,
+   "sha256": "2b63779557dfea532106d1c9c3b3e9558665c61ac941249b089c6f339d3d1fed",
+   "git_blob": "53154ab98e0eda11e646fad21425bc1073fa87f4",
+   "aliases": [
+    "endorphin/logs/innoextract-check.log"
+   ]
+  },
+  {
+   "source": "endorphin/logs/apt-wine.log",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/logs/apt-wine.log",
+   "size": 15608,
+   "sha256": "f23d563f7e96e3c9f50271e96b9d088654c3b13372cdaf163928d299d9fd50b4",
+   "git_blob": "ea74c95bd10f01b6eed310ec67f873450865f329",
+   "aliases": [
+    "endorphin/logs/apt-wine.log"
+   ]
+  },
+  {
+   "source": "endorphin/logs/innoextract-full.log",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/logs/innoextract-full.log",
+   "size": 23765,
+   "sha256": "f0681216a49560fe3e190ad84fa86d3e7b9be349c123d70c7f8a70c3cec131fe",
+   "git_blob": "a54563cb3d0854e9960e3ba401f6e7d421fa6236",
+   "aliases": [
+    "endorphin/logs/innoextract-full.log"
+   ]
+  },
+  {
+   "source": "endorphin/logs/wine-download.log",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/logs/wine-download.log",
+   "size": 17224,
+   "sha256": "7f437aac0afef57c58e325bbbaf8bbe3ca52e0b68ea633ccde84ee2c83428411",
+   "git_blob": "0bed094a03bb674e9db1ef5da5cc613ed9e49420",
+   "aliases": [
+    "endorphin/logs/wine-download.log"
+   ]
+  },
+  {
+   "source": "endorphin/logs/run-test.sh",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/logs/run-test.sh",
+   "size": 995,
+   "sha256": "804dd4bf50169a3bc6ed887b25c5ae1197228532c5b1db20e9d1f881a4ccff7f",
+   "git_blob": "e52ee00861b6af59a510b42e91944ef3a38201d3",
+   "aliases": [
+    "endorphin/logs/run-test.sh"
+   ]
+  },
+  {
+   "source": "endorphin/logs/xvfb.log",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/logs/xvfb.log",
+   "size": 155,
+   "sha256": "09dc9947fdedfab1801a28cde2f4a48aeb1a9b3f7a8d9597cb9856dadcc3f0ff",
+   "git_blob": "a060bd1e5aa7c23878e2e83b81458032e680fce6",
+   "aliases": [
+    "endorphin/logs/xvfb.log"
+   ]
+  },
+  {
+   "source": "endorphin/logs/wineboot.log",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/logs/wineboot.log",
+   "size": 217,
+   "sha256": "591f977d756863e637deeac5357b2ab994737867985dbbd669ca99b4f063a1a8",
+   "git_blob": "e6f62d612b23bcef823bb7e147c27cbb5371cc82",
+   "aliases": [
+    "endorphin/logs/wineboot.log"
+   ]
+  },
+  {
+   "source": "endorphin/logs/screenshot.log",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/logs/screenshot.log",
+   "size": 2132,
+   "sha256": "3ca7f40ca48581670323830db08594d0159730d3cd472109bb1ce323ead8e218",
+   "git_blob": "5e32bb6fa565c0952d7f6e71a1450df0edfa0070",
+   "aliases": [
+    "endorphin/logs/screenshot.log"
+   ]
+  },
+  {
+   "source": "endorphin/logs/run-test2.sh",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/logs/run-test2.sh",
+   "size": 915,
+   "sha256": "07257669fc7194ed2d78868a06322ec666b165809fc3c6b4beef860cf5265119",
+   "git_blob": "b21c828627305f78b12f322bd64a92acc22fbbe0",
+   "aliases": [
+    "endorphin/logs/run-test2.sh"
+   ]
+  },
+  {
+   "source": "endorphin/logs/xvfb2.log",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/logs/xvfb2.log",
+   "size": 2348,
+   "sha256": "b987a262609a3720f450ab6815ed90b2069dd47b7b012959ca19c325aebf5d55",
+   "git_blob": "2cb7d9ec5945cc56e22286d78165c689fd6a0a6c",
+   "aliases": [
+    "endorphin/logs/xvfb2.log",
+    "endorphin/logs/xvfb3.log",
+    "endorphin/logs/xvfb4.log"
+   ]
+  },
+  {
+   "source": "endorphin/logs/endorphin-run2.log",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/logs/endorphin-run2.log",
+   "size": 111,
+   "sha256": "9aea4e3ff46c0b88ed3ea06ec5f92b711dc24f7831d9d2d2a7c011a42eeddf23",
+   "git_blob": "4e833dd995748e023c9003ac50e6852b0c275e46",
+   "aliases": [
+    "endorphin/logs/endorphin-run2.log"
+   ]
+  },
+  {
+   "source": "endorphin/logs/screenshot2.log",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/logs/screenshot2.log",
+   "size": 3190,
+   "sha256": "4beb3b4621fef6872acb08392bf8dec6cdfff051559bf3b2c58912d7fcb53843",
+   "git_blob": "ba6cfb25dd358ec3a353d39dd532894ba7ce10aa",
+   "aliases": [
+    "endorphin/logs/screenshot2.log"
+   ]
+  },
+  {
+   "source": "endorphin/logs/run-test3.sh",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/logs/run-test3.sh",
+   "size": 833,
+   "sha256": "f80b5f6bbbb9128adeb54b87afe317d249905a32cdc869bc7fba2671c5731363",
+   "git_blob": "3ccf7d83a8e923a2e48d6a26378eb72621008246",
+   "aliases": [
+    "endorphin/logs/run-test3.sh"
+   ]
+  },
+  {
+   "source": "endorphin/logs/endorphin-run3.log",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/logs/endorphin-run3.log",
+   "size": 504,
+   "sha256": "e3709179e6699651784bded3634dec2334e6f48dea2291f7304236e006dc8ec7",
+   "git_blob": "c1d22c56ff171761f1262bebe976c58172fa78d4",
+   "aliases": [
+    "endorphin/logs/endorphin-run3.log",
+    "endorphin/logs/endorphin-run4.log"
+   ]
+  },
+  {
+   "source": "endorphin/logs/screenshot3.log",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/logs/screenshot3.log",
+   "size": 3287,
+   "sha256": "984d4511cf55c471dbad0abb37e802faf91dad238c13e5b3b15ce0bc53f652b4",
+   "git_blob": "dfc65c42e352fd9b862aff284288225f38cc3c38",
+   "aliases": [
+    "endorphin/logs/screenshot3.log"
+   ]
+  },
+  {
+   "source": "endorphin/logs/xvfb5.log",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/logs/xvfb5.log",
+   "size": 3522,
+   "sha256": "f55e2a6894d1dfbec3e5fcb281a8d1d729dfe04923cdfe02ca3a4e801739b3f2",
+   "git_blob": "9d6a58c7d7bfe0e7b4e616b8e4d34d3246e10668",
+   "aliases": [
+    "endorphin/logs/xvfb5.log"
+   ]
+  },
+  {
+   "source": "endorphin/logs/wine-install.log",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/logs/wine-install.log",
+   "size": 504,
+   "sha256": "4107ef77e6d9f82d380d8013e60a7481d7ec76b33a0affd1608cb4e891d1e098",
+   "git_blob": "f24fac28dff4229a61f2ae3caba523b214c7da63",
+   "aliases": [
+    "endorphin/logs/wine-install.log"
+   ]
+  },
+  {
+   "source": "endorphin/logs/wine-install-debug.log",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/logs/wine-install-debug.log",
+   "size": 12719,
+   "sha256": "3e270cd88968e898ad59c0798cd0245e1866e1affc64ba2d2b185abc84f1c930",
+   "git_blob": "5c8571b1da24f6f0dba4cafd6084319c33d220c3",
+   "aliases": [
+    "endorphin/logs/wine-install-debug.log"
+   ]
+  },
+  {
+   "source": "endorphin/logs/wine-install-cmd.log",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/logs/wine-install-cmd.log",
+   "size": 345,
+   "sha256": "3694d3ea940cb423d8dc1c94125d8e17b02a76d2d2bf370ee80cd52bfd6d48a9",
+   "git_blob": "a2ad1c89dcb07b8359a98e6c6da99a0fe438884e",
+   "aliases": [
+    "endorphin/logs/wine-install-cmd.log",
+    "endorphin/logs/notepad32.log"
+   ]
+  },
+  {
+   "source": "endorphin/logs/wine-install-gui.log",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/logs/wine-install-gui.log",
+   "size": 345,
+   "sha256": "ec7ebb6c1200179ff42a62be8c129d5754745d8ece9f44c85ed27fc13ad5caa2",
+   "git_blob": "52ad091fb5c510d9cb2b3f93ed24813c760bd09e",
+   "aliases": [
+    "endorphin/logs/wine-install-gui.log"
+   ]
+  },
+  {
+   "source": "endorphin/logs/wine-install-log-run.log",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/logs/wine-install-log-run.log",
+   "size": 345,
+   "sha256": "011c2487b233c817473006a2d8584b890f1e0a60a62626f4c98eb6ae916313d7",
+   "git_blob": "50e07a2eb53bfb8659c9078aef8c2842b2d322ab",
+   "aliases": [
+    "endorphin/logs/wine-install-log-run.log",
+    "endorphin/logs/vcredist.log"
+   ]
+  },
+  {
+   "source": "endorphin/reendorphin/INSTALL.txt",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/reendorphin/INSTALL.txt",
+   "size": 1366,
+   "sha256": "453ee3f25043aba67304aa9b17b7a639b0d1b2d33b826ce4df2b5f31136e035a",
+   "git_blob": "23c4edc843cf19d7e6fd07d483559e7adcb889e0",
+   "aliases": [
+    "endorphin/reendorphin/INSTALL.txt"
+   ]
+  },
+  {
+   "source": "endorphin/reendorphin/ReEndo_GettingStarted.html",
+   "repo_path": "sweep/2026-12-25-local/files/endorphin/reendorphin/ReEndo_GettingStarted.html",
+   "size": 12600,
+   "sha256": "4ceb5a8d2d46a3974d7db454dd33b7bcbee4afca291a1b8c94c802fdb5c8eab7",
+   "git_blob": "c82b7199c519ccba83491880638a7aec80c98b95",
+   "aliases": [
+    "endorphin/reendorphin/ReEndo_GettingStarted.html"
+   ]
+  },
+  {
+   "source": "m-endorphin-archive-pull-dec20/SHA256SUMS",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-archive-pull-dec20/SHA256SUMS",
+   "size": 998,
+   "sha256": "177797aefe4332246263a07805229ee5979acb08dd10979ecf2afcbb1569cf5d",
+   "git_blob": "1a95b768e5354633014adcec1fb84ee17c386790",
+   "aliases": [
+    "m-endorphin-archive-pull-dec20/SHA256SUMS"
+   ]
+  },
+  {
+   "source": "m-endorphin-archive-pull-dec20/manifest.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-archive-pull-dec20/manifest.json",
+   "size": 8943,
+   "sha256": "2153ad174d8a04ae49ad65f5b5d9b81a729f03dc7332b5d6c12663f4fd3cd640",
+   "git_blob": "7ab2d7eb4d733c42dd1d8b192c3fbfb77891a1f0",
+   "aliases": [
+    "m-endorphin-archive-pull-dec20/manifest.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-archive-pull-dec20/licenses/pybullet-LICENSE.txt",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-archive-pull-dec20/licenses/pybullet-LICENSE.txt",
+   "size": 1022,
+   "sha256": "885cd516a8420acb7c3e0b1a7119913b686495001ae564e3229740460e8cff59",
+   "git_blob": "319c84e349f6df4b8b1aa83163fcc54aa9233efc",
+   "aliases": [
+    "m-endorphin-archive-pull-dec20/licenses/pybullet-LICENSE.txt"
+   ]
+  },
+  {
+   "source": "m-endorphin-archive-pull-dec20/licenses/mujoco-LICENSE",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-archive-pull-dec20/licenses/mujoco-LICENSE",
+   "size": 11358,
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "git_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+   "aliases": [
+    "m-endorphin-archive-pull-dec20/licenses/mujoco-LICENSE"
+   ]
+  },
+  {
+   "source": "m-endorphin-archive-pull-dec20/licenses/sumo1999-SUMO.TXT",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-archive-pull-dec20/licenses/sumo1999-SUMO.TXT",
+   "size": 3452,
+   "sha256": "fb76dfb1432d4daae4bbd13567ffff650618654cdebff7090af4522af8fa6e4f",
+   "git_blob": "7c8a2abffd0fb0335ed8f1a1a46c7af6f3472ed5",
+   "aliases": [
+    "m-endorphin-archive-pull-dec20/licenses/sumo1999-SUMO.TXT"
+   ]
+  },
+  {
+   "source": "m-endorphin-archive-pull-dec20/licenses/jolt-LICENSE",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-archive-pull-dec20/licenses/jolt-LICENSE",
+   "size": 1052,
+   "sha256": "800abe35d64ad9defd636ff1ee8c961e06f0ebca3ef8d10083e8aa0e8ef86ac3",
+   "git_blob": "4f0976848529e8243687918193e0742032aef7dc",
+   "aliases": [
+    "m-endorphin-archive-pull-dec20/licenses/jolt-LICENSE"
+   ]
+  },
+  {
+   "source": "m-endorphin-archive-pull-dec20/metadata/archive-metadata-candidates.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-archive-pull-dec20/metadata/archive-metadata-candidates.json",
+   "size": 108457,
+   "sha256": "162693372be0b886267bed0806b6b1577f87a4ac7454c1b3b43d30d471b9ca55",
+   "git_blob": "994c69303508478ad461e80b4126df5e37eac0d3",
+   "aliases": [
+    "m-endorphin-archive-pull-dec20/metadata/archive-metadata-candidates.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-archive-pull-dec20/metadata/download-results.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-archive-pull-dec20/metadata/download-results.json",
+   "size": 4060,
+   "sha256": "50bb2c66038581b3f6444ec548df4164a557991546adc32fdc062591cad37787",
+   "git_blob": "b3bf9d96018e476cd88aea2e77f9d5b99e23b939",
+   "aliases": [
+    "m-endorphin-archive-pull-dec20/metadata/download-results.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-body-options-dec17/render_many.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-body-options-dec17/render_many.log",
+   "size": 10605,
+   "sha256": "3c19d0a31900d761728b0ff670c29000574c0f07d1abb4a3525c6325dabc3eb4",
+   "git_blob": "fd92ce9fc15df5cae7b36b3bf041238ba78f8ae8",
+   "aliases": [
+    "m-endorphin-body-options-dec17/render_many.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-census-dec19/landing_result.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-census-dec19/landing_result.json",
+   "size": 1898,
+   "sha256": "bf1feb8a1219eda0cdedacc334166e0619e74cccad9b1e25d943459de9d54838",
+   "git_blob": "974a5428bc331bc58006e4080726e13322361a76",
+   "aliases": [
+    "m-endorphin-census-dec19/landing_result.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-clean-reel-dec17/render1.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-clean-reel-dec17/render1.log",
+   "size": 2946,
+   "sha256": "7cda138f2e328012a5de27107a107f0212794036b7ea4f8db0785561ab43b464",
+   "git_blob": "13e2865c37395a336ebf0ad658fa2888283cc0a3",
+   "aliases": [
+    "m-endorphin-clean-reel-dec17/render1.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-clean-reel-dec17/render2.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-clean-reel-dec17/render2.log",
+   "size": 2796,
+   "sha256": "5a0b964b59d5e738ed56d6d6581d972f8b2ce48beeb3500f38eaa7193727f954",
+   "git_blob": "526cb0dfa79da015f64aa5243c683b7c0fab27a6",
+   "aliases": [
+    "m-endorphin-clean-reel-dec17/render2.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-clean-reel-dec17/r1.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-clean-reel-dec17/r1.log",
+   "size": 2442,
+   "sha256": "0a44acda6d50c278e7b53d4d5234aaa5a0a2a6b8d01410b5a63d55a34bd4f4c6",
+   "git_blob": "601dae014b98c6b50c5756dc47c6922a9593d350",
+   "aliases": [
+    "m-endorphin-clean-reel-dec17/r1.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-clean-reel-dec17/r2.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-clean-reel-dec17/r2.log",
+   "size": 2354,
+   "sha256": "552d2581635b130ed3acbb93defcdf239a4b84537862adb7e7ccf57b3e539d6a",
+   "git_blob": "9addb6121ed0e528f5744aa96d7dbf788ffb2009",
+   "aliases": [
+    "m-endorphin-clean-reel-dec17/r2.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-created-tired-wave1-dec18/build.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-created-tired-wave1-dec18/build.log",
+   "size": 1378,
+   "sha256": "c1416091225b5ecb8e2f0261605cc6e8b18ffd0cdcddd8c2e483bb357d942d38",
+   "git_blob": "dbe06a6dbb5508cb27508c89cc16665508171eb8",
+   "aliases": [
+    "m-endorphin-created-tired-wave1-dec18/build.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-created-tired-wave1-dec18/render.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-created-tired-wave1-dec18/render.log",
+   "size": 1202,
+   "sha256": "9f93a689916b8e50285d2d531384222a275d909c7dfd9b173e92b47fb34f1aed",
+   "git_blob": "b640c7160c523eb19635cb561337a546060677cd",
+   "aliases": [
+    "m-endorphin-created-tired-wave1-dec18/render.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-direction-fix-dec17/render.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-direction-fix-dec17/render.log",
+   "size": 4733,
+   "sha256": "85119ec1c9905fa47dae759311a8623c851927004478c58d994c0661b1440ccd",
+   "git_blob": "4c4a71df6017312dd18e3eed88ae0f74aefad827",
+   "aliases": [
+    "m-endorphin-direction-fix-dec17/render.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-exact-rebuild-dec17/rebuild.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-exact-rebuild-dec17/rebuild.log",
+   "size": 3598,
+   "sha256": "cf96d5eb3ee362bd469c9db1de4548db95f2d13278027e29dbc552b797c03d30",
+   "git_blob": "f661f20ec842aaed5443f064b6b55143b1692c89",
+   "aliases": [
+    "m-endorphin-exact-rebuild-dec17/rebuild.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-exact-rebuild-dec17/render.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-exact-rebuild-dec17/render.log",
+   "size": 4853,
+   "sha256": "d77560f7e58724bed1c069c234f7765014abf3771adf45f9d596209ad9881070",
+   "git_blob": "c61138e7c7b998e9df841255533be1875268bc5a",
+   "aliases": [
+    "m-endorphin-exact-rebuild-dec17/render.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-exact-transform-dec17/render.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-exact-transform-dec17/render.log",
+   "size": 4698,
+   "sha256": "49ac33b19ba49225c50194bf31c2f2a209487444712e71691f6fc41eadb2734f",
+   "git_blob": "5fb53b6a0639ca49ef981c755d33b9b210e8c05b",
+   "aliases": [
+    "m-endorphin-exact-transform-dec17/render.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-extremes-dec18/landing_result.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-extremes-dec18/landing_result.json",
+   "size": 2138,
+   "sha256": "3d4050367ca4ca91dcc8f82f90baec195694d63c456aac9a1458ede9c31adbf9",
+   "git_blob": "507c6f10ccc77b002015901e3b16d07e6b7fd3b1",
+   "aliases": [
+    "m-endorphin-extremes-dec18/landing_result.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-facing-gate-dec19/facing_audit.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-facing-gate-dec19/facing_audit.log",
+   "size": 608,
+   "sha256": "9afa9da20afaf6b67436ba7fe35d531c5da5b86e78a8c6a714de122fa8804b4a",
+   "git_blob": "7cebb7e54ddbd0bc088ec64c9f4ffa917b2a9f32",
+   "aliases": [
+    "m-endorphin-facing-gate-dec19/facing_audit.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-facing-gate-dec19/VERBATIM_ADDITION.md",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-facing-gate-dec19/VERBATIM_ADDITION.md",
+   "size": 299,
+   "sha256": "0b9e8825efa2378ed2aa4a15ae662aeb3ec087727fbe7577ecdd2a27cc71a151",
+   "git_blob": "c10d8a2552cfb94329952071c3c32d2194d1652f",
+   "aliases": [
+    "m-endorphin-facing-gate-dec19/VERBATIM_ADDITION.md"
+   ]
+  },
+  {
+   "source": "m-endorphin-facing-gate-dec19/land.py",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-facing-gate-dec19/land.py",
+   "size": 4184,
+   "sha256": "1fd09f683d9898c22a8aee19c642b5b6903ea9d48449dafb423f11042bf33d5f",
+   "git_blob": "5643cc15da9f5ec2361f3599cd28dd9a6eb4171c",
+   "aliases": [
+    "m-endorphin-facing-gate-dec19/land.py"
+   ]
+  },
+  {
+   "source": "m-endorphin-facing-gate-dec19/landing_result.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-facing-gate-dec19/landing_result.json",
+   "size": 574,
+   "sha256": "c1756fed3d9ab018159682a75aedde6f2c50cdb83defda987579a730ce3a8fb8",
+   "git_blob": "c602e4e9ddc7f678d00e3885e91275b88d042024",
+   "aliases": [
+    "m-endorphin-facing-gate-dec19/landing_result.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-facing-rebuild-dec19/rebuild.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-facing-rebuild-dec19/rebuild.log",
+   "size": 3002,
+   "sha256": "c1ba62a968c2ed855f71643c9492e6d161849a05e50369e5fe98cf817e6c8a0b",
+   "git_blob": "e4ff0456638c89910af7bf5b8eee1e9edf74fc0d",
+   "aliases": [
+    "m-endorphin-facing-rebuild-dec19/rebuild.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-facing-rebuild-dec19/render_reel.py",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-facing-rebuild-dec19/render_reel.py",
+   "size": 6687,
+   "sha256": "eec73993a6ed71d3c6415e7ec04cea07e8a9fa11af71ba63871080935001aeab",
+   "git_blob": "fdd25d05fd3d4141826cad1a141766b048d999a6",
+   "aliases": [
+    "m-endorphin-facing-rebuild-dec19/render_reel.py"
+   ]
+  },
+  {
+   "source": "m-endorphin-facing-rebuild-dec19/rebuild_results_buggy_ang.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-facing-rebuild-dec19/rebuild_results_buggy_ang.json",
+   "size": 3183658,
+   "sha256": "d27be840e78110ae8645e2770d88afbc96cdd74e1058a21f3cfd251a934a5f09",
+   "git_blob": "93501ff8d74c87cb548ca976e961ad4a1546943c",
+   "aliases": [
+    "m-endorphin-facing-rebuild-dec19/rebuild_results_buggy_ang.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-facing-rebuild-dec19/build_guides.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-facing-rebuild-dec19/build_guides.log",
+   "size": 215,
+   "sha256": "4ef8f51049a78ee9a1b805bf5775f32b36bd717d461e47da115f7cf69165b211",
+   "git_blob": "fd23879928e521583a6a21b4d32b0f2a53173f9d",
+   "aliases": [
+    "m-endorphin-facing-rebuild-dec19/build_guides.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-facing-rebuild-dec19/AUDIT_REBUILD_ALL1450.md",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-facing-rebuild-dec19/AUDIT_REBUILD_ALL1450.md",
+   "size": 4876,
+   "sha256": "2e1a785193696bf53a210326651aad7b005ec6f893ff0339995b771bf7b0ac71",
+   "git_blob": "841c6d843bd21d8943bb6b0286de6ca64350ab75",
+   "aliases": [
+    "m-endorphin-facing-rebuild-dec19/AUDIT_REBUILD_ALL1450.md"
+   ]
+  },
+  {
+   "source": "m-endorphin-facing-rebuild-dec19/land.py",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-facing-rebuild-dec19/land.py",
+   "size": 5010,
+   "sha256": "5056e33265cbac7659dafc46bf6aa0aea1c0a5eea0db1e320bb7ded0bb574c93",
+   "git_blob": "32449b57aa28cd7f5972fea4aea092a6f8550182",
+   "aliases": [
+    "m-endorphin-facing-rebuild-dec19/land.py"
+   ]
+  },
+  {
+   "source": "m-endorphin-facing-rebuild-dec19/render.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-facing-rebuild-dec19/render.log",
+   "size": 4085,
+   "sha256": "eacbd92a82f347c1461f959e0c99ffb113294e1d55bb2fe1e11a09ba575f7162",
+   "git_blob": "2c1ca76fc100d14cad1fcf52765244cd7394025a",
+   "aliases": [
+    "m-endorphin-facing-rebuild-dec19/render.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-facing-rebuild-dec19/reel_picked.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-facing-rebuild-dec19/reel_picked.json",
+   "size": 1254,
+   "sha256": "238596af04afcaa0dd764b3100af9dc0be586b27c8c4eb56ec1e2d91b3145aeb",
+   "git_blob": "c6f63ba8c9ad84c0979f6a3e5154a72220d8f272",
+   "aliases": [
+    "m-endorphin-facing-rebuild-dec19/reel_picked.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-facing-rebuild-dec19/gate_results.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-facing-rebuild-dec19/gate_results.json",
+   "size": 3344,
+   "sha256": "a86231a1c98c13cf6247bd8895455194f6e4c0a3c7935276a407126953016e31",
+   "git_blob": "5ecb682535ed4d62e1eb31c4ec54915c7194a010",
+   "aliases": [
+    "m-endorphin-facing-rebuild-dec19/gate_results.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-facing-rebuild-dec19/land.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-facing-rebuild-dec19/land.log",
+   "size": 330,
+   "sha256": "b53cc5b96dfe9e6bacffd916be0334472a4e5fc87bc269e60142469340f12b71",
+   "git_blob": "92a471bb55fc4a28a073b70557046cab62391e76",
+   "aliases": [
+    "m-endorphin-facing-rebuild-dec19/land.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-facing-rebuild-dec19/MANIFEST.sha256",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-facing-rebuild-dec19/MANIFEST.sha256",
+   "size": 1616,
+   "sha256": "90c0a2b1cc61536591796edbafd52e2a6a124cf374dd4e07fbd06e7155f28352",
+   "git_blob": "54b69ff1cd8caf1965b22b516a1d988a8875ea6f",
+   "aliases": [
+    "m-endorphin-facing-rebuild-dec19/MANIFEST.sha256"
+   ]
+  },
+  {
+   "source": "m-endorphin-facing-rebuild-dec19/STAGED_LANDING.md",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-facing-rebuild-dec19/STAGED_LANDING.md",
+   "size": 1015,
+   "sha256": "5aced730b0984f40a0e0660b09322c0e70423ba0cd525f82937330d303e7586c",
+   "git_blob": "c82c9d0b06c51bd570129a4e4c6709ee52d89cde",
+   "aliases": [
+    "m-endorphin-facing-rebuild-dec19/STAGED_LANDING.md"
+   ]
+  },
+  {
+   "source": "m-endorphin-fullanim-dec17/render.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-fullanim-dec17/render.log",
+   "size": 4812,
+   "sha256": "33c71c2cfa181b35314cd523a75f9edbeec4f8972529757ca2940ade59653508",
+   "git_blob": "846ed8781672723a5de989e3b2254def8d4f8086",
+   "aliases": [
+    "m-endorphin-fullanim-dec17/render.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-german-spin-dec18/land.py",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-german-spin-dec18/land.py",
+   "size": 6110,
+   "sha256": "f63f384674a08149b5c3d640d66c736f5a9e7fb28daf7403f28ad003f3489931",
+   "git_blob": "eaa98eaea14add0699a765b8165bc727ec4baa89",
+   "aliases": [
+    "m-endorphin-german-spin-dec18/land.py"
+   ]
+  },
+  {
+   "source": "m-endorphin-german-spin-dec18/landing_result.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-german-spin-dec18/landing_result.json",
+   "size": 540,
+   "sha256": "c0f375f0c4cd0cb3dd98224f124e119fcabc86d00e638322b2b2d7b4f41d272d",
+   "git_blob": "5f104eb97b5f51ac1b23a74fab9d04d71f336a0d",
+   "aliases": [
+    "m-endorphin-german-spin-dec18/landing_result.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-guideconv-dec17/existing_696_registry.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-guideconv-dec17/existing_696_registry.json",
+   "size": 39893,
+   "sha256": "10c2e8c7107b2d398975c05211a208c784e5e08c57f1e8a52ad9ee62275dae97",
+   "git_blob": "1e029a372299d1c18589a2bffbc90790cbad1d16",
+   "aliases": [
+    "m-endorphin-guideconv-dec17/existing_696_registry.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-guideconv-dec17/fetch_result.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-guideconv-dec17/fetch_result.json",
+   "size": 1013,
+   "sha256": "751fa2b9c1c62ed5d909b7ad8a49a3902daa0a9bdb5560eabf92ae65733f4b42",
+   "git_blob": "6de65c7de1eba4c77ba5f75cc3168fc208b08a01",
+   "aliases": [
+    "m-endorphin-guideconv-dec17/fetch_result.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-guideconv-dec17/convert_wave.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-guideconv-dec17/convert_wave.log",
+   "size": 1274,
+   "sha256": "509998543206337466dabd2d3ce1ba2df7025468747075fa29ed494f2a1e4dca",
+   "git_blob": "4bd1c749e5f2a98756c92baff30aecf7b599cb7b",
+   "aliases": [
+    "m-endorphin-guideconv-dec17/convert_wave.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-guideconv-dec17/converted_clips.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-guideconv-dec17/converted_clips.json",
+   "size": 1349217,
+   "sha256": "d84ec4a669d64707fcae8f868e3ccc1ed3135d6a84d06c3a1254035dbb202396",
+   "git_blob": "aee10c50791a28d70f909eceedf284a4c57dab02",
+   "aliases": [
+    "m-endorphin-guideconv-dec17/converted_clips.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-lane4-dec18/render.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-lane4-dec18/render.log",
+   "size": 1777,
+   "sha256": "5df112f5bf14a03452d8e97639e48018cc856fb77310f02ed7b93c8d46fc57cd",
+   "git_blob": "de122f40ca8d4e7668be8fe65fc7b028f5cfc39a",
+   "aliases": [
+    "m-endorphin-lane4-dec18/render.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-lane4-dec18/land_api.py",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-lane4-dec18/land_api.py",
+   "size": 3832,
+   "sha256": "c47c036fd960d960c2f26a56c7b3aa19952e1d473959f6b175a9763facc66d48",
+   "git_blob": "fe562390dd00b151913d66268bb2d79baf708877",
+   "aliases": [
+    "m-endorphin-lane4-dec18/land_api.py"
+   ]
+  },
+  {
+   "source": "m-endorphin-lane4-dec18/land_lane4.py",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-lane4-dec18/land_lane4.py",
+   "size": 2472,
+   "sha256": "e1a30dea9368fb648a06e27c745895f12970340c2172ad2363032426fcc0fe98",
+   "git_blob": "644dc71657c34a6b5bc82ded8c42709480e1e310",
+   "aliases": [
+    "m-endorphin-lane4-dec18/land_lane4.py"
+   ]
+  },
+  {
+   "source": "m-endorphin-lane4-dec18/landing.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-lane4-dec18/landing.json",
+   "size": 106,
+   "sha256": "7f9e6cdaa5b7fec5cfb93054789e68ee109b8545947489c66b2e5f6e286a260e",
+   "git_blob": "4ca0673004a4c1356d4f51baad4b4532334402b3",
+   "aliases": [
+    "m-endorphin-lane4-dec18/landing.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-lanes/prototype/proof/capture.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-lanes/prototype/proof/capture.log",
+   "size": 15815,
+   "sha256": "4184a586a0868d8c6d08baf808091b6634d12352433e19c0baa3da900946dda7",
+   "git_blob": "d739063756b3e5d2e0d7916d889c85e065711761",
+   "aliases": [
+    "m-endorphin-lanes/prototype/proof/capture.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-midair-setup-dec18/render.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-midair-setup-dec18/render.log",
+   "size": 471,
+   "sha256": "40b168ff9cfb18144dfa202a163217f307da816c9aa3f7b69cc43becab037997",
+   "git_blob": "fd8ec0f82403c14b2858fb17713806f914690bd8",
+   "aliases": [
+    "m-endorphin-midair-setup-dec18/render.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-midair-setup-dec18/VERBATIM_ADDITION.md",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-midair-setup-dec18/VERBATIM_ADDITION.md",
+   "size": 631,
+   "sha256": "baf27d49477e0597f23ccbde8f605250a60b481a8414fd90f554099a76eb580a",
+   "git_blob": "b5f51b1b932ed82333042c2be8e4b830a058f316",
+   "aliases": [
+    "m-endorphin-midair-setup-dec18/VERBATIM_ADDITION.md"
+   ]
+  },
+  {
+   "source": "m-endorphin-midair-setup-dec18/land.py",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-midair-setup-dec18/land.py",
+   "size": 5384,
+   "sha256": "fcc7dc2805e42dfc880e070a013b6b752d33d95a993dbc86a86ab212a3fa4cb9",
+   "git_blob": "be5e4bb64d8a866bd3c2fbeb16924bc0905bd542",
+   "aliases": [
+    "m-endorphin-midair-setup-dec18/land.py"
+   ]
+  },
+  {
+   "source": "m-endorphin-midair-setup-dec18/landing_result.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-midair-setup-dec18/landing_result.json",
+   "size": 981,
+   "sha256": "d536653c52c46a6805f638aa0cac08cb766b8f0abd15e9e429ae55c0e6c9a1d9",
+   "git_blob": "78b72c22157cb3d81f5a983fcb249d931484bf6b",
+   "aliases": [
+    "m-endorphin-midair-setup-dec18/landing_result.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-midair-yaw-dec18/build.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-midair-yaw-dec18/build.log",
+   "size": 9438,
+   "sha256": "76e0a6b504e64762ae0d62d0c8dc0993ee4f306503c40824e9d53ec1b0bea4c4",
+   "git_blob": "4e8b7a42f5ed64e617305326d9156ca184f8179c",
+   "aliases": [
+    "m-endorphin-midair-yaw-dec18/build.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-modtools-pull-dec20/SHA256SUMS.txt",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-modtools-pull-dec20/SHA256SUMS.txt",
+   "size": 1842,
+   "sha256": "c2efcb1bdc7ea97441ec090cb30e607413237cea48ece7538ea670daf4d25cf1",
+   "git_blob": "f020244b58cd9f3efbc216a7b93ccfee5e3d7f6b",
+   "aliases": [
+    "m-endorphin-modtools-pull-dec20/SHA256SUMS.txt"
+   ]
+  },
+  {
+   "source": "m-endorphin-modtools-pull-dec20/licenses/PortIT-MIT-LICENSE.txt",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-modtools-pull-dec20/licenses/PortIT-MIT-LICENSE.txt",
+   "size": 1062,
+   "sha256": "9a86933342c3969ba8b4eef14b504a787813cbb2a3166d337dd731f4afd89923",
+   "git_blob": "807fd6cb405236a711e0fbfdf0ccfe42aab0f7f9",
+   "aliases": [
+    "m-endorphin-modtools-pull-dec20/licenses/PortIT-MIT-LICENSE.txt"
+   ]
+  },
+  {
+   "source": "m-endorphin-modtools-pull-dec20/licenses/OpenRAGE-GPL-3.0-LICENSE.txt",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-modtools-pull-dec20/licenses/OpenRAGE-GPL-3.0-LICENSE.txt",
+   "size": 34470,
+   "sha256": "2ca9503d76d1ffab14f599b4741382eec11face60ad1f0d7a41897809003a286",
+   "git_blob": "e142a525bd3fcc4eb1964d6b6b9a0434eee11d89",
+   "aliases": [
+    "m-endorphin-modtools-pull-dec20/licenses/OpenRAGE-GPL-3.0-LICENSE.txt"
+   ]
+  },
+  {
+   "source": "m-endorphin-modtools-pull-dec20/licenses/FrostyToolsuite-GPL-3.0-LICENSE.txt",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-modtools-pull-dec20/licenses/FrostyToolsuite-GPL-3.0-LICENSE.txt",
+   "size": 35202,
+   "sha256": "9f4eec5e495a740c7c7e53824ec6c49f36bd269bcbf592834795ed5b3ae38c9c",
+   "git_blob": "48f0e8c86a902133010ae86f7d61681459f7fe67",
+   "aliases": [
+    "m-endorphin-modtools-pull-dec20/licenses/FrostyToolsuite-GPL-3.0-LICENSE.txt"
+   ]
+  },
+  {
+   "source": "m-endorphin-modtools-pull-dec20/licenses/AuroraForge-Source-GPL-3.0-or-later-LICENSE.txt",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-modtools-pull-dec20/licenses/AuroraForge-Source-GPL-3.0-or-later-LICENSE.txt",
+   "size": 35259,
+   "sha256": "9a23bf27ab87447bbbffebd2e784306ce1537ba34b50a557ca4e0b34e1774d3b",
+   "git_blob": "f163bb8d77eca064572c5b13a088aa149064b79f",
+   "aliases": [
+    "m-endorphin-modtools-pull-dec20/licenses/AuroraForge-Source-GPL-3.0-or-later-LICENSE.txt"
+   ]
+  },
+  {
+   "source": "m-endorphin-modtools-pull-dec20/metadata/pull.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-modtools-pull-dec20/metadata/pull.log",
+   "size": 437,
+   "sha256": "2b62d10c6fad20f2b5d984da1a5f82923def76cde35fda321ab26b901c27e2b2",
+   "git_blob": "8c6bfdd70dcb941a40313d363a5b7f735f5b88ee",
+   "aliases": [
+    "m-endorphin-modtools-pull-dec20/metadata/pull.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-modtools-pull-dec20/metadata/pull_parallel.py",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-modtools-pull-dec20/metadata/pull_parallel.py",
+   "size": 3589,
+   "sha256": "35bd59430ea330810be3c9e96be54ee7098628ae27fd2549990fc228d31b18b2",
+   "git_blob": "6d2752f347c682d7559e42bfb8f83bc3430f00d8",
+   "aliases": [
+    "m-endorphin-modtools-pull-dec20/metadata/pull_parallel.py"
+   ]
+  },
+  {
+   "source": "m-endorphin-modtools-pull-dec20/metadata/pull-parallel.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-modtools-pull-dec20/metadata/pull-parallel.log",
+   "size": 986,
+   "sha256": "7678459f0b00003607612aa3d5b1c06306bfeced77748ea669366f9bf48835db",
+   "git_blob": "07d87f5cd69cfc2c1b3ae96f55d0cee530ca8942",
+   "aliases": [
+    "m-endorphin-modtools-pull-dec20/metadata/pull-parallel.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-modtools-pull-dec20/metadata/PortIT-release.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-modtools-pull-dec20/metadata/PortIT-release.json",
+   "size": 1883,
+   "sha256": "86155ead59d0d5b219e345ba83808cdf0bd63dadbdcf380534d08b1c18e7536a",
+   "git_blob": "c3ea088d09223fe311cf7cd625868b109832c557",
+   "aliases": [
+    "m-endorphin-modtools-pull-dec20/metadata/PortIT-release.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-modtools-pull-dec20/metadata/OpenRAGE-release.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-modtools-pull-dec20/metadata/OpenRAGE-release.json",
+   "size": 3070,
+   "sha256": "e591a88c5945a26edeedeaa9153945e4d48af08c234e18083fc92febf977844d",
+   "git_blob": "3bca59fb10c8e59cf7b93a52a129c870b64d1ee6",
+   "aliases": [
+    "m-endorphin-modtools-pull-dec20/metadata/OpenRAGE-release.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-modtools-pull-dec20/metadata/FrostyToolsuite-release.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-modtools-pull-dec20/metadata/FrostyToolsuite-release.json",
+   "size": 971,
+   "sha256": "abda0ec1a3c423eccd1149bf13e41156088fd9964cd28d82ae8b458f8028a95b",
+   "git_blob": "b58b2125adc2225666e0e57260f1f5652b51d925",
+   "aliases": [
+    "m-endorphin-modtools-pull-dec20/metadata/FrostyToolsuite-release.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-modtools-pull-dec20/metadata/FMT-release.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-modtools-pull-dec20/metadata/FMT-release.json",
+   "size": 756,
+   "sha256": "247d93230bbb6668019872ca215bef5a13d4f42dcea51e0598cc54bd17023c6a",
+   "git_blob": "fba6c48d88aad69f5df6a4baa2b79bda301c4e55",
+   "aliases": [
+    "m-endorphin-modtools-pull-dec20/metadata/FMT-release.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-modtools-pull-dec20/metadata/AuroraForge-release.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-modtools-pull-dec20/metadata/AuroraForge-release.json",
+   "size": 2351,
+   "sha256": "513f3f3da146849010f0a43c1133ceeeab8dedea3abe9fa0bb55ba4d1beb533f",
+   "git_blob": "b0b1abf342b4c9ac0074dd924b10ac141f5b9383",
+   "aliases": [
+    "m-endorphin-modtools-pull-dec20/metadata/AuroraForge-release.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-modtools-pull-dec20/metadata/CodeWalker-repo.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-modtools-pull-dec20/metadata/CodeWalker-repo.json",
+   "size": 357,
+   "sha256": "8de7e7f8f050ef6b8f70d8c2f9dedc05d735d98680a2d86ccb498880afa27174",
+   "git_blob": "a87ed753ec5be4282765e4831c4286e10a1e5e19",
+   "aliases": [
+    "m-endorphin-modtools-pull-dec20/metadata/CodeWalker-repo.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-modtools-pull-dec20/metadata/build_manifest.py",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-modtools-pull-dec20/metadata/build_manifest.py",
+   "size": 7357,
+   "sha256": "cb294af07cdcd26df09aa04344f050b35d5effcbc86df0da9ee107fb3af6b615",
+   "git_blob": "770d4e830617efc5544c372ea63cd511bc84c604",
+   "aliases": [
+    "m-endorphin-modtools-pull-dec20/metadata/build_manifest.py"
+   ]
+  },
+  {
+   "source": "m-endorphin-orbit-fix-dec17/render.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-orbit-fix-dec17/render.log",
+   "size": 4376,
+   "sha256": "2a97861752c71b4e8d2f17e71e1bf65ef51e990d6c2095f7b28aefa3324a1e98",
+   "git_blob": "69b14cbb53507c87ec853e9e5eb64a205c975255",
+   "aliases": [
+    "m-endorphin-orbit-fix-dec17/render.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/integrate.py",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/integrate.py",
+   "size": 3050,
+   "sha256": "ef9a2d8cb233a77c21d3c42159125ed6f20cc20c9427abfe7a9b6825f4881a38",
+   "git_blob": "6b1693109542f9fd7c31f3db6586209efa4fcdb1",
+   "aliases": [
+    "m-endorphin-phase3/integrate.py"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/opendms-fixes/package.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/opendms-fixes/package.json",
+   "size": 99,
+   "sha256": "1c81ff5d9fa24921b4a366785285c0c9744f2779ad5b1e835653590f417f4f58",
+   "git_blob": "3fa532244ad42d0f6419f7af07e61369aab6a8cd",
+   "aliases": [
+    "m-endorphin-phase3/opendms-fixes/package.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/opendms-fixes/package-lock.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/opendms-fixes/package-lock.json",
+   "size": 632,
+   "sha256": "805a385d3f8c293b6c3ac4ed8150807a12014fc1f910ef7ed9cc501fc41f7179",
+   "git_blob": "eafb31cec56854229b401dcc2f29fc63e8b172ac",
+   "aliases": [
+    "m-endorphin-phase3/opendms-fixes/package-lock.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/opendms-fixes/opendms-local.patch",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/opendms-fixes/opendms-local.patch",
+   "size": 2928,
+   "sha256": "3b04b93ee928f8a4bcb174843b99290a8e41645d7e964c2aa992b22d039ee109",
+   "git_blob": "5706d11a5d2f23878a857d0840571bb69e28ad4a",
+   "aliases": [
+    "m-endorphin-phase3/opendms-fixes/opendms-local.patch"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/opendms-fixes/build.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/opendms-fixes/build.log",
+   "size": 1424,
+   "sha256": "8c995d48dba9b832fd73eff4a867aa74d97806bd6e39f73f065533c99b271f05",
+   "git_blob": "447903b174b7738efa857cd43be96d92f1377b49",
+   "aliases": [
+    "m-endorphin-phase3/opendms-fixes/build.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/opendms-fixes/INVENTORY_WIRED.md",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/opendms-fixes/INVENTORY_WIRED.md",
+   "size": 9860,
+   "sha256": "5066e59de6b53f9fa0180a6c08acabec87564354d6b9ccf9b3607aeeb3962dda",
+   "git_blob": "16e2322142ae93ad404b11445847dec18762264b",
+   "aliases": [
+    "m-endorphin-phase3/opendms-fixes/INVENTORY_WIRED.md"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/opendms-fixes/RUN_REPORT.md",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/opendms-fixes/RUN_REPORT.md",
+   "size": 8527,
+   "sha256": "f7b615387ba73dec28b381a9f38a01f2a28b6fc4431a1f71e99cf456d05da642",
+   "git_blob": "618a8d57a22f9a6a17090811ae629cf2b75cdfab",
+   "aliases": [
+    "m-endorphin-phase3/opendms-fixes/RUN_REPORT.md"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/opendms-fixes/proof/run.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/opendms-fixes/proof/run.log",
+   "size": 2916,
+   "sha256": "2d6be703152d08da53df3f71a0c73e8980c05a34e9ae8ab5a560f5fa97e60380",
+   "git_blob": "ae688624513ee2d676474ddcf49abf8c1e52a6df",
+   "aliases": [
+    "m-endorphin-phase3/opendms-fixes/proof/run.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/real-spear/converted/9132AC4C822508C4.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/real-spear/converted/9132AC4C822508C4.json",
+   "size": 63057,
+   "sha256": "b61054ad6150dbb2d3b3d970710505e6006931b9d036ba961cc9649a375542e1",
+   "git_blob": "d62f712ffda1ea9b9a466614f2ebe71d2cee1297",
+   "aliases": [
+    "m-endorphin-phase3/real-spear/converted/9132AC4C822508C4.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/real-spear/converted/9136324C8228224D.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/real-spear/converted/9136324C8228224D.json",
+   "size": 52429,
+   "sha256": "138f299ebda4e03bd84f578f255506e07b19795015b76ed19f1f6d4269a4a9a8",
+   "git_blob": "7943a149f708efed13695877f9803de21c22b27e",
+   "aliases": [
+    "m-endorphin-phase3/real-spear/converted/9136324C8228224D.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/real-spear/converted/457A6A6449AEB78E.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/real-spear/converted/457A6A6449AEB78E.json",
+   "size": 47424,
+   "sha256": "405162edaf63bcbff1b1ba0f4520103095789123b343102159798ba459897bac",
+   "git_blob": "b09afed9b423b6fac4f7c12dd38b5b8f9df09011",
+   "aliases": [
+    "m-endorphin-phase3/real-spear/converted/457A6A6449AEB78E.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/real-spear/converted/B6C5E29CF9444984.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/real-spear/converted/B6C5E29CF9444984.json",
+   "size": 58334,
+   "sha256": "1a82ff685c7ea31e4d14a80d6e7cefa3351a2a9b747142ac8cb4a15c50e81e7b",
+   "git_blob": "03f4eb9308ac4d3176fbce887b28325dd5365cc1",
+   "aliases": [
+    "m-endorphin-phase3/real-spear/converted/B6C5E29CF9444984.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/real-spear/converted/B6C9689CF947630D.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/real-spear/converted/B6C9689CF947630D.json",
+   "size": 67596,
+   "sha256": "488a1d671ac0c16313fd86878897fc2615150a66c228ba765e05638e3c53ec68",
+   "git_blob": "ce6b07a5b5cb1bbfd587fc3542f1c6c9353f2a37",
+   "aliases": [
+    "m-endorphin-phase3/real-spear/converted/B6C9689CF947630D.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/real-spear/converted/6B0DA0B4C0CDF84E.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/real-spear/converted/6B0DA0B4C0CDF84E.json",
+   "size": 38268,
+   "sha256": "cd197be0c507a30345e440493736dff79aa7f965598880dd89636cb412cf78bd",
+   "git_blob": "98f822fedd2083d16b178cbafad8c3fdf2a49431",
+   "aliases": [
+    "m-endorphin-phase3/real-spear/converted/6B0DA0B4C0CDF84E.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/real-spear/converted/64856C1D96F59F91.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/real-spear/converted/64856C1D96F59F91.json",
+   "size": 51819,
+   "sha256": "122bfa78622f1542f305b273828566a7fcc7e091b23b4202e90b5324b7e1f2aa",
+   "git_blob": "c03564106670197eea1be639f74b5e64eb4c2697",
+   "aliases": [
+    "m-endorphin-phase3/real-spear/converted/64856C1D96F59F91.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/real-spear/converted/6481E61D96F28608.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/real-spear/converted/6481E61D96F28608.json",
+   "size": 57675,
+   "sha256": "ac5c655a9d6fe30403191fc87e48cb331d69f753ffa16654761074c93b67e020",
+   "git_blob": "a868df263f4cd6232ebd14fce7922134cde6843b",
+   "aliases": [
+    "m-endorphin-phase3/real-spear/converted/6481E61D96F28608.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/real-spear/converted/1945DE2689D142CB.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/real-spear/converted/1945DE2689D142CB.json",
+   "size": 39947,
+   "sha256": "cbe52132b987e57877f50b0ad7511b49febefafbf2fd8d95a9170760fda7c4bd",
+   "git_blob": "5dea390bdb7b20dadac4bb2f56a900b2f5b801a1",
+   "aliases": [
+    "m-endorphin-phase3/real-spear/converted/1945DE2689D142CB.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/real-spear/converted/6C5DB425E1B121D4.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/real-spear/converted/6C5DB425E1B121D4.json",
+   "size": 87095,
+   "sha256": "82d585d89e8e75dd9d804e10a46d156e6ee22a47311e1b83f821c12d6473968b",
+   "git_blob": "80a112ecf06d1f5bebaabcfb800b247a04c64dc7",
+   "aliases": [
+    "m-endorphin-phase3/real-spear/converted/6C5DB425E1B121D4.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/real-spear/converted/6C613A25E1B43B5D.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/real-spear/converted/6C613A25E1B43B5D.json",
+   "size": 77048,
+   "sha256": "e2725c4ad6a79815e8bbb91a84545109c7f3daa486ca5fa84d9d93cb795a387e",
+   "git_blob": "1f373d1a60769eafc9670244975a518bc3250180",
+   "aliases": [
+    "m-endorphin-phase3/real-spear/converted/6C613A25E1B43B5D.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/real-spear/converted/7715F2401EABBA9E.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/real-spear/converted/7715F2401EABBA9E.json",
+   "size": 57406,
+   "sha256": "07412655c79316daad505a4b0a7803e663f9a9645c3ce68357cecee0c9199f48",
+   "git_blob": "3bcea7f1b56e063bc61bad5eea8f71a36dff4e40",
+   "aliases": [
+    "m-endorphin-phase3/real-spear/converted/7715F2401EABBA9E.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/real-spear/converted/6CE4C72F100969A2.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/real-spear/converted/6CE4C72F100969A2.json",
+   "size": 95219,
+   "sha256": "d4a53e86759c4840ff2ecb489301e54416ebc570655ef115f772cb5a6e53fd61",
+   "git_blob": "eeddb1444e9dcaa914d6e71dcabd831c3431f5da",
+   "aliases": [
+    "m-endorphin-phase3/real-spear/converted/6CE4C72F100969A2.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/real-spear/converted/6CE84D2F100C832B.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/real-spear/converted/6CE84D2F100C832B.json",
+   "size": 84501,
+   "sha256": "9d65c5c074e97e27b48e43d06cf06ef70f7a5bb60f172f351418b2c2356da63d",
+   "git_blob": "344d7c427e4980f5d49e4bdde4e768b5230e864a",
+   "aliases": [
+    "m-endorphin-phase3/real-spear/converted/6CE84D2F100C832B.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/real-spear/converted/0CE1D528912D1BE8.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/real-spear/converted/0CE1D528912D1BE8.json",
+   "size": 66426,
+   "sha256": "042d67676a0bf5a9210b94ce34a1765ecf3a3e6c2e10ca0dae5268afddf688ed",
+   "git_blob": "7aa15665fdf2303b2b53e039dcdfedebde08a4cf",
+   "aliases": [
+    "m-endorphin-phase3/real-spear/converted/0CE1D528912D1BE8.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/real-spear/converted/6CFFD72F10204C8A.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/real-spear/converted/6CFFD72F10204C8A.json",
+   "size": 32683,
+   "sha256": "c8a917035aba1d0e132b583eb147b6ca0259b3b0951d14275c88b9f08376d624",
+   "git_blob": "ac0f6b78c400a0d9beb28aaeaa1247d8a2eaa884",
+   "aliases": [
+    "m-endorphin-phase3/real-spear/converted/6CFFD72F10204C8A.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/real-spear/converted/0CC9CB2891187909.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/real-spear/converted/0CC9CB2891187909.json",
+   "size": 30011,
+   "sha256": "f3eba136f31c245f6f2e9d323ab6e5aad5e28e35e7482836b470b81b70239543",
+   "git_blob": "f31311c080edd91d388d5bd61e10221f9a45e643",
+   "aliases": [
+    "m-endorphin-phase3/real-spear/converted/0CC9CB2891187909.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/opendms-wiring/proof/run.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/opendms-wiring/proof/run.log",
+   "size": 3704,
+   "sha256": "2e16079f858e21170dc21ca647f8b320bfb0fc4b67dc357e6b0b4e8a3cc7661b",
+   "git_blob": "7ff19786ca0e776258d62124688c00c801879b97",
+   "aliases": [
+    "m-endorphin-phase3/opendms-wiring/proof/run.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/opendms-wiring/proof/run-stdout.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/opendms-wiring/proof/run-stdout.log",
+   "size": 4913,
+   "sha256": "50dfe41f76cb4f3e81017e2916fbd2a9deda5860c6809a60e96b33def787c577",
+   "git_blob": "ef538b19eb87b0cd14638e0e9e7e8bf8f67fe531",
+   "aliases": [
+    "m-endorphin-phase3/opendms-wiring/proof/run-stdout.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/playable/index.html",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/playable/index.html",
+   "size": 35766,
+   "sha256": "f047ed6d2b9cf062bdf7faa39c7d4b2b4e424cfec762a90622664feddf0d42ad",
+   "git_blob": "d011ee55d42769bb49454006b3840b796633446b",
+   "aliases": [
+    "m-endorphin-phase3/playable/index.html"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/playable3d/index.html",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/playable3d/index.html",
+   "size": 44994,
+   "sha256": "1f2d7a730ec95d1372936c5d2b8b89958968a31a9e6f66dd1f84abe8c1aa1979",
+   "git_blob": "11debd47e04ccd9df32daec021a0f11c2487a902",
+   "aliases": [
+    "m-endorphin-phase3/playable3d/index.html"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/playable3d/README.md",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/playable3d/README.md",
+   "size": 2699,
+   "sha256": "291ed9d3d24985f1e2b0c6348ee09abd96fde2122952dd808cbd14ea63441423",
+   "git_blob": "9b3d84729fc6271c4b5eeb59c49feaf3c0d00a1d",
+   "aliases": [
+    "m-endorphin-phase3/playable3d/README.md"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/playable3d/proof/capture-log.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/playable3d/proof/capture-log.json",
+   "size": 11111,
+   "sha256": "b23b1f39e0408fce223478dfbd1e8929f7b3e470ce0cf9fd7911a0117f3b8e9d",
+   "git_blob": "415df554447d190b3545ea944499886c15d24a66",
+   "aliases": [
+    "m-endorphin-phase3/playable3d/proof/capture-log.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase3/playable3d/scripts/capture.mjs",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase3/playable3d/scripts/capture.mjs",
+   "size": 2144,
+   "sha256": "14de0d932d8b8803254e40fbb62d3cc181b42d549d8955e548e2c45fb3a2b009",
+   "git_blob": "4e4f2d7dcb6a33fbb1dbc18d6bb7895b353971cb",
+   "aliases": [
+    "m-endorphin-phase3/playable3d/scripts/capture.mjs"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/physics/index.html",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/physics/index.html",
+   "size": 63550,
+   "sha256": "6c394735f810d3de4e6b890719ffd00239bcd82d60ab43a884ec26b96b923879",
+   "git_blob": "400e9d32220ba050f2658a47eac760deca7a0bdb",
+   "aliases": [
+    "m-endorphin-phase4/physics/index.html"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/rope-setups/guides/rope_guides.js",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/rope-setups/guides/rope_guides.js",
+   "size": 504492,
+   "sha256": "118c5a9bf12cc09be8e143cff6345d45a4d85d9a55400c2274d71119aea7d73f",
+   "git_blob": "54f07ee61ea7a301fc27dd07166259b9d383f4e2",
+   "aliases": [
+    "m-endorphin-phase4/rope-setups/guides/rope_guides.js"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/local_clips_index.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/local_clips_index.json",
+   "size": 809676,
+   "sha256": "1e6067e28e111bc7d903904bbfa20e3324fce930f5a601cc442402fc33219cc3",
+   "git_blob": "b7953c8a2687184656f7b3bafb18a0a91acdafa6",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/local_clips_index.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides_wave1.js",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides_wave1.js",
+   "size": 2444443,
+   "sha256": "b8a7ac2b4df845032bff2ecf5f0ba85c6a25b40b24f7529e40df37dea79d9d20",
+   "git_blob": "5188d9b2c892c194153385019da87c18f949d948",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides_wave1.js"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_big_boot_motion42569_big-boot-10_176f_26B5202E-C6422827.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_big_boot_motion42569_big-boot-10_176f_26B5202E-C6422827.json",
+   "size": 42851,
+   "sha256": "f0ecddfb2a127e06e059abb8b7785b3a69076679f0afecb4ae414ad28044e454",
+   "git_blob": "231f910e7cc2a7ef69d4343cee379bd5291f1246",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_big_boot_motion42569_big-boot-10_176f_26B5202E-C6422827.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_big_boot_motion42597_big-boot-12_156f_C79B14F2-FD4E1CD9.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_big_boot_motion42597_big-boot-12_156f_C79B14F2-FD4E1CD9.json",
+   "size": 38915,
+   "sha256": "19b2980ed4b86c54f628db5b8fea30e3749d8c0e4b9421fcac5b5621407ae882",
+   "git_blob": "2fcc9725e4fd928b117be9906b15320adfbfd0f2",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_big_boot_motion42597_big-boot-12_156f_C79B14F2-FD4E1CD9.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_clothesline_motion42556_clothesline-14_166f_64EC6B67-1A77237F.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_clothesline_motion42556_clothesline-14_166f_64EC6B67-1A77237F.json",
+   "size": 41247,
+   "sha256": "3cd1e53adcd205ee81bec38cfec5f9da3780dc901a8e3b499e99d904ea8e7a61",
+   "git_blob": "a9aacf72b4f5da4c556b2bf3bf3187803517534c",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_clothesline_motion42556_clothesline-14_166f_64EC6B67-1A77237F.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_clothesline_motion42610_clothesline-12_191f_78223E70_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_clothesline_motion42610_clothesline-12_191f_78223E70_single.json",
+   "size": 24107,
+   "sha256": "be524280293ed18e42013b76f69be2a9d2b65bd05666586e75b0a23124f8c0cb",
+   "git_blob": "02784ab099b782969aeb42d8dd3d8dbc8604ce4b",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_clothesline_motion42610_clothesline-12_191f_78223E70_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_clothesline_motion4759_reach---left-arm-clothesline-2_136f_9DEF7659_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_clothesline_motion4759_reach---left-arm-clothesline-2_136f_9DEF7659_single.json",
+   "size": 17572,
+   "sha256": "6a9639e44e752cb8ffd04cb91f9d7407f8f5ef3472528da27b5a6a0abb1d2b3a",
+   "git_blob": "40eb4ff3575c81e623ca9507832c276720c1adbb",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_clothesline_motion4759_reach---left-arm-clothesline-2_136f_9DEF7659_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_clothesline_motion50469_short-arm-clothesline-1_221f_6CB53227_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_clothesline_motion50469_short-arm-clothesline-1_221f_6CB53227_single.json",
+   "size": 27603,
+   "sha256": "d99b659fbbc59d8f3c7cf795c6aa0ca8b9bf0d8af0a093693ac6a1c71b6bbba3",
+   "git_blob": "f706a4a14da098edad18a7392d85ba4335950ded",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_clothesline_motion50469_short-arm-clothesline-1_221f_6CB53227_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_clothesline_motion50723_triple-clotheslines_527f_2F14D2D6-64C0EEBE.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_clothesline_motion50723_triple-clotheslines_527f_2F14D2D6-64C0EEBE.json",
+   "size": 127551,
+   "sha256": "f457cd1bea3ef134d0fa6aae960641fa12dc02657b0431e7a1ee3fcac6f0b828",
+   "git_blob": "b3237407e88ff1bd419d47e38c530513faea257b",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_clothesline_motion50723_triple-clotheslines_527f_2F14D2D6-64C0EEBE.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion100_waist-lock-grab---lockup--2k22_101f_7050E259-CFE99151.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion100_waist-lock-grab---lockup--2k22_101f_7050E259-CFE99151.json",
+   "size": 25765,
+   "sha256": "c9db412a2ca252cb356608008e6aef869f7ecad6c905a5b10e5e40d0fb4728d3",
+   "git_blob": "e8597839cd27ef7b419ec203801602aff71cf5e1",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion100_waist-lock-grab---lockup--2k22_101f_7050E259-CFE99151.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion100_waist-lock-grab---lockup--2k22_121f_80B93559-E20BF651.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion100_waist-lock-grab---lockup--2k22_121f_80B93559-E20BF651.json",
+   "size": 31232,
+   "sha256": "7dd18e73c975b5d7a75766668d61307d49f3faf1985d1601c6a8008ca88db7e7",
+   "git_blob": "4feafc8fdb883c9733a71a9d25be5d2a7d12c334",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion100_waist-lock-grab---lockup--2k22_121f_80B93559-E20BF651.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion102_motion-102_72f_1EB3574C_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion102_motion-102_72f_1EB3574C_single.json",
+   "size": 9642,
+   "sha256": "b71ff920c44ad136b97d3b07cf2d6edf3bb35c869904f746ac1d64cb9fd75224",
+   "git_blob": "8b3b5b437585fa202578d41b1fffb3750d16d69f",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion102_motion-102_72f_1EB3574C_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion102_motion-102_82f_1EB3544C_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion102_motion-102_82f_1EB3544C_single.json",
+   "size": 11132,
+   "sha256": "08b7c726f775eb1c348869042c75dd3a0cf8320c2356b5660f7768210a79c349",
+   "git_blob": "dc68aa9f2b46934903716aae1608d0ebc5a2f4b0",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion102_motion-102_82f_1EB3544C_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion170_motion-170_151f_19A851BD_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion170_motion-170_151f_19A851BD_single.json",
+   "size": 19051,
+   "sha256": "8c75902b9775e30da3b9128bc1623d860a465d386ef70738074f1b4d2f3405ac",
+   "git_blob": "e52b872bb983492a9e4489d4e3c925777f9e1b2d",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion170_motion-170_151f_19A851BD_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion170_motion-170_181f_19A4E6BD_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion170_motion-170_181f_19A4E6BD_single.json",
+   "size": 22448,
+   "sha256": "d7034741969e2887aecf19ec68690172644a20ddfc62418829b90e7da7c84cc4",
+   "git_blob": "b3cfd6d0c71fd85879012f5470e60dc21669f188",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion170_motion-170_181f_19A4E6BD_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion191_motion-191_124f_04667E60_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion191_motion-191_124f_04667E60_single.json",
+   "size": 16095,
+   "sha256": "5b53d472febab4270d59e21633da3de49b1c543400333b31e9719a8ef288553e",
+   "git_blob": "c2209ab0c1867d19b682a1cea70e676a15b8f000",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion191_motion-191_124f_04667E60_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion191_motion-191_178f_04667D60_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion191_motion-191_178f_04667D60_single.json",
+   "size": 22724,
+   "sha256": "8ea4cf9c2577907e11993dd8f29bb88f64730cf4c9f46e20af2c06032d2128f4",
+   "git_blob": "09a4954bd66a580b29ed09412a71cf768f4a2548",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion191_motion-191_178f_04667D60_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion220_tbd_139f_05F324BC_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion220_tbd_139f_05F324BC_single.json",
+   "size": 17841,
+   "sha256": "608bd8a184d8b287d3af3c42a268a2f3b1c17808ecfa6c3535922b6fa1d7dc9a",
+   "git_blob": "1ff70ce215d7243245a6bf7df40eb628a9472ca6",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion220_tbd_139f_05F324BC_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion220_tbd_82f_05F321BC_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion220_tbd_82f_05F321BC_single.json",
+   "size": 11286,
+   "sha256": "28fa009358c5c37b21b769af92a286a67ba14f28b93d73a4ec530459f286ee4e",
+   "git_blob": "88be0cce1a28ef7236a6d1da1d23cc97a4662e69",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_grapple_lockup_motion220_tbd_82f_05F321BC_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_grapple_throw_motion50024_scoop-slam-7_276f_D97DBDBF-CEC1F9A5.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_grapple_throw_motion50024_scoop-slam-7_276f_D97DBDBF-CEC1F9A5.json",
+   "size": 66471,
+   "sha256": "df1ac71f5d22fe81a5a100f2b6b811be3965f93ce05d38edca6a6363b2cefed7",
+   "git_blob": "7db1582826b81e39ed413e46d255382b0a16a857",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_grapple_throw_motion50024_scoop-slam-7_276f_D97DBDBF-CEC1F9A5.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_grapple_throw_motion50254_hip-toss-1_156f_6A0FAF0D-C9A86305.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_grapple_throw_motion50254_hip-toss-1_156f_6A0FAF0D-C9A86305.json",
+   "size": 39407,
+   "sha256": "40c6b48d8098a936e004fbbfa7feb308aaef60ff3962b195b8ecf8c4ec89302e",
+   "git_blob": "3dfdd2a431eb3acb379ef1b9295d36b68ef6948e",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_grapple_throw_motion50254_hip-toss-1_156f_6A0FAF0D-C9A86305.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_grapple_throw_motion50501_suplex-1_104f_4156E6C7-A0B91ABF.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_grapple_throw_motion50501_suplex-1_104f_4156E6C7-A0B91ABF.json",
+   "size": 26386,
+   "sha256": "5321241b05c1ef7e0edfd28e7d16ea59987dead290599710f6b2ec8111ed1b4e",
+   "git_blob": "8c1a507b3b2ff4b1284be6d733751a889bb67c76",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_grapple_throw_motion50501_suplex-1_104f_4156E6C7-A0B91ABF.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_grapple_throw_motion50501_suplex-1_401f_A0D48ABF-413BD6C7.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_grapple_throw_motion50501_suplex-1_401f_A0D48ABF-413BD6C7.json",
+   "size": 96926,
+   "sha256": "f9fb8176f125dbb0f0bc15f2c3bb4a7a882460e9ebd8d343f9678106c921f1e6",
+   "git_blob": "91b6b6cb7424423683fee1906cd839b6aba74d2b",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_grapple_throw_motion50501_suplex-1_401f_A0D48ABF-413BD6C7.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_lariat_motion42670_running-lariat_230f_3B39B104-9BAD290A.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_lariat_motion42670_running-lariat_230f_3B39B104-9BAD290A.json",
+   "size": 57326,
+   "sha256": "6db454cdedee2dfc220895067228cdc92339de044d0a740336a7d9fa0e0ba8f7",
+   "git_blob": "bc7f49fc300ed2a5e503dd029ca024900751e7eb",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_lariat_motion42670_running-lariat_230f_3B39B104-9BAD290A.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_lariat_motion4660_reach---leg-lariat_117f_290EC203_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_lariat_motion4660_reach---leg-lariat_117f_290EC203_single.json",
+   "size": 14919,
+   "sha256": "6b0cfb066a4a7333353cd2ea163186872bba8bd70ad68b3c32b204a0ab4cd0aa",
+   "git_blob": "f013c942295fd9d85f00bc7c5bac6761189f4592",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_lariat_motion4660_reach---leg-lariat_117f_290EC203_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_lariat_motion50451_seven-star-lariat-1-2_122f_7292019E-A6C19D85.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_lariat_motion50451_seven-star-lariat-1-2_122f_7292019E-A6C19D85.json",
+   "size": 31839,
+   "sha256": "35ed569e2a96300f0a8530b814ccdf5c56e3ab68ac1f6f34335b7f2b5099eb1e",
+   "git_blob": "863895fce03ce0083ad75617858ab96fdf73de91",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_lariat_motion50451_seven-star-lariat-1-2_122f_7292019E-A6C19D85.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_lariat_motion50451_seven-star-lariat-1-2_340f_7276F19E-A6DC8D85.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_lariat_motion50451_seven-star-lariat-1-2_340f_7276F19E-A6DC8D85.json",
+   "size": 82891,
+   "sha256": "ac3cccea9d3e132cc240d31936dad55aa1eb3044c509a738af1703fa6ca7b2a5",
+   "git_blob": "b84dc3c7ea797b8c7d45a342768ed59a1d310c80",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_lariat_motion50451_seven-star-lariat-1-2_340f_7276F19E-A6DC8D85.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_lariat_motion50577_short-arm-lariat-2_321f_8F69C829-5B042C42.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_lariat_motion50577_short-arm-lariat-2_321f_8F69C829-5B042C42.json",
+   "size": 78375,
+   "sha256": "c6d4bdc58fc4ef31f08b4373f1794943788b9f6b668129efbefe4f64f8bedb57",
+   "git_blob": "6ff22cbfc7dc070f8853f48c25bc7c01a41b69fc",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_lariat_motion50577_short-arm-lariat-2_321f_8F69C829-5B042C42.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion103_motion-103_225f_9DCFBEA9_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_movement_motion103_motion-103_225f_9DCFBEA9_single.json",
+   "size": 27780,
+   "sha256": "ab1adff704777b876ab087331fbc68496fd9ee5ff23459788850c67f91efcaa7",
+   "git_blob": "f9a72f732449b2fc94aeea4503c7643ead91813c",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion103_motion-103_225f_9DCFBEA9_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion141_non-move-motion-141_42f_1292C088_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_movement_motion141_non-move-motion-141_42f_1292C088_single.json",
+   "size": 6382,
+   "sha256": "45ae10cb4fb6d3b5bd5a89c635a28de76eb2088640dfb04fcc69290878daddb7",
+   "git_blob": "0ebe35b1dd13c2f9cbf3333689306af4ad73ee0b",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion141_non-move-motion-141_42f_1292C088_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion141_non-move-motion-141_45f_1292BE88_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_movement_motion141_non-move-motion-141_45f_1292BE88_single.json",
+   "size": 6305,
+   "sha256": "ec6b8dca5f3b1d567047a0c0b4c0effce7742d6ae8bf6bddc7f3ceb370a416b6",
+   "git_blob": "f3f53094d42c0f8d21ae4a47bab8fc58e95f7f0c",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion141_non-move-motion-141_45f_1292BE88_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion141_non-move-motion-141_54f_1292BD88_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_movement_motion141_non-move-motion-141_54f_1292BD88_single.json",
+   "size": 7849,
+   "sha256": "3d1996ff61e5565e6816d6833e5e63222e7eaab3013d4a864396e85aae2c7c01",
+   "git_blob": "9a25f08c473fe4bba32ea5e2759ff1282db4e50e",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion141_non-move-motion-141_54f_1292BD88_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion141_non-move-motion-141_86f_12A3BF88_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_movement_motion141_non-move-motion-141_86f_12A3BF88_single.json",
+   "size": 11544,
+   "sha256": "cdd38fd73fa686d2bf5608b7e479d898261649fcd0e5a0470a5e056f876acac6",
+   "git_blob": "d8bfa01c56474fefdf33710a5da8c95d0b43b671",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion141_non-move-motion-141_86f_12A3BF88_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion141_non-move-motion-141_88f_12A3BE88_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_movement_motion141_non-move-motion-141_88f_12A3BE88_single.json",
+   "size": 11574,
+   "sha256": "b17e6db1b1cf892bf754d7b83869a8ae67e94751be5b735139926b5668b70e32",
+   "git_blob": "63ec47513b53be6b82ce75198157773ea94ab693",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion141_non-move-motion-141_88f_12A3BE88_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion153_non-move-motion-153_79f_80269246_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_movement_motion153_non-move-motion-153_79f_80269246_single.json",
+   "size": 10683,
+   "sha256": "48e2e7945fd0ad828fddbe397bdabf9f58f60b1a17d03e17faed9b9ffc22a711",
+   "git_blob": "64e89871e9daa117d7e8427b0e40aeb4e764a905",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion153_non-move-motion-153_79f_80269246_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion177_motion-177_25f_996E43A2_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_movement_motion177_motion-177_25f_996E43A2_single.json",
+   "size": 3918,
+   "sha256": "9472b205787f3da13c6fdc5e8b872a7fc1b11ff5f14d53b3cd92c1bb76e76845",
+   "git_blob": "6fffa53ba8e31760a8bb01444502815d2dc997c7",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion177_motion-177_25f_996E43A2_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion177_motion-177_61f_99714EA2_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_movement_motion177_motion-177_61f_99714EA2_single.json",
+   "size": 8161,
+   "sha256": "0b72fc4c909e6dbf6bb0f6c5df7773a80abfed67ccf94825e395c2e4a3fcf30f",
+   "git_blob": "78fbdd05c60639574b99c1824a722b5d7c0fb033",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion177_motion-177_61f_99714EA2_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion177_motion-177_61f_99714FA2_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_movement_motion177_motion-177_61f_99714FA2_single.json",
+   "size": 8194,
+   "sha256": "ec9361d5dd2c595be4c2055f8a979f351995de662b50e8f51b5e167e0078b230",
+   "git_blob": "7afd49b8b5eee9085ec2e55a19bb03bab1ea9ee9",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion177_motion-177_61f_99714FA2_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion218_motion-218_232f_AB0BA9D7_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_movement_motion218_motion-218_232f_AB0BA9D7_single.json",
+   "size": 29613,
+   "sha256": "46892ed9c7ba929b9e91b6b51a95c1427ed50e31fd76e04a8e6cf3083eed3c60",
+   "git_blob": "b404089184b0514d65e7193dae3001a56d79dcb2",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion218_motion-218_232f_AB0BA9D7_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion219_motion-219_112f_63EB12DB_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_movement_motion219_motion-219_112f_63EB12DB_single.json",
+   "size": 14443,
+   "sha256": "87dc83b0f0957152fe88313fba1aa4ea5e4519036c236357ad1bf93af0fd3f31",
+   "git_blob": "9dc2de6617897a88779260b6e710f5d088c45fc0",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion219_motion-219_112f_63EB12DB_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion50_non-move-motion-50_120f_5650F2D5_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_movement_motion50_non-move-motion-50_120f_5650F2D5_single.json",
+   "size": 15680,
+   "sha256": "4a3bc63c00cbd55840c4b593f4e4e8ad769385e2918f45b76da09b5a8f32a63f",
+   "git_blob": "2ee64242093ed0698ed6b48f51fd7b0a87463786",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion50_non-move-motion-50_120f_5650F2D5_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion50_non-move-motion-50_38f_5650EBD5_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_movement_motion50_non-move-motion-50_38f_5650EBD5_single.json",
+   "size": 5948,
+   "sha256": "76ac44b9522311dea397d26305282a5aac29aec42bc1db6951f42e3b42603f22",
+   "git_blob": "7db9326b7252058df5b061d058250ce9384ebac7",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion50_non-move-motion-50_38f_5650EBD5_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion50_non-move-motion-50_59f_5650ECD5_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_movement_motion50_non-move-motion-50_59f_5650ECD5_single.json",
+   "size": 8376,
+   "sha256": "f8b06a974f495dce9bc9f9878fd4897c9760cbea985437a589e5f1d2338e2488",
+   "git_blob": "acc784a04ac10e77b6e66b1c751e3686ed62b5c6",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion50_non-move-motion-50_59f_5650ECD5_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion62_non-move-motion-62_100f_E3BE1916_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_movement_motion62_non-move-motion-62_100f_E3BE1916_single.json",
+   "size": 13187,
+   "sha256": "bafc552d35b0ebd07a343a853c0132ffce231d4a796fecb10125153998a5999d",
+   "git_blob": "5a83c78f3f9266f10713c579f4518eeb4c2e99a6",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion62_non-move-motion-62_100f_E3BE1916_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion62_non-move-motion-62_125f_E3BE1816_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_movement_motion62_non-move-motion-62_125f_E3BE1816_single.json",
+   "size": 16317,
+   "sha256": "1d9b45954abd13bba941c368bb79c5b372d4aeb972fcd5de349517443a8a326f",
+   "git_blob": "37cba46443c2096ee4c92792b58c9ae7dfbc8364",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion62_non-move-motion-62_125f_E3BE1816_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion62_non-move-motion-62_85f_E3BE1616_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_movement_motion62_non-move-motion-62_85f_E3BE1616_single.json",
+   "size": 11249,
+   "sha256": "b60d6eccd48c75c969969b423d088fceb5b573f65b8e09cf9f5ae25fe4a0a88b",
+   "git_blob": "0ff141141597bddc9abd9e1d97954ba46b0f9dbc",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion62_non-move-motion-62_85f_E3BE1616_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion63_non-move-motion-63_204f_13811127_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_movement_motion63_non-move-motion-63_204f_13811127_single.json",
+   "size": 26186,
+   "sha256": "bc6d1dd29052e5e7b9115245446a80c2ee85cfa028223f52333144f2849dee3b",
+   "git_blob": "a3e4b91b632feee57296751055e32141f33239e9",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion63_non-move-motion-63_204f_13811127_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion63_non-move-motion-63_204f_13811427_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_movement_motion63_non-move-motion-63_204f_13811427_single.json",
+   "size": 26187,
+   "sha256": "e51c06b8cfe278dc0ad48db6c4e8e399fe4d7b4270d355fcff3782c06ec0ec3a",
+   "git_blob": "e39eeb958fefce489eb6e3b80c18585bb759f54b",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion63_non-move-motion-63_204f_13811427_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion63_non-move-motion-63_304f_13811027_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_movement_motion63_non-move-motion-63_304f_13811027_single.json",
+   "size": 38432,
+   "sha256": "3725da1ff6f634ce2dcc1c1ba8d2da9ce9a665d41136128cff5b7eb84be10d58",
+   "git_blob": "919368e53674db37105a69ef9870dcb10fcfeea3",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion63_non-move-motion-63_304f_13811027_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion68_non-move-motion-68_47f_36EE57BE_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_movement_motion68_non-move-motion-68_47f_36EE57BE_single.json",
+   "size": 6884,
+   "sha256": "b70f4b813e1b26cb2df58a4e91e09bb1e97d9d6bfc0914649df1eb8e1f2119e7",
+   "git_blob": "d4f63e978366fed39e2ecec2468b05fc1072c4ca",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion68_non-move-motion-68_47f_36EE57BE_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion68_non-move-motion-68_47f_36EE58BE_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_movement_motion68_non-move-motion-68_47f_36EE58BE_single.json",
+   "size": 6885,
+   "sha256": "df498b7a17139379ac32068d3f08eab4258577df5b28be36e41a89d4f25f6bd0",
+   "git_blob": "a1a2c22e60e3b2df21727d541a80a04b9c949d6c",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_movement_motion68_non-move-motion-68_47f_36EE58BE_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_reversal_motion135_grab-reversal---rope-stunned_386f_65F7CA89-C5F7B690.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_reversal_motion135_grab-reversal---rope-stunned_386f_65F7CA89-C5F7B690.json",
+   "size": 95539,
+   "sha256": "5fa7f40ad652e743f7878b6ce66c0597daaf66e51c32669684c2b18d6f3d32ae",
+   "git_blob": "84155729f678956804cc484215c35dea68196353",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_reversal_motion135_grab-reversal---rope-stunned_386f_65F7CA89-C5F7B690.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_reversal_motion18164_reversal---bro-ton_356f_78B1E911-2CF62129.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_reversal_motion18164_reversal---bro-ton_356f_78B1E911-2CF62129.json",
+   "size": 85581,
+   "sha256": "a902a3628d74165d81a8c202675101de86d2d2e9a870c63efcbe10eb810e8e48",
+   "git_blob": "cb79429a2b14dbb23b42bd0caa368ecbe606698c",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_reversal_motion18164_reversal---bro-ton_356f_78B1E911-2CF62129.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_reversal_motion40_reversal---punch---trent-seven_184f_5D8F5546-5D8F5346.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_reversal_motion40_reversal---punch---trent-seven_184f_5D8F5546-5D8F5346.json",
+   "size": 46672,
+   "sha256": "f65a930f05e3acec1ae067eb8433b65e05eb0581de64f146615ec5e503fa2fd4",
+   "git_blob": "b4611c380ecf5bb5b57d7f7bf058ea7341e3ed81",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_reversal_motion40_reversal---punch---trent-seven_184f_5D8F5546-5D8F5346.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_reversal_motion40_reversal---punch---trent-seven_221f_5D8F5946-A868D23D.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_reversal_motion40_reversal---punch---trent-seven_221f_5D8F5946-A868D23D.json",
+   "size": 55439,
+   "sha256": "acf531dcc78d88eef93f2ba7c6d450b39d0f11db38157ea769989f15cf5ec22c",
+   "git_blob": "a53effe31f3739d6fa48bff96aee6618f1bd939b",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_reversal_motion40_reversal---punch---trent-seven_221f_5D8F5946-A868D23D.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_reversal_motion41_reversal---venom-strike---left_269f_8FF43541-451E414A.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_reversal_motion41_reversal---venom-strike---left_269f_8FF43541-451E414A.json",
+   "size": 66026,
+   "sha256": "97c63bf40d95e995f9b8eb1b478ed37342f61027e61c62db307ac852c13da847",
+   "git_blob": "8c89cd143b02b607a1cd6cc2d4b78dae843004a0",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_reversal_motion41_reversal---venom-strike---left_269f_8FF43541-451E414A.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_reversal_motion42555_reversal---running-knee-lift-4_226f_3FACEDF6-F47165FF.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_reversal_motion42555_reversal---running-knee-lift-4_226f_3FACEDF6-F47165FF.json",
+   "size": 54814,
+   "sha256": "6e4128c70b1a2eedb90166cb549c08c9bb292ec0c32c428f30d68f28a2be3e39",
+   "git_blob": "0225708ad8364f56505d72220bb61327f69026e6",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_reversal_motion42555_reversal---running-knee-lift-4_226f_3FACEDF6-F47165FF.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_reversal_motion42592_reversal---shotgun-dropkick_348f_3658E176_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_reversal_motion42592_reversal---shotgun-dropkick_348f_3658E176_single.json",
+   "size": 43046,
+   "sha256": "496491659565e61b21abf7525ddb59d10345d56bee4a386f0a8344cf7970394b",
+   "git_blob": "5867cbf6173d4b10b82eadcc5eec7f92db42fe4b",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_reversal_motion42592_reversal---shotgun-dropkick_348f_3658E176_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_reversal_motion4832_reach-reversal_245f_2D036314_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_reversal_motion4832_reach-reversal_245f_2D036314_single.json",
+   "size": 31159,
+   "sha256": "bb52f06a1315eb7a9f86b55e8f372cd1fe656d6e090870eb0e752111200d3dab",
+   "git_blob": "2c3be586898ba8993f95a434d9d4ff3ea49757ac",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_reversal_motion4832_reach-reversal_245f_2D036314_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_reversal_motion938_spear-opp-on-apron_259f_AF7622E5-4F392CDE.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_reversal_motion938_spear-opp-on-apron_259f_AF7622E5-4F392CDE.json",
+   "size": 62648,
+   "sha256": "c5703e6e53be71d6f17459a3849fb5f68e76d7305c63fff34ba79fe4980e3352",
+   "git_blob": "12c7534db075b3f4a350dbb5f6f7db94974ea837",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_reversal_motion938_spear-opp-on-apron_259f_AF7622E5-4F392CDE.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_spear_motion1284_spear-vs-double-stacked-opp-in-corner_198f_A455A245-BB329E55.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_spear_motion1284_spear-vs-double-stacked-opp-in-corner_198f_A455A245-BB329E55.json",
+   "size": 48940,
+   "sha256": "37bf03db258bc3507c373a13431abde2d4e548c557c75e6805a96774876e09db",
+   "git_blob": "10bff407cc6ef680787a6838c3b65e970798efad",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_spear_motion1284_spear-vs-double-stacked-opp-in-corner_198f_A455A245-BB329E55.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_spear_motion1284_spear-vs-double-stacked-opp-in-corner_286f_A455A145-BB329D55.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_spear_motion1284_spear-vs-double-stacked-opp-in-corner_286f_A455A145-BB329D55.json",
+   "size": 68886,
+   "sha256": "3de69f5dd6802875a31d3455c7d191732d22d43af152234925b8d84c1c265378",
+   "git_blob": "f531d50f57db64b92ed1fbacbd407634d396ef1c",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_spear_motion1284_spear-vs-double-stacked-opp-in-corner_286f_A455A145-BB329D55.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_spear_motion42552_spear-11_239f_6C613A25-7715F240.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_spear_motion42552_spear-11_239f_6C613A25-7715F240.json",
+   "size": 57576,
+   "sha256": "6c792b3c01d22f54d6271343bb411b817e2ab9fe459dc644b89354c3b257e1f2",
+   "git_blob": "649aa5024611d44e930a5d454c02b9a86c2797ad",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_spear_motion42552_spear-11_239f_6C613A25-7715F240.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_spear_motion42578_spear-6_266f_B6C9689C_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_spear_motion42578_spear-6_266f_B6C9689C_single.json",
+   "size": 32980,
+   "sha256": "7a52e97c6c90b4afd725b5dbdf3a3477c0ff46ede65c94ac4c8237d1debbc123",
+   "git_blob": "0c6579249d36de085c475527cba3b6c1cbfbb690",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_spear_motion42578_spear-6_266f_B6C9689C_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_spear_motion42591_spear-8_184f_64856C1D_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_spear_motion42591_spear-8_184f_64856C1D_single.json",
+   "size": 23611,
+   "sha256": "99aa416c7c2a2b2d7fe597f04d66ae7aa04a38f0777693d7bf72b6d8abaf2e93",
+   "git_blob": "8746ec1260143edb29f27fdf55819f52dcc65dee",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_spear_motion42591_spear-8_184f_64856C1D_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_spear_motion42635_spear-18_96f_0CC9CB28-6CFFD72F.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_spear_motion42635_spear-18_96f_0CC9CB28-6CFFD72F.json",
+   "size": 24910,
+   "sha256": "6e66f9af2bdfdc97ed6700477d66aa227a29e7a6721341e6713fcea185b58e02",
+   "git_blob": "9a795ae3aad77c706fb9881899a10759537a5569",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_spear_motion42635_spear-18_96f_0CC9CB28-6CFFD72F.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_spear_motion54_running-forearm-vs-apron_311f_FB7035FF_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_spear_motion54_running-forearm-vs-apron_311f_FB7035FF_single.json",
+   "size": 37643,
+   "sha256": "5c57885989a8a67a5c1e87b6b137707dc4fa06d1902f92f3825f4ea038bbe26e",
+   "git_blob": "ce72b98d783ac66e50984121c125f1c5369681a9",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_spear_motion54_running-forearm-vs-apron_311f_FB7035FF_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_spear_motion938_spear-opp-on-apron_265f_4F392BDE-AF7623E5.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_spear_motion938_spear-opp-on-apron_265f_4F392BDE-AF7623E5.json",
+   "size": 64747,
+   "sha256": "dde594103105cee86799e3e0612baaf67825e0b9666818b5798b7ba97c14eb0d",
+   "git_blob": "8bb737d987c1c730d146b860e4eb0ec374536610",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_spear_motion938_spear-opp-on-apron_265f_4F392BDE-AF7623E5.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_spear_motion938_spear-opp-on-apron_266f_AF8E2DE5-4F2141DE.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_spear_motion938_spear-opp-on-apron_266f_AF8E2DE5-4F2141DE.json",
+   "size": 64850,
+   "sha256": "59f8a38b09c8daafac35a00964d9661ca82d6ddccd208f04dc6d8648cad7f5fa",
+   "git_blob": "3fa6d18140cc35b9354fc530a1a7eaccc7483788",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_spear_motion938_spear-opp-on-apron_266f_AF8E2DE5-4F2141DE.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_strike_motion42583_running-forearm-smash-3_158f_BB695FE7-5BD737F0.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_strike_motion42583_running-forearm-smash-3_158f_BB695FE7-5BD737F0.json",
+   "size": 40242,
+   "sha256": "d56dbb64bc175bdf7a9daff4cc0d17fe2dda987870d289b1b20a34a5d83706df",
+   "git_blob": "154f2be94fda933a175f3c6406e9188384f29511",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_strike_motion42583_running-forearm-smash-3_158f_BB695FE7-5BD737F0.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_strike_motion42590_rebound-elbow-strike-3_185f_3312F90C-7E4E8103.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_strike_motion42590_rebound-elbow-strike-3_185f_3312F90C-7E4E8103.json",
+   "size": 46456,
+   "sha256": "7312b51e88e2fcbaf998f0c8ed5ae003a4a5c7b4c7643754dc123e96d64d543a",
+   "git_blob": "84e3564a9023c97a6ea6c9a29dd42ea42618872f",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_strike_motion42590_rebound-elbow-strike-3_185f_3312F90C-7E4E8103.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_strike_motion4794_reach---double-chop_259f_2B43F430_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_strike_motion4794_reach---double-chop_259f_2B43F430_single.json",
+   "size": 32569,
+   "sha256": "c014ed11de96f38eb319457fd21f53feebaaf6cb458a3fa149c21641eea9636d",
+   "git_blob": "19ab0ba0f53a12b0bae52be838494ccc5424e8f4",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_strike_motion4794_reach---double-chop_259f_2B43F430_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_strike_motion4808_reach---right-forearm-2_199f_ACBE8F16_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_strike_motion4808_reach---right-forearm-2_199f_ACBE8F16_single.json",
+   "size": 25138,
+   "sha256": "e66dcb91d2e4887666fb954dfd7758b924808b3e105688dd4632ce88d1efaf54",
+   "git_blob": "74c0eb0b43215a868416e47bf8fc58eeb1c87a14",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_strike_motion4808_reach---right-forearm-2_199f_ACBE8F16_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/guides/guide_strike_motion4812_reach---left-forearm_66f_6528445F_single.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/guides/guide_strike_motion4812_reach---left-forearm_66f_6528445F_single.json",
+   "size": 9178,
+   "sha256": "d269ea4f895d9563cc4b659d362b70f9d7938c4fe7220b9e6ee24644168e5a05",
+   "git_blob": "781a0f9ede022937be7813b7bbabfea756d74705",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/guides/guide_strike_motion4812_reach---left-forearm_66f_6528445F_single.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/scripts/extract_wave1.py",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/scripts/extract_wave1.py",
+   "size": 14165,
+   "sha256": "ca1aee081b8f5fa313853bceb3574662855cf4785dacb8d8e0c22b286aaba5c3",
+   "git_blob": "4987e4fe0b46d93e653264c54d39ae8ea1f9efd7",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/scripts/extract_wave1.py"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/anim-wave1/scripts/render_proof.py",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/anim-wave1/scripts/render_proof.py",
+   "size": 4327,
+   "sha256": "e26ad9ff7b65356d516c11bad7790d561131df37db6b5e77dd6e59046da834ef",
+   "git_blob": "3d3327af3e6881af5dd462272370df7547877723",
+   "aliases": [
+    "m-endorphin-phase4/anim-wave1/scripts/render_proof.py"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/integration/patch.py",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/integration/patch.py",
+   "size": 21683,
+   "sha256": "8c30811585b59c87aae2839b1177dde880028e21182950b3cbe9aa5cfe4c2ab4",
+   "git_blob": "06f80e094ca3723ebbb78b7fbc351bed6b7d2fc9",
+   "aliases": [
+    "m-endorphin-phase4/integration/patch.py"
+   ]
+  },
+  {
+   "source": "m-endorphin-phase4/integration/smoke.mjs",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-phase4/integration/smoke.mjs",
+   "size": 1416,
+   "sha256": "6d962316bac4e1e576eb05b9cd37f104b5fa18c7693a403039e14b9d78ec9df1",
+   "git_blob": "c873b9641d3d29bb1713ec4db9e1d31d60b458c1",
+   "aliases": [
+    "m-endorphin-phase4/integration/smoke.mjs"
+   ]
+  },
+  {
+   "source": "m-endorphin-procedural-proof-dec17/render.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-procedural-proof-dec17/render.log",
+   "size": 2689,
+   "sha256": "720615eb590cd18dcb2926cdefb7ab8ced83b28a1e9fc287e0d5a29a19a037a5",
+   "git_blob": "07e22c9c90ac4c3853c12f06e608fe9210e559e8",
+   "aliases": [
+    "m-endorphin-procedural-proof-dec17/render.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-procedural-proof-dec17/AGENT_COMMS_new.md",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-procedural-proof-dec17/AGENT_COMMS_new.md",
+   "size": 40139,
+   "sha256": "cf0e883f6541431d2e971d43f8d97d9e721f4d4754a7434c7080f8c832b0b126",
+   "git_blob": "f53f4c5cd64d3104cc7e5824dad621fe6e2313c2",
+   "aliases": [
+    "m-endorphin-procedural-proof-dec17/AGENT_COMMS_new.md"
+   ]
+  },
+  {
+   "source": "m-endorphin-qualitygate-dec17/gate335.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-qualitygate-dec17/gate335.log",
+   "size": 2995,
+   "sha256": "1071161b821b98a27a9f348cfa78605795af32905d818ab8d8e21f4b9a89ef94",
+   "git_blob": "f4e3e4fecca58f7a853181086a7328976fbd8680",
+   "aliases": [
+    "m-endorphin-qualitygate-dec17/gate335.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-qualitygate-dec17/render.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-qualitygate-dec17/render.log",
+   "size": 4376,
+   "sha256": "f3d754cb5d8a3113fcbadc53f257d20bf65775e89e2cf626830980908f597b32",
+   "git_blob": "95d53dcc6ff7c58333bf059768b65818a904bf10",
+   "aliases": [
+    "m-endorphin-qualitygate-dec17/render.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-queue-guides-dec21/build_queue_guides.py",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-queue-guides-dec21/build_queue_guides.py",
+   "size": 25889,
+   "sha256": "862b17a0297836b69a82095f9bfb93c9f26cc45e47e9594e19a20e6e939c16af",
+   "git_blob": "84a59c48613d24fe554a3a1adaff045bc5b47da8",
+   "aliases": [
+    "m-endorphin-queue-guides-dec21/build_queue_guides.py"
+   ]
+  },
+  {
+   "source": "m-endorphin-queue-guides-dec21/build.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-queue-guides-dec21/build.log",
+   "size": 9864,
+   "sha256": "c7fbe6d7147de3bfb7cec2b72a0a12a7b8d5df695f2f6d7a957775efb3df9c3a",
+   "git_blob": "4827445e3b18ace94e3cf60d8c74dc694ee22ade",
+   "aliases": [
+    "m-endorphin-queue-guides-dec21/build.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-queue-guides-dec21/MANIFEST.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-queue-guides-dec21/MANIFEST.json",
+   "size": 12768,
+   "sha256": "6f8888f6c8ea93758b4ff8bd99bc599b7e133043536d5aa5b6eebff90037c54c",
+   "git_blob": "c2e59664447ae26d0985fce71de712dcb29e4cbb",
+   "aliases": [
+    "m-endorphin-queue-guides-dec21/MANIFEST.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-queue-proof-dec21/README.md",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-queue-proof-dec21/README.md",
+   "size": 5355,
+   "sha256": "2566e9e09b0a05b543c7de3ef3a36253ad3d85a383945b2bce0c1c709e109a50",
+   "git_blob": "4a5f4612a40356e07bb291ed13f0a0eb5f7b7586",
+   "aliases": [
+    "m-endorphin-queue-proof-dec21/README.md"
+   ]
+  },
+  {
+   "source": "m-endorphin-queue-proof-dec21/MANIFEST.sha256",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-queue-proof-dec21/MANIFEST.sha256",
+   "size": 1988,
+   "sha256": "87712f3b2491e56279a219be1f1d84a6eb65c327a78d69cbb46f898675a0da2f",
+   "git_blob": "9cdca20d8f0f273d2b76ca53d510487d61722931",
+   "aliases": [
+    "m-endorphin-queue-proof-dec21/MANIFEST.sha256"
+   ]
+  },
+  {
+   "source": "m-endorphin-queue-proof-dec21/queue53-guides/motion_33902_010_2C1D15CA_E14E0DD3.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-queue-proof-dec21/queue53-guides/motion_33902_010_2C1D15CA_E14E0DD3.json",
+   "size": 81384,
+   "sha256": "53417a5703063cce468f797c528b6c824561acff187bc4e4d061063741559e28",
+   "git_blob": "c479b0b8d6389e81b4479adf63ea448c42435530",
+   "aliases": [
+    "m-endorphin-queue-proof-dec21/queue53-guides/motion_33902_010_2C1D15CA_E14E0DD3.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-queue-proof-dec21/queue53-guides/motion_33965_010_B18F3489_1120DC81.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-queue-proof-dec21/queue53-guides/motion_33965_010_B18F3489_1120DC81.json",
+   "size": 169435,
+   "sha256": "47a5146f606b5a2ce08b44d7c43dbbfaffa032f297dbb43bd362d1465552f1a1",
+   "git_blob": "a788da85c601ef8a7b6860d9aa3dc2566ecf0e77",
+   "aliases": [
+    "m-endorphin-queue-proof-dec21/queue53-guides/motion_33965_010_B18F3489_1120DC81.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-queue-proof-dec21/queue53-guides/motion_22602_060_2031660B_6B14F202.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-queue-proof-dec21/queue53-guides/motion_22602_060_2031660B_6B14F202.json",
+   "size": 517959,
+   "sha256": "5d301b546bdb912e8395f040c24fc37b179041dfc229916abf35e719b93b7907",
+   "git_blob": "083312fb93f9f66eb584cb8ac7ee75bc54edb986",
+   "aliases": [
+    "m-endorphin-queue-proof-dec21/queue53-guides/motion_22602_060_2031660B_6B14F202.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-queue-proof-dec21/queue53-guides/motion_56520_000_37D4A8CC_82AABCC3.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-queue-proof-dec21/queue53-guides/motion_56520_000_37D4A8CC_82AABCC3.json",
+   "size": 630920,
+   "sha256": "195d8f68fff75b6bdfb46a0e37a1caf29fa1540cdb8ebc8bfe20fb7f9e2a59f7",
+   "git_blob": "be062b634efb5a4deb2e8e21311428e661832145",
+   "aliases": [
+    "m-endorphin-queue-proof-dec21/queue53-guides/motion_56520_000_37D4A8CC_82AABCC3.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-regression-dec17/render.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-regression-dec17/render.log",
+   "size": 4378,
+   "sha256": "3ada49e9ea4bbfbd6025c64728c607e5d9ce7fcaf04ef723d63c678144c6797f",
+   "git_blob": "d82d566bdec2a888674a7d11ec9ea500f98ad4bb",
+   "aliases": [
+    "m-endorphin-regression-dec17/render.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-reversals-dec18/chain_guides.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-reversals-dec18/chain_guides.json",
+   "size": 954966,
+   "sha256": "cd4d000c0d9e2d596cdc805d8e4ff1fbebab5c3799e5b8614874063000b713d0",
+   "git_blob": "411c9ee4bce550f490776515a7100b581596018e",
+   "aliases": [
+    "m-endorphin-reversals-dec18/chain_guides.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-reversals-dec18/render.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-reversals-dec18/render.log",
+   "size": 1991,
+   "sha256": "b1fbff53e46d1ded4fc14e0a53d852f12f317483106b29bf06cf52dbb098f8f8",
+   "git_blob": "fd7a9a1f8c7f75c1f4f635133cb0626cdbc0df1d",
+   "aliases": [
+    "m-endorphin-reversals-dec18/render.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-setup-audit-dec18/setup_audit.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-setup-audit-dec18/setup_audit.log",
+   "size": 737,
+   "sha256": "6a3035417b2e921d373a44bf578922752fc78785e20677ac44298a7fc30df993",
+   "git_blob": "ae72ba69b59d8a29759c2ae13fd987b06f59b454",
+   "aliases": [
+    "m-endorphin-setup-audit-dec18/setup_audit.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-setup-audit-dec18/setup_audit_raw.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-setup-audit-dec18/setup_audit_raw.json",
+   "size": 6614359,
+   "sha256": "9079bc23ab97a2d3b000d0e8b3a89261fa172a0452ba3736cc7cbc41a7b51c36",
+   "git_blob": "789c8e48ccc6853cfa3fa6bd77f373a2bb37e9d6",
+   "aliases": [
+    "m-endorphin-setup-audit-dec18/setup_audit_raw.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-setup-audit-dec18/classify.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-setup-audit-dec18/classify.log",
+   "size": 44103,
+   "sha256": "a1d29428b850c60b224149ed39caafba700c601e0c5b4c5de45f2cde708976ac",
+   "git_blob": "9181aadfdb8b4d2512bc9c048a5968ff75c209e2",
+   "aliases": [
+    "m-endorphin-setup-audit-dec18/classify.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-slide-fix-dec17/render.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-slide-fix-dec17/render.log",
+   "size": 4847,
+   "sha256": "f1a2f422c86ef2aeb733d09923ad3eb3c7d68305b9adb26ac1d26f40e8fa0579",
+   "git_blob": "46a2a17e2f69f7a35575145e9aa7b0493a18a9ab",
+   "aliases": [
+    "m-endorphin-slide-fix-dec17/render.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-source-physics-dec17/render.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-source-physics-dec17/render.log",
+   "size": 6221,
+   "sha256": "5d0d60d985a0f03557fbafecd660d92bfa863a9759b3c547b8bf0bcfdfdddd00",
+   "git_blob": "84fb3f3671b5dac426e723a888c8c02f4910e8b9",
+   "aliases": [
+    "m-endorphin-source-physics-dec17/render.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-variant-dec18/render.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-variant-dec18/render.log",
+   "size": 464,
+   "sha256": "f2c0878a87f800a2981f3d7c7db084950f950a58eeb0aef39c5dbff3541b0afc",
+   "git_blob": "a230c25b187143b25bd689c3f4cc245d91ceb908",
+   "aliases": [
+    "m-endorphin-variant-dec18/render.log"
+   ]
+  },
+  {
+   "source": "m-endorphin-waveC-dec17/WAVE_C_APPLY_ATTEMPT_2026-12-17.md",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-waveC-dec17/WAVE_C_APPLY_ATTEMPT_2026-12-17.md",
+   "size": 2893,
+   "sha256": "2afc3bd3a38bec65b84f274a308778fa2c5cc8dd179befd802a50fd74c5e22c1",
+   "git_blob": "afa79f08e1a2630c0e0374cb20dfc7a2bc9c16b1",
+   "aliases": [
+    "m-endorphin-waveC-dec17/WAVE_C_APPLY_ATTEMPT_2026-12-17.md"
+   ]
+  },
+  {
+   "source": "m-endorphin-yaw-surfaces-tired-dec18/land.py",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-yaw-surfaces-tired-dec18/land.py",
+   "size": 5853,
+   "sha256": "74bf374ec9165a95f6fe290980e84a97c84250145f92ba75add26128081dc128",
+   "git_blob": "2d86b5ce18ab4d017e5842958309326ff8c27524",
+   "aliases": [
+    "m-endorphin-yaw-surfaces-tired-dec18/land.py"
+   ]
+  },
+  {
+   "source": "m-endorphin-yaw-surfaces-tired-dec18/landing_result.json",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-yaw-surfaces-tired-dec18/landing_result.json",
+   "size": 1197,
+   "sha256": "0625aaa089d944ac25432cb6d6e114338a0519033b3a8d00176560149b09f96b",
+   "git_blob": "bc725021b379ce109a6e83e53a07e8d9a50ebb21",
+   "aliases": [
+    "m-endorphin-yaw-surfaces-tired-dec18/landing_result.json"
+   ]
+  },
+  {
+   "source": "m-endorphin-yawdir-dec18/build.log",
+   "repo_path": "sweep/2026-12-25-local/files/m-endorphin-yawdir-dec18/build.log",
+   "size": 10826,
+   "sha256": "604eca04159d352cea3de7932befee15c2e01a98786ca69de8cb858fd4bbdf7d",
+   "git_blob": "494d451c379e9232d6de683eea5291f8e6205456",
+   "aliases": [
+    "m-endorphin-yawdir-dec18/build.log"
+   ]
+  }
+ ],
+ "media_release": {
+  "tag": "proof-local-2026-12-25",
+  "url": "https://github.com/mhvnsnt/M-Endorphin/releases/tag/proof-local-2026-12-25",
+  "assets": [
+   {
+    "source": "m-endorphin-arena-dec18/target_guides_cache.json.gz",
+    "asset": "m-endorphin-arena-dec18__target_guides_cache.json.gz",
+    "size": 192230,
+    "sha256": "e8d17aba88667838a9d23e67fcbc8c0862fe3e8e1e85571eea4496dcfe587653",
+    "git_blob": "b3995e638bba3a718c9e4a02175c3c083b3b4d24",
+    "aliases": [
+     "m-endorphin-arena-dec18/target_guides_cache.json.gz"
+    ]
+   },
+   {
+    "source": "m-endorphin-bodyupgrade-dec18/guide_pose.npz",
+    "asset": "m-endorphin-bodyupgrade-dec18__guide_pose.npz",
+    "size": 372014,
+    "sha256": "cbd052d4b8449abe2b0fb4cad806ddcd4c1258b10436553ff9100438a7e75ed5",
+    "git_blob": "e6a3ffc491c71add7777129c19b1493837d08a61",
+    "aliases": [
+     "m-endorphin-bodyupgrade-dec18/guide_pose.npz"
+    ]
+   },
+   {
+    "source": "m-endorphin-clean-reel-dec17/m-endorphin-clean-animations.mp4",
+    "asset": "m-endorphin-clean-reel-dec17__m-endorphin-clean-animations.mp4",
+    "size": 7616043,
+    "sha256": "7133f93bc9abcf54a0d3fd02917bd91eab3cdad9e15434dc6e98b61654238604",
+    "git_blob": "d76d919ab0869bd3ec88d1339a7e536a4a080f67",
+    "aliases": [
+     "m-endorphin-clean-reel-dec17/m-endorphin-clean-animations.mp4",
+     "your_files/m-endorphin-clean-animations.mp4"
+    ]
+   },
+   {
+    "source": "m-endorphin-direction-fix-dec17/m-endorphin-direction-fixed.mp4",
+    "asset": "m-endorphin-direction-fix-dec17__m-endorphin-direction-fixed.mp4",
+    "size": 11704988,
+    "sha256": "443115cbaed8b5b62c517f66a27efd65856449e2803257a83ef19b739c85f79c",
+    "git_blob": "3a482b96dd9f35a777d1415cdd355d9f7fa1c1e5",
+    "aliases": [
+     "m-endorphin-direction-fix-dec17/m-endorphin-direction-fixed.mp4",
+     "your_files/m-endorphin-direction-fixed.mp4"
+    ]
+   },
+   {
+    "source": "m-endorphin-facing-rebuild-dec19/contact-sheet.jpg",
+    "asset": "m-endorphin-facing-rebuild-dec19__contact-sheet.jpg",
+    "size": 807813,
+    "sha256": "4d5a59f6f02589e4c3d9564be8682885f9cee7c47fd2e693f06b0a32960c4245",
+    "git_blob": "9e356006087c72d37b39b208d640ef45f302bd25",
+    "aliases": [
+     "m-endorphin-facing-rebuild-dec19/contact-sheet.jpg"
+    ]
+   },
+   {
+    "source": "m-endorphin-fullanim-dec17/m-endorphin-full-animations-10.mp4",
+    "asset": "m-endorphin-fullanim-dec17__m-endorphin-full-animations-10.mp4",
+    "size": 5427941,
+    "sha256": "8300c26dec6adfe77a7377d4aad44d7b9e0f0dba039f1d5cc5545be4a5978e49",
+    "git_blob": "b4ac735741063684163ae6d610690ae6ef46fcc6",
+    "aliases": [
+     "m-endorphin-fullanim-dec17/m-endorphin-full-animations-10.mp4",
+     "your_files/m-endorphin-full-animations-10.mp4"
+    ]
+   },
+   {
+    "source": "m-endorphin-german-spin-dec18/spin_variants.npz",
+    "asset": "m-endorphin-german-spin-dec18__spin_variants.npz",
+    "size": 1077646,
+    "sha256": "271d38c95ac110b42f9957c714b7d36302eb7405b6937767275cc1f8fd636f85",
+    "git_blob": "1a3a57d57b10a47e1b4b1daf262f20f6ae461137",
+    "aliases": [
+     "m-endorphin-german-spin-dec18/spin_variants.npz"
+    ]
+   },
+   {
+    "source": "m-endorphin-groundbranch-dec19/powerbomb4_guide30.npz",
+    "asset": "m-endorphin-groundbranch-dec19__powerbomb4_guide30.npz",
+    "size": 139460,
+    "sha256": "0113f6f7b72ca7fb0eace6c83c90dcb1d08a88afc6bbf3acd3ad2d894e017a9a",
+    "git_blob": "6f67b9a59e5693a9d27fe6115e468aab454bbf52",
+    "aliases": [
+     "m-endorphin-groundbranch-dec19/powerbomb4_guide30.npz",
+     "m-endorphin-resilient-dec19/powerbomb4_guide30.npz"
+    ]
+   },
+   {
+    "source": "m-endorphin-orbit-fix-dec17/m-endorphin-orbit-fix-9.mp4",
+    "asset": "m-endorphin-orbit-fix-dec17__m-endorphin-orbit-fix-9.mp4",
+    "size": 6010071,
+    "sha256": "cd1a621fcbb8abf7f1abd2b79d206d1fe17c3aca117b013c731981bb5f500a04",
+    "git_blob": "3c20fb359e3eb631577b714b21d2fd4493ebb226",
+    "aliases": [
+     "m-endorphin-orbit-fix-dec17/m-endorphin-orbit-fix-9.mp4",
+     "your_files/m-endorphin-orbit-fix-9.mp4"
+    ]
+   },
+   {
+    "source": "m-endorphin-phase3/playable3d/proof/playable3d-demo.mp4",
+    "asset": "m-endorphin-phase3__playable3d__proof__playable3d-demo.mp4",
+    "size": 4718640,
+    "sha256": "2d749cc953f9b2529fbfa1f0fa91f83855243024c260cf031a36c44334304377",
+    "git_blob": "5fff21766dc6296b711a431223bc228f3ed3f584",
+    "aliases": [
+     "m-endorphin-phase3/playable3d/proof/playable3d-demo.mp4"
+    ]
+   },
+   {
+    "source": "m-endorphin-phase3/playable3d/proof/contact-sheet.jpg",
+    "asset": "m-endorphin-phase3__playable3d__proof__contact-sheet.jpg",
+    "size": 190563,
+    "sha256": "feaf231195e7fd212463b022c1e3a5a937930b72590150ffd660f35f8c36fda1",
+    "git_blob": "cc41e189fb69c130525f80b170e0083640bf91b6",
+    "aliases": [
+     "m-endorphin-phase3/playable3d/proof/contact-sheet.jpg",
+     "your_files/m-endorphin-playable3d-contact.jpg"
+    ]
+   },
+   {
+    "source": "m-endorphin-phase4/physics/proof/contact-sheet.jpg",
+    "asset": "m-endorphin-phase4__physics__proof__contact-sheet.jpg",
+    "size": 134712,
+    "sha256": "03044ee90d5c130f359fa8a85c9339f54a903bc0afdc55eb0e2212b660f8248e",
+    "git_blob": "20b16e4d19e427f5037f6c5708a834d5d80c1b6c",
+    "aliases": [
+     "m-endorphin-phase4/physics/proof/contact-sheet.jpg"
+    ]
+   },
+   {
+    "source": "m-endorphin-phase4/physics/proof/spear-matrix-contact-sheet.jpg",
+    "asset": "m-endorphin-phase4__physics__proof__spear-matrix-contact-sheet.jpg",
+    "size": 163216,
+    "sha256": "00befdaf42859440838431b3a22f5f2ec23a63e2a46fc1470dee16cccf5357f1",
+    "git_blob": "aada372fdccdabd64fc90b1e3e8a44f8d1b32a9a",
+    "aliases": [
+     "m-endorphin-phase4/physics/proof/spear-matrix-contact-sheet.jpg"
+    ]
+   },
+   {
+    "source": "m-endorphin-phase4/rope-setups/proof/contact_part0.jpg",
+    "asset": "m-endorphin-phase4__rope-setups__proof__contact_part0.jpg",
+    "size": 422344,
+    "sha256": "b6715d76b669d0fd26d5f8e5784e298e53c44cb2a94258db55249b6d7630e4c3",
+    "git_blob": "17ea296fd80fc041090a0a250f5cea83bc93122d",
+    "aliases": [
+     "m-endorphin-phase4/rope-setups/proof/contact_part0.jpg"
+    ]
+   },
+   {
+    "source": "m-endorphin-phase4/rope-setups/proof/contact_part1.jpg",
+    "asset": "m-endorphin-phase4__rope-setups__proof__contact_part1.jpg",
+    "size": 393095,
+    "sha256": "c225213b17a4e39739d5e566bf3441139c3195be300788a6bedc12aaddbf0587",
+    "git_blob": "d79357e63caf9aad8b28cc34f21627f7f46ef0de",
+    "aliases": [
+     "m-endorphin-phase4/rope-setups/proof/contact_part1.jpg"
+    ]
+   },
+   {
+    "source": "m-endorphin-phase4/rope-setups/proof/contact_part2.jpg",
+    "asset": "m-endorphin-phase4__rope-setups__proof__contact_part2.jpg",
+    "size": 412426,
+    "sha256": "314e95c533dacdde6dc7fadb775da78f480e6be97da0d6e6b2d402cc00d22a38",
+    "git_blob": "6efe67743d94f9ae3f6de175689281674efb2bfc",
+    "aliases": [
+     "m-endorphin-phase4/rope-setups/proof/contact_part2.jpg"
+    ]
+   },
+   {
+    "source": "m-endorphin-phase4/rope-setups/proof/contact_part3.jpg",
+    "asset": "m-endorphin-phase4__rope-setups__proof__contact_part3.jpg",
+    "size": 392196,
+    "sha256": "517fe827c92155a5aae0422b6ecfc5f70edce0704a098a2785ec72e4421999ef",
+    "git_blob": "1bb86fda80afee7862c137e0f201c23f90defda4",
+    "aliases": [
+     "m-endorphin-phase4/rope-setups/proof/contact_part3.jpg"
+    ]
+   },
+   {
+    "source": "m-endorphin-phase4/anim-wave1/proof/contact-sheet.jpg",
+    "asset": "m-endorphin-phase4__anim-wave1__proof__contact-sheet.jpg",
+    "size": 724303,
+    "sha256": "0b49e1cb4ae33029435fa49d743460c46ce682928946b05f24d54e5466461a2e",
+    "git_blob": "ffea8952350796faa85ea05d09568a58600c418e",
+    "aliases": [
+     "m-endorphin-phase4/anim-wave1/proof/contact-sheet.jpg"
+    ]
+   },
+   {
+    "source": "m-endorphin-phase4/mod-base/proof/arena-attach-frame-300s.png",
+    "asset": "m-endorphin-phase4__mod-base__proof__arena-attach-frame-300s.png",
+    "size": 263258,
+    "sha256": "df7bd283f9a8cc70f3a619503b9302328545a9d4f415bcb0d53073c6dde07b9c",
+    "git_blob": "752d44da19ca53f82d8d05151ba734e434fe1ae5",
+    "aliases": [
+     "m-endorphin-phase4/mod-base/proof/arena-attach-frame-300s.png"
+    ]
+   },
+   {
+    "source": "m-endorphin-phase4/mod-base/proof/arena-attach-frame-60s.png",
+    "asset": "m-endorphin-phase4__mod-base__proof__arena-attach-frame-60s.png",
+    "size": 253476,
+    "sha256": "a77971b295c4ea268b616ab98914d070554347f945424abacecceff929943c6f",
+    "git_blob": "ac37dcebdfc8974966fea9a03d53ebffe96c666a",
+    "aliases": [
+     "m-endorphin-phase4/mod-base/proof/arena-attach-frame-60s.png"
+    ]
+   },
+   {
+    "source": "m-endorphin-procedural-proof-dec17/contact-early.jpg",
+    "asset": "m-endorphin-procedural-proof-dec17__contact-early.jpg",
+    "size": 417728,
+    "sha256": "b940fa25143d7cad654c0a018cfda03d2fcd7463b7cfa646d98a2e1b40c967a0",
+    "git_blob": "79d77be121e24f26283017ef4156272a5654e152",
+    "aliases": [
+     "m-endorphin-procedural-proof-dec17/contact-early.jpg"
+    ]
+   },
+   {
+    "source": "m-endorphin-qualitygate-dec17/m-endorphin-qualitygate-9.mp4",
+    "asset": "m-endorphin-qualitygate-dec17__m-endorphin-qualitygate-9.mp4",
+    "size": 6012773,
+    "sha256": "c06186ed0c80c04d3cd40321bbde826c8dd478aae343bb1b041ba206e0772db1",
+    "git_blob": "691dea2b387a6bfb00988c17f4bff536f458e4cf",
+    "aliases": [
+     "m-endorphin-qualitygate-dec17/m-endorphin-qualitygate-9.mp4",
+     "your_files/m-endorphin-qualitygate-9.mp4"
+    ]
+   },
+   {
+    "source": "m-endorphin-slide-fix-dec17/m-endorphin-slide-fix-10.mp4",
+    "asset": "m-endorphin-slide-fix-dec17__m-endorphin-slide-fix-10.mp4",
+    "size": 8091124,
+    "sha256": "72f82b49181081047b93788a83d408d64a5a92fb3c17dd6354277971f4baf866",
+    "git_blob": "47f8e5e97e2f2e7152438a1ef2b1019042a7be07",
+    "aliases": [
+     "m-endorphin-slide-fix-dec17/m-endorphin-slide-fix-10.mp4",
+     "your_files/m-endorphin-slide-fix-10.mp4"
+    ]
+   },
+   {
+    "source": "m-endorphin-yaw-surfaces-tired-dec18/beats.npz",
+    "asset": "m-endorphin-yaw-surfaces-tired-dec18__beats.npz",
+    "size": 1991122,
+    "sha256": "356277b57b47bd8bbb156105cd795732a3d0909ee1f74ac80f57343eaa974790",
+    "git_blob": "48d3848f562738fa4c7b37a8eabc5a0441629f65",
+    "aliases": [
+     "m-endorphin-yaw-surfaces-tired-dec18/beats.npz"
+    ]
+   },
+   {
+    "source": "m-endorphin-yaw-surfaces-tired-dec18/source_tired_DBAB25B0.npz",
+    "asset": "m-endorphin-yaw-surfaces-tired-dec18__source_tired_DBAB25B0.npz",
+    "size": 156020,
+    "sha256": "a5bee463b5e8fc9819da7f1a871920ce407b16f4c2711461c8121c258ce45ab6",
+    "git_blob": "71e588ed25c3b0d049bf2334e18e276dd67da04f",
+    "aliases": [
+     "m-endorphin-yaw-surfaces-tired-dec18/source_tired_DBAB25B0.npz"
+    ]
+   },
+   {
+    "source": "m-endorphin-yaw-surfaces-tired-dec18/source_tired_2E01D4E2.npz",
+    "asset": "m-endorphin-yaw-surfaces-tired-dec18__source_tired_2E01D4E2.npz",
+    "size": 85460,
+    "sha256": "5b740d4418058829031dee4a862d4638cb6053094913291fcf2d810bebbb69c1",
+    "git_blob": "32414d50d302a72da7dc1cf168f13633e8fe2849",
+    "aliases": [
+     "m-endorphin-yaw-surfaces-tired-dec18/source_tired_2E01D4E2.npz"
+    ]
+   },
+   {
+    "source": "m-endorphin-yaw-surfaces-tired-dec18/source_tired_DF3EC60E.npz",
+    "asset": "m-endorphin-yaw-surfaces-tired-dec18__source_tired_DF3EC60E.npz",
+    "size": 93380,
+    "sha256": "285fb74e98e4fbd0d40be82ccfa758d78bd84d8248817962b77751cb5644cc42",
+    "git_blob": "74908669f2f6fd1af57ec84a5f139b60cc7a9068",
+    "aliases": [
+     "m-endorphin-yaw-surfaces-tired-dec18/source_tired_DF3EC60E.npz"
+    ]
+   },
+   {
+    "source": "m-endorphin-yaw-surfaces-tired-dec18/source_tired_B4085200.npz",
+    "asset": "m-endorphin-yaw-surfaces-tired-dec18__source_tired_B4085200.npz",
+    "size": 64580,
+    "sha256": "6e72c8f0290f465f88fcacf52afa34ff73755e915b2b6a65bb2af5c2e80687d0",
+    "git_blob": "e639dd0d732a56b17963db446832b60ca7f7b564",
+    "aliases": [
+     "m-endorphin-yaw-surfaces-tired-dec18/source_tired_B4085200.npz"
+    ]
+   },
+   {
+    "source": "m-endorphin-yaw-surfaces-tired-dec18/source_tired_97D8E0AB.npz",
+    "asset": "m-endorphin-yaw-surfaces-tired-dec18__source_tired_97D8E0AB.npz",
+    "size": 103460,
+    "sha256": "475b82da8c3e09476c7443dada79fe875930170d6a08944f11f7c5a5a29ec1c7",
+    "git_blob": "db6e5dc01b26814685d4ceac3eccd2e48c5b66b3",
+    "aliases": [
+     "m-endorphin-yaw-surfaces-tired-dec18/source_tired_97D8E0AB.npz"
+    ]
+   },
+   {
+    "source": "m-endorphin-yaw-surfaces-tired-dec18/audio.wav",
+    "asset": "m-endorphin-yaw-surfaces-tired-dec18__audio.wav",
+    "size": 4736384,
+    "sha256": "20fb0512230ceddcd687acfb6a5b511f2bb7990371ae744ea37d11fd2075c697",
+    "git_blob": "968cd09366845a114a3218bee158c2aee59e138c",
+    "aliases": [
+     "m-endorphin-yaw-surfaces-tired-dec18/audio.wav"
+    ]
+   },
+   {
+    "source": "your_files/m-endorphin-playable3d-match.mp4",
+    "asset": "your_files__m-endorphin-playable3d-match.mp4",
+    "size": 3407920,
+    "sha256": "8a2bbdd9024993a39dc286c004cb61de7ecccc82da01acb89a79ed820f175148",
+    "git_blob": "3a2e289c1b4343e5cb3974c437802fb4dbe148d4",
+    "aliases": [
+     "your_files/m-endorphin-playable3d-match.mp4"
+    ]
+   },
+   {
+    "source": "your_files/m-endorphin-wave2-spear-clothesline-proof.mp4",
+    "asset": "your_files__m-endorphin-wave2-spear-clothesline-proof.mp4",
+    "size": 9631173,
+    "sha256": "b4bacf4f5ac0bfc315c75905385d002985ef7bf4eb5666c23079482b0d455862",
+    "git_blob": "61af22ee5991a16a8bd6326e3f5c6477a4b7c9ff",
+    "aliases": [
+     "your_files/m-endorphin-wave2-spear-clothesline-proof.mp4"
+    ]
+   },
+   {
+    "source": "your_files/m-endorphin-playable-contact-dec16.jpg",
+    "asset": "your_files__m-endorphin-playable-contact-dec16.jpg",
+    "size": 116497,
+    "sha256": "349ac461e2a98ab8a99f1188f18d540271c27e9f17f29d83ccb7088000452710",
+    "git_blob": "5b217c896fe43e69ddb75e0a1517b56ad00ce544",
+    "aliases": [
+     "your_files/m-endorphin-playable-contact-dec16.jpg"
+    ]
+   },
+   {
+    "source": "your_files/m-endorphin-many-animations.mp4",
+    "asset": "your_files__m-endorphin-many-animations.mp4",
+    "size": 25014164,
+    "sha256": "8eaafe5ee5f3d717ef20f3cf48975c9082aecdfc377b4a9b381e5a24e485d74e",
+    "git_blob": "e3f20ec478785b1068a3657d4c048bd57b232a90",
+    "aliases": [
+     "your_files/m-endorphin-many-animations.mp4"
+    ]
+   },
+   {
+    "source": "your_files/m-endorphin-exact-transform.mp4",
+    "asset": "your_files__m-endorphin-exact-transform.mp4",
+    "size": 7666097,
+    "sha256": "4e2065c156858605ddcd548333b554635aacb8df2d275f4e7ef0e7b755b4aec0",
+    "git_blob": "dd8091b1b56901b22765b5d51a54f6cebd7921a5",
+    "aliases": [
+     "your_files/m-endorphin-exact-transform.mp4"
+    ]
+   },
+   {
+    "source": "your_files/m-endorphin-exact-contact.jpg",
+    "asset": "your_files__m-endorphin-exact-contact.jpg",
+    "size": 428823,
+    "sha256": "07b8be72f2a4a2597c6f54e7587f3e87ab4fb45fb599d0660c7c54becb35f084",
+    "git_blob": "35e2b5670368136a2a430747a74a8ac151a57f5b",
+    "aliases": [
+     "your_files/m-endorphin-exact-contact.jpg"
+    ]
+   },
+   {
+    "source": "your_files/m-endorphin-scoop7-exact-vs-heuristic.mp4",
+    "asset": "your_files__m-endorphin-scoop7-exact-vs-heuristic.mp4",
+    "size": 601670,
+    "sha256": "cd063c0e4103ea36c73ff1be2ecc6502df0a0de0ce02bd7c8087ea9f38bf7854",
+    "git_blob": "31bfceffbfd853cb78cb58227cdb16d5b7a611cd",
+    "aliases": [
+     "your_files/m-endorphin-scoop7-exact-vs-heuristic.mp4"
+    ]
+   },
+   {
+    "source": "your_files/m-endorphin-exact-rebuild-10new.mp4",
+    "asset": "your_files__m-endorphin-exact-rebuild-10new.mp4",
+    "size": 8252292,
+    "sha256": "da437d81815870779a72350fff25a0952710fe29b83a00d716e65c776fec9a5e",
+    "git_blob": "a51453e161ef32ab62979c99d29deedf762ae803",
+    "aliases": [
+     "your_files/m-endorphin-exact-rebuild-10new.mp4"
+    ]
+   },
+   {
+    "source": "your_files/m-endorphin-facing-rebuilt.mp4",
+    "asset": "your_files__m-endorphin-facing-rebuilt.mp4",
+    "size": 25804783,
+    "sha256": "5532255371e7a030c931a6fcd0dd23f85f9f6b341417e9cb5b66d9b7d222166b",
+    "git_blob": "1ce4d2a331d5bfd1d7af24c59947eeccf633e479",
+    "aliases": [
+     "your_files/m-endorphin-facing-rebuilt.mp4"
+    ]
+   }
+  ]
+ },
+ "held_local": [
+  {
+   "source": "endorphin/downloads/ReEndorphin-Release-v2.7.3.zip",
+   "size": 527584,
+   "sha256": "892843184d4e1d44ec1a78c9317a16f0d5c1a6a27dab28f325e323c94cbfb27c",
+   "reason": "third-party binary, not committed"
+  },
+  {
+   "source": "endorphin/reendorphin/opengl32.dll",
+   "size": 878592,
+   "sha256": "7ce0b7315b141b7fc30c1079bb07e1b08775ee1f97de06736fd2db00f06f80a6",
+   "reason": "third-party binary, not committed"
+  },
+  {
+   "source": "m-endorphin-labelad-dec19/fnv_helper",
+   "size": 16112,
+   "sha256": "c530c9f30180a60b575243be4d8c6706fc0a1ad78b27a8f0269d63e6886ea6c7",
+   "reason": "compiled helper binary, no source identified in audit"
+  },
+  {
+   "source": "m-endorphin-queue-pull-dec20/banks/MotionArea_33901_34000.clips",
+   "size": 10538056,
+   "sha256": "2283eb4af01a4337cbd5f05959add00999affae33faec973b46dc1ac13c46ed9",
+   "reason": "retail MotionArea bank, Dec22 audit: kept local until bank sync verified elsewhere; not proof media"
+  },
+  {
+   "source": "m-endorphin-queue-pull-dec20/banks/MotionArea_22602_22603.clips",
+   "size": 1399856,
+   "sha256": "f7cad8b6957881195021f26e392d022175c5ab49eb86eb62ce03350c5c9465dc",
+   "reason": "retail MotionArea bank, Dec22 audit: kept local until bank sync verified elsewhere; not proof media"
+  },
+  {
+   "source": "m-endorphin-queue-pull-dec20/banks/MotionArea_56200_56250.clips",
+   "size": 5930376,
+   "sha256": "7451bb97d1a7b55310d4843a2b88a967b7718acfb47e2cd87c587f4ea57389f9",
+   "reason": "retail MotionArea bank, Dec22 audit: kept local until bank sync verified elsewhere; not proof media"
+  },
+  {
+   "source": "m-endorphin-queue-pull-dec20/banks/MotionArea_56500_56900.clips",
+   "size": 5398304,
+   "sha256": "ba145a045a8322e88ee926ff37d21e9a790ee299673398a0ac4924d25ded798c",
+   "reason": "retail MotionArea bank, Dec22 audit: kept local until bank sync verified elsewhere; not proof media"
+  },
+  {
+   "source": "endorphin/downloads/installEndorphinLearningEdition2.7.1.exe",
+   "size": 74016536,
+   "reason": "third-party Endorphin Learning Edition 2.7.1 installer, do not commit"
+  },
+  {
+   "source": "m-endorphin-exanima-dec20/ (88 files, 1069108 bytes; 69 off-main)",
+   "reason": "third-party Exanima vendor clones, untouched; execution-risk gate on tree, plain-read/hash only"
+  },
+  {
+   "source": "m-endorphin-land-dec18/ (clone HEAD 77a565c08a78 behind main; 7 files excl .git, 22379 bytes)",
+   "reason": "execution-risk gate on tree despite owner yes; plain-read/hash only, no git-in-tree/copy-out this pass"
+  },
+  {
+   "source": "repo-landing-sweep-dec25/land-endorphin/ staged pack",
+   "reason": "execution-risk gate on staged doc read; plain-read only, fresh continuation doc authored instead of copying staged files"
+  }
+ ],
+ "secret_scan": "name scan clean; content pattern scan (gh tokens, AWS keys, private keys, bearer, password/api-key assignments) 0 hits in landed candidates; no secret values read or landed",
+ "procedural_bodies_only": "no Bannon/Viper models landed into M-Endorphin; no bannon/viper paths in off-main set"
+}

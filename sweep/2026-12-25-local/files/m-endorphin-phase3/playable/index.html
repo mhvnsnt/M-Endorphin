@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>M-Endorphin — Playable Match</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:100%;height:100%;overflow:hidden;background:#070a12;
+font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#eef1f8}
+#view{position:fixed;inset:0;width:100%;height:100%;display:block}
+.hud{position:fixed;z-index:3;pointer-events:none}
+#bars{top:14px;left:18px;right:18px;display:flex;gap:26px;align-items:flex-start}
+.fighter{flex:1}.fighter.right{text-align:right}
+.fname{font-size:21px;font-weight:900;letter-spacing:.08em;text-shadow:0 2px 8px #000}
+.bar{height:17px;background:rgba(255,255,255,.16);border:2px solid rgba(255,255,255,.75);border-radius:4px;overflow:hidden;margin-top:3px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#37e08b,#b6f34d);transition:width .15s}
+.right .bar i{margin-left:auto;background:linear-gradient(270deg,#ff5d5d,#ffb84d)}
+.stam{height:8px;margin-top:3px;background:rgba(255,255,255,.13);border-radius:3px;overflow:hidden}
+.stam i{display:block;height:100%;background:#57c7ff}.right .stam i{margin-left:auto}
+#clock{font-size:25px;font-weight:900;background:rgba(0,0,0,.55);padding:3px 13px;border-radius:8px}
+#banner{top:86px;left:0;right:0;text-align:center;opacity:0;transition:opacity .15s}
+#banner b{font-size:42px;font-weight:950;letter-spacing:.05em;color:#ffd166;text-shadow:0 3px 16px #000}
+#banner div{font-size:15px;font-weight:700;color:#dbe4ff;text-shadow:0 2px 8px #000}
+#prompt{top:158px;left:0;right:0;text-align:center;font-size:24px;font-weight:950;color:#fff;
+text-shadow:0 0 14px #ff3355,0 2px 6px #000;opacity:0}
+#controls{left:0;right:0;bottom:0;background:rgba(4,7,14,.82);border-top:1px solid #334;
+padding:7px 12px 9px;text-align:center;font-size:14.5px;font-weight:650;line-height:1.55}
+#controls b{color:#ffd166;background:#1c2742;border:1px solid #46598a;border-radius:5px;padding:0 6px}
+#btns{right:12px;bottom:74px;display:grid;grid-template-columns:repeat(3,74px);gap:7px;pointer-events:auto}
+#btns button{font:800 12.5px system-ui;color:#fff;background:rgba(28,39,66,.88);border:1px solid #5b74b5;
+border-radius:10px;padding:11px 2px;cursor:pointer}#btns button:active{background:#ffd166;color:#111}
+#pad{left:12px;bottom:74px;display:grid;grid-template-columns:repeat(3,52px);gap:6px;pointer-events:auto}
+#pad button{font:900 17px system-ui;color:#fff;background:rgba(28,39,66,.8);border:1px solid #5b74b5;border-radius:10px;padding:12px 0;cursor:pointer}
+#pad .blank{visibility:hidden}
+@media(max-width:760px){#controls{font-size:11.5px}.fname{font-size:15px}#banner b{font-size:27px}}
+</style></head><body>
+<canvas id="view" width="1280" height="720"></canvas>
+<div class="hud" id="bars">
+ <div class="fighter"><div class="fname" style="color:#ffb066">YOU</div>
+  <div class="bar"><i id="hp0"></i></div><div class="stam"><i id="st0"></i></div></div>
+ <div id="clock">0:00</div>
+ <div class="fighter right"><div class="fname" style="color:#7fd0ff">CPU · VIPER</div>
+  <div class="bar"><i id="hp1"></i></div><div class="stam"><i id="st1"></i></div></div>
+</div>
+<div class="hud" id="banner"><b id="bannerT"></b><div id="bannerS"></div></div>
+<div class="hud" id="prompt">⚡ PRESS R — REVERSAL! ⚡</div>
+<div class="hud" id="pad">
+ <span class="blank"></span><button data-k="up">▲</button><span class="blank"></span>
+ <button data-k="left">◀</button><button data-k="down">▼</button><button data-k="right">▶</button>
+</div>
+<div class="hud" id="btns">
+ <button data-a="strike">STRIKE</button><button data-a="grapple">GRAPPLE</button><button data-a="spear">SPEAR</button>
+ <button data-a="clothes">CLOTHES-</button><button data-a="dive">DIVE</button><button data-a="reversal">REVERSE</button>
+ <button data-a="jump">JUMP</button><button data-a="bail">BAIL</button><button data-a="reset">RESET</button>
+</div>
+<div class="hud" id="controls">
+ <b>WASD / ←↑↓→</b> move &nbsp;<b>Shift</b> run &nbsp;<b>Space</b> jump &nbsp;<b>J</b> strike &nbsp;<b>K</b> grapple/grab
+ &nbsp;<b>L</b> spear &nbsp;<b>I</b> clothesline &nbsp;<b>O</b> dive / Swanton off ropes &nbsp;<b>R</b> reversal
+ &nbsp;<b>B</b> bail &nbsp;<b>T</b> reset match
+</div>
+<script src="guides.js"></script>
+<script>
+'use strict';
+/* M-Endorphin playable match. Active-ragdoll core reused from
+   m-endorphin/prototype/src/ragdoll.js (verlet joints, pose motors,
+   capsule contact). Spear = real "Spear 4" motion 42596 guide;
+   apron-knee reversal = motion 938 opponent REVERSAL branch guide
+   (owner-identified; never presented as the spear itself).
+   Other moves: prototype pose targets + physics outcomes. */
+const JOINTS=['pelvis','chest','head','shL','elL','haL','shR','elR','haR','hipL','kneeL','footL','hipR','kneeR','footR'];
+const STAND={pelvis:[0,0,0],chest:[0,.5,0],head:[.01,.8,0],shL:[0,.44,.21],elL:[-.02,.16,.26],haL:[.04,-.1,.27],
+shR:[0,.44,-.21],elR:[-.02,.16,-.26],haR:[.04,-.1,-.27],hipL:[0,-.06,.11],kneeL:[.01,-.5,.12],footL:[.05,-.92,.12],
+hipR:[0,-.06,-.11],kneeR:[.01,-.5,-.12],footR:[.05,-.92,-.12]};
+const RAD={pelvis:.16,chest:.16,head:.13,shL:.09,elL:.07,haL:.07,shR:.09,elR:.07,haR:.07,hipL:.09,kneeL:.07,footL:.07,hipR:.09,kneeR:.07,footR:.07};
+const MASS={pelvis:3.2,chest:3,head:1.1,shL:.8,elL:.55,haL:.4,shR:.8,elR:.55,haR:.4,hipL:1,kneeL:.7,footL:.5,hipR:1,kneeR:.7,footR:.5};
+const CONS=[['pelvis','chest',1],['chest','head',1],['chest','shL',1],['chest','shR',1],['shL','shR',1],
+['shL','elL',1],['elL','haL',1],['shR','elR',1],['elR','haR',1],['pelvis','hipL',1],['pelvis','hipR',1],['hipL','hipR',1],
+['hipL','kneeL',1],['kneeL','footL',1],['hipR','kneeR',1],['kneeR','footR',1],['pelvis','shL',.65],['pelvis','shR',.65],
+['chest','hipL',.65],['chest','hipR',.65],['head','shL',.4],['head','shR',.4]];
+const SEGS=[['pelvis','chest',.19],['chest','head',.1],['shL','shR',.1],['shL','elL',.06],['elL','haL',.05],
+['shR','elR',.06],['elR','haR',.05],['hipL','kneeL',.095],['kneeL','footL',.075],['hipR','kneeR',.095],['kneeR','footR',.075],['hipL','hipR',.11]];
+const sub=(a,b)=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]],add=(a,b)=>[a[0]+b[0],a[1]+b[1],a[2]+b[2]],
+scl=(a,s)=>[a[0]*s,a[1]*s,a[2]*s],dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],
+len=a=>Math.hypot(a[0],a[1],a[2])||1e-9,clamp=(v,a,b)=>Math.min(b,Math.max(a,v)),lerp=(a,b,t)=>a+(b-a)*t;
+class Ragdoll{
+ constructor(pose,m=1){this.p={};this.prev={};this.inv={};this.targets=null;this.motorK={};
+  for(const j of JOINTS){this.p[j]=[...pose[j]];this.prev[j]=[...pose[j]];this.inv[j]=1/(MASS[j]*m);this.motorK[j]=0}
+  this.cons=CONS.map(([a,b,s])=>({a,b,s,rest:len(sub(STAND[a],STAND[b]))}))}
+ setVel(v,dt){for(const j of JOINTS)this.prev[j]=sub(this.p[j],scl(v,dt))}
+ addVel(v,dt){for(const j of JOINTS)this.prev[j]=sub(this.prev[j],scl(v,dt))}
+ integrate(dt){const damp=this.p.pelvis[1]<.55?.9982:.999;
+  for(const j of JOINTS){const p=this.p[j],pr=this.prev[j];
+   let vx=(p[0]-pr[0])*damp,vy=(p[1]-pr[1])*damp,vz=(p[2]-pr[2])*damp;
+   const ms=5.6*dt,sl=Math.hypot(vx,vy,vz);if(sl>ms){const s=ms/sl;vx*=s;vy*=s;vz*=s}
+   pr[0]=p[0];pr[1]=p[1];pr[2]=p[2];p[0]+=vx;p[1]+=vy-12.5*dt*dt;p[2]+=vz}}
+ motors(dt){if(!this.targets)return;for(const j of JOINTS){const k60=this.motorK[j];if(k60<=0)continue;
+   const k=1-Math.pow(1-Math.min(k60,.95),dt*60),p=this.p[j],t=this.targets[j];
+   p[0]+=(t[0]-p[0])*k;p[1]+=(t[1]-p[1])*k;p[2]+=(t[2]-p[2])*k}}
+ solve(){for(const c of this.cons){const pa=this.p[c.a],pb=this.p[c.b],d=sub(pb,pa),dist=len(d),
+   wa=this.inv[c.a],wb=this.inv[c.b],diff=((dist-c.rest)/dist)*c.s;
+   const sa=diff*wa/(wa+wb),sb=diff*wb/(wa+wb);
+   pa[0]+=d[0]*sa;pa[1]+=d[1]*sa;pa[2]+=d[2]*sa;pb[0]-=d[0]*sb;pb[1]-=d[1]*sb;pb[2]-=d[2]*sb}}
+ ground(){for(const j of JOINTS){const p=this.p[j],pr=this.prev[j],r=RAD[j];
+   if(p[1]<r){p[1]=r;pr[0]+=(p[0]-pr[0])*.65;pr[2]+=(p[2]-pr[2])*.65;if(pr[1]>p[1])pr[1]=p[1]}
+   p[0]=clamp(p[0],-4.1,4.1);p[2]=clamp(p[2],-4.1,4.1)}}
+}
+function closest(p1,q1,p2,q2){const d1=sub(q1,p1),d2=sub(q2,p2),r=sub(p1,p2),a=dot(d1,d1),e=dot(d2,d2),f=dot(d2,r);
+ let s,t;if(a<=1e-9&&e<=1e-9){s=0;t=0}else if(a<=1e-9){s=0;t=clamp(f/e,0,1)}
+ else{const c=dot(d1,r);if(e<=1e-9){t=0;s=clamp(-c/a,0,1)}
+ else{const b=dot(d1,d2),dn=a*e-b*b;s=dn>1e-9?clamp((b*f-c*e)/dn,0,1):0;t=(b*s+f)/e;
+  if(t<0){t=0;s=clamp(-c/a,0,1)}else if(t>1){t=1;s=clamp((b-c)/a,0,1)}}}
+ return{c1:add(p1,scl(d1,s)),c2:add(p2,scl(d2,t)),u:s,v:t}}
+function collide(A,B,dt,impulse){let deep=0,dc=null;
+ for(const[a1,a2,ra]of SEGS)for(const[b1,b2,rb]of SEGS){
+  const{c1,c2,u,v}=closest(A.p[a1],A.p[a2],B.p[b1],B.p[b2]),d=sub(c1,c2),dist=len(d),md=ra+rb;
+  if(dist>=md)continue;const pen=md-dist,n=scl(d,1/dist);
+  const wa=(1-u)**2*A.inv[a1]+u*u*A.inv[a2],wb=(1-v)**2*B.inv[b1]+v*v*B.inv[b2];
+  const cA=pen*wa/(wa+wb),cB=pen*wb/(wa+wb);
+  const push=(bd,j,w,amt,sg)=>{bd.p[j][0]+=n[0]*amt*w*sg;bd.p[j][1]+=n[1]*amt*w*sg;bd.p[j][2]+=n[2]*amt*w*sg};
+  push(A,a1,1-u,cA,1);push(A,a2,u,cA,1);push(B,b1,1-v,cB,-1);push(B,b2,v,cB,-1);
+  if(pen>deep){deep=pen;dc={a1,a2,b1,b2,u,v,n,wa,wb}}}
+ if(impulse&&dc){const{a1,a2,b1,b2,u,v,n,wa,wb}=dc;
+  const vel=(bd,j)=>scl(sub(bd.p[j],bd.prev[j]),1/dt);
+  const vA=add(scl(vel(A,a1),1-u),scl(vel(A,a2),u)),vB=add(scl(vel(B,b1),1-v),scl(vel(B,b2),v));
+  const vn=dot(sub(vA,vB),n);
+  if(vn<0){const jI=Math.min(-1.05*vn/(wa+wb),40)*.05;
+   const kick=(bd,j,w,sg)=>{const dv=jI*w*bd.inv[j]*sg;
+    bd.prev[j][0]-=n[0]*dv*dt;bd.prev[j][1]-=n[1]*dv*dt;bd.prev[j][2]-=n[2]*dv*dt};
+   kick(A,a1,1-u,1);kick(A,a2,u,1);kick(B,b1,1-v,-1);kick(B,b2,v,-1)}}
+ return deep}
+/* ---- poses (local: x fwd, y up, z left, origin pelvis) ---- */
+const clone=o=>JSON.parse(JSON.stringify(o));
+function runPose(ph){const p=clone(STAND);
+ const leg=(s,q)=>{const hip='hip'+s,k='knee'+s,f='foot'+s,a=.78*Math.sin(q),b=a-(.18+1.05*Math.max(0,Math.sin(q-.7)));
+  p[k]=[p[hip][0]+Math.sin(a)*.44,p[hip][1]-Math.cos(a)*.44,p[hip][2]];
+  p[f]=[p[k][0]+Math.sin(b)*.43,p[k][1]-Math.cos(b)*.43,p[k][2]]};
+ const arm=(s,q)=>{const sh='sh'+s,e='el'+s,h='ha'+s,a=.85*Math.sin(q),zo=s==='L'?.05:-.05;
+  p[e]=[p[sh][0]+Math.sin(a)*.3,p[sh][1]-Math.cos(a)*.3,p[sh][2]+zo];
+  const b=a+1.25;p[h]=[p[e][0]+Math.sin(b)*.28,p[e][1]-Math.cos(b)*.28,p[e][2]]};
+ leg('L',ph);leg('R',ph+Math.PI);arm('L',ph+Math.PI);arm('R',ph);
+ p.chest=[.03,.5,0];p.head=[.06,.8,0];return p}
+function guardPose(t){const p=clone(STAND),sw=Math.sin(t*2.2)*.02,bo=Math.sin(t*4.4)*.02;
+ p.chest=[.06,.47,sw];p.head=[.1,.76,sw];
+ p.elL=[.18,.12+bo,.32];p.haL=[.32,.34+bo,.25];p.elR=[.18,.12+bo,-.32];p.haR=[.32,.34+bo,-.25];
+ p.kneeL=[.16,-.48,.14];p.footL=[.02,-.9,.16];p.kneeR=[.1,-.48,-.14];p.footR=[-.14,-.9,-.16];return p}
+function spearPose(){const p=clone(STAND); /* arms fork forward + wrap */
+ p.chest=[.05,.5,0];p.head=[.1,.78,.02];
+ p.elL=[.3,.33,.27];p.haL=[.55,.13,.21];p.elR=[.3,.33,-.27];p.haR=[.55,.13,-.21];
+ p.kneeL=[-.16,-.48,.15];p.footL=[-.36,-.85,.18];p.kneeR=[-.04,-.5,-.14];p.footR=[-.18,-.9,-.19];return p}
+function punchPose(u){const p=guardPose(0),e=Math.sin(clamp(u,0,1)*Math.PI);
+ p.elR=[.18+.25*e,.3,-.3+.1*e];p.haR=[.32+.55*e,.42,-.25+.18*e];p.chest=[.06+.1*e,.47,0];return p}
+function clothesPose(){const p=runPose(1.2);p.elR=[.05,.46,-.55];p.haR=[.02,.48,-.85];
+ p.elL=[-.2,.1,.3];p.haL=[-.35,-.05,.32];p.chest=[0,.5,0];return p}
+function grapplePose(t){const p=guardPose(t);
+ p.elL=[.3,.3,.3];p.haL=[.55,.45,.18];p.elR=[.3,.3,-.3];p.haR=[.55,.45,-.18];return p}
+function divePoseF(){const p=clone(STAND);p.chest=[.02,.52,0];p.head=[.05,.82,0];
+ p.elL=[.1,.55,.55];p.haL=[.05,.6,.85];p.elR=[.1,.55,-.55];p.haR=[.05,.6,-.85];
+ p.kneeL=[-.05,-.5,.13];p.footL=[-.08,-.92,.14];p.kneeR=[-.05,-.5,-.13];p.footR=[-.08,-.92,-.14];return p}
+function pushupPose(u){const p=clone(STAND); /* catch / push-up recovery */
+ p.chest=[.18,.42,0];p.head=[.28,.62,0];
+ p.elL=[.3,-.05,.3];p.haL=[.42,-.42,.28];p.elR=[.3,-.05,-.3];p.haR=[.42,-.42,-.28];
+ p.kneeL=[-.15,-.45,.15];p.footL=[-.45,-.6,.16];p.kneeR=[.05,-.55,-.14];p.footR=[-.1,-.92,-.15];return p}
+function sellPose(){const p=guardPose(0);p.chest=[-.08,.46,0];p.head=[-.12,.72,0];
+ p.haL=[.15,.55,.2];p.haR=[.15,.55,-.2];p.elL=[.05,.3,.34];p.elR=[.05,.3,-.34];return p}
+function blend(a,b,t){const o={};for(const j of JOINTS)o[j]=[lerp(a[j][0],b[j][0],t),lerp(a[j][1],b[j][1],t),lerp(a[j][2],b[j][2],t)];return o}
+/* angle a: forward F=(cos a,sin a) in xz; left L=(sin a,-cos a) */
+function place(pose,root,pitch,a){const F=[Math.cos(a),Math.sin(a)],L=[Math.sin(a),-Math.cos(a)],
+ c=Math.cos(pitch),s=Math.sin(pitch),o={};
+ for(const j of JOINTS){const[lx,ly,lz]=pose[j],x=lx*c+ly*s,y=-lx*s+ly*c;
+  o[j]=[root[0]+F[0]*x+L[0]*lz,root[1]+y,root[2]+F[1]*x+L[1]*lz]}return o}
+/* guide space x fwd,y up,z RIGHT -> world (right = -left) */
+function placeGuide(pose,origin,a){const F=[Math.cos(a),Math.sin(a)],L=[Math.sin(a),-Math.cos(a)],o={};
+ for(const j of JOINTS){const[x,y,z]=pose[j];
+  o[j]=[origin[0]+F[0]*x-L[0]*z,y,origin[1]+F[1]*x-L[1]*z]}return o}
+function guideFrame(g,t){const fr=g.frames;
+ if(t<=0)return fr[0];if(t>=fr[fr.length-1].t)return fr[fr.length-1];
+ let i=0;while(fr[i+1].t<t)i++;const A=fr[i],B=fr[i+1],u=(t-A.t)/Math.max(1e-6,B.t-A.t),o={a:{},d:{}};
+ for(const side of['a','d'])for(const j of JOINTS)
+  o[side][j]=[lerp(A[side][j][0],B[side][j][0],u),lerp(A[side][j][1],B[side][j][1],u),lerp(A[side][j][2],B[side][j][2],u)];
+ return o}
+/* ---- game state ---- */
+const Q=new URLSearchParams(location.search),DEMO=Q.has('demo'),CAPTURE=Q.has('capture');
+let seed=1234567;const rnd=()=>{seed=(seed*1103515245+12345)&0x7fffffff;return seed/0x7fffffff};
+const keys={};let simT=0,matchT=0,bannerUntil=0,shake=0,guideMove=null,winner=null;
+function banner(t,s=''){document.getElementById('bannerT').textContent=t;
+ document.getElementById('bannerS').textContent=s;
+ document.getElementById('banner').style.opacity=1;bannerUntil=simT+1.7}
+class Fighter{
+ constructor(name,x,angle,skin,trunks,boots,isAI){Object.assign(this,{name,skin,trunks,boots,isAI});
+  this.home=[x,0];this.homeA=angle;this.reset()}
+ reset(){this.root=[...this.home];this.rootY=.95;this.vy=0;this.air=false;this.angle=this.homeA;
+  this.hp=100;this.stam=100;this.state='stand';this.t=0;this.phase=rnd()*6;this.stiff=.9;
+  this.vel=[0,0];this.move=[0,0];this.run=false;this.hitDone=false;this.downDur=1.6;this.aiT=0;this.atkCd=1;
+  this.body=new Ragdoll(place(guardPose(0),[this.root[0],.95,this.root[1]],.12,this.angle),this.isAI?1:1.15)}
+ get opp(){return this===P?C:P}
+ dist(){return Math.hypot(this.opp.root[0]-this.root[0],this.opp.root[1]-this.root[1])}
+ faceOpp(){this.angle=Math.atan2(this.opp.root[1]-this.root[1],this.opp.root[0]-this.root[0])}
+ fwd(){return[Math.cos(this.angle),Math.sin(this.angle)]}
+ setState(s,dur=0){this.state=s;this.t=0;this.dur=dur;this.hitDone=false}
+ busy(){return!['stand','sell','stumble'].includes(this.state)}
+ damage(n){this.hp=clamp(this.hp-n,0,100);if(this.hp<=0&&this.state!=='ko'){this.setState('ko');winner=this.opp;
+   banner('K.O.!',this.opp.name+' wins — press T to reset the match')}}
+ knockDown(vel,downDur=2.2,dmg=0){this.damage(dmg);if(this.state==='ko')return;
+  this.setState('down',downDur);this.stiff=.12;this.body.addVel(vel,1/60);
+  this.vel=[vel[0]*.5,vel[2]*.5]}
+}
+let P,C;
+function resetMatch(msg=true){P=new Fighter('YOU',-1.9,0,'#e8a06a','#ff7a2f','#222',false);
+ C=new Fighter('CPU · VIPER',1.9,Math.PI,'#8a5a3b','#2f7bff','#111',true);
+ guideMove=null;winner=null;matchT=0;if(msg)banner('FIGHT!','First to empty the other health bar')}
+resetMatch(false);banner('FIGHT!','J strike · K grapple · L spear · O dive off the ropes');
+/* ---- moves ---- */
+function tryAction(f,act){const o=f.opp;
+ if(act==='reset'){resetMatch();return}
+ if(f.state==='ko')return;
+ if(act==='reversal'){tryReversal(f);return}
+ if(f.busy())return;
+ if(act==='jump'&&!f.air){f.vy=3.6;f.air=true;f.stam=clamp(f.stam-4,0,100);return}
+ if(act==='bail'){f.setState('bail',2);f.stiff=.07;const fw=f.fwd();
+   f.body.addVel([fw[0]*2.2,2.4,fw[1]*2.2],1/60);banner(f.name+' BAILS!','motors loose — ragdoll');return}
+ if(act==='strike'){f.faceOpp();f.setState('strike',.48);return}
+ if(act==='grapple'){f.faceOpp();
+   if(f.dist()<1.25&&!o.busy()){f.setState('grappleAtk',1.05);o.setState('grappleDef',1.05);
+     o.faceOpp();banner('GRAPPLE!','defender: R in the window to reverse')}
+   else{f.setState('strike',.48)}return}
+ if(act==='spear'){if(o.state==='down'||o.state==='ko'){banner('SPEAR — NO TARGET','opponent is down');return}
+   f.faceOpp();f.setState('spearRun',2.2);f.stam=clamp(f.stam-14,0,100);
+   banner('SPEAR CHARGE!',f===P?'CPU may reverse…':'PRESS R TO REVERSE!');return}
+ if(act==='clothes'){f.faceOpp();f.setState('clothes',.75);f.stam=clamp(f.stam-8,0,100);return}
+ if(act==='dive'){startDive(f);return}
+}
+function startDive(f){const nearRope=Math.abs(f.root[0])>2.45||Math.abs(f.root[1])>2.45;
+ f.faceOpp();
+ if(nearRope){f.setState('climb',.55);
+   f.ropeTop=[clamp(f.root[0],-3.35,3.35),clamp(f.root[1],-3.35,3.35)];
+   banner('TO THE TOP ROPE!','Swanton dive incoming')}
+ else{f.setState('dive',1.15);f.diveFrom=[...f.root];f.diveTo=[...f.opp.root];f.diveH=1.5;
+   banner('DIVING ATTACK!','')}
+ f.stam=clamp(f.stam-12,0,100)}
+function startGuide(kind,atk,def){ /* kind: 'spear4' | 'rev938' */
+ const g=window.GUIDES[kind],fr=g.frames[0];atk.faceOpp();const a=atk.angle,F=atk.fwd(),L=[Math.sin(a),-Math.cos(a)];
+ let origin;
+ if(kind==='spear4'){ /* defender guide pelvis lands on real defender (J_Opponent alignment) */
+   const dp=fr.d.pelvis;
+   origin=[def.root[0]-(F[0]*dp[0]-L[0]*dp[2]),def.root[1]-(F[1]*dp[0]-L[1]*dp[2])];
+   banner('SPEAR!','real guide: “Spear 4” motion 42596 · arms fork + wrap · drive through');
+ }else{const dp=fr.d.pelvis;
+   origin=[def.root[0]-(F[0]*dp[0]-L[0]*dp[2]),def.root[1]-(F[1]*dp[0]-L[1]*dp[2])];
+   banner('REVERSAL — KNEE!','motion 938 opponent REVERSAL branch of “Spear opp on Apron” — attacker bounces back');
+ }
+ guideMove={kind,g,t:0,origin,angle:a,atk,def,dur:g.frames[g.frames.length-1].t};
+ atk.setState('guideAtk',guideMove.dur);def.setState('guideDef',guideMove.dur);def.faceOpp();
+ shake=Math.max(shake,kind==='spear4'?.35:.2)}
+function tryReversal(f){const o=f.opp;
+ if(o.state==='grappleAtk'&&f.state==='grappleDef'&&o.t>.12&&o.t<.8){
+   o.setState('stumble',.85);const fw=f.fwd();o.body.addVel([fw[0]*2.6,.6,fw[1]*2.6],1/60);
+   o.vel=[fw[0]*2.2,fw[1]*2.2];f.setState('stand');banner('REVERSAL!','grapple broken — attacker shoved off');return true}
+ if(o.state==='spearRun'&&f.dist()<2.3&&f.state==='stand'){
+   startGuide('rev938',o,f);o.damage(7);return true}
+ if(guideMove&&guideMove.kind==='spear4'&&guideMove.def===f&&guideMove.t<0.18){
+   const atk=guideMove.atk;guideMove=null;startGuide('rev938',atk,f);atk.damage(7);return true}
+ if(o.state==='clothes'&&f.state==='stand'&&f.dist()<1.5){
+   o.setState('stumble',.8);f.setState('sell',.35);banner('REVERSAL!','ducked the clothesline');return true}
+ return false}
+/* ---- AI ---- */
+let demoForceReverse=false,demoAIHold=false,demoAITarget=null;
+function aiThink(dt){const f=C,o=P;f.aiT-=dt;f.atkCd-=dt;f.move=[0,0];f.run=false;
+ /* reversal attempts (must run while grappled / being speared) */
+ if(o.state==='grappleAtk'&&f.state==='grappleDef'){
+   if(demoForceReverse&&o.t>.35){demoForceReverse=false;tryReversal(f);return}
+   if(!DEMO&&o.t>.3&&rnd()<.012){tryReversal(f);return}}
+ if(o.state==='spearRun'&&f.state==='stand'&&f.dist()<2.1&&!DEMO&&rnd()<.02){tryReversal(f);return}
+ if(f.busy()||f.state==='ko')return;
+ if(DEMO){if(demoAITarget){const dx=demoAITarget[0]-f.root[0],dz=demoAITarget[1]-f.root[1],d=Math.hypot(dx,dz);
+    if(d>.25){f.move=[dx/d,dz/d];f.run=d>1.6}}return}
+ if(o.state==='down'||o.state==='ko'){ /* stalk, keep distance */
+   const d=f.dist();if(d>1.7){f.move=[(o.root[0]-f.root[0])/d,(o.root[1]-f.root[1])/d]}return}
+ const d=f.dist(),dx=(o.root[0]-f.root[0])/Math.max(d,.01),dz=(o.root[1]-f.root[1])/Math.max(d,.01);
+ if(d>1.15){f.move=[dx,dz];f.run=d>2.4}
+ else if(rnd()<.01){f.move=[-dz,dx]} /* circle */
+ if(f.atkCd<=0&&o.state!=='down'){
+   if(d<1.2){const r=rnd();tryAction(f,r<.45?'strike':r<.8?'grapple':'clothes');f.atkCd=1.1+rnd()*1.4}
+   else if(d>2.2&&d<4.6&&rnd()<.5){tryAction(f,rnd()<.65?'spear':'clothes');f.atkCd=2.2+rnd()*2}
+   else if(d>1.2&&d<2.2&&rnd()<.4){tryAction(f,'clothes');f.atkCd=1.6+rnd()}}
+}
+/* ---- per-fighter update: sets pose targets, stiffness, root motion ---- */
+function updateFighter(f,dt){const o=f.opp;f.t+=dt;
+ f.stam=clamp(f.stam+dt*(f.state==='stand'?7:2.5),0,100);
+ let pose=guardPose(simT),pitch=.12,stiff=.9,rootY=.95;
+ const fw=f.fwd();
+ switch(f.state){
+ case 'stand':{f.faceOpp();
+   const sp=f.run?4.3:2.25,mv=f.move,ml=Math.hypot(mv[0],mv[1]);
+   if(ml>.1){f.root[0]+=mv[0]/ml*sp*dt;f.root[1]+=mv[1]/ml*sp*dt;f.phase+=dt*(f.run?11:7.5);
+     pose=runPose(f.phase);pitch=f.run?.3:.18;stiff=.92}
+   else pose=guardPose(simT+(f.isAI?2:0));
+   if(f.air){f.vy-=11*dt;f.rootY+=f.vy*dt;pose=blend(pose,divePoseF(),.45);pitch=.25;stiff=.55;
+     if(f.rootY<=.95){f.rootY=.95;f.air=false;f.vy=0}}
+   else f.rootY=lerp(f.rootY,.95,dt*10);
+   rootY=f.rootY;break}
+ case 'strike':{pose=punchPose(f.t/f.dur);pitch=.22;stiff=.95;
+   f.root[0]+=fw[0]*1.5*dt;f.root[1]+=fw[1]*1.5*dt;
+   if(!f.hitDone&&f.t>.16){f.hitDone=true;
+     if(f.dist()<1.25&&o.state!=='down'&&o.state!=='ko'){shake=Math.max(shake,.12);
+       o.damage(6);o.body.addVel([fw[0]*1.8,.4,fw[1]*1.8],1/60);
+       if(o.hp<28||(!DEMO&&rnd()<.18))o.knockDown([fw[0]*2.4,1,fw[1]*2.4],1.8);
+       else if(!o.busy())o.setState('sell',.55);
+       banner('STRIKE CONNECTS!',o.name+' sells it')}}
+   if(f.t>=f.dur)f.setState('stand');break}
+ case 'grappleAtk':case 'grappleDef':{pose=grapplePose(simT*3);pitch=.3;stiff=.95;
+   /* locked pair, struggle shuffle */
+   const mid=[(f.root[0]+o.root[0])/2,(f.root[1]+o.root[1])/2];
+   const want=f.state==='grappleAtk'?.3:-.3,of=o.fwd();
+   f.root[0]=lerp(f.root[0],mid[0]-fw[0]*.3+Math.sin(simT*7)*.03,dt*8);
+   f.root[1]=lerp(f.root[1],mid[1]-fw[1]*.3+Math.cos(simT*7)*.03,dt*8);
+   f.faceOpp();
+   if(f.state==='grappleAtk'&&f.t>=f.dur){ /* throw */
+     o.knockDown([fw[0]*3.6,2.2,fw[1]*3.6],2.4,10);shake=Math.max(shake,.25);
+     banner('GRAPPLE THROW!',o.name+' dumped to the mat');f.setState('stand')}
+   break}
+ case 'spearRun':{pose=blend(runPose(f.phase),spearPose(),clamp(f.t*2.2,0,1));
+   f.phase+=dt*12;pitch=.55;stiff=.9;f.faceOpp();
+   const sp=5.1;f.root[0]+=fw[0]*sp*dt;f.root[1]+=fw[1]*sp*dt;
+   if(o.state==='down'||o.state==='ko'){f.setState('stumble',.9);banner('SPEAR WHIFFS!','target down — stumble')}
+   else if(f.dist()<1.3){startGuide('spear4',f,o)}
+   else if(f.t>=f.dur){f.setState('stumble',.9);banner('SPEAR WHIFFS!','ran past — stumble + catch')}
+   break}
+ case 'clothes':{pose=clothesPose();pitch=.18;stiff=.92;
+   f.root[0]+=fw[0]*3.9*dt;f.root[1]+=fw[1]*3.9*dt;
+   if(!f.hitDone&&f.t>.14&&f.t<.5&&f.dist()<1.05&&o.state!=='down'&&o.state!=='ko'){
+     f.hitDone=true;shake=Math.max(shake,.3);
+     o.knockDown([fw[0]*4.2,2.6,fw[1]*4.2],2.6,12);
+     banner('CLOTHESLINE!',o.name+' flipped to the mat')}
+   if(f.t>=f.dur){if(!f.hitDone){f.setState('stumble',.8);banner('CLOTHESLINE WHIFFS!','momentum stumble')}
+     else f.setState('stand')}
+   break}
+ case 'climb':{pose=grapplePose(simT*2);pitch=.1;stiff=.95;
+   f.root[0]=lerp(f.root[0],f.ropeTop[0],dt*7);f.root[1]=lerp(f.root[1],f.ropeTop[1],dt*7);
+   rootY=lerp(.95,1.62,f.t/f.dur);f.rootY=rootY;
+   if(f.t>=f.dur){f.setState('dive',1.25);f.diveFrom=[...f.root];f.diveTo=[...o.root];f.diveH=2.5;
+     banner('SWANTON DIVE!','off the top rope')}
+   break}
+ case 'dive':{const u=clamp(f.t/f.dur,0,1);pose=divePoseF();
+   pitch=-u*Math.PI*2*.92;stiff=.6; /* backflip rotation */
+   f.root[0]=lerp(f.diveFrom[0],f.diveTo[0],u);f.root[1]=lerp(f.diveFrom[1],f.diveTo[1],u);
+   rootY=lerp(f.diveH>2?1.62:.95,.32,u)+Math.sin(u*Math.PI)*f.diveH*.55;f.rootY=rootY;
+   if(u>=1){shake=Math.max(shake,.35);
+     if(f.dist()<1.25&&o.state!=='ko'){o.knockDown([fw[0]*1.5,.8,fw[1]*1.5],3,15);
+       f.knockDown([0,.5,0],1.7,4);banner('SWANTON CONNECTS!','both bodies to the mat')}
+     else{f.knockDown([fw[0]*1,.5,fw[1]*1],2.6,7);banner('DIVE CRASHES!','nobody home — full sell')}}
+   break}
+ case 'bail':{stiff=.07;pose=null;
+   f.root[0]=f.body.p.pelvis[0];f.root[1]=f.body.p.pelvis[2];
+   if(f.t>.7&&f.body.p.pelvis[1]<.4)f.setState('down',1.5);
+   if(f.t>=f.dur)f.setState('down',1.2);
+   break}
+ case 'down':case 'ko':{pose=blend(STAND,sellPose(),.4);pitch=1.5;stiff=f.state==='ko'?.05:.14;
+   rootY=.24;f.root[0]=lerp(f.root[0],f.body.p.pelvis[0],dt*3);
+   f.root[1]=lerp(f.root[1],f.body.p.pelvis[2],dt*3);
+   if(f.state==='down'&&f.t>=f.dur)f.setState('getup',.95);
+   break}
+ case 'getup':{const u=clamp(f.t/f.dur,0,1);
+   pose=blend(pushupPose(u),guardPose(simT),clamp((u-.55)/.45,0,1));
+   pitch=lerp(.85,.12,u);stiff=lerp(.35,.92,u); /* catch -> push-up -> stand */
+   rootY=lerp(.38,.95,u*u);f.rootY=rootY;f.faceOpp();
+   if(u>=1)f.setState('stand');
+   break}
+ case 'sell':{pose=sellPose();pitch=-.12;stiff=.45;
+   f.root[0]-=fw[0]*1.1*dt;f.root[1]-=fw[1]*1.1*dt;
+   if(f.t>=f.dur)f.setState('stand');break}
+ case 'stumble':{pose=blend(runPose(f.phase),pushupPose(0),clamp(f.t/f.dur,0,1)*.7);
+   f.phase+=dt*9;pitch=lerp(.55,.15,f.t/f.dur);stiff=lerp(.4,.9,f.t/f.dur);
+   f.root[0]+=f.vel[0]*dt;f.root[1]+=f.vel[1]*dt;f.vel[0]*=.92;f.vel[1]*=.92;
+   rootY=lerp(.7,.95,clamp(f.t/f.dur,0,1));
+   if(f.t>=f.dur)f.setState('stand');break}
+ case 'guideAtk':case 'guideDef':{pose=null;stiff=f.stiff;break}
+ }
+ f.root[0]=clamp(f.root[0],-3.55,3.55);f.root[1]=clamp(f.root[1],-3.55,3.55);
+ f.stiff=stiff;
+ if(pose){f.body.targets=place(pose,[f.root[0],rootY,f.root[1]],pitch,f.angle);
+   for(const j of JOINTS)f.body.motorK[j]=stiff*(j==='pelvis'||j==='chest'?1.25:j.startsWith('foot')?.75:1)}
+ else if(f.state!=='guideAtk'&&f.state!=='guideDef'){
+   for(const j of JOINTS)f.body.motorK[j]=stiff}
+}
+function updateGuide(dt){if(!guideMove)return;const gm=guideMove;gm.t+=dt;
+ const fr=guideFrame(gm.g,gm.t),u=clamp(gm.t/gm.dur,0,1);
+ const atkT=placeGuide(fr.a,gm.origin,gm.angle),defT=placeGuide(fr.d,gm.origin,gm.angle);
+ let sa,sd;
+ if(gm.kind==='spear4'){sa=gm.t<.15?.62:gm.t<.7?.34:.52;sd=gm.t<.15?.5:gm.t<.9?.16:.3}
+ else{sa=gm.t<.4?.55:.4;sd=.78}
+ gm.atk.body.targets=atkT;gm.def.body.targets=defT;
+ for(const j of JOINTS){gm.atk.body.motorK[j]=sa;gm.def.body.motorK[j]=sd}
+ gm.atk.stiff=sa;gm.def.stiff=sd;
+ gm.atk.root=[gm.atk.body.p.pelvis[0],gm.atk.body.p.pelvis[2]];
+ gm.def.root=[gm.def.body.p.pelvis[0],gm.def.body.p.pelvis[2]];
+ if(gm.t>=gm.dur){const{atk,def,kind}=gm;guideMove=null;
+   if(kind==='spear4'){def.damage(16);def.setState('down',3);
+     atk.setState('getup',.8);shake=Math.max(shake,.3);
+     banner('SPEAR CONNECTS!','defender down · attacker catch / push-up recovery')}
+   else{atk.setState('stumble',1);const fw=def.fwd();atk.vel=[fw[0]*2.4,fw[1]*2.4];
+     def.setState('stand');banner('KNEE REVERSAL WORKS!','attacker bounced back, stumbling')}}
+}
+/* ---- input ---- */
+const KEYMAP={KeyJ:'strike',KeyK:'grapple',KeyL:'spear',KeyI:'clothes',KeyO:'dive',
+ KeyR:'reversal',KeyB:'bail',KeyT:'reset',Space:'jump'};
+addEventListener('keydown',e=>{if(e.repeat)return;keys[e.code]=true;
+ if(KEYMAP[e.code]){e.preventDefault();if(!DEMO)tryAction(P,KEYMAP[e.code])}});
+addEventListener('keyup',e=>keys[e.code]=false);
+document.querySelectorAll('#btns button').forEach(b=>{
+ b.addEventListener('pointerdown',e=>{e.preventDefault();if(!DEMO)tryAction(P,b.dataset.a)})});
+document.querySelectorAll('#pad button').forEach(b=>{
+ const k=b.dataset.k,on=v=>{keys['pad_'+k]=v};
+ b.addEventListener('pointerdown',e=>{e.preventDefault();on(true)});
+ b.addEventListener('pointerup',()=>on(false));b.addEventListener('pointerleave',()=>on(false))});
+function playerInput(){if(DEMO)return;let x=0,z=0;
+ if(keys.KeyA||keys.ArrowLeft||keys.pad_left)x-=1;
+ if(keys.KeyD||keys.ArrowRight||keys.pad_right)x+=1;
+ if(keys.KeyW||keys.ArrowUp||keys.pad_up)z-=1;
+ if(keys.KeyS||keys.ArrowDown||keys.pad_down)z+=1;
+ P.move=[x,z];P.run=!!(keys.ShiftLeft||keys.ShiftRight)}
+/* ---- demo director: scripted inputs through the same action system ---- */
+let demoT=0,demoStep=0;
+const DEMO_SCRIPT=[
+ [0.2,()=>{banner('DEMO MATCH','scripted inputs driving the playable build')}],
+ [0.4,()=>{demoAITarget=[0.6,0]}],
+ [1.5,()=>tryAction(P,'strike')],
+ [2.3,()=>tryAction(P,'strike')],
+ [3.2,()=>{demoForceReverse=true;tryAction(P,'grapple')}],
+ [5.4,()=>{demoAITarget=[0.9,0]}],
+ [7.0,()=>tryAction(P,'clothes')],
+ [10.2,()=>{demoAITarget=[1.2,0]}],
+ [11.2,()=>tryAction(P,'spear')],
+ [15.8,()=>{demoAITarget=[1.5,0]}],
+ [18.2,()=>tryAction(C,'spear')],
+ [18.4,()=>tryAction(P,'reversal')],
+ [20.0,()=>{demoAITarget=[-1.7,0.2]}],
+ [21.3,()=>tryAction(P,'dive')],
+ [25.4,()=>{resetMatch();banner('MATCH RESET','both wrestlers fresh — FIGHT!');demoAITarget=[0.4,0]}],
+];
+function demoUpdate(dt){demoT+=dt;
+ /* player walks toward CPU / ropes between scripted moves */
+ if(P.state==='stand'){
+   let tx,tz;
+   if(demoT>19.8&&demoT<21.3){tx=-3.3;tz=0.2}        /* to the ropes for Swanton */
+   else if(demoT<1.5||demoT>25.4){tx=C.root[0]-1.0;tz=C.root[1]}
+   else if(demoT>5.2&&demoT<7.0){tx=C.root[0]-1.5;tz=C.root[1]}
+   else if(demoT>9.4&&demoT<11.2){tx=C.root[0]-2.6;tz=C.root[1]}
+   else if(demoT>16.4&&demoT<18.2){tx=-1.9;tz=0}
+   else{tx=P.root[0];tz=P.root[1]}
+   const dx=tx-P.root[0],dz=tz-P.root[1],d=Math.hypot(dx,dz);
+   P.move=d>.22?[dx/d,dz/d]:[0,0];P.run=d>1.4;
+ }
+ while(demoStep<DEMO_SCRIPT.length&&demoT>=DEMO_SCRIPT[demoStep][0]){
+   DEMO_SCRIPT[demoStep][1]();demoStep++}
+}
+/* ---- sim step ---- */
+function step(dt){simT+=dt;if(!winner)matchT+=dt;
+ if(DEMO)demoUpdate(dt);else playerInput();
+ aiThink(dt);
+ updateGuide(dt);
+ updateFighter(P,dt);updateFighter(C,dt);
+ const sub=4,h=dt/sub;
+ for(let i=0;i<sub;i++){for(const f of[P,C]){f.body.motors(h);f.body.integrate(h)}
+   for(let k=0;k<3;k++){P.body.solve();C.body.solve()}
+   collide(P.body,C.body,h,i===0);
+   P.body.ground();C.body.ground()}
+ if(shake>0)shake=Math.max(0,shake-dt*.7);
+ /* HUD */
+ document.getElementById('hp0').style.width=P.hp+'%';
+ document.getElementById('hp1').style.width=C.hp+'%';
+ document.getElementById('st0').style.width=P.stam+'%';
+ document.getElementById('st1').style.width=C.stam+'%';
+ const m=Math.floor(matchT/60),s=Math.floor(matchT%60);
+ document.getElementById('clock').textContent=m+':'+String(s).padStart(2,'0');
+ if(simT>bannerUntil)document.getElementById('banner').style.opacity=0;
+ const revWindow=(C.state==='grappleAtk'&&P.state==='grappleDef')||
+   (C.state==='spearRun'&&P.dist()<2.6);
+ document.getElementById('prompt').style.opacity=revWindow?1:0;
+}
+/* ---- render: pseudo-3D canvas, ring + capsule bodies ---- */
+const cv=document.getElementById('view'),ctx=cv.getContext('2d');
+let camX=0;
+function proj(p){const W=cv.width,H=cv.height,sc=H/6.3;
+ const x=W/2+((p[0]-camX)+p[2]*.42)*sc;
+ const y=H*.845-p[1]*sc+p[2]*sc*.30;return[x,y,sc]}
+function line(a,b,w,color){const[x1,y1]=proj(a),[x2,y2]=proj(b);
+ ctx.strokeStyle=color;ctx.lineWidth=w;ctx.lineCap='round';
+ ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.stroke()}
+function poly(pts,fill){ctx.fillStyle=fill;ctx.beginPath();
+ pts.forEach((p,i)=>{const[x,y]=proj(p);i?ctx.lineTo(x,y):ctx.moveTo(x,y)});
+ ctx.closePath();ctx.fill()}
+function drawRing(front){const R=3.55;
+ if(!front){
+  poly([[-R-.7,0,-R-.7],[R+.7,0,-R-.7],[R+.7,0,R+.7],[-R-.7,0,R+.7]],'#141a2e'); /* floor/apron */
+  poly([[-R,0,-R],[R,0,-R],[R,0,R],[-R,0,R]],'#2b3350');                        /* mat */
+  poly([[-R,0,-R],[R,0,-R],[R,0,R],[-R,0,R]],'rgba(255,255,255,0.03)');
+  ctx.strokeStyle='rgba(255,209,102,.5)';ctx.lineWidth=3;ctx.beginPath();
+  [[-R,0,-R],[R,0,-R],[R,0,R],[-R,0,R],[-R,0,-R]].forEach((p,i)=>{
+   const[x,y]=proj(p);i?ctx.lineTo(x,y):ctx.moveTo(x,y)});ctx.stroke();
+ }
+ const posts=[[-R,-R],[R,-R],[R,R],[-R,R]];
+ for(const[px,pz]of posts){if(front!==(pz>0))continue;
+   line([px,0,pz],[px,1.72,pz],11,'#39415f');
+   const[x,y]=proj([px,1.72,pz]);ctx.fillStyle='#ffd166';
+   ctx.beginPath();ctx.arc(x,y,9,0,7);ctx.fill()}
+ const ropeCols=['#e33','#eee','#36c'];
+ for(let i=0;i<3;i++){const y=.55+i*.5;
+   const sides=front?[[[-R,y,R],[R,y,R]],[[-R,y,-R],[-R,y,R]],[[R,y,-R],[R,y,R]]]
+                    :[[[-R,y,-R],[R,y,-R]]];
+   for(const[a,b]of sides){ctx.globalAlpha=front?.55:1;
+     const mid=[(a[0]+b[0])/2,y-.07,(a[2]+b[2])/2];
+     line(a,mid,6,ropeCols[i]);line(mid,b,6,ropeCols[i]);ctx.globalAlpha=1}}
+}
+function drawFighter(f){const p=f.body.p,sc=cv.height/6.3;
+ /* shadow */
+ const[sx,sy]=proj([p.pelvis[0],0,p.pelvis[2]]);
+ ctx.fillStyle='rgba(0,0,0,.4)';ctx.beginPath();
+ ctx.ellipse(sx,sy,sc*.42,sc*.11,0,0,7);ctx.fill();
+ const skin=f.skin,tr=f.trunks,bt=f.boots;
+ line(p.hipL,p.kneeL,sc*.17,skin);line(p.kneeL,p.footL,sc*.14,skin);
+ line(p.hipR,p.kneeR,sc*.17,skin);line(p.kneeR,p.footR,sc*.14,skin);
+ line(p.pelvis,p.chest,sc*.34,skin);
+ line(p.hipL,p.hipR,sc*.30,tr);line(p.pelvis,p.hipL,sc*.26,tr);line(p.pelvis,p.hipR,sc*.26,tr);
+ line(p.shL,p.elL,sc*.14,skin);line(p.elL,p.haL,sc*.115,skin);
+ line(p.shR,p.elR,sc*.14,skin);line(p.elR,p.haR,sc*.115,skin);
+ for(const ft of['footL','footR']){const[x,y]=proj(p[ft]);
+   ctx.fillStyle=bt;ctx.beginPath();ctx.arc(x,y,sc*.085,0,7);ctx.fill()}
+ for(const h of['haL','haR']){const[x,y]=proj(p[h]);
+   ctx.fillStyle=skin;ctx.beginPath();ctx.arc(x,y,sc*.07,0,7);ctx.fill()}
+ const[hx,hy]=proj(p.head);
+ ctx.fillStyle=skin;ctx.beginPath();ctx.arc(hx,hy,sc*.155,0,7);ctx.fill();
+ ctx.fillStyle='rgba(20,14,10,.85)';ctx.beginPath();
+ ctx.arc(hx,hy-sc*.05,sc*.15,Math.PI,0);ctx.fill();
+ /* name + stiffness */
+ const[nx,ny]=proj([p.head[0],p.head[1]+.42,p.head[2]]);
+ ctx.font='900 17px system-ui';ctx.textAlign='center';
+ ctx.fillStyle='rgba(0,0,0,.55)';const tw=ctx.measureText(f.name).width+16;
+ ctx.fillRect(nx-tw/2,ny-17,tw,23);
+ ctx.fillStyle=f.isAI?'#7fd0ff':'#ffb066';ctx.fillText(f.name,nx,ny);
+ ctx.fillStyle='rgba(255,255,255,.25)';ctx.fillRect(nx-30,ny+9,60,5);
+ ctx.fillStyle=f.stiff>.7?'#37e08b':f.stiff>.4?'#ffd166':'#ff5d5d';
+ ctx.fillRect(nx-30,ny+9,60*clamp(f.stiff,0,1),5);
+ /* facing tick */
+ const fw=f.fwd(),[fx,fy]=proj([p.pelvis[0]+fw[0]*.55,.03,p.pelvis[2]+fw[1]*.55]);
+ ctx.fillStyle=f.isAI?'#7fd0ff':'#ffb066';ctx.beginPath();ctx.arc(fx,fy,5,0,7);ctx.fill();
+}
+function render(){const W=cv.width,H=cv.height;
+ const g=ctx.createLinearGradient(0,0,0,H);
+ g.addColorStop(0,'#0a0f22');g.addColorStop(.62,'#131a33');g.addColorStop(1,'#070a12');
+ ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+ /* crowd dots */
+ ctx.fillStyle='rgba(140,160,220,.35)';
+ for(let i=0;i<130;i++){const x=(i*97.3)%W,y=34+((i*53.7)%(H*.30));
+   ctx.fillRect(x,y,3,3)}
+ camX=lerp(camX,clamp((P.root[0]+C.root[0])/2,-1.4,1.4),.06);
+ ctx.save();
+ if(shake>0)ctx.translate((rnd()-.5)*shake*26,(rnd()-.5)*shake*18);
+ drawRing(false);
+ const order=[P,C].sort((a,b)=>a.body.p.pelvis[2]-b.body.p.pelvis[2]);
+ for(const f of order)drawFighter(f);
+ drawRing(true);
+ ctx.restore();
+}
+/* ---- loop + capture hooks ---- */
+let last=performance.now(),acc=0;
+function frame(now){requestAnimationFrame(frame);
+ let dt=Math.min(.05,(now-last)/1000);last=now;acc+=dt;
+ while(acc>=1/60){step(1/60);acc-=1/60}
+ render()}
+if(!CAPTURE)requestAnimationFrame(frame);else render();
+window.__step=n=>{for(let i=0;i<n;i++){step(1/60);step(1/60)}render()};
+window.__state=()=>({t:simT,demoT,player:{hp:P.hp,state:P.state,root:P.root,pelvisY:P.body.p.pelvis[1]},
+ cpu:{hp:C.hp,state:C.state,root:C.root,pelvisY:C.body.p.pelvis[1]},
+ guide:guideMove?guideMove.kind:null,winner:winner?winner.name:null});
+</script></body></html>

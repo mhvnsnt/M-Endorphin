@@ -1,0 +1,28 @@
+0.0s serving dist at http://127.0.0.1:41525/
+13.1s app ready, totalFrames/fps=240/60
+15.0s clicked #btn-open-flow-graph
+16.9s clicked #btn-stunt-tackle (Tackle and wrap takedown between Hero and Enemy)
+16.9s preset layers: [{"actor":"actor-1","behavior":"ragdoll","start":180,"end":240,"grab":"none","trigger":"frame","threshold":35},{"actor":"actor-1","behavior":"catchFall","start":120,"end":200,"grab":"none","trigger":"frame","threshold":35},{"actor":"actor-1","behavior":"idleStance","start":0,"end":140,"grab":"none","trigger":"frame","threshold":35},{"actor":"actor-1","behavior":"catchFall","start":75,"end":240,"grab":"none","trigger":"loss_of_balance","threshold":35},{"actor":"actor-1","behavior":"hitReaction","start":43,"end":130,"grab":"none","trigger":"impact","threshold":30},{"actor":"actor-2","behavior":"tackle","start":35,"end":155,"grab":"actor-1","trigger":"frame","threshold":35},{"actor":"actor-2","behavior":"idleStance","start":0,"end":35,"grab":"none","trigger":"frame","threshold":35},{"actor":"actor-1","behavior":"idleStance","start":0,"end":45,"grab":"none","trigger":"frame","threshold":35}]
+16.9s tackle layer as shipped (patched, no UI edit): {"triggerType":"frame","startFrame":35,"endFrame":155,"grabTarget":"actor-1"}
+17.0s overlay minimize btn-min-tooltip via DOM click handler: true
+17.0s overlay minimize btn-hud-bone-min via DOM click handler: true
+18.1s viewport box {"x":295,"y":40,"width":660,"height":455}
+34.5s closed inspector panel
+36.0s camera orbited (mouse drag 115px + wheel dolly-out), staged screenshot saved
+36.0s play button text: ▶ Simulate & Play
+36.8s clicked #btn-play (Simulate & Play), baking...
+76.4s [pageerror] p.computeLineDistances is not a function
+77.2s baked 40.4s wall (SwiftShader), cache frames=240
+77.3s sim summary: {"minPelvisDist":0.218,"at":120,"hands":{"LeftHand":0.239,"RightHand":0.328}}
+78.2s exported bvh/actor-1 -> exports/opendms-tackle-hero_actor1_60fps.bvh (suggested: opendms_hero_actor1_motion_60fps.bvh)
+86.7s exported bvh/actor-2 -> exports/opendms-tackle-enemy_actor2_60fps.bvh (suggested: opendms_enemy_actor2_motion_60fps.bvh)
+101.4s exported glb-scene/all -> exports/opendms-tackle-scene_60fps.glb (suggested: opendms_scene_simulation_60fps.glb)
+106.9s exported glb-armature/actor-1 -> exports/opendms-tackle-hero_armature_60fps.glb (suggested: opendms_hero_actor1_rigged_armature_60fps.glb)
+243.4s captured 15/60 video frames
+304.7s captured 30/60 video frames
+468.9s captured 45/60 video frames
+672.3s captured 60/60 video frames
+672.3s captured 60 frames at clip 620x454, seekErrors=0 (expect 0 after seek patch; phase2 was 60/60)
+676.0s encoded proof/opendms-tackle.mp4
+676.9s contact sheet saved
+677.3s DONE {"programs":[],"stream_groups":[],"streams":[{"width":444,"height":454,"r_frame_rate":"15/1","duration":"4.000000","nb_frames":"60","side_data_list":[{}]}],"format":{"duration":"4.000000","size":"136619"}}

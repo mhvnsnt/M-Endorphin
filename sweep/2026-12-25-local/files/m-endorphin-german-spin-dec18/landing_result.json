@@ -1,0 +1,16 @@
+{
+ "base": "b9c98444db2c2ef5689c87205a4a7386c70f895d",
+ "commit": "54b5ba804c1d0c45ebd17833fd1b6b990a088fa5",
+ "files": [
+  "AGENT_COMMS.md",
+  "docs/SPIN_ORIENTATION_GATE.md",
+  "docs/VERBATIM_LOG_2026-12-18.md",
+  "docs/dec18/german-spin/AUDIT.md",
+  "docs/dec18/german-spin/SPIN_ORIENTATION_GATE.md",
+  "docs/dec18/german-spin/build_spin.py",
+  "docs/dec18/german-spin/contact-sheet.jpg",
+  "docs/dec18/german-spin/m-endorphin-german-spin.mp4",
+  "docs/dec18/german-spin/render_reel.py",
+  "docs/dec18/german-spin/spin_results.json"
+ ]
+}

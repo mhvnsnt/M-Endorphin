@@ -1,0 +1,89 @@
+donors {'both_down_layout': 65, 'collapse_stay_down': 61, 'delayed_getup': 29, 'pin_cover': 27}
+10 pass 9
+20 pass 18
+30 pass 27
+40 pass 36
+50 pass 45
+60 pass 55
+70 pass 64
+80 pass 73
+90 pass 82
+100 pass 91
+110 pass 101
+120 pass 110
+130 pass 120
+140 pass 129
+150 pass 139
+160 pass 148
+170 pass 157
+180 pass 167
+190 pass 176
+200 pass 185
+210 pass 195
+220 pass 205
+{
+ "carry": {
+  "candidates": 2,
+  "created_pass": 2,
+  "fail": 0
+ },
+ "corner": {
+  "candidates": 15,
+  "created_pass": 12,
+  "fail": 3
+ },
+ "dive": {
+  "candidates": 1,
+  "created_pass": 1,
+  "fail": 0
+ },
+ "grapple_front": {
+  "candidates": 158,
+  "created_pass": 150,
+  "fail": 8
+ },
+ "ground": {
+  "candidates": 5,
+  "created_pass": 5,
+  "fail": 0
+ },
+ "strike_stand": {
+  "candidates": 21,
+  "created_pass": 19,
+  "fail": 2
+ },
+ "system": {
+  "candidates": 1,
+  "created_pass": 1,
+  "fail": 0
+ },
+ "taunt": {
+  "candidates": 2,
+  "created_pass": 2,
+  "fail": 0
+ },
+ "unknown": {
+  "candidates": 22,
+  "created_pass": 20,
+  "fail": 2
+ },
+ "_total": {
+  "candidates": 227,
+  "created_pass": 212,
+  "fail": 15,
+  "velocity_variants": 36,
+  "donor_types_used": {
+   "delayed_getup": 53,
+   "collapse_stay_down": 57,
+   "both_down_layout": 51,
+   "pin_cover": 51
+  },
+  "yaw_triggered": 20,
+  "fail_reasons": {
+   "aftermath_too_short": 1,
+   "pelvis_penetration_aftermath": 11,
+   "below_floor": 4
+  }
+ }
+}
+exit=0

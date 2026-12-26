@@ -1,0 +1,109 @@
+chromium: /home/hatch/.cache/ms-playwright/chromium-1259/chrome-linux64/chrome
+frame 0 run=1 sim=0.03s phase=RUN-UP contacted=false elapsed=1.6s
+frame 30 run=1 sim=1.03s phase=RUN-UP contacted=false elapsed=15.5s
+frame 60 run=1 sim=1.54s phase=MOMENTUM contacted=true elapsed=29.5s
+frame 90 run=1 sim=1.84s phase=MOMENTUM contacted=true elapsed=41.0s
+frame 120 run=1 sim=2.63s phase=SETTLED contacted=true elapsed=52.5s
+frame 150 run=1 sim=3.63s phase=SETTLED contacted=true elapsed=64.1s
+frame 180 run=2 sim=0.53s phase=RUN-UP contacted=false elapsed=75.5s
+frame 210 run=2 sim=1.18s phase=MOMENTUM contacted=true elapsed=84.5s
+frame 240 run=2 sim=1.48s phase=MOMENTUM contacted=true elapsed=100.1s
+frame 270 run=2 sim=2.16s phase=SETTLED contacted=true elapsed=110.3s
+frame 300 run=2 sim=3.16s phase=SETTLED contacted=true elapsed=120.5s
+frame 330 run=3 sim=0.03s phase=RUN-UP contacted=false elapsed=130.6s
+frame 360 run=3 sim=1.03s phase=RUN-UP contacted=false elapsed=142.7s
+frame 390 run=3 sim=1.61s phase=MOMENTUM contacted=true elapsed=155.2s
+frame 420 run=3 sim=1.91s phase=MOMENTUM contacted=true elapsed=168.1s
+frame 450 run=3 sim=2.56s phase=SETTLED contacted=true elapsed=179.8s
+frame 480 run=3 sim=3.56s phase=SETTLED contacted=true elapsed=186.8s
+frame 510 run=4 sim=0.43s phase=RUN-UP contacted=false elapsed=194.3s
+frame 540 run=4 sim=1.31s phase=BAIL — AIRBORNE contacted=false elapsed=203.1s
+frame 570 run=4 sim=1.61s phase=DUCKED — MOVE INTERRUPTED contacted=false elapsed=212.0s
+frame 600 run=4 sim=2.06s phase=DUCKED — MOVE INTERRUPTED contacted=false elapsed=219.2s
+frame 630 run=4 sim=3.06s phase=DUCKED — MOVE INTERRUPTED contacted=false elapsed=226.6s
+frame 660 run=4 sim=4.06s phase=DUCKED — MOVE INTERRUPTED contacted=false elapsed=233.4s
+captured 669 frames in 235.3s
+motion export frames: 669 state: {"t":4.323333333333328,"run":4,"phase":"DUCKED — MOVE INTERRUPTED","contacted":false,"contactT":0,"jumpT":0.9874999999999977}
+ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.3.0-6ubuntu2~24.04.1)
+  configuration: --prefix=/usr --extra-version= --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-libplacebo --enable-frei0r --enable-sdl2 --enable-librav1e --enable-librsvg --disable-libplacebo --enable-shared
+  libavutil      60. 26.102 / 60. 26.102
+  libavcodec     62. 28.102 / 62. 28.102
+  libavformat    62. 12.102 / 62. 12.102
+  libavdevice    62.  3.102 / 62.  3.102
+  libavfilter    11. 14.102 / 11. 14.102
+  libswscale      9.  5.102 /  9.  5.102
+  libswresample   6.  3.102 /  6.  3.102
+Input #0, image2, from '/home/hatch/workspace/m-endorphin-lanes/prototype/proof/frames/f%04d.jpg':
+  Duration: 00:00:22.30, start: 0.000000, bitrate: N/A
+  Stream #0:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 960x540 [SAR 1:1 DAR 16:9], 30 fps, 30 tbr, 30 tbn
+Stream mapping:
+  Stream #0:0 -> #0:0 (mjpeg (native) -> h264 (libx264))
+Press [q] to stop, [?] for help
+[swscaler @ 0x7f19f005ba80] deprecated pixel format used, make sure you did set range correctly
+[libx264 @ 0x6266c606c740] using SAR=1/1
+[libx264 @ 0x6266c606c740] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2 AVX512
+[libx264 @ 0x6266c606c740] profile High, level 3.1, 4:2:0, 8-bit
+[libx264 @ 0x6266c606c740] 264 - core 164 r3108 31e19f9 - H.264/MPEG-4 AVC codec - Copyleft 2003-2023 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=6 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=25 scenecut=40 intra_refresh=0 rc_lookahead=40 rc=crf mbtree=1 crf=17.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to '/home/hatch/workspace/m-endorphin-lanes/prototype/proof/chimera-spear.mp4':
+  Metadata:
+    encoder         : Lavf62.12.102
+  Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(pc, bt470bg/unknown/unknown, progressive), 960x540 [SAR 1:1 DAR 16:9], q=2-31, 30 fps, 15360 tbn
+    Metadata:
+      encoder         : Lavc62.28.102 libx264
+    Side data:
+      ICC Profile: (456 bytes)
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+frame=    1 fps=0.0 q=23.0 size=       0KiB time=-00:00:00.03 bitrate=N/A speed=N/A elapsed=0:00:00.51    frame=   14 fps= 14 q=23.0 size=       0KiB time=00:00:00.40 bitrate=   1.0kbits/s speed=0.393x elapsed=0:00:01.01    frame=   23 fps= 15 q=23.0 size=     256KiB time=00:00:00.70 bitrate=2996.5kbits/s speed=0.46x elapsed=0:00:01.52    frame=   37 fps= 18 q=23.0 size=     512KiB time=00:00:01.16 bitrate=3595.4kbits/s speed=0.577x elapsed=0:00:02.02    frame=   50 fps= 20 q=23.0 size=     512KiB time=00:00:01.60 bitrate=2621.7kbits/s speed=0.634x elapsed=0:00:02.52    frame=   64 fps= 21 q=23.0 size=     768KiB time=00:00:02.06 bitrate=3044.4kbits/s speed=0.684x elapsed=0:00:03.02    frame=   77 fps= 22 q=23.0 size=    1024KiB time=00:00:02.50 bitrate=3355.6kbits/s speed=0.71x elapsed=0:00:03.52    frame=   92 fps= 23 q=23.0 size=    1280KiB time=00:00:03.00 bitrate=3495.4kbits/s speed=0.746x elapsed=0:00:04.02    frame=  106 fps= 23 q=23.0 size=    1280KiB time=00:00:03.50 bitrate=2996.0kbits/s speed=0.774x elapsed=0:00:04.52    frame=  128 fps= 25 q=23.0 size=    1536KiB time=00:00:04.20 bitrate=2996.0kbits/s speed=0.836x elapsed=0:00:05.02    frame=  150 fps= 27 q=23.0 size=    1792KiB time=00:00:04.93 bitrate=2975.8kbits/s speed=0.893x elapsed=0:00:05.52    frame=  169 fps= 28 q=23.0 size=    2048KiB time=00:00:05.56 bitrate=3013.9kbits/s speed=0.924x elapsed=0:00:06.02    frame=  182 fps= 28 q=23.0 size=    2048KiB time=00:00:06.00 bitrate=2796.3kbits/s speed=0.92x elapsed=0:00:06.52    frame=  195 fps= 28 q=23.0 size=    2304KiB time=00:00:06.43 bitrate=2933.9kbits/s speed=0.916x elapsed=0:00:07.02    frame=  207 fps= 28 q=23.0 size=    2560KiB time=00:00:06.83 bitrate=3069.1kbits/s speed=0.908x elapsed=0:00:07.52    frame=  220 fps= 27 q=23.0 size=    2560KiB time=00:00:07.26 bitrate=2886.0kbits/s speed=0.905x elapsed=0:00:08.02    frame=  235 fps= 28 q=23.0 size=    2816KiB time=00:00:07.76 bitrate=2970.3kbits/s speed=0.911x elapsed=0:00:08.52    frame=  249 fps= 28 q=23.0 size=    3072KiB time=00:00:08.23 bitrate=3056.6kbits/s speed=0.912x elapsed=0:00:09.02    frame=  264 fps= 28 q=23.0 size=    3328KiB time=00:00:08.73 bitrate=3121.8kbits/s speed=0.916x elapsed=0:00:09.52    frame=  285 fps= 28 q=23.0 size=    3584KiB time=00:00:09.43 bitrate=3112.4kbits/s speed=0.941x elapsed=0:00:10.02    frame=  310 fps= 29 q=23.0 size=    3584KiB time=00:00:10.26 bitrate=2859.8kbits/s speed=0.975x elapsed=0:00:10.53    frame=  333 fps= 30 q=23.0 size=    3840KiB time=00:00:11.03 bitrate=2851.1kbits/s speed=   1x elapsed=0:00:11.03    frame=  346 fps= 30 q=23.0 size=    3840KiB time=00:00:11.46 bitrate=2743.4kbits/s speed=0.994x elapsed=0:00:11.53    frame=  360 fps= 30 q=23.0 size=    4096KiB time=00:00:11.93 bitrate=2811.9kbits/s speed=0.992x elapsed=0:00:12.03    frame=  374 fps= 30 q=23.0 size=    4352KiB time=00:00:12.40 bitrate=2875.2kbits/s speed=0.989x elapsed=0:00:12.53    frame=  387 fps= 30 q=23.0 size=    4608KiB time=00:00:12.83 bitrate=2941.5kbits/s speed=0.985x elapsed=0:00:13.03    frame=  399 fps= 29 q=23.0 size=    4608KiB time=00:00:13.23 bitrate=2852.6kbits/s speed=0.978x elapsed=0:00:13.53    frame=  414 fps= 29 q=23.0 size=    4864KiB time=00:00:13.73 bitrate=2901.4kbits/s speed=0.979x elapsed=0:00:14.03    frame=  427 fps= 29 q=23.0 size=    5120KiB time=00:00:14.16 bitrate=2960.7kbits/s speed=0.975x elapsed=0:00:14.53    frame=  444 fps= 30 q=23.0 size=    5376KiB time=00:00:14.73 bitrate=2989.2kbits/s speed=0.98x elapsed=0:00:15.03    frame=  466 fps= 30 q=23.0 size=    5376KiB time=00:00:15.46 bitrate=2847.5kbits/s speed=0.995x elapsed=0:00:15.53    frame=  493 fps= 31 q=23.0 size=    5632KiB time=00:00:16.36 bitrate=2819.0kbits/s speed=1.02x elapsed=0:00:16.03    frame=  509 fps= 31 q=23.0 size=    5888KiB time=00:00:16.90 bitrate=2854.1kbits/s speed=1.02x elapsed=0:00:16.54    frame=  523 fps= 31 q=23.0 size=    5888KiB time=00:00:17.36 bitrate=2777.4kbits/s speed=1.02x elapsed=0:00:17.04    frame=  535 fps= 30 q=23.0 size=    6144KiB time=00:00:17.76 bitrate=2832.9kbits/s speed=1.01x elapsed=0:00:17.54    frame=  547 fps= 30 q=23.0 size=    6400KiB time=00:00:18.16 bitrate=2886.0kbits/s speed=1.01x elapsed=0:00:18.04    frame=  565 fps= 30 q=23.0 size=    6656KiB time=00:00:18.76 bitrate=2905.5kbits/s speed=1.01x elapsed=0:00:18.54    frame=  580 fps= 30 q=23.0 size=    6656KiB time=00:00:19.26 bitrate=2830.1kbits/s speed=1.01x elapsed=0:00:19.04    frame=  595 fps= 30 q=23.0 size=    6912KiB time=00:00:19.76 bitrate=2864.6kbits/s speed=1.01x elapsed=0:00:19.54    frame=  611 fps= 30 q=23.0 size=    7168KiB time=00:00:20.30 bitrate=2892.6kbits/s speed=1.01x elapsed=0:00:20.04    frame=  648 fps= 32 q=23.0 size=    7424KiB time=00:00:21.53 bitrate=2824.4kbits/s speed=1.05x elapsed=0:00:20.54    [mp4 @ 0x6266c606bec0] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 0x6266c606bd80] video:7474KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.123091%
+frame=  669 fps= 32 q=-1.0 Lsize=    7484KiB time=00:00:22.23 bitrate=2757.3kbits/s speed=1.07x elapsed=0:00:20.76    
+[libx264 @ 0x6266c606c740] frame I:4     Avg QP:14.70  size: 58952
+[libx264 @ 0x6266c606c740] frame P:174   Avg QP:17.79  size: 22017
+[libx264 @ 0x6266c606c740] frame B:491   Avg QP:21.75  size:  7304
+[libx264 @ 0x6266c606c740] consecutive B-frames:  1.5%  0.9%  3.1% 94.5%
+[libx264 @ 0x6266c606c740] mb I  I16..4: 23.1% 53.5% 23.4%
+[libx264 @ 0x6266c606c740] mb P  I16..4:  4.8%  8.1%  4.1%  P16..4: 18.9% 13.0% 10.0%  0.0%  0.0%    skip:41.2%
+[libx264 @ 0x6266c606c740] mb B  I16..4:  1.5%  2.1%  0.3%  B16..8: 32.1% 11.0%  3.2%  direct: 3.1%  skip:46.7%  L0:47.5% L1:42.0% BI:10.5%
+[libx264 @ 0x6266c606c740] 8x8 transform intra:50.4% inter:63.2%
+[libx264 @ 0x6266c606c740] coded y,uvDC,uvAC intra: 23.6% 31.5% 18.0% inter: 10.2% 13.3% 8.4%
+[libx264 @ 0x6266c606c740] i16 v,h,dc,p: 17% 75%  6%  2%
+[libx264 @ 0x6266c606c740] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu:  9% 23% 63%  1%  1%  1%  1%  1%  2%
+[libx264 @ 0x6266c606c740] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 15% 37% 31%  2%  3%  3%  3%  2%  4%
+[libx264 @ 0x6266c606c740] i8c dc,h,v,p: 53% 39%  7%  2%
+[libx264 @ 0x6266c606c740] Weighted P-Frames: Y:0.0% UV:0.0%
+[libx264 @ 0x6266c606c740] ref P L0: 55.2%  4.3% 24.5% 15.9%
+[libx264 @ 0x6266c606c740] ref B L0: 74.9% 19.1%  6.0%
+[libx264 @ 0x6266c606c740] ref B L1: 91.0%  9.0%
+[libx264 @ 0x6266c606c740] kb/s:2745.47
+ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers
+  built with gcc 13 (Ubuntu 13.3.0-6ubuntu2~24.04.1)
+  configuration: --prefix=/usr --extra-version= --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-pocketsphinx --disable-libcaca --disable-libmfx --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-ladspa --enable-libbluray --enable-libdvdnav --enable-libdvdread --enable-libjack --enable-libjxl --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-libplacebo --enable-frei0r --enable-sdl2 --enable-librav1e --enable-librsvg --disable-libplacebo --enable-shared
+  libavutil      60. 26.102 / 60. 26.102
+  libavcodec     62. 28.102 / 62. 28.102
+  libavformat    62. 12.102 / 62. 12.102
+  libavdevice    62.  3.102 / 62.  3.102
+  libavfilter    11. 14.102 / 11. 14.102
+  libswscale      9.  5.102 /  9.  5.102
+  libswresample   6.  3.102 /  6.  3.102
+Input #0, image2, from '/home/hatch/workspace/m-endorphin-lanes/prototype/proof/frames/f%04d.jpg':
+  Duration: 00:00:26.76, start: 0.000000, bitrate: N/A
+  Stream #0:0: Video: mjpeg (Baseline), yuvj420p(pc, bt470bg/unknown/unknown), 960x540 [SAR 1:1 DAR 16:9], 25 fps, 25 tbr, 25 tbn
+Stream mapping:
+  Stream #0:0 -> #0:0 (mjpeg (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+[swscaler @ 0x7aaf14040900] deprecated pixel format used, make sure you did set range correctly
+Output #0, image2, to '/home/hatch/workspace/m-endorphin-lanes/prototype/proof/contact-sheet.jpg':
+  Metadata:
+    encoder         : Lavf62.12.102
+  Stream #0:0: Video: mjpeg, yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1710x974 [SAR 944:945 DAR 17936:10227], q=2-31, 200 kb/s, 1.56 fps, 1.56 tbn
+    Metadata:
+      encoder         : Lavc62.28.102 mjpeg
+    Side data:
+      ICC Profile: (456 bytes)
+      CPB properties: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+[image2 @ 0x5d89b54c0d40] The specified filename '/home/hatch/workspace/m-endorphin-lanes/prototype/proof/contact-sheet.jpg' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 0x5d89b54c0d40] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.
+[out#0/image2 @ 0x5d89b54c0c40] video:149KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=    1 fps=0.7 q=9.5 Lsize=N/A time=00:00:00.64 bitrate=N/A speed=0.457x elapsed=0:00:01.40    
+video: /home/hatch/workspace/m-endorphin-lanes/prototype/proof/chimera-spear.mp4
+contact sheet: /home/hatch/workspace/m-endorphin-lanes/prototype/proof/contact-sheet.jpg

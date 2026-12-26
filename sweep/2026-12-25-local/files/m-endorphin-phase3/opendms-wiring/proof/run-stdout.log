@@ -1,0 +1,29 @@
+inventory: 28 src files, 51 behaviour definitions, 42 category items, presets tackle/shove/trip/balance, 48 motion clips, models sam_human.fbx,xbot.fbx
+headline bake: 9230ms minPelvis 0.43m @F87 hands {"LeftHand":0.731,"RightHand":0.829} triggers [{"name":"OpenDMS tackle (proximity, fired by our approach)","behavior":"tackle","actorId":"actor-2","triggerType":"proximity","triggeredAtFrame":81},{"name":"Arm wrap reach (guide hand IK targets)","behavior":"reachHold","actorId":"actor-2","triggerType":"proximity","triggeredAtFrame":64},{"name":"Defender hit reaction (impact)","behavior":"hitReaction","actorId":"actor-1","triggerType":"impact","triggeredAtFrame":101},{"name":"Defender catch fall (loss of balance)","behavior":"catchFall","actorId":"actor-1","triggerType":"loss_of_balance","triggeredAtFrame":78},{"name":"Attacker catch fall","behavior":"catchFall","actorId":"actor-2","triggerType":"loss_of_balance","triggeredAtFrame":86}]
+headline end: defender 0.45,0.11,3.04 attacker -0.69,0.11,3.45
+guide938 bake: minPelvis 0.283m @F50 triggers [{"name":"OpenDMS tackle (proximity, fired by our approach)","behavior":"tackle","actorId":"actor-2","triggerType":"proximity","triggeredAtFrame":28},{"name":"Arm wrap reach (guide hand IK targets)","behavior":"reachHold","actorId":"actor-2","triggerType":"proximity","triggeredAtFrame":23},{"name":"Defender hit reaction (impact)","behavior":"hitReaction","actorId":"actor-1","triggerType":"impact","triggeredAtFrame":48},{"name":"Defender catch fall (loss of balance)","behavior":"catchFall","actorId":"actor-1","triggerType":"loss_of_balance","triggeredAtFrame":32},{"name":"Attacker catch fall","behavior":"catchFall","actorId":"actor-2","triggerType":"loss_of_balance","triggeredAtFrame":24}]
+adapted preset bake: minPelvis 0.78m @F75 triggers [{"name":"Tackle & Wrap Takedown [adapted: proximity, fired by our approach]","behavior":"tackle","actorId":"actor-2","triggerType":"proximity","triggeredAtFrame":69},{"name":"Dynamic Hit Reaction (Chest)","behavior":"hitReaction","actorId":"actor-1","triggerType":"impact","triggeredAtFrame":78},{"name":"Catch Fall Impact Reflex","behavior":"catchFall","actorId":"actor-1","triggerType":"loss_of_balance","triggeredAtFrame":78}]
+THREE.GLTFExporter: Creating normalized normal attribute from the non-normalized one.
+THREE.GLTFExporter: Creating normalized normal attribute from the non-normalized one.
+THREE.GLTFExporter: Creating normalized normal attribute from the non-normalized one.
+THREE.GLTFExporter: Creating normalized normal attribute from the non-normalized one.
+THREE.GLTFExporter: Creating normalized normal attribute from the non-normalized one.
+THREE.GLTFExporter: Creating normalized normal attribute from the non-normalized one.
+THREE.GLTFExporter: Creating normalized normal attribute from the non-normalized one.
+THREE.GLTFExporter: Creating normalized normal attribute from the non-normalized one.
+THREE.GLTFExporter: Creating normalized normal attribute from the non-normalized one.
+THREE.GLTFExporter: Creating normalized normal attribute from the non-normalized one.
+THREE.GLTFExporter: Creating normalized normal attribute from the non-normalized one.
+THREE.GLTFExporter: Creating normalized normal attribute from the non-normalized one.
+THREE.GLTFExporter: Creating normalized normal attribute from the non-normalized one.
+THREE.GLTFExporter: Creating normalized normal attribute from the non-normalized one.
+exports: bvh 114319/114767 armature 133544 sceneGLB 2097348 gltf 442292 resample {"from":240,"to":121}
+parser: ens decompress match=true behaviors=[{"name":"Tackle","behavior":"tackle","startFrame":30,"endFrame":150,"intensity":1.1},{"name":"Catch Fall","behavior":"catchFall","startFrame":60,"endFrame":180,"intensity":0.9}] nmc=SyntheticSample nme gravity={"x":0,"y":-9.8100004196167,"z":0}
+backend rapier: {"ok":true,"note":"default backend; headline/guide/preset bakes above ran on it"}
+backend mujoco: {"ok":true,"mjcfBytes":14447,"note":"init+1 step headless; character/timeline bake on MuJoCo not run"}
+backend jolt: {"ok":true,"note":"init+1 step headless; character/timeline bake on Jolt not run"}
+backend physx: {"ok":false,"error":"Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'env' imported from /home/hatch/workspace/opendms/node_modules/physx-js-webidl/physx-js-webidl.wasm"}
+pose/retarget probe: {"poses":16,"firstPose":{"id":"t_pose","name":"T-Pose (Rest Reference)","category":"Reference","icon":"🧍","description":"Classic horizontal arms T-Pose calibration posture.","rootPos":[0,0.95,0],"loc
+guide batch: 0 guides translated to scenes
+misc: {"euphoriaBrain":{"profiles":["stuntman","drunk","heavy","injured"],"state":"STAND_BALANCE","methods":["requestManualGetUp","profile","setProfile","reset","registerExternalHit","_scanEnvironment","_senseImpacts","_transitionTo","step","_applyBiomechanicalGetUp","getHudState"]},"historyMethods":["ini
+DONE

@@ -1,0 +1,292 @@
+guides loaded 2480
+rebuilt guides injected 2480
+beats 10
+beat 0 M-ENDORPHIN — SLIDE FIX, SAME 10 MOVES frames so far 78
+beat 1 2K26 OKLAHOMA STAMPEDE frames so far 280
+beat 2 BODY BLOW & UPPERCUT frames so far 418
+beat 3 SCHOOL BOY 1 frames so far 531
+beat 4 LEG DROP 5 frames so far 665
+beat 5 LOW-ANGLE CROSSBODY frames so far 837
+beat 6 FACEBUSTER 2 frames so far 989
+beat 7 RUNNING KNEE STRIKE 6 frames so far 1138
+beat 8 HANGMAN'S NECKBREAKER 4 frames so far 1309
+beat 9 KICK REVERSAL - HOLDING FOOT frames so far 1413
+beat 10 DRAG LEAN ON ROPES frames so far 1558
+[
+ {
+  "i": 0,
+  "card": "M-ENDORPHIN \u2014 SLIDE FIX, SAME 10 MOVES"
+ },
+ {
+  "i": 1,
+  "label": "2K26 OKLAHOMA STAMPEDE",
+  "name": "2K26 Oklahoma Stampede",
+  "move_id": "motion_50476",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 1790.1,
+  "defDisp": 1.28,
+  "defEndY": 0.08,
+  "defEnd": [
+   -0.73,
+   0.08,
+   -0.05
+  ],
+  "atkEnd": [
+   1.08,
+   0.92,
+   0.12
+  ]
+ },
+ {
+  "i": 2,
+  "label": "BODY BLOW & UPPERCUT",
+  "name": "Body Blow & Uppercut",
+  "move_id": "motion_50467",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 718.7,
+  "defDisp": 1.3,
+  "defEndY": 0.08,
+  "defEnd": [
+   1.67,
+   0.08,
+   0.66
+  ],
+  "atkEnd": [
+   1.61,
+   1.0,
+   0.3
+  ]
+ },
+ {
+  "i": 3,
+  "label": "SCHOOL BOY 1",
+  "name": "School Boy 1",
+  "move_id": "motion_50480",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 696.3,
+  "defDisp": 0.68,
+  "defEndY": 0.3,
+  "defEnd": [
+   1.21,
+   0.3,
+   0.13
+  ],
+  "atkEnd": [
+   -0.08,
+   0.59,
+   -0.15
+  ]
+ },
+ {
+  "i": 4,
+  "label": "LEG DROP 5",
+  "name": "Leg Drop 5",
+  "move_id": "motion_33000",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 725.5,
+  "defDisp": 0.4,
+  "defEndY": 0.08,
+  "defEnd": [
+   0.22,
+   0.08,
+   -0.24
+  ],
+  "atkEnd": [
+   1.36,
+   1.03,
+   -0.19
+  ]
+ },
+ {
+  "i": 5,
+  "label": "LOW-ANGLE CROSSBODY",
+  "name": "Low-Angle Crossbody",
+  "move_id": "motion_33012",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 446.0,
+  "defDisp": 0.16,
+  "defEndY": 0.35,
+  "defEnd": [
+   0.7,
+   0.35,
+   -0.04
+  ],
+  "atkEnd": [
+   1.37,
+   0.93,
+   0.07
+  ]
+ },
+ {
+  "i": 6,
+  "label": "FACEBUSTER 2",
+  "name": "Facebuster 2",
+  "move_id": "motion_50544",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 100.2,
+  "defDisp": 1.05,
+  "defEndY": 0.1,
+  "defEnd": [
+   -0.43,
+   0.1,
+   0.37
+  ],
+  "atkEnd": [
+   0.77,
+   0.93,
+   -1.21
+  ]
+ },
+ {
+  "i": 7,
+  "label": "RUNNING KNEE STRIKE 6",
+  "name": "Running Knee Strike 6",
+  "move_id": "motion_33039",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 99.1,
+  "defDisp": 0.05,
+  "defEndY": 0.43,
+  "defEnd": [
+   0.59,
+   0.43,
+   0.02
+  ],
+  "atkEnd": [
+   0.61,
+   1.0,
+   1.3
+  ]
+ },
+ {
+  "i": 8,
+  "label": "HANGMAN'S NECKBREAKER 4",
+  "name": "Hangman's Neckbreaker 4",
+  "move_id": "motion_50672",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 294.9,
+  "defDisp": 0.15,
+  "defEndY": 0.08,
+  "defEnd": [
+   0.45,
+   0.08,
+   0.12
+  ],
+  "atkEnd": [
+   2.03,
+   0.93,
+   0.15
+  ]
+ },
+ {
+  "i": 9,
+  "label": "KICK REVERSAL - HOLDING FOOT",
+  "name": "Kick Reversal - Holding Foot",
+  "move_id": "motion_825",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 193.8,
+  "defDisp": 0.46,
+  "defEndY": 0.93,
+  "defEnd": [
+   0.86,
+   0.93,
+   0.34
+  ],
+  "atkEnd": [
+   1.56,
+   0.93,
+   -0.49
+  ]
+ },
+ {
+  "i": 10,
+  "label": "DRAG LEAN ON ROPES",
+  "name": "Drag Lean on Ropes",
+  "move_id": "motion_842",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 3412.5,
+  "defDisp": 0.05,
+  "defEndY": 0.93,
+  "defEnd": [
+   0.58,
+   0.93,
+   -0.03
+  ],
+  "atkEnd": [
+   0.33,
+   0.95,
+   0.01
+  ]
+ }
+]
+TOTAL frames 1558 dur 51.93333333333333
+PEN {'max_before': 0.3214286019503789, 'max_after': 0, 'frames': 1310}

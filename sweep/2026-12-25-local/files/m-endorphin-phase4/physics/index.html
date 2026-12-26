@@ -1,0 +1,989 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>M-Endorphin — Playable Match 3D</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:100%;height:100%;overflow:hidden;background:#070a12;
+font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#eef1f8}
+#view{position:fixed;inset:0;width:100%;height:100%;display:block}
+.hud{position:fixed;z-index:3;pointer-events:none}
+#bars{top:14px;left:18px;right:18px;display:flex;gap:26px;align-items:flex-start}
+.fighter{flex:1}.fighter.right{text-align:right}
+.fname{font-size:21px;font-weight:900;letter-spacing:.08em;text-shadow:0 2px 8px #000}
+.bar{height:17px;background:rgba(255,255,255,.16);border:2px solid rgba(255,255,255,.75);border-radius:4px;overflow:hidden;margin-top:3px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#37e08b,#b6f34d);transition:width .15s}
+.right .bar i{margin-left:auto;background:linear-gradient(270deg,#ff5d5d,#ffb84d)}
+.stam{height:8px;margin-top:3px;background:rgba(255,255,255,.13);border-radius:3px;overflow:hidden}
+.stam i{display:block;height:100%;background:#57c7ff}.right .stam i{margin-left:auto}
+#clock{font-size:25px;font-weight:900;background:rgba(0,0,0,.55);padding:3px 13px;border-radius:8px}
+#banner{top:86px;left:0;right:0;text-align:center;opacity:0;transition:opacity .15s}
+#banner b{font-size:42px;font-weight:950;letter-spacing:.05em;color:#ffd166;text-shadow:0 3px 16px #000}
+#banner div{font-size:15px;font-weight:700;color:#dbe4ff;text-shadow:0 2px 8px #000}
+#prompt{top:158px;left:0;right:0;text-align:center;font-size:24px;font-weight:950;color:#fff;
+text-shadow:0 0 14px #ff3355,0 2px 6px #000;opacity:0}
+#controls{left:0;right:0;bottom:0;background:rgba(4,7,14,.82);border-top:1px solid #334;
+padding:7px 12px 9px;text-align:center;font-size:14.5px;font-weight:650;line-height:1.55}
+#controls b{color:#ffd166;background:#1c2742;border:1px solid #46598a;border-radius:5px;padding:0 6px}
+#btns{right:12px;bottom:74px;display:grid;grid-template-columns:repeat(3,74px);gap:7px;pointer-events:auto}
+#btns button{font:800 12.5px system-ui;color:#fff;background:rgba(28,39,66,.88);border:1px solid #5b74b5;
+border-radius:10px;padding:11px 2px;cursor:pointer}#btns button:active{background:#ffd166;color:#111}
+#pad{left:12px;bottom:74px;display:grid;grid-template-columns:repeat(3,52px);gap:6px;pointer-events:auto}
+#pad button{font:900 17px system-ui;color:#fff;background:rgba(28,39,66,.8);border:1px solid #5b74b5;border-radius:10px;padding:12px 0;cursor:pointer}
+#pad .blank{visibility:hidden}
+#phys{left:12px;top:96px;background:rgba(4,7,14,.78);border:1px solid #46598a;border-radius:10px;
+padding:8px 11px;font:700 13px/1.5 ui-monospace,Menlo,monospace;color:#cfe6ff;white-space:pre}
+#phys b{color:#ffd166}
+#matrixLabel{top:96px;left:0;right:0;text-align:center;font-size:26px;font-weight:950;
+color:#fff;text-shadow:0 2px 12px #000,0 0 22px #2f7bff}
+#matrixLabel div{font-size:15px;color:#ffd166}
+@media(max-width:760px){#controls{font-size:11.5px}.fname{font-size:15px}#banner b{font-size:27px}}
+</style></head><body>
+<canvas id="view" width="1280" height="720"></canvas>
+<div class="hud" id="bars">
+ <div class="fighter"><div class="fname" style="color:#ffb066">YOU</div>
+  <div class="bar"><i id="hp0"></i></div><div class="stam"><i id="st0"></i></div></div>
+ <div id="clock">0:00</div>
+ <div class="fighter right"><div class="fname" style="color:#7fd0ff">CPU · VIPER</div>
+  <div class="bar"><i id="hp1"></i></div><div class="stam"><i id="st1"></i></div></div>
+</div>
+<div class="hud" id="banner"><b id="bannerT"></b><div id="bannerS"></div></div>
+<div class="hud" id="phys"></div>
+<div class="hud" id="matrixLabel"></div>
+<div class="hud" id="prompt">⚡ PRESS R — REVERSAL! ⚡</div>
+<div class="hud" id="pad">
+ <span class="blank"></span><button data-k="up">▲</button><span class="blank"></span>
+ <button data-k="left">◀</button><button data-k="down">▼</button><button data-k="right">▶</button>
+</div>
+<div class="hud" id="btns">
+ <button data-a="strike">STRIKE*</button><button data-a="grapple">GRAPPLE*</button><button data-a="spear">SPEAR</button>
+ <button data-a="clothes">CLOTHES-*</button><button data-a="dive">DIVE*</button><button data-a="reversal">REVERSE</button>
+ <button data-a="jump">JUMP</button><button data-a="bail">BAIL</button><button data-a="reset">RESET</button>
+</div>
+<div class="hud" id="controls">
+ <b>WASD / ←↑↓→</b> move &nbsp;<b>Shift</b> run &nbsp;<b>Space</b> jump &nbsp;<b>J</b> strike &nbsp;<b>K</b> grapple/grab
+ &nbsp;<b>L</b> spear &nbsp;<b>I</b> clothesline &nbsp;<b>O</b> dive / Swanton off ropes &nbsp;<b>R</b> reversal
+ &nbsp;<b>B</b> bail &nbsp;<b>T</b> reset match<br>
+ <span style="color:#ffb84d">SPEAR + knee reversal = real WWE 2K guides (Spear 4 motion 42596, motion 938 reversal branch).
+ * strike/grapple/clothesline/dive = placeholder poses, NOT-YET-REAL animation, pending real 2K guide replacement.</span>
+</div>
+<script src="vendor/three.global.js"></script>
+<script src="guides.js"></script>
+<script>
+const THREE=window.THREE;
+'use strict';
+/* M-Endorphin playable match — 3D (Three.js broadcast scene).
+   VISUAL STANDARD: every playable proof is 3D, never flat side-view.
+   Same systems/controls/AI/moves as playable/index.html. */
+/* M-Endorphin playable match. Active-ragdoll core reused from
+   m-endorphin/prototype/src/ragdoll.js (verlet joints, pose motors,
+   capsule contact). Spear = real "Spear 4" motion 42596 guide;
+   apron-knee reversal = motion 938 opponent REVERSAL branch guide
+   (owner-identified; never presented as the spear itself).
+   Other moves: prototype pose targets + physics outcomes. */
+const JOINTS=['pelvis','chest','head','shL','elL','haL','shR','elR','haR','hipL','kneeL','footL','hipR','kneeR','footR'];
+const STAND={pelvis:[0,0,0],chest:[0,.5,0],head:[.01,.8,0],shL:[0,.44,.21],elL:[-.02,.16,.26],haL:[.04,-.1,.27],
+shR:[0,.44,-.21],elR:[-.02,.16,-.26],haR:[.04,-.1,-.27],hipL:[0,-.06,.11],kneeL:[.01,-.5,.12],footL:[.05,-.92,.12],
+hipR:[0,-.06,-.11],kneeR:[.01,-.5,-.12],footR:[.05,-.92,-.12]};
+const RAD={pelvis:.16,chest:.16,head:.13,shL:.09,elL:.07,haL:.07,shR:.09,elR:.07,haR:.07,hipL:.09,kneeL:.07,footL:.07,hipR:.09,kneeR:.07,footR:.07};
+/* PHYSICS CORE (phase 4): real units — metres, kg, seconds, N, J.
+   Segment mass fractions: de Leva (1996) adjusted Zatsiorsky-Seluyanov
+   proportions (head .0694, trunk .4346 = lower .1117+middle .1633+upper
+   .1596, upper arm .0271, forearm .0162, hand .0061, thigh .1416,
+   shank .0433, foot .0137; sums to 1.000). Joint point mass = half of
+   each adjacent segment. Solver: XPBD-style mass-weighted constraints
+   + impulse contact (normal restitution + Coulomb friction) — see
+   PHYSICS_REPORT.md for the Rapier evaluation and why this route. */
+const SEG_MASS=[['pelvis','chest',.2749],['chest','head',.1596],['head','head',.0694],
+['chest','shL',.0271],['shL','elL',.0271],['elL','haL',.0223],['chest','shR',.0271],
+['shR','elR',.0271],['elR','haR',.0223],['pelvis','hipL',.1416],['hipL','kneeL',.1416],
+['kneeL','footL',.057],['pelvis','hipR',.1416],['hipR','kneeR',.1416],['kneeR','footR',.057]];
+const MASS_FRAC={};for(const j of JOINTS)MASS_FRAC[j]=0;
+for(const[a,b,f]of SEG_MASS){if(a===b)MASS_FRAC[a]+=f;else{MASS_FRAC[a]+=f/2;MASS_FRAC[b]+=f/2}}
+{const t=JOINTS.reduce((x,j)=>x+MASS_FRAC[j],0);for(const j of JOINTS)MASS_FRAC[j]/=t}
+const GRAV=9.81,MU_BODY=.55,E_BODY=.15,MU_GROUND=.85,E_GROUND=.12;
+const PHYS={impactJ:0,sustainedJ:0,peakJ:0,lastJ:0,lastTorque:0,contacts:0,window:true,reset(){this.impactJ=0;this.sustainedJ=0;this.peakJ=0;this.lastJ=0;this.lastTorque=0;this.peakTorque=0;this.contacts=0;this.window=true}};
+const CONS=[['pelvis','chest',1],['chest','head',1],['chest','shL',1],['chest','shR',1],['shL','shR',1],
+['shL','elL',1],['elL','haL',1],['shR','elR',1],['elR','haR',1],['pelvis','hipL',1],['pelvis','hipR',1],['hipL','hipR',1],
+['hipL','kneeL',1],['kneeL','footL',1],['hipR','kneeR',1],['kneeR','footR',1],['pelvis','shL',.65],['pelvis','shR',.65],
+['chest','hipL',.65],['chest','hipR',.65],['head','shL',.4],['head','shR',.4]];
+const SEGS=[['pelvis','chest',.19],['chest','head',.1],['shL','shR',.1],['shL','elL',.06],['elL','haL',.05],
+['shR','elR',.06],['elR','haR',.05],['hipL','kneeL',.095],['kneeL','footL',.075],['hipR','kneeR',.095],['kneeR','footR',.075],['hipL','hipR',.11]];
+const sub=(a,b)=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]],add=(a,b)=>[a[0]+b[0],a[1]+b[1],a[2]+b[2]],
+scl=(a,s)=>[a[0]*s,a[1]*s,a[2]*s],dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],
+len=a=>Math.hypot(a[0],a[1],a[2])||1e-9,clamp=(v,a,b)=>Math.min(b,Math.max(a,v)),lerp=(a,b,t)=>a+(b-a)*t;
+class Ragdoll{
+ constructor(pose,totalKg=90){this.p={};this.prev={};this.inv={};this.m={};this.targets=null;this.motorK={};
+  this.lastDt=1/240;
+  for(const j of JOINTS){this.p[j]=[...pose[j]];this.prev[j]=[...pose[j]];this.motorK[j]=0}
+  this.setMass(totalKg);
+  this.cons=CONS.map(([a,b,s])=>({a,b,s,rest:len(sub(STAND[a],STAND[b]))}))}
+ setMass(totalKg){this.totalMass=totalKg;
+  for(const j of JOINTS){this.m[j]=MASS_FRAC[j]*totalKg;this.inv[j]=1/this.m[j]}}
+ vel(j,dt){return scl(sub(this.p[j],this.prev[j]),1/(dt||this.lastDt))}
+ frameVel(j){const fp=this.lastEndP&&this.lastEndP[j];
+  return fp?scl(sub(this.p[j],fp),60):this.vel(j)}
+ /* Rigid-body diagnostics from the particle state: centre of mass,
+    linear momentum p=M*v_com, kinetic energy (particle sum, so it
+    includes rotation), angular momentum about COM, inertia tensor
+    approx (point-mass sum), omega=I^-1 L (diagonal approx), and the
+    body orientation axes (up pelvis->chest, side shL->shR, fwd=up x side)
+    with pitch/roll/yaw on all axes. */
+ diag(dt){dt=dt||this.lastDt;let M=0,com=[0,0,0],mom=[0,0,0],ke=0;
+  for(const j of JOINTS){const m=this.m[j],p=this.p[j],v=this.frameVel(j);M+=m;
+   for(let i=0;i<3;i++){com[i]+=m*p[i];mom[i]+=m*v[i]}ke+=.5*m*dot(v,v)}
+  com=scl(com,1/M);const vcom=scl(mom,1/M);
+  let L=[0,0,0];const I=[0,0,0];
+  for(const j of JOINTS){const m=this.m[j],r=sub(this.p[j],com),v=sub(this.frameVel(j),vcom);
+   const cr=[r[1]*v[2]-r[2]*v[1],r[2]*v[0]-r[0]*v[2],r[0]*v[1]-r[1]*v[0]];
+   for(let i=0;i<3;i++)L[i]+=m*cr[i];
+   I[0]+=m*(r[1]*r[1]+r[2]*r[2]);I[1]+=m*(r[0]*r[0]+r[2]*r[2]);I[2]+=m*(r[0]*r[0]+r[1]*r[1])}
+  const omega=[L[0]/Math.max(I[0],.01),L[1]/Math.max(I[1],.01),L[2]/Math.max(I[2],.01)];
+  const up0=sub(this.p.chest,this.p.pelvis),up=scl(up0,1/len(up0));
+  const sd0=sub(this.p.shL,this.p.shR),side=scl(sd0,1/len(sd0));
+  const fwd=[up[1]*side[2]-up[2]*side[1],up[2]*side[0]-up[0]*side[2],up[0]*side[1]-up[1]*side[0]];
+  let torsoOmega=this.torsoOmegaCache||0;
+  if(this.prevFwd&&simT>this.prevFwdT){const d=clamp(dot(fwd,this.prevFwd),-1,1);
+   torsoOmega=Math.acos(d)/Math.max(simT-this.prevFwdT,1/240);
+   this.torsoOmegaCache=Math.min(12,(this.torsoOmegaCache||0)*.75+torsoOmega*.25);torsoOmega=this.torsoOmegaCache}
+  if(!this.prevFwdT||simT>this.prevFwdT){this.prevFwd=fwd;this.prevFwdT=simT}
+  return{mass:M,com,vcom,speed:len(vcom),momentum:len(mom),momVec:mom,ke,torsoOmega,
+   angMom:len(L),omega,omegaMag:len(omega),inertia:I,up,side,fwd,
+   pitch:Math.asin(clamp(-fwd[1],-1,1))*180/Math.PI,
+   roll:Math.asin(clamp(side[1],-1,1))*180/Math.PI,
+   yaw:Math.atan2(fwd[2],fwd[0])*180/Math.PI}}
+ setVel(v,dt){for(const j of JOINTS)this.prev[j]=sub(this.p[j],scl(v,dt))}
+ addVel(v,dt){for(const j of JOINTS)this.prev[j]=sub(this.prev[j],scl(v,dt))}
+ integrate(dt){this.lastDt=dt;
+  /* semi-implicit Euler in verlet form: x' = x + v*dt + a*dt^2,
+     a = gravity 9.81 m/s^2 + quadratic air drag (k=0.004 /m approx
+     for a human body) applied as velocity damping. */
+  for(const j of JOINTS){const p=this.p[j],pr=this.prev[j];
+   let vx=p[0]-pr[0],vy=p[1]-pr[1],vz=p[2]-pr[2];
+   const sp=Math.hypot(vx,vy,vz)/dt,drag=Math.max(0,1-.004*sp*dt);
+   vx*=drag;vy*=drag;vz*=drag;
+   const ms=16*dt,sl=Math.hypot(vx,vy,vz);if(sl>ms){const s=ms/sl;vx*=s;vy*=s;vz*=s}
+   pr[0]=p[0];pr[1]=p[1];pr[2]=p[2];
+   p[0]+=vx;p[1]+=vy-GRAV*dt*dt;p[2]+=vz}}
+ motors(dt){if(!this.targets)return;for(const j of JOINTS){const k60=this.motorK[j];if(k60<=0)continue;
+   const k=1-Math.pow(1-Math.min(k60,.95),dt*60),p=this.p[j],t=this.targets[j];
+   p[0]+=(t[0]-p[0])*k;p[1]+=(t[1]-p[1])*k;p[2]+=(t[2]-p[2])*k}}
+ solve(){for(const c of this.cons){const pa=this.p[c.a],pb=this.p[c.b],d=sub(pb,pa),dist=len(d),
+   wa=this.inv[c.a],wb=this.inv[c.b],diff=((dist-c.rest)/dist)*c.s;
+   const sa=diff*wa/(wa+wb),sb=diff*wb/(wa+wb);
+   pa[0]+=d[0]*sa;pa[1]+=d[1]*sa;pa[2]+=d[2]*sa;pb[0]-=d[0]*sb;pb[1]-=d[1]*sb;pb[2]-=d[2]*sb}}
+ ground(dt){dt=dt||this.lastDt;
+  /* contact impulse vs mat: normal restitution E_GROUND (only above
+     1 m/s impact, else inelastic rest), Coulomb friction MU_GROUND:
+     tangential delta-v clamped to mu*(1+e)*|v_n|. */
+  for(const j of JOINTS){const p=this.p[j],pr=this.prev[j],r=RAD[j];
+   if(p[1]<r){const vy=(p[1]-pr[1])/dt;p[1]=r;
+    pr[1]=p[1]+(vy<-1?-E_GROUND*vy:0)*dt;
+    const maxDv=MU_GROUND*(1+(vy<-1?E_GROUND:0))*Math.abs(vy);
+    for(const i of[0,2]){const vt=(p[i]-pr[i])/dt,dv=clamp(-vt,-maxDv,maxDv);
+     pr[i]=p[i]-(vt+dv)*dt}}
+   p[0]=clamp(p[0],-4.1,4.1);p[2]=clamp(p[2],-4.1,4.1)}}
+}
+function closest(p1,q1,p2,q2){const d1=sub(q1,p1),d2=sub(q2,p2),r=sub(p1,p2),a=dot(d1,d1),e=dot(d2,d2),f=dot(d2,r);
+ let s,t;if(a<=1e-9&&e<=1e-9){s=0;t=0}else if(a<=1e-9){s=0;t=clamp(f/e,0,1)}
+ else{const c=dot(d1,r);if(e<=1e-9){t=0;s=clamp(-c/a,0,1)}
+ else{const b=dot(d1,d2),dn=a*e-b*b;s=dn>1e-9?clamp((b*f-c*e)/dn,0,1):0;t=(b*s+f)/e;
+  if(t<0){t=0;s=clamp(-c/a,0,1)}else if(t>1){t=1;s=clamp((b-c)/a,0,1)}}}
+ return{c1:add(p1,scl(d1,s)),c2:add(p2,scl(d2,t)),u:s,v:t}}
+function collide(A,B,dt){
+ /* Capsule-capsule contact between the two bodies. Every penetrating
+    segment pair gets: positional correction split by inverse mass
+    (XPBD), then a real contact impulse at the contact point —
+    normal Jn = -(1+e)*v_n / (wA+wB) with e=E_BODY, tangential
+    Coulomb friction Jt clamped to mu*Jn, mu=MU_BODY. w = effective
+    inverse mass at the contact point along the segment. Impulse is
+    distributed to segment endpoints by barycentric weights, so an
+    off-centre hit produces real torque (r x J about each COM,
+    recorded in PHYS). Returns deepest penetration. */
+ let deep=0;
+ const velAt=(bd,a1,a2,u)=>add(scl(bd.vel(a1,dt),1-u),scl(bd.vel(a2,dt),u));
+ const applyJ=(bd,a1,a2,u,J,sg)=>{for(const[j,w]of[[a1,1-u],[a2,u]]){
+   const dv=sg*w*bd.inv[j];
+   bd.prev[j][0]-=J[0]*dv*dt;bd.prev[j][1]-=J[1]*dv*dt;bd.prev[j][2]-=J[2]*dv*dt}};
+ for(const[a1,a2,ra]of SEGS)for(const[b1,b2,rb]of SEGS){
+  const{c1,c2,u,v}=closest(A.p[a1],A.p[a2],B.p[b1],B.p[b2]),d=sub(c1,c2),dist=len(d),md=ra+rb;
+  if(dist>=md)continue;const pen=md-dist,n=scl(d,1/dist);
+  const wa=(1-u)**2*A.inv[a1]+u*u*A.inv[a2],wb=(1-v)**2*B.inv[b1]+v*v*B.inv[b2];
+  const corr=Math.max(pen-.002,0)*.8,cA=corr*wa/(wa+wb),cB=corr*wb/(wa+wb);
+  const push=(bd,j,w,amt,sg)=>{bd.p[j][0]+=n[0]*amt*w*sg;bd.p[j][1]+=n[1]*amt*w*sg;bd.p[j][2]+=n[2]*amt*w*sg};
+  push(A,a1,1-u,cA,1);push(A,a2,u,cA,1);push(B,b1,1-v,cB,-1);push(B,b2,v,cB,-1);
+  const vrel=sub(velAt(A,a1,a2,u),velAt(B,b1,b2,v)),vn=dot(vrel,n);
+  if(vn<0){const Jn=Math.min(-(1+E_BODY)*vn/(wa+wb),6000);
+   const vt=sub(vrel,scl(n,vn)),vtl=len(vt);
+   let J=scl(n,Jn);
+   if(vtl>1e-6){const Jt=Math.min(vtl/(wa+wb),MU_BODY*Jn);
+    J=sub(J,scl(vt,Jt/vtl))}
+   applyJ(A,a1,a2,u,J,1);applyJ(B,b1,b2,v,J,-1);
+   if(PHYS.window)PHYS.impactJ+=Jn;else PHYS.sustainedJ+=Jn;PHYS.lastJ=Jn;PHYS.peakJ=Math.max(PHYS.peakJ,Jn);PHYS.contacts++;
+   const cp=scl(add(c1,c2),.5),rB=sub(cp,B.diagCache?B.diagCache.com:B.p.pelvis);
+   PHYS.lastTorque=len([rB[1]*J[2]-rB[2]*J[1],rB[2]*J[0]-rB[0]*J[2],rB[0]*J[1]-rB[1]*J[0]]);PHYS.peakTorque=Math.max(PHYS.peakTorque||0,PHYS.lastTorque)}
+  if(pen>deep)deep=pen}
+ return deep}
+/* ---- poses (local: x fwd, y up, z left, origin pelvis) ---- */
+const clone=o=>JSON.parse(JSON.stringify(o));
+function runPose(ph){const p=clone(STAND);
+ const leg=(s,q)=>{const hip='hip'+s,k='knee'+s,f='foot'+s,a=.78*Math.sin(q),b=a-(.18+1.05*Math.max(0,Math.sin(q-.7)));
+  p[k]=[p[hip][0]+Math.sin(a)*.44,p[hip][1]-Math.cos(a)*.44,p[hip][2]];
+  p[f]=[p[k][0]+Math.sin(b)*.43,p[k][1]-Math.cos(b)*.43,p[k][2]]};
+ const arm=(s,q)=>{const sh='sh'+s,e='el'+s,h='ha'+s,a=.85*Math.sin(q),zo=s==='L'?.05:-.05;
+  p[e]=[p[sh][0]+Math.sin(a)*.3,p[sh][1]-Math.cos(a)*.3,p[sh][2]+zo];
+  const b=a+1.25;p[h]=[p[e][0]+Math.sin(b)*.28,p[e][1]-Math.cos(b)*.28,p[e][2]]};
+ leg('L',ph);leg('R',ph+Math.PI);arm('L',ph+Math.PI);arm('R',ph);
+ p.chest=[.03,.5,0];p.head=[.06,.8,0];return p}
+function guardPose(t){const p=clone(STAND),sw=Math.sin(t*2.2)*.02,bo=Math.sin(t*4.4)*.02;
+ p.chest=[.06,.47,sw];p.head=[.1,.76,sw];
+ p.elL=[.18,.12+bo,.32];p.haL=[.32,.34+bo,.25];p.elR=[.18,.12+bo,-.32];p.haR=[.32,.34+bo,-.25];
+ p.kneeL=[.16,-.48,.14];p.footL=[.02,-.9,.16];p.kneeR=[.1,-.48,-.14];p.footR=[-.14,-.9,-.16];return p}
+function spearPose(){const p=clone(STAND); /* arms fork forward + wrap */
+ p.chest=[.05,.5,0];p.head=[.1,.78,.02];
+ p.elL=[.3,.33,.27];p.haL=[.55,.13,.21];p.elR=[.3,.33,-.27];p.haR=[.55,.13,-.21];
+ p.kneeL=[-.16,-.48,.15];p.footL=[-.36,-.85,.18];p.kneeR=[-.04,-.5,-.14];p.footR=[-.18,-.9,-.19];return p}
+function punchPose(u){const p=guardPose(0),e=Math.sin(clamp(u,0,1)*Math.PI);
+ p.elR=[.18+.25*e,.3,-.3+.1*e];p.haR=[.32+.55*e,.42,-.25+.18*e];p.chest=[.06+.1*e,.47,0];return p}
+function clothesPose(){const p=runPose(1.2);p.elR=[.05,.46,-.55];p.haR=[.02,.48,-.85];
+ p.elL=[-.2,.1,.3];p.haL=[-.35,-.05,.32];p.chest=[0,.5,0];return p}
+function grapplePose(t){const p=guardPose(t);
+ p.elL=[.3,.3,.3];p.haL=[.55,.45,.18];p.elR=[.3,.3,-.3];p.haR=[.55,.45,-.18];return p}
+function divePoseF(){const p=clone(STAND);p.chest=[.02,.52,0];p.head=[.05,.82,0];
+ p.elL=[.1,.55,.55];p.haL=[.05,.6,.85];p.elR=[.1,.55,-.55];p.haR=[.05,.6,-.85];
+ p.kneeL=[-.05,-.5,.13];p.footL=[-.08,-.92,.14];p.kneeR=[-.05,-.5,-.13];p.footR=[-.08,-.92,-.14];return p}
+function pushupPose(u){const p=clone(STAND); /* catch / push-up recovery */
+ p.chest=[.18,.42,0];p.head=[.28,.62,0];
+ p.elL=[.3,-.05,.3];p.haL=[.42,-.42,.28];p.elR=[.3,-.05,-.3];p.haR=[.42,-.42,-.28];
+ p.kneeL=[-.15,-.45,.15];p.footL=[-.45,-.6,.16];p.kneeR=[.05,-.55,-.14];p.footR=[-.1,-.92,-.15];return p}
+function sellPose(){const p=guardPose(0);p.chest=[-.08,.46,0];p.head=[-.12,.72,0];
+ p.haL=[.15,.55,.2];p.haR=[.15,.55,-.2];p.elL=[.05,.3,.34];p.elR=[.05,.3,-.34];return p}
+function blend(a,b,t){const o={};for(const j of JOINTS)o[j]=[lerp(a[j][0],b[j][0],t),lerp(a[j][1],b[j][1],t),lerp(a[j][2],b[j][2],t)];return o}
+/* angle a: forward F=(cos a,sin a) in xz; left L=(sin a,-cos a) */
+function place(pose,root,pitch,a){const F=[Math.cos(a),Math.sin(a)],L=[Math.sin(a),-Math.cos(a)],
+ c=Math.cos(pitch),s=Math.sin(pitch),o={};
+ for(const j of JOINTS){const[lx,ly,lz]=pose[j],x=lx*c+ly*s,y=-lx*s+ly*c;
+  o[j]=[root[0]+F[0]*x+L[0]*lz,root[1]+y,root[2]+F[1]*x+L[1]*lz]}return o}
+/* guide space x fwd,y up,z RIGHT -> world (right = -left) */
+function placeGuide(pose,origin,a){const F=[Math.cos(a),Math.sin(a)],L=[Math.sin(a),-Math.cos(a)],o={};
+ for(const j of JOINTS){const[x,y,z]=pose[j];
+  o[j]=[origin[0]+F[0]*x-L[0]*z,y,origin[1]+F[1]*x-L[1]*z]}return o}
+function guideFrame(g,t){const fr=g.frames;
+ if(t<=0)return fr[0];if(t>=fr[fr.length-1].t)return fr[fr.length-1];
+ let i=0;while(fr[i+1].t<t)i++;const A=fr[i],B=fr[i+1],u=(t-A.t)/Math.max(1e-6,B.t-A.t),o={a:{},d:{}};
+ for(const side of['a','d'])for(const j of JOINTS)
+  o[side][j]=[lerp(A[side][j][0],B[side][j][0],u),lerp(A[side][j][1],B[side][j][1],u),lerp(A[side][j][2],B[side][j][2],u)];
+ return o}
+/* ---- game state ---- */
+const Q=new URLSearchParams(location.search),DEMO=Q.has('demo'),CAPTURE=Q.has('capture'),MATRIX=Q.has('matrix');
+let seed=1234567;const rnd=()=>{seed=(seed*1103515245+12345)&0x7fffffff;return seed/0x7fffffff};
+const keys={};let simT=0,matchT=0,bannerUntil=0,shake=0,guideMove=null,winner=null;
+function banner(t,s=''){document.getElementById('bannerT').textContent=t;
+ document.getElementById('bannerS').textContent=s;
+ document.getElementById('banner').style.opacity=1;bannerUntil=simT+1.7}
+class Fighter{
+ constructor(name,x,angle,skin,trunks,boots,isAI){Object.assign(this,{name,skin,trunks,boots,isAI});
+  this.home=[x,0];this.homeA=angle;this.reset()}
+ reset(){this.root=[...this.home];this.rootY=.95;this.vy=0;this.air=false;this.angle=this.homeA;
+  this.hp=100;this.stam=100;this.state='stand';this.t=0;this.phase=rnd()*6;this.stiff=.9;
+  this.vel=[0,0];this.move=[0,0];this.run=false;this.hitDone=false;this.downDur=1.6;this.aiT=0;this.atkCd=1;
+  this.spearSpeed=5.1;this.pendingGuide=null;
+  this.body=new Ragdoll(place(guardPose(0),[this.root[0],.95,this.root[1]],.12,this.angle),this.isAI?88:98)}
+ get opp(){return this===P?C:P}
+ dist(){return Math.hypot(this.opp.root[0]-this.root[0],this.opp.root[1]-this.root[1])}
+ faceOpp(){this.angle=Math.atan2(this.opp.root[1]-this.root[1],this.opp.root[0]-this.root[0])}
+ fwd(){return[Math.cos(this.angle),Math.sin(this.angle)]}
+ setState(s,dur=0){this.state=s;this.t=0;this.dur=dur;this.hitDone=false}
+ busy(){return!['stand','sell','stumble'].includes(this.state)}
+ damage(n){this.hp=clamp(this.hp-n,0,100);if(this.hp<=0&&this.state!=='ko'){this.setState('ko');winner=this.opp;
+   banner('K.O.!',this.opp.name+' wins — press T to reset the match')}}
+ knockDown(vel,downDur=2.2,dmg=0){this.damage(dmg);if(this.state==='ko')return;
+  this.setState('down',downDur);this.stiff=.12;this.body.addVel(vel,1/60);
+  this.vel=[vel[0]*.5,vel[2]*.5]}
+}
+let P,C;
+function resetMatch(msg=true){P=new Fighter('YOU',-1.9,0,'#e8a06a','#ff7a2f','#222',false);
+ C=new Fighter('CPU · VIPER',1.9,Math.PI,'#8a5a3b','#2f7bff','#111',true);
+ guideMove=null;winner=null;matchT=0;if(msg)banner('FIGHT!','First to empty the other health bar')}
+resetMatch(false);banner('FIGHT!','J strike · K grapple · L spear · O dive off the ropes');
+/* ---- moves ---- */
+function tryAction(f,act){const o=f.opp;
+ if(act==='reset'){resetMatch();return}
+ if(f.state==='ko')return;
+ if(act==='reversal'){tryReversal(f);return}
+ if(f.busy())return;
+ if(act==='jump'&&!f.air){f.vy=3.6;f.air=true;f.stam=clamp(f.stam-4,0,100);return}
+ if(act==='bail'){f.setState('bail',2);f.stiff=.07;const fw=f.fwd();
+   f.body.addVel([fw[0]*2.2,2.4,fw[1]*2.2],1/60);banner(f.name+' BAILS!','motors loose — ragdoll');return}
+ if(act==='strike'){f.faceOpp();f.setState('strike',.48);return}
+ if(act==='grapple'){f.faceOpp();
+   if(f.dist()<1.25&&!o.busy()){f.setState('grappleAtk',1.05);o.setState('grappleDef',1.05);
+     o.faceOpp();banner('GRAPPLE! *','defender: R to reverse · *placeholder pose, NOT-YET-REAL animation')}
+   else{f.setState('strike',.48)}return}
+ if(act==='spear'){if(o.state==='down'||o.state==='ko'){banner('SPEAR — NO TARGET','opponent is down');return}
+   f.faceOpp();f.setState('spearRun',2.2);f.stam=clamp(f.stam-14,0,100);
+   banner('SPEAR CHARGE!',f===P?'CPU may reverse…':'PRESS R TO REVERSE!');return}
+ if(act==='clothes'){f.faceOpp();f.setState('clothes',.75);f.stam=clamp(f.stam-8,0,100);return}
+ if(act==='dive'){startDive(f);return}
+}
+function startDive(f){const nearRope=Math.abs(f.root[0])>2.45||Math.abs(f.root[1])>2.45;
+ f.faceOpp();
+ if(nearRope){f.setState('climb',.55);
+   f.ropeTop=[clamp(f.root[0],-3.35,3.35),clamp(f.root[1],-3.35,3.35)];
+   banner('TO THE TOP ROPE! *','dive incoming · *placeholder pose, NOT-YET-REAL animation')}
+ else{f.setState('dive',1.15);f.diveFrom=[...f.root];f.diveTo=[...f.opp.root];f.diveH=1.5;
+   banner('DIVING ATTACK!','')}
+ f.stam=clamp(f.stam-12,0,100)}
+function startGuide(kind,atk,def){ /* kind: 'spear4' | 'rev938' */
+ const g=window.GUIDES[kind],fr=g.frames[0];atk.faceOpp();
+ const opts=(kind==='spear4'&&atk.pendingGuide)||{};atk.pendingGuide=null;
+ /* entry angle: guide axis rotated vs the line to the defender —
+    glancing entries connect off-centre and spin the receiver (r x J) */
+ const a=atk.angle+(opts.entryAngleDeg||0)*Math.PI/180,F=[Math.cos(a),Math.sin(a)],L=[Math.sin(a),-Math.cos(a)];
+ let origin;
+ if(kind==='spear4'){ /* defender guide pelvis lands on real defender (J_Opponent alignment) */
+   const dp=fr.d.pelvis;
+   origin=[def.root[0]-(F[0]*dp[0]-L[0]*dp[2]),def.root[1]-(F[1]*dp[0]-L[1]*dp[2])];
+   banner('SPEAR!','real guide: “Spear 4” motion 42596 · arms fork + wrap · drive through');
+ }else{const dp=fr.d.pelvis;
+   origin=[def.root[0]-(F[0]*dp[0]-L[0]*dp[2]),def.root[1]-(F[1]*dp[0]-L[1]*dp[2])];
+   banner('REVERSAL — KNEE!','motion 938 opponent REVERSAL branch of “Spear opp on Apron” — attacker bounces back');
+ }
+ PHYS.reset();
+ const entry=atk.body.diag(),defEntry=def.body.diag();
+ /* momentum factor vs baseline (98 kg at 5.1 m/s into 88 kg): decides
+    how hard physics lets the receiver follow the guide fold/flip and
+    how much knockback/damage the measured impulse produces. Core is
+    always the Spear 4 source animation on both bodies (Source
+    Animation Law); speed/mass/angle/stance decide connect + land. */
+ const speed=opts.speed||atk.spearSpeed||5.1;
+ const mf=clamp((atk.body.totalMass*speed)/(98*5.1)*(88/def.body.totalMass),.3,2.2);
+ guideMove={kind,g,t:0,origin,angle:a,atk,def,opts,speed,mf,
+  rate:clamp(speed/5.1,.8,1.5),dur:g.frames[g.frames.length-1].t,
+  entrySpeed:entry.speed,entryMomentum:atk.body.totalMass*speed,
+  entryKE:.5*atk.body.totalMass*speed*speed,
+  defStart:[...defEntry.com],defMom0:defEntry.momVec,defYaw0:defEntry.yaw,defPeakSpeed:0,defPeakOmega:0,atkPeakOmega:0,
+  defDrift:opts.defVel?[opts.defVel[0],0,opts.defVel[1]]:[0,0,0]};
+ if(opts.defVel)def.body.addVel([opts.defVel[0],opts.defVel[2]||0,opts.defVel[1]],1/60);
+ if(opts.turnDeg)def.angle+=opts.turnDeg*Math.PI/180;
+ atk.setState('guideAtk',guideMove.dur);def.setState('guideDef',guideMove.dur);def.faceOpp();
+ shake=Math.max(shake,kind==='spear4'?.35:.2)}
+function tryReversal(f){const o=f.opp;
+ if(o.state==='grappleAtk'&&f.state==='grappleDef'&&o.t>.12&&o.t<.8){
+   o.setState('stumble',.85);const fw=f.fwd();o.body.addVel([fw[0]*2.6,.6,fw[1]*2.6],1/60);
+   o.vel=[fw[0]*2.2,fw[1]*2.2];f.setState('stand');banner('REVERSAL!','grapple broken — attacker shoved off');return true}
+ if(o.state==='spearRun'&&f.dist()<2.3&&f.state==='stand'){
+   startGuide('rev938',o,f);o.damage(7);return true}
+ if(guideMove&&guideMove.kind==='spear4'&&guideMove.def===f&&guideMove.t<0.18){
+   const atk=guideMove.atk;guideMove=null;startGuide('rev938',atk,f);atk.damage(7);return true}
+ if(o.state==='clothes'&&f.state==='stand'&&f.dist()<1.5){
+   o.setState('stumble',.8);f.setState('sell',.35);banner('REVERSAL!','ducked the clothesline');return true}
+ return false}
+/* ---- AI ---- */
+let demoForceReverse=false,demoAIHold=false,demoAITarget=null;
+function aiThink(dt){const f=C,o=P;f.aiT-=dt;f.atkCd-=dt;f.move=[0,0];f.run=false;
+ /* reversal attempts (must run while grappled / being speared) */
+ if(o.state==='grappleAtk'&&f.state==='grappleDef'){
+   if(demoForceReverse&&o.t>.35){demoForceReverse=false;tryReversal(f);return}
+   if(!DEMO&&o.t>.3&&rnd()<.012){tryReversal(f);return}}
+ if(o.state==='spearRun'&&f.state==='stand'&&f.dist()<2.1&&!DEMO&&rnd()<.02){tryReversal(f);return}
+ if(f.busy()||f.state==='ko')return;
+ if(DEMO){if(demoAITarget){const dx=demoAITarget[0]-f.root[0],dz=demoAITarget[1]-f.root[1],d=Math.hypot(dx,dz);
+    if(d>.25){f.move=[dx/d,dz/d];f.run=d>1.6}}return}
+ if(o.state==='down'||o.state==='ko'){ /* stalk, keep distance */
+   const d=f.dist();if(d>1.7){f.move=[(o.root[0]-f.root[0])/d,(o.root[1]-f.root[1])/d]}return}
+ const d=f.dist(),dx=(o.root[0]-f.root[0])/Math.max(d,.01),dz=(o.root[1]-f.root[1])/Math.max(d,.01);
+ if(d>1.15){f.move=[dx,dz];f.run=d>2.4}
+ else if(rnd()<.01){f.move=[-dz,dx]} /* circle */
+ if(f.atkCd<=0&&o.state!=='down'){
+   if(d<1.2){const r=rnd();tryAction(f,r<.45?'strike':r<.8?'grapple':'clothes');f.atkCd=1.1+rnd()*1.4}
+   else if(d>2.2&&d<4.6&&rnd()<.5){tryAction(f,rnd()<.65?'spear':'clothes');f.atkCd=2.2+rnd()*2}
+   else if(d>1.2&&d<2.2&&rnd()<.4){tryAction(f,'clothes');f.atkCd=1.6+rnd()}}
+}
+/* ---- per-fighter update: sets pose targets, stiffness, root motion ---- */
+function updateFighter(f,dt){const o=f.opp;f.t+=dt;
+ f.stam=clamp(f.stam+dt*(f.state==='stand'?7:2.5),0,100);
+ let pose=guardPose(simT),pitch=.12,stiff=.9,rootY=.95;
+ const fw=f.fwd();
+ switch(f.state){
+ case 'stand':{f.faceOpp();
+   const sp=f.run?4.3:2.25,mv=f.move,ml=Math.hypot(mv[0],mv[1]);
+   if(ml>.1){f.root[0]+=mv[0]/ml*sp*dt;f.root[1]+=mv[1]/ml*sp*dt;f.phase+=dt*(f.run?11:7.5);
+     pose=runPose(f.phase);pitch=f.run?.3:.18;stiff=.92}
+   else pose=guardPose(simT+(f.isAI?2:0));
+   if(f.air){f.vy-=11*dt;f.rootY+=f.vy*dt;pose=blend(pose,divePoseF(),.45);pitch=.25;stiff=.55;
+     if(f.rootY<=.95){f.rootY=.95;f.air=false;f.vy=0}}
+   else f.rootY=lerp(f.rootY,f.holdY||.95,dt*10);
+   rootY=f.rootY;break}
+ case 'strike':{pose=punchPose(f.t/f.dur);pitch=.22;stiff=.95;
+   f.root[0]+=fw[0]*1.5*dt;f.root[1]+=fw[1]*1.5*dt;
+   if(!f.hitDone&&f.t>.16){f.hitDone=true;
+     if(f.dist()<1.25&&o.state!=='down'&&o.state!=='ko'){shake=Math.max(shake,.12);
+       o.damage(6);o.body.addVel([fw[0]*1.8,.4,fw[1]*1.8],1/60);
+       if(o.hp<28||(!DEMO&&rnd()<.18))o.knockDown([fw[0]*2.4,1,fw[1]*2.4],1.8);
+       else if(!o.busy())o.setState('sell',.55);
+       banner('STRIKE CONNECTS! *',o.name+' sells it · *placeholder pose, NOT-YET-REAL animation')}}
+   if(f.t>=f.dur)f.setState('stand');break}
+ case 'grappleAtk':case 'grappleDef':{pose=grapplePose(simT*3);pitch=.3;stiff=.95;
+   /* locked pair, struggle shuffle */
+   const mid=[(f.root[0]+o.root[0])/2,(f.root[1]+o.root[1])/2];
+   const want=f.state==='grappleAtk'?.3:-.3,of=o.fwd();
+   f.root[0]=lerp(f.root[0],mid[0]-fw[0]*.3+Math.sin(simT*7)*.03,dt*8);
+   f.root[1]=lerp(f.root[1],mid[1]-fw[1]*.3+Math.cos(simT*7)*.03,dt*8);
+   f.faceOpp();
+   if(f.state==='grappleAtk'&&f.t>=f.dur){ /* throw */
+     o.knockDown([fw[0]*3.6,2.2,fw[1]*3.6],2.4,10);shake=Math.max(shake,.25);
+     banner('GRAPPLE THROW! *',o.name+' dumped · *placeholder pose, NOT-YET-REAL animation');f.setState('stand')}
+   break}
+ case 'spearRun':{pose=blend(runPose(f.phase),spearPose(),clamp(f.t*2.2,0,1));
+   rootY=.95+((f.pendingGuide&&f.pendingGuide.atkYOff)||0);
+   f.phase+=dt*12;pitch=.55;stiff=.9;f.faceOpp();
+   const sp=f.spearSpeed||5.1;f.root[0]+=fw[0]*sp*dt;f.root[1]+=fw[1]*sp*dt;
+   if(o.state==='down'||o.state==='ko'){f.setState('stumble',.9);banner('SPEAR WHIFFS!','target down — stumble')}
+   else if(f.dist()<1.3){startGuide('spear4',f,o)}
+   else if(f.t>=f.dur){f.setState('stumble',.9);banner('SPEAR WHIFFS!','ran past — stumble + catch')}
+   break}
+ case 'clothes':{pose=clothesPose();pitch=.18;stiff=.92;
+   f.root[0]+=fw[0]*3.9*dt;f.root[1]+=fw[1]*3.9*dt;
+   if(!f.hitDone&&f.t>.14&&f.t<.5&&f.dist()<1.05&&o.state!=='down'&&o.state!=='ko'){
+     f.hitDone=true;shake=Math.max(shake,.3);
+     o.knockDown([fw[0]*4.2,2.6,fw[1]*4.2],2.6,12);
+     banner('CLOTHESLINE! *',o.name+' flipped · *placeholder pose, NOT-YET-REAL animation')}
+   if(f.t>=f.dur){if(!f.hitDone){f.setState('stumble',.8);banner('CLOTHESLINE WHIFFS!','momentum stumble')}
+     else f.setState('stand')}
+   break}
+ case 'climb':{pose=grapplePose(simT*2);pitch=.1;stiff=.95;
+   f.root[0]=lerp(f.root[0],f.ropeTop[0],dt*7);f.root[1]=lerp(f.root[1],f.ropeTop[1],dt*7);
+   rootY=lerp(.95,1.62,f.t/f.dur);f.rootY=rootY;
+   if(f.t>=f.dur){f.setState('dive',1.25);f.diveFrom=[...f.root];f.diveTo=[...o.root];f.diveH=2.5;
+     banner('SWANTON DIVE!','off the top rope')}
+   break}
+ case 'dive':{const u=clamp(f.t/f.dur,0,1);pose=divePoseF();
+   pitch=-u*Math.PI*2*.92;stiff=.6; /* backflip rotation */
+   f.root[0]=lerp(f.diveFrom[0],f.diveTo[0],u);f.root[1]=lerp(f.diveFrom[1],f.diveTo[1],u);
+   rootY=lerp(f.diveH>2?1.62:.95,.32,u)+Math.sin(u*Math.PI)*f.diveH*.55;f.rootY=rootY;
+   if(u>=1){shake=Math.max(shake,.35);
+     if(f.dist()<1.25&&o.state!=='ko'){o.knockDown([fw[0]*1.5,.8,fw[1]*1.5],3,15);
+       f.knockDown([0,.5,0],1.7,4);banner('SWANTON CONNECTS! *','both to the mat · *placeholder pose, NOT-YET-REAL animation')}
+     else{f.knockDown([fw[0]*1,.5,fw[1]*1],2.6,7);banner('DIVE CRASHES!','nobody home — full sell')}}
+   break}
+ case 'bail':{stiff=.07;pose=null;
+   f.root[0]=f.body.p.pelvis[0];f.root[1]=f.body.p.pelvis[2];
+   if(f.t>.7&&f.body.p.pelvis[1]<.4)f.setState('down',1.5);
+   if(f.t>=f.dur)f.setState('down',1.2);
+   break}
+ case 'down':case 'ko':{pose=blend(STAND,sellPose(),.4);pitch=1.5;stiff=f.state==='ko'?.05:.14;
+   rootY=.24;f.root[0]=lerp(f.root[0],f.body.p.pelvis[0],dt*3);
+   f.root[1]=lerp(f.root[1],f.body.p.pelvis[2],dt*3);
+   if(f.state==='down'&&f.t>=f.dur)f.setState('getup',.95);
+   break}
+ case 'getup':{const u=clamp(f.t/f.dur,0,1);
+   pose=blend(pushupPose(u),guardPose(simT),clamp((u-.55)/.45,0,1));
+   pitch=lerp(.85,.12,u);stiff=lerp(.35,.92,u); /* catch -> push-up -> stand */
+   rootY=lerp(.38,.95,u*u);f.rootY=rootY;f.faceOpp();
+   if(u>=1)f.setState('stand');
+   break}
+ case 'sell':{pose=sellPose();pitch=-.12;stiff=.45;
+   f.root[0]-=fw[0]*1.1*dt;f.root[1]-=fw[1]*1.1*dt;
+   if(f.t>=f.dur)f.setState('stand');break}
+ case 'stumble':{pose=blend(runPose(f.phase),pushupPose(0),clamp(f.t/f.dur,0,1)*.7);
+   f.phase+=dt*9;pitch=lerp(.55,.15,f.t/f.dur);stiff=lerp(.4,.9,f.t/f.dur);
+   f.root[0]+=f.vel[0]*dt;f.root[1]+=f.vel[1]*dt;f.vel[0]*=.92;f.vel[1]*=.92;
+   rootY=lerp(.7,.95,clamp(f.t/f.dur,0,1));
+   if(f.t>=f.dur)f.setState('stand');break}
+ case 'guideAtk':case 'guideDef':{pose=null;stiff=f.stiff;break}
+ }
+ f.root[0]=clamp(f.root[0],-3.55,3.55);f.root[1]=clamp(f.root[1],-3.55,3.55);
+ f.stiff=stiff;
+ if(pose){f.body.targets=place(pose,[f.root[0],rootY,f.root[1]],pitch,f.angle);
+   for(const j of JOINTS)f.body.motorK[j]=stiff*(j==='pelvis'||j==='chest'?1.25:j.startsWith('foot')?.75:1)}
+ else if(f.state!=='guideAtk'&&f.state!=='guideDef'){
+   for(const j of JOINTS)f.body.motorK[j]=stiff}
+}
+function updateGuide(dt){if(!guideMove)return;const gm=guideMove;gm.t+=dt*gm.rate;
+ const fr=guideFrame(gm.g,gm.t),u=clamp(gm.t/gm.dur,0,1);
+ const atkT=placeGuide(fr.a,gm.origin,gm.angle),defT=placeGuide(fr.d,gm.origin,gm.angle);
+ const o=gm.opts||{};
+ /* physics carry on top of the source core: momentum factor mf>1
+    carries the receiver further through the drive; mf<0.6 the
+    attacker is stuffed and deflects back off the receiver */
+ const carry=(gm.mf-1)*.38*Math.min(gm.t,1)**2,
+       deflect=Math.max(0,.6-gm.mf)*.9*Math.min(gm.t,1),
+       Fx=Math.cos(gm.angle),Fz=Math.sin(gm.angle);
+ for(const j of JOINTS){atkT[j][1]+=(o.atkYOff||0);
+  atkT[j][0]-=Fx*deflect;atkT[j][2]-=Fz*deflect;
+  defT[j][0]+=Fx*carry;defT[j][2]+=Fz*carry;
+  defT[j][0]+=gm.defDrift[0]*Math.min(gm.t,.5);defT[j][2]+=gm.defDrift[2]*Math.min(gm.t,.5);
+  defT[j][1]+=(o.defYOff||0)*Math.max(0,1-gm.t*1.4)}
+ PHYS.window=gm.t<.45; /* impact window: first 0.45 s of guide */
+ {const dd=gm.def.body.diag(),da=gm.atk.body.diag();
+  if(gm.t>=.45&&!gm.momTransfer){const dp=sub(dd.momVec,gm.defMom0);
+   gm.momTransfer=Math.hypot(dp[0],dp[2]);gm.momVec=dp}
+  gm.def.body.diagCache=dd;gm.atk.body.diagCache=da;
+  gm.defSpeedEMA=gm.defSpeedEMA===undefined?dd.speed:gm.defSpeedEMA*.7+dd.speed*.3;
+  if(gm.t>.1)gm.defPeakSpeed=Math.max(gm.defPeakSpeed,gm.defSpeedEMA);
+  gm.yawHist=gm.yawHist||[];gm.yawHist.push(dd.yaw);
+  if(gm.yawHist.length>7){let dy=dd.yaw-gm.yawHist[gm.yawHist.length-7];
+   while(dy>180)dy-=360;while(dy<-180)dy+=360;
+   gm.defPeakOmega=Math.max(gm.defPeakOmega,Math.abs(dy)*Math.PI/180/(6/60))}
+  gm.defPeakLimbOmega=Math.max(gm.defPeakLimbOmega||0,dd.omegaMag);
+  gm.atkPeakOmega=Math.max(gm.atkPeakOmega,da.omegaMag)}
+ let sa,sd;
+ /* BASE-EXACT guide tracking (owner Dec 15 16:49 CST): when an
+    animation is happening, BOTH models must actually perform it,
+    deliverer and receiver, recognizably frame by frame. Motors stay
+    strong through the move; physics variation rides on top via
+    contact, it does not replace the animation with loose ragdoll. */
+ if(gm.kind==='spear4'){sa=gm.t<.15?.88:gm.t<.7?.78:.84;
+   /* receiver motor = muscle resistance vs incoming momentum:
+      heavy/slow/glancing entries fold him less; light receiver at
+      high momentum follows the full source fold/flip */
+   const glance=Math.cos((o.entryAngleDeg||0)*Math.PI/180);
+   sd=(gm.t<.15?.85:gm.t<.9?.68:.78)*clamp(.35+.65*gm.mf*glance,.3,1.12);
+   sa*=clamp(.7+.3*gm.mf,.75,1.05)}
+ else{sa=gm.t<.4?.8:.72;sd=.9}
+ gm.atk.body.targets=atkT;gm.def.body.targets=defT;
+ {let ea=0,ed=0;for(const j of JOINTS){
+   ea+=len(sub(gm.atk.body.p[j],atkT[j]));ed+=len(sub(gm.def.body.p[j],defT[j]))}
+  gm.errA=ea/JOINTS.length;gm.errD=ed/JOINTS.length;
+  gm.errMaxA=Math.max(gm.errMaxA||0,gm.errA);
+  gm.errMaxD=Math.max(gm.errMaxD||0,gm.errD);
+  window.__lastGuide={kind:gm.kind,errA:gm.errA,errD:gm.errD,
+   errMaxA:gm.errMaxA,errMaxD:gm.errMaxD}}
+ for(const j of JOINTS){gm.atk.body.motorK[j]=sa;gm.def.body.motorK[j]=sd}
+ gm.atk.stiff=sa;gm.def.stiff=sd;
+ gm.atk.root=[gm.atk.body.p.pelvis[0],gm.atk.body.p.pelvis[2]];
+ gm.def.root=[gm.def.body.p.pelvis[0],gm.def.body.p.pelvis[2]];
+ if(gm.t>=gm.dur){const{atk,def,kind}=gm;guideMove=null;
+   if(kind==='spear4'){const J=PHYS.impactJ,F=[Math.cos(gm.angle),Math.sin(gm.angle)];
+     const dP=gm.momTransfer||0,dmg=clamp(Math.round(3+(dP/def.body.totalMass)*5+gm.mf*2.5),3,30);def.damage(dmg);
+     const kb=clamp(dP/def.body.totalMass*.8,0,4.5); /* measured momentum transfer -> knockback */
+     def.setState('down',clamp(1.4+gm.mf*1.1,1.6,3.6));
+     def.body.addVel([F[0]*kb,clamp(kb*.35,0,1.6),F[1]*kb],1/60);
+     if(gm.mf<.55){atk.setState('stumble',1.15);atk.vel=[-F[0]*1.9,-F[1]*1.9];
+      banner('SPEAR STUFFED BY MASS!','light attacker bounces off heavy receiver · Δp '+Math.round(dP)+' kg·m/s')}
+     else{atk.setState('getup',.8);
+      banner('SPEAR CONNECTS!','momentum transfer Δp '+Math.round(dP)+' kg·m/s · contact impulse '+Math.round(J)+' N·s · dmg '+dmg)}
+     shake=Math.max(shake,clamp(.15+gm.mf*.18,.15,.5));
+     gm.result={impactJ:J,sustainedJ:PHYS.sustainedJ,momTransfer:dP,peakJ:PHYS.peakJ,torque:PHYS.peakTorque||0,dmg,kb,
+      defDisp:Math.hypot(def.body.p.pelvis[0]-gm.defStart[0],def.body.p.pelvis[2]-gm.defStart[2]),
+      defPeakSpeed:gm.defPeakSpeed,defPeakLimbOmega:gm.defPeakLimbOmega||0,
+      defYawChange:(()=>{let dy=def.body.diag().yaw-gm.defYaw0;
+       while(dy>180)dy-=360;while(dy<-180)dy+=360;return dy})()};
+     window.__lastSpear={...gm.result,entrySpeed:gm.entrySpeed,
+      entryMomentum:gm.entryMomentum,entryKE:gm.entryKE,mf:gm.mf,opts:gm.opts}}
+   else{atk.setState('stumble',1);const fw=def.fwd();atk.vel=[fw[0]*2.4,fw[1]*2.4];
+     def.setState('stand');banner('KNEE REVERSAL WORKS!','attacker bounced back, stumbling')}}
+}
+/* ---- input ---- */
+const KEYMAP={KeyJ:'strike',KeyK:'grapple',KeyL:'spear',KeyI:'clothes',KeyO:'dive',
+ KeyR:'reversal',KeyB:'bail',KeyT:'reset',Space:'jump'};
+addEventListener('keydown',e=>{if(e.repeat)return;keys[e.code]=true;
+ if(KEYMAP[e.code]){e.preventDefault();if(!DEMO)tryAction(P,KEYMAP[e.code])}});
+addEventListener('keyup',e=>keys[e.code]=false);
+document.querySelectorAll('#btns button').forEach(b=>{
+ b.addEventListener('pointerdown',e=>{e.preventDefault();if(!DEMO)tryAction(P,b.dataset.a)})});
+document.querySelectorAll('#pad button').forEach(b=>{
+ const k=b.dataset.k,on=v=>{keys['pad_'+k]=v};
+ b.addEventListener('pointerdown',e=>{e.preventDefault();on(true)});
+ b.addEventListener('pointerup',()=>on(false));b.addEventListener('pointerleave',()=>on(false))});
+function playerInput(){if(DEMO)return;let x=0,z=0;
+ if(keys.KeyA||keys.ArrowLeft||keys.pad_left)x-=1;
+ if(keys.KeyD||keys.ArrowRight||keys.pad_right)x+=1;
+ if(keys.KeyW||keys.ArrowUp||keys.pad_up)z-=1;
+ if(keys.KeyS||keys.ArrowDown||keys.pad_down)z+=1;
+ P.move=[x,z];P.run=!!(keys.ShiftLeft||keys.ShiftRight)}
+
+/* ---- live physics readout (real units) ---- */
+let physFrame=0;
+function fmtDiag(name,f,d){return name+' '+Math.round(d.mass)+'kg  v '+d.speed.toFixed(2)+' m/s'+
+ '  p '+Math.round(d.momentum)+' kg·m/s  KE '+Math.round(d.ke)+' J\n'+
+ '   COM y '+d.com[1].toFixed(2)+'m  torso |omega| '+d.torsoOmega.toFixed(2)+' rad/s'+
+ '  pitch '+d.pitch.toFixed(0)+'° roll '+d.roll.toFixed(0)+'° yaw '+d.yaw.toFixed(0)+'°'}
+function updatePhysReadout(){if(++physFrame%4)return;
+ const dp=P.body.diag(),dc=C.body.diag();P.body.diagCache=dp;C.body.diagCache=dc;
+ document.getElementById('phys').innerHTML='<b>PHYSICS</b> g=9.81 m/s² · impact-window contact impulse '+
+  Math.round(PHYS.impactJ)+' N·s (peak '+Math.round(PHYS.peakJ)+', torque |r×J| '+
+  Math.round(PHYS.peakTorque||0)+' N·m·s)\n'+fmtDiag('YOU ',P,dp)+'\n'+fmtDiag('CPU ',C,dc)}
+/* ---- SPEAR VARIATION MATRIX (?matrix=1): same real Spear 4 guide
+   (motion 42596) every run; only entry speed / masses / entry angle /
+   receiver stance / height change. Physics decides connect + land. ---- */
+const MATRIX_RUNS=[
+ {label:'RUN 1 · BASELINE',sub:'5.1 m/s · 98 kg into 88 kg · receiver facing',speed:5.1,atkKg:98,defKg:88},
+ {label:'RUN 2 · SLOW ENTRY',sub:'2.8 m/s · 98 kg into 88 kg · receiver facing',speed:2.8,atkKg:98,defKg:88},
+ {label:'RUN 3 · FAST ENTRY',sub:'7.5 m/s · 98 kg into 88 kg · receiver facing',speed:7.5,atkKg:98,defKg:88},
+ {label:'RUN 4 · LIGHT INTO HEAVY',sub:'5.1 m/s · 65 kg into 140 kg · receiver facing',speed:5.1,atkKg:65,defKg:140},
+ {label:'RUN 5 · HEAVY INTO LIGHT',sub:'5.1 m/s · 140 kg into 65 kg · receiver facing',speed:5.1,atkKg:140,defKg:65},
+ {label:'RUN 6 · GLANCING ANGLE',sub:'5.1 m/s · 98 into 88 kg · 40° off-centre entry',speed:5.1,atkKg:98,defKg:88,entryAngleDeg:40},
+ {label:'RUN 7 · RECEIVER BACKING + TURNING',sub:'5.1 m/s · 98 into 88 kg · backing 1.6 m/s, turning 65°',speed:5.1,atkKg:98,defKg:88,defVel:[1.6,0],turnDeg:65},
+ {label:'RUN 8 · RECEIVER AIRBORNE',sub:'5.1 m/s · 98 into 88 kg · receiver +0.45 m in the air',speed:5.1,atkKg:98,defKg:88,defYOff:.45},
+ {label:'RUN 9 · LOW ENTRY HEIGHT',sub:'5.1 m/s · 98 into 88 kg · entry 0.28 m lower (hips/knees)',speed:5.1,atkKg:98,defKg:88,atkYOff:-.28},
+];
+let matrixT=0,matrixRun=-1;window.__matrixResults=[];
+function matrixSetup(i){const r=MATRIX_RUNS[i];resetMatch(false);guideMove=null;window.__lastSpear=null;window.__curRun=r;
+ P.root=[-2.3,0];P.angle=0;C.root=[.9,0];C.angle=Math.PI;
+ P.body=new Ragdoll(place(guardPose(0),[-2.3,.95,0],.12,0),r.atkKg);
+ C.body=new Ragdoll(place(guardPose(0),[.9,.95+(r.defYOff||0),0],.12,Math.PI),r.defKg);C.rootY=.95+(r.defYOff||0);C.holdY=r.defYOff?.95+r.defYOff:0;
+ P.spearSpeed=r.speed;
+ P.pendingGuide={speed:r.speed,entryAngleDeg:r.entryAngleDeg||0,
+  defVel:r.defVel||null,turnDeg:r.turnDeg||0,defYOff:r.defYOff||0,atkYOff:r.atkYOff||0};
+ PHYS.reset();
+ document.getElementById('matrixLabel').innerHTML=r.label+'<div>'+r.sub+
+  ' · real Spear 4 guide, motion 42596</div>';
+ banner(r.label,r.sub)}
+function matrixUpdate(dt){matrixT+=dt;const RUN_DUR=5.4,i=Math.floor(matrixT/RUN_DUR);
+ if(i!==matrixRun&&i<MATRIX_RUNS.length){matrixRun=i;matrixSetup(i)}
+ if(i>=MATRIX_RUNS.length){document.getElementById('matrixLabel').innerHTML=
+   'MATRIX COMPLETE<div>same Spear 4 core — physics decided every connect + land</div>';return}
+ const lt=matrixT-i*RUN_DUR,r=MATRIX_RUNS[i];
+ if(lt>.55&&P.state==='stand'&&window.__matrixFired!==i){window.__matrixFired=i;tryAction(P,'spear')}
+ if(C.state==='stand'&&r.defVel&&lt>.55){C.root[0]+=r.defVel[0]*dt*.55;C.angle=Math.PI+(r.turnDeg||0)*Math.PI/180*Math.min(1,lt)}
+ if(window.__lastSpear&&window.__matrixResults.length===i){
+  window.__matrixResults.push({run:r.label,sub:r.sub,speed:r.speed,atkKg:r.atkKg,defKg:r.defKg,
+   ...window.__lastSpear});window.__lastSpear=null}}
+
+/* ---- demo director: scripted inputs through the same action system ---- */
+let demoT=0,demoStep=0;
+const DEMO_SCRIPT=[
+ [0.2,()=>{banner('DEMO MATCH','scripted inputs driving the playable build')}],
+ [0.4,()=>{demoAITarget=[0.6,0]}],
+ [1.5,()=>tryAction(P,'strike')],
+ [2.3,()=>tryAction(P,'strike')],
+ [3.2,()=>{demoForceReverse=true;tryAction(P,'grapple')}],
+ [5.4,()=>{demoAITarget=[0.9,0]}],
+ [7.0,()=>tryAction(P,'clothes')],
+ [10.2,()=>{demoAITarget=[1.2,0]}],
+ [11.2,()=>tryAction(P,'spear')],
+ [15.8,()=>{demoAITarget=[1.5,0]}],
+ [18.2,()=>tryAction(C,'spear')],
+ [18.4,()=>tryAction(P,'reversal')],
+ [20.0,()=>{demoAITarget=[-1.7,0.2]}],
+ [21.3,()=>tryAction(P,'dive')],
+ [25.4,()=>{resetMatch();banner('MATCH RESET','both wrestlers fresh — FIGHT!');demoAITarget=[0.4,0]}],
+];
+function demoUpdate(dt){demoT+=dt;
+ /* player walks toward CPU / ropes between scripted moves */
+ if(P.state==='stand'){
+   let tx,tz;
+   if(demoT>19.8&&demoT<21.3){tx=-3.3;tz=0.2}        /* to the ropes for Swanton */
+   else if(demoT<1.5||demoT>25.4){tx=C.root[0]-1.0;tz=C.root[1]}
+   else if(demoT>5.2&&demoT<7.0){tx=C.root[0]-1.5;tz=C.root[1]}
+   else if(demoT>9.4&&demoT<11.2){tx=C.root[0]-2.6;tz=C.root[1]}
+   else if(demoT>16.4&&demoT<18.2){tx=-1.9;tz=0}
+   else{tx=P.root[0];tz=P.root[1]}
+   const dx=tx-P.root[0],dz=tz-P.root[1],d=Math.hypot(dx,dz);
+   P.move=d>.22?[dx/d,dz/d]:[0,0];P.run=d>1.4;
+ }
+ while(demoStep<DEMO_SCRIPT.length&&demoT>=DEMO_SCRIPT[demoStep][0]){
+   DEMO_SCRIPT[demoStep][1]();demoStep++}
+}
+/* ---- sim step ---- */
+function step(dt){simT+=dt;if(!winner)matchT+=dt;
+ const startP={};for(const f of[P,C]){startP[f.name]={};for(const j of JOINTS)startP[f.name][j]=[...f.body.p[j]]}
+ if(MATRIX)matrixUpdate(dt);else if(DEMO)demoUpdate(dt);else playerInput();
+ if(!MATRIX)aiThink(dt);
+ updateGuide(dt);
+ updateFighter(P,dt);updateFighter(C,dt);
+ const sub=4,h=dt/sub;
+ for(let i=0;i<sub;i++){for(const f of[P,C]){f.body.motors(h);f.body.integrate(h)}
+   for(let k=0;k<3;k++){P.body.solve();C.body.solve()}
+   collide(P.body,C.body,h);
+   P.body.ground(h);C.body.ground(h)}
+ for(const f of[P,C])f.body.lastEndP=startP[f.name];
+ if(shake>0)shake=Math.max(0,shake-dt*.7);
+ /* HUD */
+ document.getElementById('hp0').style.width=P.hp+'%';
+ document.getElementById('hp1').style.width=C.hp+'%';
+ document.getElementById('st0').style.width=P.stam+'%';
+ document.getElementById('st1').style.width=C.stam+'%';
+ const m=Math.floor(matchT/60),s=Math.floor(matchT%60);
+ document.getElementById('clock').textContent=m+':'+String(s).padStart(2,'0');
+ if(simT>bannerUntil)document.getElementById('banner').style.opacity=0;
+ updatePhysReadout();
+ const revWindow=(C.state==='grappleAtk'&&P.state==='grappleDef')||
+   (C.state==='spearRun'&&P.dist()<2.6);
+ document.getElementById('prompt').style.opacity=revWindow?1:0;
+}
+/* ---- render: REAL 3D Three.js broadcast scene ----
+   VISUAL STANDARD (owner, Dec 15 2026): every playable proof is 3D.
+   No flat side-view capsule rendering. Same sim/HUD/controls as
+   playable/index.html; only the renderer changed. Bodies are 3D
+   mannequins (cylinder limbs + joint spheres, depth, shadows) driven
+   by the same active-ragdoll joints. */
+const cv=document.getElementById('view');
+const renderer=new THREE.WebGLRenderer({canvas:cv,antialias:!CAPTURE}); /* capture: no MSAA (swiftshader cost), same scene */
+renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+renderer.outputColorSpace=THREE.SRGBColorSpace;
+renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.12;
+const scene=new THREE.Scene();
+scene.background=new THREE.Color(0x070a16);
+scene.fog=new THREE.Fog(0x070a16,18,42);
+const camera=new THREE.PerspectiveCamera(40,16/9,.1,100);
+camera.position.set(.9,3.1,6.4);
+function resize(){const w=innerWidth,h=innerHeight;
+ renderer.setSize(w,h,false);renderer.setPixelRatio(CAPTURE?.62:Math.min(devicePixelRatio||1,2)); /* capture renders at .62 scale, HUD stays full-res */
+ camera.aspect=w/h;camera.updateProjectionMatrix()}
+addEventListener('resize',resize);resize();
+/* lights: arena key + fill + coloured rims */
+scene.add(new THREE.HemisphereLight(0xbdd2ff,0x1a1426,.75));
+const key=new THREE.DirectionalLight(0xffffff,2.6);
+key.position.set(4.5,9,5);key.castShadow=true;
+key.shadow.mapSize.set(CAPTURE?1024:2048,CAPTURE?1024:2048);
+key.shadow.camera.left=-7;key.shadow.camera.right=7;
+key.shadow.camera.top=7;key.shadow.camera.bottom=-7;
+key.shadow.camera.far=26;key.shadow.bias=-.0004;scene.add(key);
+const rimO=new THREE.PointLight(0xff7a2f,60,30);rimO.position.set(-8,4,-6);scene.add(rimO);
+const rimB=new THREE.PointLight(0x2f7bff,60,30);rimB.position.set(8,4,-6);scene.add(rimB);
+const spot=new THREE.SpotLight(0xfff2d8,180,34,.62,.45,1.4);
+spot.position.set(0,11,2.5);spot.target.position.set(0,0,0);
+scene.add(spot,spot.target);
+const mat=(c,r=.6,m=0)=>new THREE.MeshStandardMaterial({color:c,roughness:r,metalness:m});
+function canvasTex(w,h,draw){const c=document.createElement('canvas');c.width=w;c.height=h;
+ draw(c.getContext('2d'),w,h);const t=new THREE.CanvasTexture(c);
+ t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=4;return t}
+/* arena floor + crowd tiers */
+const floor=new THREE.Mesh(new THREE.CircleGeometry(24,48),mat(0x0d1120,.95));
+floor.rotation.x=-Math.PI/2;floor.position.y=-1.02;floor.receiveShadow=true;scene.add(floor);
+for(let i=0;i<3;i++){const tier=new THREE.Mesh(
+ new THREE.CylinderGeometry(13+i*2.6,13+i*2.6,1.7,40,1,true),
+ new THREE.MeshStandardMaterial({color:0x141b33,roughness:1,side:THREE.BackSide}));
+ tier.position.y=.4+i*1.65;scene.add(tier)}
+{const n=2600,pos=new Float32Array(n*3),col=new Float32Array(n*3),cc=new THREE.Color();
+ for(let i=0;i<n;i++){const a=rnd()*Math.PI*2,tier=(rnd()*3)|0,
+   r=12.7+tier*2.6+rnd()*.5;
+  pos[i*3]=Math.cos(a)*r;pos[i*3+1]=.2+tier*1.65+rnd()*1.3;pos[i*3+2]=Math.sin(a)*r;
+  cc.setHSL(rnd(),.45,.32+rnd()*.3);col.set([cc.r,cc.g,cc.b],i*3)}
+ const g=new THREE.BufferGeometry();
+ g.setAttribute('position',new THREE.BufferAttribute(pos,3));
+ g.setAttribute('color',new THREE.BufferAttribute(col,3));
+ scene.add(new THREE.Points(g,new THREE.PointsMaterial({size:.13,vertexColors:true,transparent:true,opacity:.75})))}
+/* ---- ring: platform, apron skirt, mat, posts, turnbuckles, ropes ---- */
+const R=3.55; /* rope square half-size; sim clamps bodies to +-3.55 */
+const skirtTex=canvasTex(1024,128,(x,w,h)=>{x.fillStyle='#101736';x.fillRect(0,0,w,h);
+ x.fillStyle='#ffd166';x.fillRect(0,0,w,8);x.fillRect(0,h-8,w,8);
+ x.font='900 62px system-ui';x.textAlign='center';x.fillStyle='#eef1f8';
+ x.fillText('M - E N D O R P H I N',w/2,84)});
+const platform=new THREE.Mesh(new THREE.BoxGeometry(8.7,1,8.7),
+ [mat(0x101736,.85),mat(0x101736,.85),mat(0x232c4d,.9),mat(0x0a0e1e,1),
+  new THREE.MeshStandardMaterial({map:skirtTex,roughness:.85}),
+  new THREE.MeshStandardMaterial({map:skirtTex,roughness:.85})]);
+platform.position.y=-.5;platform.receiveShadow=true;platform.castShadow=true;scene.add(platform);
+const matTex=canvasTex(1024,1024,(x,w,h)=>{x.fillStyle='#39415f';x.fillRect(0,0,w,h);
+ x.strokeStyle='rgba(255,255,255,.14)';x.lineWidth=3;
+ for(let i=0;i<=8;i++){x.beginPath();x.moveTo(i*w/8,0);x.lineTo(i*w/8,h);x.stroke();
+  x.beginPath();x.moveTo(0,i*h/8);x.lineTo(w,i*h/8);x.stroke()}
+ x.strokeStyle='rgba(255,209,102,.85)';x.lineWidth=10;
+ x.beginPath();x.arc(w/2,h/2,300,0,7);x.stroke();
+ x.font='900 92px system-ui';x.textAlign='center';x.fillStyle='rgba(238,241,248,.9)';
+ x.fillText('M-ENDORPHIN',w/2,h/2+8);
+ x.font='800 40px system-ui';x.fillStyle='rgba(255,209,102,.9)';
+ x.fillText('ACTIVE RAGDOLL WRESTLING',w/2,h/2+66)});
+const matMesh=new THREE.Mesh(new THREE.BoxGeometry(7.5,.09,7.5),
+ new THREE.MeshStandardMaterial({map:matTex,roughness:.92}));
+matMesh.position.y=.045;matMesh.receiveShadow=true;scene.add(matMesh);
+/* apron walkway strip around mat (top of platform shows as apron) */
+const postGeo=new THREE.CylinderGeometry(.075,.075,1.78,14);
+const padCols=[0xe33b3b,0x2f7bff,0xe33b3b,0x2f7bff];
+[[-R,-R],[R,-R],[R,R],[-R,R]].forEach(([px,pz],i)=>{
+ const post=new THREE.Mesh(postGeo,mat(0x8b95b5,.35,.8));
+ post.position.set(px,.89,pz);post.castShadow=true;scene.add(post);
+ const cap=new THREE.Mesh(new THREE.SphereGeometry(.11,16,12),mat(0xffd166,.3,.6));
+ cap.position.set(px,1.82,pz);cap.castShadow=true;scene.add(cap);
+ for(let k=0;k<3;k++){const pad=new THREE.Mesh(new THREE.BoxGeometry(.3,.24,.3),
+   mat(padCols[i],.55));
+  pad.position.set(px-Math.sign(px)*.1,.55+k*.5,pz-Math.sign(pz)*.1);
+  pad.rotation.y=Math.PI/4;pad.castShadow=true;scene.add(pad)}});
+const ropeCols=[0xe33b3b,0xf2f2f2,0x2f5bff];
+for(let k=0;k<3;k++){const y=.55+k*.5;
+ const sides=[[[-R,-R],[R,-R]],[[R,-R],[R,R]],[[R,R],[-R,R]],[[-R,R],[-R,-R]]];
+ for(const[[ax,az],[bx,bz]]of sides){
+  const pts=[];for(let s=0;s<=10;s++){const u=s/10;
+   pts.push(new THREE.Vector3(lerp(ax,bx,u),y-Math.sin(u*Math.PI)*.055,lerp(az,bz,u)))}
+  const rope=new THREE.Mesh(
+   new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),24,.032,8),
+   mat(ropeCols[k],.45));
+  rope.castShadow=true;scene.add(rope)}}
+/* ---- 3D mannequin bodies from ragdoll joints ---- */
+const SEGDEF=[ /* a,b,radius,kind */
+ ['pelvis','chest',.185,'skin'],['chest','head',.085,'skin'],
+ ['shL','shR',.105,'skin'],['hipL','hipR',.135,'trunks'],
+ ['pelvis','hipL',.125,'trunks'],['pelvis','hipR',.125,'trunks'],
+ ['shL','elL',.068,'skin'],['elL','haL',.056,'skin'],
+ ['shR','elR',.068,'skin'],['elR','haR',.056,'skin'],
+ ['hipL','kneeL',.098,'skin'],['kneeL','footL',.072,'skin'],
+ ['hipR','kneeR',.098,'skin'],['kneeR','footR',.072,'skin'],
+ ['kneeL','footL',.078,'bootTop'],['kneeR','footR',.078,'bootTop']];
+function nameSprite(f){const tex=canvasTex(384,96,(x,w,h)=>{
+  x.fillStyle='rgba(4,7,14,.72)';x.beginPath();x.roundRect(6,14,w-12,58,14);x.fill();
+  x.font='900 40px system-ui';x.textAlign='center';
+  x.fillStyle=f.isAI?'#7fd0ff':'#ffb066';x.fillText(f.name,w/2,58)});
+ const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:tex,depthTest:false,transparent:true}));
+ sp.scale.set(1.02,.26,1);sp.renderOrder=5;return sp}
+function buildBody(f){const g=new THREE.Group();
+ const mats={skin:mat(new THREE.Color(f.skin),.5),
+   trunks:mat(new THREE.Color(f.trunks),.38),
+   bootTop:mat(new THREE.Color(f.boots),.4),
+   boot:mat(new THREE.Color(f.boots),.4),
+   hair:mat(0x1c130c,.7),
+   band:mat(new THREE.Color(f.trunks),.45),
+   dark:mat(0x14100c,.6)};
+ const parts={segs:[],joints:{}};
+ for(const[a,b,r,kind]of SEGDEF){
+  const m=new THREE.Mesh(new THREE.CylinderGeometry(r,r*.88,1,14),mats[kind]);
+  m.castShadow=true;g.add(m);parts.segs.push({m,a,b,kind})}
+ for(const j of JOINTS){
+  const r=j==='head'?.145:j==='chest'?.175:j==='pelvis'?.16:
+    j.startsWith('sh')||j.startsWith('hip')?.095:.068;
+  const kind=j.startsWith('hip')||j==='pelvis'?'trunks':
+    j.startsWith('foot')?'boot':'skin';
+  const m=new THREE.Mesh(new THREE.SphereGeometry(r,18,14),mats[kind]);
+  m.castShadow=true;g.add(m);parts.joints[j]=m}
+ /* chest plate: pec volume so torso reads 3D, not a stick */
+ parts.chestPlate=new THREE.Mesh(new THREE.SphereGeometry(.2,20,16),mats.skin);
+ parts.chestPlate.scale.set(.82,1.05,1.25);parts.chestPlate.castShadow=true;g.add(parts.chestPlate);
+ parts.hips=new THREE.Mesh(new THREE.SphereGeometry(.185,20,16),mats.trunks);
+ parts.hips.scale.set(.85,.8,1.2);parts.hips.castShadow=true;g.add(parts.hips);
+ /* hair cap + headband + face (facing readable) */
+ parts.hair=new THREE.Mesh(new THREE.SphereGeometry(.152,20,14,0,Math.PI*2,0,Math.PI*.55),mats.hair);
+ parts.hair.castShadow=true;g.add(parts.hair);
+ parts.band=new THREE.Mesh(new THREE.TorusGeometry(.148,.028,10,24),mats.band);
+ parts.band.castShadow=true;g.add(parts.band);
+ parts.eyeL=new THREE.Mesh(new THREE.SphereGeometry(.02,10,8),mats.dark);g.add(parts.eyeL);
+ parts.eyeR=new THREE.Mesh(new THREE.SphereGeometry(.02,10,8),mats.dark);g.add(parts.eyeR);
+ parts.nose=new THREE.Mesh(new THREE.ConeGeometry(.028,.07,10),mats.skin);g.add(parts.nose);
+ for(const s of['L','R']){ /* wrist tape + boot toe */
+  parts['tape'+s]=new THREE.Mesh(new THREE.TorusGeometry(.062,.022,8,16),mats.band);
+  g.add(parts['tape'+s]);
+  parts['toe'+s]=new THREE.Mesh(new THREE.BoxGeometry(.2,.07,.11),mats.boot);
+  parts['toe'+s].castShadow=true;g.add(parts['toe'+s])}
+ parts.name=nameSprite(f);g.add(parts.name);
+ parts.stiffBg=new THREE.Mesh(new THREE.PlaneGeometry(.62,.055),
+   new THREE.MeshBasicMaterial({color:0x222a44,transparent:true,opacity:.85,depthTest:false}));
+ parts.stiffBg.renderOrder=5;g.add(parts.stiffBg);
+ parts.stiffBar=new THREE.Mesh(new THREE.PlaneGeometry(.62,.055),
+   new THREE.MeshBasicMaterial({color:0x37e08b,depthTest:false}));
+ parts.stiffBar.renderOrder=6;g.add(parts.stiffBar);
+ scene.add(g);return parts}
+let bodies=null;
+const _a=new THREE.Vector3(),_b=new THREE.Vector3(),_d=new THREE.Vector3(),
+ _up=new THREE.Vector3(0,1,0),_q=new THREE.Quaternion();
+function orient(mesh,pa,pb){_a.set(pa[0],pa[1],pa[2]);_b.set(pb[0],pb[1],pb[2]);
+ _d.subVectors(_b,_a);const len=Math.max(_d.length(),.001);
+ mesh.position.addVectors(_a,_b).multiplyScalar(.5);
+ mesh.quaternion.setFromUnitVectors(_up,_d.normalize());
+ mesh.scale.set(1,len,1)}
+function syncBody(f,parts){const p=f.body.p,fw=f.fwd();
+ for(const s of parts.segs){
+  if(s.kind==='bootTop'){ /* boot covers lower shin only */
+   const k=p[s.a],ft=p[s.b];
+   orient(s.m,[lerp(k[0],ft[0],.45),lerp(k[1],ft[1],.45),lerp(k[2],ft[2],.45)],ft)}
+  else orient(s.m,p[s.a],p[s.b])}
+ for(const j of JOINTS)parts.joints[j].position.set(p[j][0],p[j][1],p[j][2]);
+ parts.chestPlate.position.set(p.chest[0],p.chest[1],p.chest[2]);
+ parts.chestPlate.rotation.y=-f.angle;
+ parts.hips.position.set(p.pelvis[0],p.pelvis[1]-.03,p.pelvis[2]);
+ parts.hips.rotation.y=-f.angle;
+ const hd=p.head,fx=fw[0],fz=fw[1],lx=fz,lz=-fx; /* left = rotate fwd */
+ parts.hair.position.set(hd[0]-fx*.015,hd[1]+.02,hd[2]-fz*.015);
+ parts.hair.rotation.set(fz*.5,0,-fx*.5);
+ parts.band.position.set(hd[0],hd[1]+.045,hd[2]);
+ parts.band.rotation.set(Math.PI/2+fz*.35,0,-fx*.35);
+ parts.eyeL.position.set(hd[0]+fx*.128+lx*.052,hd[1]+.015,hd[2]+fz*.128+lz*.052);
+ parts.eyeR.position.set(hd[0]+fx*.128-lx*.052,hd[1]+.015,hd[2]+fz*.128-lz*.052);
+ parts.nose.position.set(hd[0]+fx*.155,hd[1]-.025,hd[2]+fz*.155);
+ parts.nose.quaternion.setFromUnitVectors(_up,new THREE.Vector3(fx,-.25,fz).normalize());
+ for(const s of['L','R']){
+  const el=p['el'+s],ha=p['ha'+s];
+  parts['tape'+s].position.set(lerp(el[0],ha[0],.82),lerp(el[1],ha[1],.82),lerp(el[2],ha[2],.82));
+  _d.set(ha[0]-el[0],ha[1]-el[1],ha[2]-el[2]).normalize();
+  parts['tape'+s].quaternion.setFromUnitVectors(new THREE.Vector3(0,0,1),_d);
+  const ft=p['foot'+s];
+  parts['toe'+s].position.set(ft[0]+fx*.05,Math.max(ft[1]-.02,.035),ft[2]+fz*.05);
+  parts['toe'+s].rotation.y=-f.angle}
+ parts.name.position.set(hd[0],hd[1]+.48,hd[2]);
+ const sy=hd[1]+.30;
+ parts.stiffBg.position.set(hd[0],sy,hd[2]);
+ parts.stiffBg.quaternion.copy(camera.quaternion);
+ parts.stiffBar.position.set(hd[0],sy,hd[2]);
+ parts.stiffBar.quaternion.copy(camera.quaternion);
+ const st=clamp(f.stiff,0,1);
+ parts.stiffBar.scale.set(Math.max(st,.001),1,1);
+ parts.stiffBar.material.color.set(st>.7?0x37e08b:st>.4?0xffd166:0xff5d5d)}
+/* arena backdrop: LED screen + boards + truss towers + light cones,
+   replacing the bare dark/starfield read behind the ring */
+const screenTex=canvasTex(1536,512,(x,w,h)=>{
+ const gr=x.createLinearGradient(0,0,0,h);
+ gr.addColorStop(0,'#1b2a63');gr.addColorStop(.55,'#101736');gr.addColorStop(1,'#070a16');
+ x.fillStyle=gr;x.fillRect(0,0,w,h);
+ x.strokeStyle='rgba(255,209,102,.9)';x.lineWidth=10;x.strokeRect(14,14,w-28,h-28);
+ x.textAlign='center';x.font='950 150px system-ui';x.fillStyle='#eef1f8';
+ x.fillText('M-ENDORPHIN',w/2,225);
+ x.font='900 64px system-ui';x.fillStyle='#ffd166';
+ x.fillText('ACTIVE RAGDOLL WRESTLING',w/2,330);
+ x.font='800 44px system-ui';x.fillStyle='#9fd8ff';
+ x.fillText('DYNAMIC MOVES · REAL PHYSICS · NO CANNED SELLS',w/2,420)});
+const screen=new THREE.Mesh(new THREE.PlaneGeometry(17,5.7),
+ new THREE.MeshBasicMaterial({map:screenTex}));
+screen.position.set(0,5.4,-13.5);scene.add(screen);
+const boardTex=canvasTex(1024,96,(x,w,h)=>{x.fillStyle='#0d1430';x.fillRect(0,0,w,h);
+ x.font='900 54px system-ui';x.textAlign='center';x.fillStyle='#ffd166';
+ x.fillText('M-ENDORPHIN  ·  SPEAR  ·  REVERSAL  ·  SWANTON  ·',w/2,64)});
+boardTex.wrapS=THREE.RepeatWrapping;boardTex.repeat.x=2;
+for(const[bx,bz,ry]of[[0,-9.6,0],[-9.6,0,Math.PI/2],[9.6,0,-Math.PI/2]]){
+ const board=new THREE.Mesh(new THREE.PlaneGeometry(16,.68),
+  new THREE.MeshBasicMaterial({map:boardTex,side:THREE.DoubleSide}));
+ board.position.set(bx,.32,bz);board.rotation.y=ry;scene.add(board)}
+for(const tx of[-7.6,7.6]){ /* truss towers with light heads + cones */
+ const tower=new THREE.Mesh(new THREE.BoxGeometry(.42,8.4,.42),mat(0x39415f,.5,.7));
+ tower.position.set(tx,3.2,-7.8);scene.add(tower);
+ for(let i=0;i<4;i++){const head=new THREE.Mesh(new THREE.BoxGeometry(.34,.24,.24),
+   new THREE.MeshBasicMaterial({color:i%2?0x9fd8ff:0xfff2d8}));
+  head.position.set(tx+(i-1.5)*.42,7.55,-7.55);scene.add(head)}
+ const cone=new THREE.Mesh(new THREE.ConeGeometry(2.6,9.5,24,1,true),
+  new THREE.MeshBasicMaterial({color:tx<0?0xffb066:0x7fd0ff,transparent:true,
+   opacity:.055,side:THREE.DoubleSide,depthWrite:false}));
+ cone.position.set(tx*.45,3.6,-3.4);cone.rotation.z=tx<0?-.5:.5;cone.rotation.x=.35;
+ scene.add(cone)}
+/* broadcast camera: CLOSE dynamic framing (owner pass Dec 15 16:43 CST).
+   Bodies large in frame; distance from wrestler spread so both stay
+   readable, extra push-in on contact/moves. No wide tiny-body shot. */
+const camPos=new THREE.Vector3(.9,3.1,6.4),camTgt=new THREE.Vector3(0,.95,0);
+let camZoom=1;
+function render(){
+ if(!bodies||bodies.P!==P){ /* rebuild on reset (new Fighter objects) */
+  if(bodies){scene.remove(bodies.partsP.name.parent);scene.remove(bodies.partsC.name.parent)}
+  bodies={P,partsP:buildBody(P),C,partsC:buildBody(C)}}
+ const mx=clamp((P.root[0]+C.root[0])/2,-2.2,2.2),
+       mz=clamp((P.root[1]+C.root[1])/2,-1.8,1.8),
+       spread=clamp(P.dist(),0,7);
+ /* contact/moves push in; grapple/guide/dive/down read close */
+ const hot=guideMove||['strike','grappleAtk','grappleDef','clothes',
+   'spearRun','dive','climb','down','ko','getup'].includes(P.state)||
+   ['strike','grappleAtk','grappleDef','clothes','spearRun','dive',
+   'climb','down','ko','getup'].includes(C.state);
+ camZoom=lerp(camZoom,hot?.8:1,.045);
+ const dist=clamp(4.55+spread*.82,4.7,8.4)*camZoom;
+ _a.set(mx*.92+dist*.16,1.55+dist*.30,dist+mz*.42);
+ camPos.lerp(_a,.075);
+ camera.position.copy(camPos);
+ if(shake>0)camera.position.x+=(rnd()-.5)*shake*.18,
+   camera.position.y+=(rnd()-.5)*shake*.13;
+ camTgt.lerp(_b.set(mx*.95,.98,mz*.6),.11);
+ camera.lookAt(camTgt);
+ syncBody(P,bodies.partsP);syncBody(C,bodies.partsC);
+ renderer.render(scene,camera)}
+
+/* ---- loop + capture hooks ---- */
+let last=performance.now(),acc=0;
+function frame(now){requestAnimationFrame(frame);
+ let dt=Math.min(.05,(now-last)/1000);last=now;acc+=dt;
+ while(acc>=1/60){step(1/60);acc-=1/60}
+ render()}
+if(!CAPTURE)requestAnimationFrame(frame);else render();
+window.__step=(n,doRender=true)=>{for(let i=0;i<n;i++){step(1/60);step(1/60)}if(doRender)render()};
+window.__state=()=>({t:simT,demoT,player:{hp:P.hp,state:P.state,root:P.root,pelvisY:P.body.p.pelvis[1]},
+ cpu:{hp:C.hp,state:C.state,root:C.root,pelvisY:C.body.p.pelvis[1]},
+ guide:guideMove?guideMove.kind:null,lastGuide:window.__lastGuide||null,
+ phys:{impactJ:PHYS.impactJ,peakJ:PHYS.peakJ,P:P.body.diag(),C:C.body.diag()},
+ matrixResults:window.__matrixResults||[],lastSpear:window.__lastSpear||null,
+ winner:winner?winner.name:null});
+</script></body></html>

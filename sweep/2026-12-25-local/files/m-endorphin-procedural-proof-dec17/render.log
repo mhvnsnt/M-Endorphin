@@ -1,0 +1,153 @@
+beat 0 M-ENDORPHIN — CLEAN PROCEDURAL BODIES frames so far 78
+beat 1 CLOTHESLINE 14 frames so far 200
+beat 2 SPEAR 4 — RUN A: BASELINE frames so far 305
+beat 3 SPEAR 4 — RUN B: HEAVY + FAST, LOOSE RECEIVER frames so far 410
+beat 4 SPEAR 4 — RUN C: BRACE frames so far 515
+beat 5 SPEAR 4 — RUN D: WHIFF + STUMBLE + RECOVER frames so far 620
+beat 6 SAME SPEAR 4 — FOUR DIFFERENT LANDINGS frames so far 710
+[
+ {
+  "i": 0,
+  "card": "M-ENDORPHIN \u2014 CLEAN PROCEDURAL BODIES"
+ },
+ {
+  "i": 1,
+  "label": "CLOTHESLINE 14",
+  "name": "Clothesline 14",
+  "move_id": "motion_42556",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "LOOSE-DYNAMIC",
+  "speed": 4.6,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 0.9,
+  "carry": -0.05,
+  "deflect": 0,
+  "contactJ": 12.2,
+  "defDisp": 0.42,
+  "defEndY": 0.07,
+  "defEnd": [
+   0.13,
+   0.07,
+   0.02
+  ],
+  "atkEnd": [
+   2.16,
+   0.96,
+   -0.45
+  ]
+ },
+ {
+  "i": 2,
+  "label": "SPEAR 4 \u2014 RUN A: BASELINE",
+  "name": "Spear 4",
+  "move_id": "motion_42596",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "MID-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 573.3,
+  "defDisp": 0.94,
+  "defEndY": 0.07,
+  "defEnd": [
+   -0.32,
+   0.07,
+   -0.35
+  ],
+  "atkEnd": [
+   -0.14,
+   0.97,
+   -0.27
+  ]
+ },
+ {
+  "i": 3,
+  "label": "SPEAR 4 \u2014 RUN B: HEAVY + FAST, LOOSE RECEIVER",
+  "name": "Spear 4",
+  "move_id": "motion_42596",
+  "stiffA": "MID-DYNAMIC",
+  "stiffD": "RAGDOLL-DYNAMIC",
+  "speed": 7.5,
+  "atkKg": 140,
+  "defKg": 65,
+  "mf": 2.84,
+  "carry": 1.01,
+  "deflect": 0,
+  "contactJ": 360.7,
+  "defDisp": 0.49,
+  "defEndY": 0.07,
+  "defEnd": [
+   0.84,
+   0.07,
+   -0.4
+  ],
+  "atkEnd": [
+   -0.03,
+   0.96,
+   -0.47
+  ]
+ },
+ {
+  "i": 4,
+  "label": "SPEAR 4 \u2014 RUN C: BRACE",
+  "name": "Spear 4",
+  "move_id": "motion_42596",
+  "stiffA": "LOOSE-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 2.8,
+  "atkKg": 65,
+  "defKg": 140,
+  "mf": 0.23,
+  "carry": -0.42,
+  "deflect": 0.43,
+  "contactJ": 646.5,
+  "defDisp": 0.27,
+  "defEndY": 0.75,
+  "defEnd": [
+   0.29,
+   0.75,
+   -0.08
+  ],
+  "atkEnd": [
+   -0.57,
+   0.93,
+   -0.27
+  ]
+ },
+ {
+  "i": 5,
+  "label": "SPEAR 4 \u2014 RUN D: WHIFF + STUMBLE + RECOVER",
+  "name": "Spear 4",
+  "move_id": "motion_42596",
+  "stiffA": "MID-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 0,
+  "defDisp": 0.0,
+  "defEndY": 0.91,
+  "defEnd": [
+   0.55,
+   0.91,
+   -1.45
+  ],
+  "atkEnd": [
+   -0.14,
+   0.96,
+   -0.27
+  ]
+ },
+ {
+  "i": 6,
+  "card": "SAME SPEAR 4 \u2014 FOUR DIFFERENT LANDINGS"
+ }
+]
+TOTAL frames 710 dur 23.666666666666668

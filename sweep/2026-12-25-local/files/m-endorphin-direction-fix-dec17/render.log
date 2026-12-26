@@ -1,0 +1,291 @@
+guides loaded 2480
+beats 10
+beat 0 M-ENDORPHIN — DIRECTION FIXED frames so far 78
+beat 1 SCOOP SLAM 7 frames so far 254
+beat 2 SCOOP SLAM 2 frames so far 388
+beat 3 MONSTER PLEX 1 frames so far 567
+beat 4 SPINEBUSTER 15 frames so far 754
+beat 5 ONE-HANDED BACKBREAKER frames so far 914
+beat 6 CLOTHESLINE 18 frames so far 1056
+beat 7 SAMOAN SPIKE 1 frames so far 1204
+beat 8 SNAPMARE & BIG BOOT frames so far 1316
+beat 9 RUNNING LARIAT frames so far 1470
+beat 10 HOGAN LEG DROP - REVERSAL frames so far 1574
+[
+ {
+  "i": 0,
+  "card": "M-ENDORPHIN \u2014 DIRECTION FIXED"
+ },
+ {
+  "i": 1,
+  "label": "SCOOP SLAM 7",
+  "name": "Scoop Slam 7",
+  "move_id": "motion_50024",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 778.7,
+  "defDisp": 1.0,
+  "defEndY": 0.06,
+  "defEnd": [
+   1.25,
+   0.06,
+   0.72
+  ],
+  "atkEnd": [
+   0.69,
+   1.01,
+   -0.2
+  ]
+ },
+ {
+  "i": 2,
+  "label": "SCOOP SLAM 2",
+  "name": "Scoop Slam 2",
+  "move_id": "motion_50549",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 952.5,
+  "defDisp": 0.3,
+  "defEndY": 0.07,
+  "defEnd": [
+   0.85,
+   0.07,
+   0.03
+  ],
+  "atkEnd": [
+   -0.75,
+   0.96,
+   -0.17
+  ]
+ },
+ {
+  "i": 3,
+  "label": "MONSTER PLEX 1",
+  "name": "Monster Plex 1",
+  "move_id": "motion_50226",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 793.7,
+  "defDisp": 1.67,
+  "defEndY": 0.07,
+  "defEnd": [
+   2.22,
+   0.07,
+   -0.13
+  ],
+  "atkEnd": [
+   0.64,
+   1.01,
+   -0.6
+  ]
+ },
+ {
+  "i": 4,
+  "label": "SPINEBUSTER 15",
+  "name": "Spinebuster 15",
+  "move_id": "motion_50897",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 1004.3,
+  "defDisp": 0.82,
+  "defEndY": 0.08,
+  "defEnd": [
+   1.37,
+   0.08,
+   -0.08
+  ],
+  "atkEnd": [
+   0.85,
+   1.0,
+   -0.56
+  ]
+ },
+ {
+  "i": 5,
+  "label": "ONE-HANDED BACKBREAKER",
+  "name": "One-Handed Backbreaker",
+  "move_id": "motion_50047",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 1265.2,
+  "defDisp": 0.01,
+  "defEndY": 0.08,
+  "defEnd": [
+   0.54,
+   0.08,
+   0.0
+  ],
+  "atkEnd": [
+   -0.93,
+   0.93,
+   0.32
+  ]
+ },
+ {
+  "i": 6,
+  "label": "CLOTHESLINE 18",
+  "name": "Clothesline 18",
+  "move_id": "motion_42602",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 92.5,
+  "defDisp": 0.3,
+  "defEndY": 0.07,
+  "defEnd": [
+   0.76,
+   0.07,
+   0.21
+  ],
+  "atkEnd": [
+   1.83,
+   0.96,
+   -0.69
+  ]
+ },
+ {
+  "i": 7,
+  "label": "SAMOAN SPIKE 1",
+  "name": "Samoan Spike 1",
+  "move_id": "motion_50023",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 249.8,
+  "defDisp": 0.25,
+  "defEndY": 0.08,
+  "defEnd": [
+   0.41,
+   0.08,
+   0.21
+  ],
+  "atkEnd": [
+   -0.23,
+   1.0,
+   0.56
+  ]
+ },
+ {
+  "i": 8,
+  "label": "SNAPMARE & BIG BOOT",
+  "name": "Snapmare & Big Boot",
+  "move_id": "motion_33005",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 535.7,
+  "defDisp": 1.58,
+  "defEndY": 0.1,
+  "defEnd": [
+   2.13,
+   0.1,
+   0.01
+  ],
+  "atkEnd": [
+   0.2,
+   0.89,
+   0.06
+  ]
+ },
+ {
+  "i": 9,
+  "label": "RUNNING LARIAT",
+  "name": "Running Lariat",
+  "move_id": "motion_42670",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 202.6,
+  "defDisp": 0.21,
+  "defEndY": 0.07,
+  "defEnd": [
+   0.54,
+   0.07,
+   -0.21
+  ],
+  "atkEnd": [
+   1.01,
+   1.01,
+   -1.13
+  ]
+ },
+ {
+  "i": 10,
+  "label": "HOGAN LEG DROP - REVERSAL",
+  "name": "Hogan Leg Drop - reversal",
+  "move_id": "motion_33002",
+  "stiffA": "STIFF-DYNAMIC",
+  "stiffD": "STIFF-DYNAMIC",
+  "speed": 5.1,
+  "atkKg": 98,
+  "defKg": 88,
+  "mf": 1.0,
+  "carry": 0.0,
+  "deflect": 0,
+  "contactJ": 892.4,
+  "defDisp": 0.1,
+  "defEndY": 0.09,
+  "defEnd": [
+   0.51,
+   0.09,
+   -0.09
+  ],
+  "atkEnd": [
+   -0.29,
+   0.77,
+   -0.19
+  ]
+ }
+]
+TOTAL frames 1574 dur 52.46666666666667
+PEN {'max_before': 0.3212063032105699, 'max_after': 0, 'frames': 1326}

@@ -1,0 +1,101 @@
+[
+ {
+  "file": "mdickie-wrestling-mpire-remix-career_setup.exe",
+  "url": "https://www.mdickie.com/downloads/new/remix_ce_setup.exe",
+  "bytes": 49152000,
+  "sha256": "624ae45e9cf81ee3d18061ab170e77ce0a190ec24ed1aee86110fa8590f23da1",
+  "md5": "b2117917792b4708591c9782474fde81",
+  "expected_size": 54678496,
+  "expected_md5": null,
+  "expected_sha256": null,
+  "verify": false
+ },
+ {
+  "file": "archive-SuperSumo2.zip",
+  "url": "https://archive.org/download/SuperSumoWrestling2/SuperSumo2.zip",
+  "bytes": 2721670,
+  "sha256": "16d38d6824804d324d4d91a19bf34823c9f51895a8c01bc44573fb4a0d05e666",
+  "md5": "2bb8d77ffa0b20653557986899ed13e2",
+  "expected_size": 2721670,
+  "expected_md5": "2bb8d77ffa0b20653557986899ed13e2",
+  "expected_sha256": null,
+  "verify": true
+ },
+ {
+  "file": "archive-SumoWrestling1999.zip",
+  "url": "https://archive.org/download/SumoWrestling/Sumo.zip",
+  "bytes": 372480,
+  "sha256": "c888bb175a3fe6a36db4793612e7c476f274e2ad3d37866be77296e453e693ab",
+  "md5": "8507a39172d93122f44a094eda2649d7",
+  "expected_size": 372480,
+  "expected_md5": "8507a39172d93122f44a094eda2649d7",
+  "expected_sha256": null,
+  "verify": true
+ },
+ {
+  "file": "archive-Sumotori_Dreams_Demo_Setup.exe",
+  "url": "https://archive.org/download/SumotoriDreams/Sumotori_Dreams_Demo_Setup.exe",
+  "bytes": 214810,
+  "sha256": "57e8f488d828324853a34e1587e0b8aa6eaae65584e0e64b8447101a3358a60c",
+  "md5": "95ca932dc95fab39d9bd2eb5442a894d",
+  "expected_size": null,
+  "expected_md5": null,
+  "expected_sha256": null,
+  "verify": true
+ },
+ {
+  "file": "joltphysics-2022-02-25.bundle",
+  "url": "https://archive.org/download/github.com-jrouwe-JoltPhysics_-_2022-02-25_00-13-04/jrouwe-JoltPhysics_-_2022-02-25_00-13-04.bundle",
+  "bytes": 24508163,
+  "sha256": "9488b4be3e88c2decd997f715cf77ccd93320880673e59f1256f78082664cd19",
+  "md5": "934769170e8c59b6fe422c19ee721f31",
+  "expected_size": 24508163,
+  "expected_md5": "934769170e8c59b6fe422c19ee721f31",
+  "expected_sha256": null,
+  "verify": true
+ },
+ {
+  "file": "pybullet-3.2.7.tar.gz",
+  "url": "https://files.pythonhosted.org/packages/de/95/b9a98cd4ed948d4f25a7d0b13cb0c1f87e58dc6d113be9e18940641eb25f/pybullet-3.2.7.tar.gz",
+  "bytes": 80508379,
+  "sha256": "042879db8d101ac7590dee475fc6aded508b85fe1273fdbbfde1d88bd200e14f",
+  "md5": "e8362a3fca3b5e3016cac06ec6ebb94a",
+  "expected_size": 80508379,
+  "expected_md5": null,
+  "expected_sha256": "042879db8d101ac7590dee475fc6aded508b85fe1273fdbbfde1d88bd200e14f",
+  "verify": true
+ },
+ {
+  "file": "mujoco-4.2.0.tar.gz",
+  "url": "https://files.pythonhosted.org/packages/7d/a0/ec598bbf1a06ecfca2e15b88b5fddfdac8f671facd36f1c3a55c822ee041/mujoco-4.2.0.tar.gz",
+  "bytes": 155071,
+  "sha256": "5f9c9d60622918f80cc77c10bbfd9fc34d9aaa264d24edb2ba856f94059bd792",
+  "md5": "bb9106f6c64d3fec267eb50b2f0f98f2",
+  "expected_size": 155071,
+  "expected_md5": null,
+  "expected_sha256": "5f9c9d60622918f80cc77c10bbfd9fc34d9aaa264d24edb2ba856f94059bd792",
+  "verify": true
+ },
+ {
+  "file": "mujoco_core-4.2.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+  "url": "https://files.pythonhosted.org/packages/a8/07/5507826867177344d753bdc7e2370494f09b070b0e7c7c4fa34dc472f20f/mujoco_core-4.2.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+  "bytes": 9892690,
+  "sha256": "2bdf07241de17767398a0314dbebfe72174f95f0651819cfb2869837c3a5c7e9",
+  "md5": "981ee6fd205a61c3ddab6391561bac7a",
+  "expected_size": 9892690,
+  "expected_md5": null,
+  "expected_sha256": "2bdf07241de17767398a0314dbebfe72174f95f0651819cfb2869837c3a5c7e9",
+  "verify": true
+ },
+ {
+  "file": "mujoco_core-4.2.0.tar.gz",
+  "url": "https://files.pythonhosted.org/packages/56/97/fba58399446836e53b2a1754cbdfa2aaa7c8754919660ee14106c89c2ff7/mujoco_core-4.2.0.tar.gz",
+  "bytes": 1974458,
+  "sha256": "63febf2fc1b49be9e664509b6131cf455bc92fe8070fb18bca9c36389409b343",
+  "md5": "4b5537f3c8fbf5f08e2067b24c2ab276",
+  "expected_size": 1974458,
+  "expected_md5": null,
+  "expected_sha256": "63febf2fc1b49be9e664509b6131cf455bc92fe8070fb18bca9c36389409b343",
+  "verify": true
+ }
+]

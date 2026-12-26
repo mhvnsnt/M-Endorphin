@@ -1,0 +1,58 @@
+{
+ "tag_name": "v3.9.14",
+ "name": "AuroraForge 3.9.14",
+ "html_url": "https://github.com/davegranlet/AuroraForge-Stable/releases/tag/v3.9.14",
+ "published_at": "2026-12-17T02:43:06Z",
+ "created_at": "2026-12-09T05:08:56Z",
+ "prerelease": false,
+ "draft": false,
+ "target_commitish": "main",
+ "repo": "davegranlet/AuroraForge-Stable",
+ "assets": [
+  {
+   "name": "AuroraForge-3.9.14-Linux-x64.tar.gz",
+   "size": 365308201,
+   "digest": "sha256:98a5121a6dc0c423f87c2280956e8744ece03794f893f880ffcbca24162ef010",
+   "browser_download_url": "https://github.com/davegranlet/AuroraForge-Stable/releases/download/v3.9.14/AuroraForge-3.9.14-Linux-x64.tar.gz",
+   "download_count": 39,
+   "created_at": "2026-12-17T02:40:34Z",
+   "updated_at": "2026-12-17T02:42:37Z"
+  },
+  {
+   "name": "AuroraForge-Setup-3.9.14-x64.exe",
+   "size": 303908808,
+   "digest": "sha256:3ea836eb51643087eab15083125b576528994637f2f9bf24774265aee90a72b4",
+   "browser_download_url": "https://github.com/davegranlet/AuroraForge-Stable/releases/download/v3.9.14/AuroraForge-Setup-3.9.14-x64.exe",
+   "download_count": 194,
+   "created_at": "2026-12-17T02:39:02Z",
+   "updated_at": "2026-12-17T02:40:29Z"
+  },
+  {
+   "name": "AuroraForge-Setup-3.9.14-x64.exe.blockmap",
+   "size": 318878,
+   "digest": "sha256:b85e822180dcb65af26cbd819e907cabdca8b16adf525b084a0a8b7ecc8e0903",
+   "browser_download_url": "https://github.com/davegranlet/AuroraForge-Stable/releases/download/v3.9.14/AuroraForge-Setup-3.9.14-x64.exe.blockmap",
+   "download_count": 43,
+   "created_at": "2026-12-17T02:40:30Z",
+   "updated_at": "2026-12-17T02:40:31Z"
+  },
+  {
+   "name": "latest.yml",
+   "size": 362,
+   "digest": "sha256:83e2319e9d67b33883e2269df8cd6fee7a6587058cdd1a8284aefd1b16200592",
+   "browser_download_url": "https://github.com/davegranlet/AuroraForge-Stable/releases/download/v3.9.14/latest.yml",
+   "download_count": 371,
+   "created_at": "2026-12-17T02:40:32Z",
+   "updated_at": "2026-12-17T02:40:32Z"
+  },
+  {
+   "name": "SHA256SUMS-3.9.14.txt",
+   "size": 386,
+   "digest": "sha256:de25eacb67c271037a2c526842e88c1a8b44d6574bce86261342fec0b4a97d9e",
+   "browser_download_url": "https://github.com/davegranlet/AuroraForge-Stable/releases/download/v3.9.14/SHA256SUMS-3.9.14.txt",
+   "download_count": 12,
+   "created_at": "2026-12-17T02:42:38Z",
+   "updated_at": "2026-12-17T02:42:38Z"
+  }
+ ]
+}
