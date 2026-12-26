@@ -1,0 +1,111 @@
+{
+  "lane": "Endorphin clips+land-dec18, repo-landing sweep Dec 25 2026",
+  "sign": "Muse Fringe",
+  "owner_calls": [
+    {
+      "when": "Dec 25 18:51 CST",
+      "verbatim": "Land the Endorphin .clips banks in the repo and keep the installer local only"
+    },
+    {
+      "when": "Dec 25 20:36 CST",
+      "verbatim": "Yes, copy out and land the 4 Endorphin .clips banks and the land-dec18 unique files to M-Endorphin main"
+    }
+  ],
+  "route": "release assets + manifest on main (repo media precedent: proof-local-2026-12-25); land-dec18 text on main",
+  "release_tag": "motionarea-clips-2026-12-25",
+  "clips_total_bytes": 23266592,
+  "clips": [
+    {
+      "name": "MotionArea_22602_22603.clips",
+      "bytes": 1399856,
+      "sha256": "f7cad8b6957881195021f26e392d022175c5ab49eb86eb62ce03350c5c9465dc",
+      "source_path": "workspace/m-endorphin-queue-pull-dec20/banks/MotionArea_22602_22603.clips",
+      "release": "motionarea-clips-2026-12-25",
+      "release_asset": "MotionArea_22602_22603.clips"
+    },
+    {
+      "name": "MotionArea_33901_34000.clips",
+      "bytes": 10538056,
+      "sha256": "2283eb4af01a4337cbd5f05959add00999affae33faec973b46dc1ac13c46ed9",
+      "source_path": "workspace/m-endorphin-queue-pull-dec20/banks/MotionArea_33901_34000.clips",
+      "release": "motionarea-clips-2026-12-25",
+      "release_asset": "MotionArea_33901_34000.clips"
+    },
+    {
+      "name": "MotionArea_56200_56250.clips",
+      "bytes": 5930376,
+      "sha256": "7451bb97d1a7b55310d4843a2b88a967b7718acfb47e2cd87c587f4ea57389f9",
+      "source_path": "workspace/m-endorphin-queue-pull-dec20/banks/MotionArea_56200_56250.clips",
+      "release": "motionarea-clips-2026-12-25",
+      "release_asset": "MotionArea_56200_56250.clips"
+    },
+    {
+      "name": "MotionArea_56500_56900.clips",
+      "bytes": 5398304,
+      "sha256": "ba145a045a8322e88ee926ff37d21e9a790ee299673398a0ac4924d25ded798c",
+      "source_path": "workspace/m-endorphin-queue-pull-dec20/banks/MotionArea_56500_56900.clips",
+      "release": "motionarea-clips-2026-12-25",
+      "release_asset": "MotionArea_56500_56900.clips"
+    }
+  ],
+  "land_dec18_total_bytes": 19983,
+  "land_dec18": [
+    {
+      "name": "land.log",
+      "bytes": 3422,
+      "sha256": "d0e8cee585082ac804fa7fa12d016fe72be8d5e3f202bfb13879300b1afa0964",
+      "source_path": "workspace/m-endorphin-land-dec18/land.log",
+      "repo_path": "sweep/2026-12-25-local/files/m-endorphin-land-dec18/land.log"
+    },
+    {
+      "name": "land_api.py",
+      "bytes": 4565,
+      "sha256": "e154cba3146823dcc14888edf958315d7b445c0866803df7e9462f8c676aee7c",
+      "source_path": "workspace/m-endorphin-land-dec18/land_api.py",
+      "repo_path": "sweep/2026-12-25-local/files/m-endorphin-land-dec18/land_api.py"
+    },
+    {
+      "name": "land_variant_pinorbit.py",
+      "bytes": 6037,
+      "sha256": "9317cecf0c5d3fc543a8dc031b304139cd32121e0236bad9804a70b56ee9dc84",
+      "source_path": "workspace/m-endorphin-land-dec18/land_variant_pinorbit.py",
+      "repo_path": "sweep/2026-12-25-local/files/m-endorphin-land-dec18/land_variant_pinorbit.py"
+    },
+    {
+      "name": "landing_result.json",
+      "bytes": 2386,
+      "sha256": "15696daa9152d40895d5de4594e9a1acde2a8a30e153ae73cf3946a732822ba1",
+      "source_path": "workspace/m-endorphin-land-dec18/landing_result.json",
+      "repo_path": "sweep/2026-12-25-local/files/m-endorphin-land-dec18/landing_result.json"
+    },
+    {
+      "name": "landing_result_follow.json",
+      "bytes": 1073,
+      "sha256": "c22fa6101dd125679231f3134376743e99d54e8610502462ca5721ef4842e3ad",
+      "source_path": "workspace/m-endorphin-land-dec18/landing_result_follow.json",
+      "repo_path": "sweep/2026-12-25-local/files/m-endorphin-land-dec18/landing_result_follow.json"
+    },
+    {
+      "name": "verify_guides.py",
+      "bytes": 2500,
+      "sha256": "920fed8893bad32f089a7c14d4e1bbb5ae889affd0a790a1e36bd0d7d61584c7",
+      "source_path": "workspace/m-endorphin-land-dec18/verify_guides.py",
+      "repo_path": "sweep/2026-12-25-local/files/m-endorphin-land-dec18/verify_guides.py"
+    }
+  ],
+  "installer_local_only_never_committed": [
+    {
+      "name": "installEndorphinLearningEdition2.7.1.exe",
+      "bytes": 74016536
+    },
+    {
+      "name": "ReEndorphin-Release-v2.7.3.zip",
+      "bytes": 527584
+    },
+    {
+      "name": "opengl32.dll",
+      "bytes": 878592
+    }
+  ],
+  "notes": "Procedural-bodies lane only; clips/text, no Bannon/Viper models. Secret scan 0 hits. Release asset digests verified equal to sha256 above."
+}

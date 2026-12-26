@@ -617,3 +617,23 @@ land-endorphin pack (execution-risk gate, plain-read/hash only,
 fresh doc authored instead of copying staged files).
 Procedural bodies only, no Bannon/Viper models, secrets 0 hits.
 — Muse Fringe
+
+
+## Dec 25 2026 — MotionArea .clips banks + land-dec18 landed — Muse Fringe
+
+Owner call Dec 25 18:51 CST verbatim: "Land the Endorphin .clips banks in the repo and keep the installer local only"
+Owner fresh post-gate plain yes Dec 25 20:36 CST verbatim: "Yes, copy out and land the 4 Endorphin .clips banks and the land-dec18 unique files to M-Endorphin main"
+
+- 4 MotionArea .clips banks (23,266,592 B) landed as release
+  `motionarea-clips-2026-12-25` assets, digests verified equal to local
+  sha256 (repo media precedent); manifest on main at
+  `docs/MOTIONAREA_CLIPS_LAND_DEC25_MANIFEST.json`.
+- land-dec18 6 unique files (19,983 B) landed additions-only under
+  `sweep/2026-12-25-local/files/m-endorphin-land-dec18/`.
+- Installer set LOCAL ONLY, never committed/deleted:
+  installEndorphinLearningEdition2.7.1.exe 74,016,536 B,
+  ReEndorphin-Release-v2.7.3.zip 527,584 B, opengl32.dll 878,592 B.
+- Procedural-bodies lane only; clips/text, no Bannon/Viper models.
+  Secret scan 0 hits. Verified local copies swept after read-back.
+
+— Muse Fringe

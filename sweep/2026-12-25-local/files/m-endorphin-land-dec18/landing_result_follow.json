@@ -1,0 +1,29 @@
+{
+ "base": "11a00d4c8cd180167a6c10f7e4416d4648083db4",
+ "commit": "e4ad8804e548efa959df902357b292d6d0540288",
+ "tree": "c11f2f4642ea63909d6ae7fe3254161b2734c4a9",
+ "files": [
+  "AGENT_COMMS.md",
+  "docs/DOWN_ORBIT_GATE.md",
+  "docs/dec18/pinorbit/AUDIT.md",
+  "docs/dec18/pinorbit/DOWN_ORBIT_GATE.md",
+  "docs/dec18/pinorbit/contact-sheet.jpg",
+  "docs/dec18/pinorbit/gate.py",
+  "docs/dec18/pinorbit/gate_results.json",
+  "docs/dec18/pinorbit/m-endorphin-scm-pin-fixed.mp4",
+  "docs/dec18/pinorbit/place_test.json",
+  "docs/dec18/pinorbit/place_test.py",
+  "docs/dec18/pinorbit/render_reel.py",
+  "docs/dec18/variant/VARIANT_SYSTEM.md",
+  "docs/dec18/variant/candidates.json",
+  "docs/dec18/variant/contact-sheet.jpg",
+  "docs/dec18/variant/create_variants.py",
+  "docs/dec18/variant/created_33029.npz",
+  "docs/dec18/variant/created_50870.npz",
+  "docs/dec18/variant/created_50984.npz",
+  "docs/dec18/variant/created_variants.json",
+  "docs/dec18/variant/m-endorphin-created-tired-variants.mp4",
+  "docs/dec18/variant/probe.py",
+  "docs/dec18/variant/render_reel.py"
+ ]
+}
